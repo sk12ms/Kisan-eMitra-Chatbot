@@ -55,7 +55,7 @@ evolving needs
 
 ### Expected outcome
 - Beneficiaries receive prompt replies to their grievances, enhancing their experience and satisfaction.
-► The number of pending grievances is reduced to zero, ensuring timely resolution for all beneficiaries.
-► Authorities gain insights into patterns and trends in grievances, enabling more decision making.
-► The grievance management system should continuously learn from new grievance data, user feedback, and
+- The number of pending grievances is reduced to zero, ensuring timely resolution for all beneficiaries.
+- Authorities gain insights into patterns and trends in grievances, enabling more decision making.
+- The grievance management system should continuously learn from new grievance data, user feedback, and
 outcome data to improve their performance over time.
