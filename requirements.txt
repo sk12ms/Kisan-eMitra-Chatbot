@@ -1,0 +1,17 @@
+openai==0.27.2
+llama-index==0.5.15
+langchain==0.0.142
+torch==2.0.0
+transformers==4.28.1
+gradio==3.27.0
+tiktoken==0.3.3
+mosestokenizer==1.2.1
+indic-nlp-library==0.91
+sentence-transformers==2.2.2
+faiss-cpu==1.7.3
+googletrans==3.1.0a0
+BeautifulSoup4
+pypdf==3.7.0
+PyPDF2==3.0.1
+html2text==2020.1.16
+urllib3==1.26.6
