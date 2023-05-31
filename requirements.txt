@@ -1,5 +1,6 @@
 openai==0.27.2
-llama-index==0.5.15
+# llama-index==0.5.15
+llama-index==0.6.0.alpha3
 langchain==0.0.142
 torch==2.0.0
 transformers==4.28.1
