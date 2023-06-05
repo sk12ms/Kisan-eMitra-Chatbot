@@ -2,7 +2,7 @@ openai==0.27.2
 # llama-index==0.5.15
 llama-index==0.6.0.alpha3
 langchain==0.0.142
-deepspeed==0.6.5
+deepspeed
 accelerate
 sentencepiece
 bitsandbytes
@@ -20,3 +20,5 @@ pypdf==3.7.0
 PyPDF2==3.0.1
 html2text==2020.1.16
 urllib3==1.26.6
+openpyxl
+lxml
