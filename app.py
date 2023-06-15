@@ -15,9 +15,10 @@ with gr.Blocks(title='PM-Kisan', theme=gr.themes.Soft()) as demo:
     dom = DomState()
     
     #############################################################################
+    # Chatbot using Falcon LLM
+    #############################################################################
     with gr.Row():
         with gr.Column(scale=0.85):
-            # chatbot = gr.Chatbot()
             chatbot = gr.Chatbot([], elem_id="chatbot").style(height=750)
             msg = gr.Textbox(
                 show_label=False,
@@ -32,6 +33,7 @@ with gr.Blocks(title='PM-Kisan', theme=gr.themes.Soft()) as demo:
         clear = gr.Button("Clear")
         clear.click(
             dom.langchain_utils_obj.clear_history, None, chatbot, queue=False)
+    #############################################################################
 
 
 demo.launch(share=True)

@@ -15,6 +15,8 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
+import src.constants as constants_utils
+
 import warnings
 warnings.filterwarnings('ignore')
 
@@ -23,14 +25,67 @@ warnings.filterwarnings('ignore')
 
 
 class LANGCHAIN_UTILS:
-    def __init__(
-        self
-    ):
+    def __init__(self):
         # Clear CUDA cache
         torch.cuda.empty_cache()
 
+        # Global history
+        self.global_history = [
+            {
+                "role": "system",
+                "content": "You are a helpful AI assistant. You can converse in English. You are supposed to answer your questions only about grievances raised by the farmers. You should have knowledge about how to resolve the grievance query. Grievance query could be regarding Aadhar details not updated, Bank Account number is not Correct, Installment not received, Payment failure, Online Application is pending for Approval, Gender is not correct, etc. If you don't know the answer or any question not related to any of these grievance query type, just say that you don't know, don't try to make up an answer."
+            }
+        ]
+
+        self.template = """Assistant is a large language model.
+
+            Assistant is designed to be able to assist with a wide range of tasks, from answering simple questions to providing in-depth explanations and discussions on a wide range of topics. As a language model, Assistant is able to generate human-like text based on the input it receives, allowing it to engage in natural-sounding conversations and provide responses that are coherent and relevant to the topic at hand.
+
+            Assistant is constantly learning and improving, and its capabilities are constantly evolving. It is able to process and understand large amounts of text, and can use this knowledge to provide accurate and informative responses to a wide range of questions. Additionally, Assistant is able to generate its own text based on the input it receives, allowing it to engage in discussions and provide explanations and descriptions on a wide range of topics.
+
+            Overall, Assistant is a powerful tool that can help with a wide range of tasks and provide valuable insights and information on a wide range of topics. Whether you need help with a specific question or just want to have a conversation about a particular topic, Assistant is here to assist.
+
+            Question: {human_input}
+            Chatbot:"""
+
+        self.history = self.global_history[:]
+
+        if constants_utils.llm_model_type == "fine-tuned":
+            # Load Finetuned LLM
+            self.load_finetuned_llm()
+        else:
+            # Load Original LLM
+            self.load_original_llm()
+    
+
+    def load_finetuned_llm(self):
         # Initialize Custom LLM
-        self.model_name = "tiiuae/falcon-7b-instruct"
+        self.model_name = constants_utils.llm_finetuned_model_name
+        from transformers import BitsAndBytesConfig
+        from peft import (
+            prepare_model_for_kbit_training,
+            PeftModel
+        )
+
+        bnb_config = BitsAndBytesConfig(
+            load_in_4bit=True,
+            bnb_4bit_quant_type="nf4",
+            bnb_4bit_compute_dtype="bfloat16",
+            bnb_4bit_use_double_quant=False,
+        )
+
+        self.tokenizer = AutoTokenizer.from_pretrained(constants_utils.llm_finetuned_model_name)
+        model = AutoModelForCausalLM.from_pretrained(
+            constants_utils.llm_finetuned_model_name, quantization_config=bnb_config, device_map="auto", trust_remote_code=True
+        )
+        model = prepare_model_for_kbit_training(model, use_gradient_checkpointing=False)
+        
+        self.llm = PeftModel.from_pretrained(model, constants_utils.llm_model_checkpoint)
+
+
+    def load_original_llm(self):
+        # Initialize Custom LLM
+        self.model_name = constants_utils.llm_original_model_name
         
         self.tokenizer = AutoTokenizer.from_pretrained(self.model_name)
         
@@ -59,35 +114,12 @@ class LANGCHAIN_UTILS:
         self.llm = HuggingFacePipeline(pipeline=pipeline, model_kwargs={'temperature': 0})
 
 
-        # Global history
-        self.global_history = [
-            {
-                "role": "system",
-                "content": "You are a helpful AI assistant. You can converse in English. You are supposed to answer your questions only about grievances raised by the farmers. You should have knowledge about how to resolve the grievance query. Grievance query could be regarding Aadhar details not updated, Bank Account number is not Correct, Installment not received, Payment failure, Online Application is pending for Approval, Gender is not correct, etc. If you don't know the answer or any question not related to any of these grievance query type, just say that you don't know, don't try to make up an answer."
-            }
-        ]
-
-        self.template = """Assistant is a large language model.
-
-            Assistant is designed to be able to assist with a wide range of tasks, from answering simple questions to providing in-depth explanations and discussions on a wide range of topics. As a language model, Assistant is able to generate human-like text based on the input it receives, allowing it to engage in natural-sounding conversations and provide responses that are coherent and relevant to the topic at hand.
-
-            Assistant is constantly learning and improving, and its capabilities are constantly evolving. It is able to process and understand large amounts of text, and can use this knowledge to provide accurate and informative responses to a wide range of questions. Additionally, Assistant is able to generate its own text based on the input it receives, allowing it to engage in discussions and provide explanations and descriptions on a wide range of topics.
-
-            Overall, Assistant is a powerful tool that can help with a wide range of tasks and provide valuable insights and information on a wide range of topics. Whether you need help with a specific question or just want to have a conversation about a particular topic, Assistant is here to assist.
-
-            Question: {human_input}
-            Chatbot:"""
-
-        self.history = self.global_history[:]
-
-
     def user(
         self,
         user_message,
         history
     ):
-        history = history + [("Question: " + user_message, None)]
-        # history = history + [[user_message, None]]
+        history = history + [(user_message, None)]
         return "", history
 
     
@@ -115,37 +147,47 @@ class LANGCHAIN_UTILS:
 
     
     def get_answer_bot(self, query):
-        content = self.get_context_from_db(query)
-        llm_chain = self.get_llm_chain()
-        import pdb; pdb.set_trace()
-        result = llm_chain.run({"human_input" : query})
+        if constants_utils.llm_model_type == "fine-tuned":
+            input_ids = self.tokenizer(query, return_tensors="pt").input_ids
+            result = self.llm.generate(
+                input_ids=input_ids,
+                max_new_tokens=constants_utils.max_new_tokens,
+                temperature=constants_utils.temperature,
+                top_p=0.9,
+                do_sample=True
+            )
+            result = self.tokenizer.batch_decode(result[:,input_ids.shape[1]+1:-2])
+            # result = self.tokenizer.batch_decode(result)
+            # import pdb; pdb.set_trace()
+            if isinstance(result, list):
+                result = result[0]
+            if "### Output: " in result:
+                result = result.split("### Output: ")[-1]
+            if "<|endoftext|>" in result:
+                result = result.split("<|endoftext|>")[0]
+        else:
+            content = self.get_context_from_db(query)
+            llm_chain = self.get_llm_chain()
+            result = llm_chain.run(query)
+        
         result = result.strip()
-
-        if "do not know" in result:
+        if "do not know" in result or "don't know" in result:
             return result, ""
-            
         return result
 
 
-    def bot(
-        self,
-        history
-    ):
-        import pdb; pdb.set_trace()
+    def bot(self, history):
         query = history[-1][0]
         if len(query) <= 1:
             history[-1][1] = "Hi I'm AI assistant! Here to help you. Could you please elaborate more?"
         else:
             result = self.get_answer_bot(query)
-            history[-1][1] = result 
-
+            history[-1][1] = result
         return history
     
 
-    def clear_history(
-        self
-    ):
-        self.history = self.global_history[:]
+    def clear_history(self):
+        # self.history = self.global_history[:]
         return None
 
 
