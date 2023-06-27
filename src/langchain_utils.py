@@ -6,7 +6,6 @@ from transformers import AutoTokenizer, AutoModelForCausalLM, pipeline
 import torch
 from langchain import PromptTemplate, LLMChain
 from langchain.memory import ConversationBufferWindowMemory
-import time
 
 import logging
 logging.basicConfig(
@@ -17,6 +16,7 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 import src.constants as constants_utils
+import src.query_response_template as query_response_template_utils
 
 import warnings
 warnings.filterwarnings('ignore')
@@ -27,7 +27,7 @@ warnings.filterwarnings('ignore')
 
 class LANGCHAIN_UTILS:
     def __init__(self):
-        self.language = constants_utils.default_language
+        self.language = constants_utils.DEFAULT_LANGUAGE
 
         # Clear CUDA cache
         torch.cuda.empty_cache()

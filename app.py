@@ -39,7 +39,7 @@ with gr.Blocks(title='PM Kisan', theme=gr.themes.Soft()) as demo:
     dom = DomState()
     
     #############################################################################
-    # Chatbot using Falcon LLM
+    # Chatbot
     #############################################################################
     with gr.Row():
         with gr.Column(scale=0.85):
