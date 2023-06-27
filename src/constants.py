@@ -3,7 +3,8 @@
 data_dir = "/home/users/chintan/data/PM-Kisan/"
 
 # Golden dataset
-golden_dataset_filename = "Golden_records_grievances_Updated.xlsx"
+# golden_dataset_filename = "Golden_records_grievances_Updated.xlsx"
+golden_dataset_filename = "Golden_records_grievances_Updated_19th-June.xlsx"
 
 # Grievance report dataset
 grievance_report_filename = "05-31-2023-09:49:25::Grievance_Report.csv"
@@ -18,5 +19,8 @@ llm_model_type = "fine-tuned"
 llm_original_model_name = "tiiuae/falcon-7b-instruct"
 llm_finetuned_model_name = "tiiuae/falcon-7b"
 llm_model_checkpoint = "/home/users/chintan/falcontune/falcontune/falcon_peft_checkpoints/checkpoint-250"
+#llm_model_checkpoint = "/home/users/chintan/falcontune/falcontune/falcon_peft_checkpoints_2023-06-21-12-28-19/checkpoint-250"
 max_new_tokens = 250
 temperature = 0.5
+top_p = 0.9
+do_sample = True

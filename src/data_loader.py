@@ -51,7 +51,7 @@ class DATA_LOADER:
 
     
     def process_golden_dataset(self, df):
-        df.columns = ["sr_no", "query", "query_category", "response", "keywords", "remarks"]
+        df.columns = ["sr_no", "query", "query_category", "response", "keywords"]
         # df = df[["query", "query_category", "response", "keywords", "remarks"]]
         df.rename(columns={
             "query": "instruction",
@@ -101,7 +101,7 @@ class DATA_LOADER:
 def get_golden_dataset():
     dataLoaderObj = DATA_LOADER()
     # Load and process Golden dataset
-    df = dataLoaderObj.load_data(filepath=dataLoaderObj.golden_dataset_filepath, file_type="xls")
+    df = dataLoaderObj.load_data(filepath=dataLoaderObj.golden_dataset_filepath, file_type="xlsx")
     df = dataLoaderObj.process_golden_dataset(df)
     # Convert DF to JSON format
     dataLoaderObj.convert_df_to_json(df, dataLoaderObj.golden_dataset_cleaned_json_filepath)
@@ -120,5 +120,5 @@ def get_grievance_dataset():
     dataLoaderObj.clean_dataset_to_alpaca_format(dataLoaderObj.grievance_report_dataset_cleaned_json_filepath)
 
 
-# get_golden_dataset()
-get_grievance_dataset()
+get_golden_dataset()
+# get_grievance_dataset()

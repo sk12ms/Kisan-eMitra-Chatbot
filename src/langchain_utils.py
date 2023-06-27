@@ -146,6 +146,14 @@ class LANGCHAIN_UTILS:
         return llm_chain
 
     
+    def post_process_answer(self, answer):
+        answer = answer.replace("Dear <>", "Dear Beneficiary")
+        # Replace PM Kisan Officer details
+        answer = answer.replace("please contact the PM KISAN Officer <> on <> or you can also visit the Officer at <>", "please contact the PM KISAN Officer Shri XYZ Kumar on +91-9898787898 or you can also visit the Officer at PM Kisan South Delhi.")
+        
+        return answer
+
+    
     def get_answer_bot(self, query):
         if constants_utils.llm_model_type == "fine-tuned":
             input_ids = self.tokenizer(query, return_tensors="pt").input_ids
@@ -153,8 +161,8 @@ class LANGCHAIN_UTILS:
                 input_ids=input_ids,
                 max_new_tokens=constants_utils.max_new_tokens,
                 temperature=constants_utils.temperature,
-                top_p=0.9,
-                do_sample=True
+                top_p=constants_utils.top_p,
+                do_sample=constants_utils.do_sample
             )
             result = self.tokenizer.batch_decode(result[:,input_ids.shape[1]+1:-2])
             # result = self.tokenizer.batch_decode(result)
@@ -172,7 +180,10 @@ class LANGCHAIN_UTILS:
         
         result = result.strip()
         if "do not know" in result or "don't know" in result:
+            result = f"{result} Please contact PM Kisan Samman Nidhi helpline number: 011-24300606."
             return result, ""
+        # Post process the answer
+        result = self.post_process_answer(result)
         return result
 
 
@@ -213,31 +224,6 @@ class LANGCHAIN_UTILS:
                 Question: {question}
                 
                 Answer in English:"""
-
-            # Working good, but truncated answer
-            prompt_template = """You are a helpful AI assistant. Use the following pieces of context to answer the question at the end. Start the answer by giving short summary and write the answer starting with Here are some of the key points:. Write each sentence separately with numbering. If you don't know the answer, just say that you don't know, don't try to make up an answer. If the question is not related to the context, politely respond that you are tuned to only answer questions that are related to the context.
-
-                {context}
-
-                Question: {question}
-
-                Answer in English:"""
-
-
-            prompt_template = """You are a helpful AI assistant. Use the following pieces of context to answer the question comprehensively at the end. Start the answer by giving short summary and write the answer starting with Here are some of the key points:. Write each sentence separately with numbering. If you don't know the answer, just say that you don't know, don't try to make up an answer. If the question is not related to the context, politely respond that you are tuned to only answer questions that are related to the context.
-
-                {context}
-
-                Question: {question}
-
-                Answer in English:"""
-
-        elif prompt_type == 'weather':
-            prompt_template = """
-                What would be the weather based on the below data:
-
-                {text}
-            """
 
         PROMPT = PromptTemplate(template=prompt_template, input_variables=input_variables)
         return PROMPT
