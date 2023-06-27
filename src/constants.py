@@ -15,7 +15,7 @@ alpaca_data_cleaned_filepath = "data/alpaca_data_cleaned.json"
 
 
 ######## LLM Model #########
-llm_model_type = "fine-tuned"
+llm_model_type = "gpt-3.5"
 llm_original_model_name = "tiiuae/falcon-7b-instruct"
 llm_finetuned_model_name = "tiiuae/falcon-7b"
 llm_model_checkpoint = "/home/users/chintan/falcontune/falcontune/falcon_peft_checkpoints/checkpoint-250"
@@ -24,3 +24,21 @@ max_new_tokens = 250
 temperature = 0.5
 top_p = 0.9
 do_sample = True
+
+
+LLM_GPT_MODEL_NAME = "gpt-3.5-turbo"
+LLM_RESPONSE_MAX_TOKENS = 1024
+
+# Supported Indian laguages for translating the English text to Indian language
+# NOTE: Add mappings here to add the support for any other Indic language
+INDIC_LANGUAGE = {
+    "Hindi": "hi",
+    "Gujarati": "gu",
+    "Kannada": "kn",
+    "Marathi": "mr",
+    "Panjabi": "pa",
+    "Bengali": "bn",
+    "Telugu": "te",
+    "Tamil": "ta",
+    "Malayalam": "ml",
+}

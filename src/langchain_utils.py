@@ -26,6 +26,8 @@ warnings.filterwarnings('ignore')
 
 class LANGCHAIN_UTILS:
     def __init__(self):
+        self.language = "English"
+
         # Clear CUDA cache
         torch.cuda.empty_cache()
 
@@ -53,7 +55,7 @@ class LANGCHAIN_UTILS:
         if constants_utils.llm_model_type == "fine-tuned":
             # Load Finetuned LLM
             self.load_finetuned_llm()
-        else:
+        elif constants_utils.llm_model_type == "falcon-original":
             # Load Original LLM
             self.load_original_llm()
     
@@ -150,7 +152,7 @@ class LANGCHAIN_UTILS:
         answer = answer.replace("Dear <>", "Dear Beneficiary")
         # Replace PM Kisan Officer details
         answer = answer.replace("please contact the PM KISAN Officer <> on <> or you can also visit the Officer at <>", "please contact the PM KISAN Officer Shri XYZ Kumar on +91-9898787898 or you can also visit the Officer at PM Kisan South Delhi.")
-        
+
         return answer
 
     
@@ -173,6 +175,14 @@ class LANGCHAIN_UTILS:
                 result = result.split("### Output: ")[-1]
             if "<|endoftext|>" in result:
                 result = result.split("<|endoftext|>")[0]
+        
+        elif constants_utils.llm_model_type == "gpt-3.5":
+            import openai
+            result = openai.ChatCompletion.create(
+                model=constants_utils.LLM_GPT_MODEL_NAME, messages=query
+            )
+            result = result.choices[0].message.content
+        
         else:
             content = self.get_context_from_db(query)
             llm_chain = self.get_llm_chain()
