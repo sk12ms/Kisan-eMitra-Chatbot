@@ -14,6 +14,10 @@ grievance_report_filename = "05-31-2023-09:49:25::Grievance_Report.csv"
 alpaca_data_cleaned_filepath = "data/alpaca_data_cleaned.json"
 
 
+######## PM Kisan application level flags #########
+DEFAULT_LANGUAGE = "English"
+
+
 ######## LLM Model #########
 llm_model_type = "gpt-3.5"
 llm_original_model_name = "tiiuae/falcon-7b-instruct"

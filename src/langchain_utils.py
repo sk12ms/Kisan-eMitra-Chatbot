@@ -6,6 +6,7 @@ from transformers import AutoTokenizer, AutoModelForCausalLM, pipeline
 import torch
 from langchain import PromptTemplate, LLMChain
 from langchain.memory import ConversationBufferWindowMemory
+import time
 
 import logging
 logging.basicConfig(
@@ -26,7 +27,7 @@ warnings.filterwarnings('ignore')
 
 class LANGCHAIN_UTILS:
     def __init__(self):
-        self.language = "English"
+        self.language = constants_utils.default_language
 
         # Clear CUDA cache
         torch.cuda.empty_cache()
@@ -115,15 +116,6 @@ class LANGCHAIN_UTILS:
 
         self.llm = HuggingFacePipeline(pipeline=pipeline, model_kwargs={'temperature': 0})
 
-
-    def user(
-        self,
-        user_message,
-        history
-    ):
-        history = history + [(user_message, None)]
-        return "", history
-
     
     # Get the context for the query. Context can come from DB or KB.
     def get_context_from_db(self, query):
@@ -156,7 +148,9 @@ class LANGCHAIN_UTILS:
         return answer
 
     
-    def get_answer_bot(self, query):
+    def get_answer_bot(self, history):
+        query = history[-1].get("content")
+
         if constants_utils.llm_model_type == "fine-tuned":
             input_ids = self.tokenizer(query, return_tensors="pt").input_ids
             result = self.llm.generate(
@@ -178,12 +172,12 @@ class LANGCHAIN_UTILS:
         
         elif constants_utils.llm_model_type == "gpt-3.5":
             import openai
-            result = openai.ChatCompletion.create(
-                model=constants_utils.LLM_GPT_MODEL_NAME, messages=query
+            output = openai.ChatCompletion.create(
+                model=constants_utils.LLM_GPT_MODEL_NAME, messages=history
             )
-            result = result.choices[0].message.content
+            result = output.choices[0].message.content
         
-        else:
+        elif constants_utils.llm_model_type == "falcon-original":
             content = self.get_context_from_db(query)
             llm_chain = self.get_llm_chain()
             result = llm_chain.run(query)
@@ -192,23 +186,45 @@ class LANGCHAIN_UTILS:
         if "do not know" in result or "don't know" in result:
             result = f"{result} Please contact PM Kisan Samman Nidhi helpline number: 011-24300606."
             return result, ""
+        
         # Post process the answer
         result = self.post_process_answer(result)
-        return result
+        
+        # Update history
+        history.append(
+            {"role": "assistant", "content": result}
+        )
 
+        logger.info(history)
+        return result, history
+
+
+    def user(
+        self,
+        user_message,
+        history
+    ):
+        history = history + [[user_message, None]]
+        self.global_history = self.global_history + [
+            {"role": "user", "content": user_message}
+        ]
+        return "", history
+    
 
     def bot(self, history):
-        query = history[-1][0]
-        if len(query) <= 1:
-            history[-1][1] = "Hi I'm AI assistant! Here to help you. Could you please elaborate more?"
-        else:
-            result = self.get_answer_bot(query)
-            history[-1][1] = result
+        response, self.global_history = self.get_answer_bot(self.global_history)
+        # import pdb; pdb.set_trace()
+        history[-1][1] = response
         return history
     
 
     def clear_history(self):
-        # self.history = self.global_history[:]
+        self.global_history = [
+            {
+                "role": "system",
+                "content": "You are a helpful AI assistant. You can converse in English. You are supposed to answer your questions only about grievances raised by the farmers. You should have knowledge about how to resolve the grievance query. Grievance query could be regarding Aadhar details not updated, Bank Account number is not Correct, Installment not received, Payment failure, Online Application is pending for Approval, Gender is not correct, etc. If you don't know the answer or any question not related to any of these grievance query type, just say that you don't know, don't try to make up an answer."
+            }
+        ]
         return None
 
 

@@ -35,7 +35,7 @@ class DomState:
         return self.indic_translation
 
 
-with gr.Blocks(title='PM-Kisan', theme=gr.themes.Soft()) as demo:
+with gr.Blocks(title='PM Kisan', theme=gr.themes.Soft()) as demo:
     dom = DomState()
     
     #############################################################################
@@ -56,24 +56,29 @@ with gr.Blocks(title='PM-Kisan', theme=gr.themes.Soft()) as demo:
                 language
             )
 
-            chatbot = gr.Chatbot([], elem_id="chatbot").style(height=750)
+            chatbot = gr.Chatbot([], elem_id="chatbot").style(height=650)
             msg = gr.Textbox(
                 show_label=False,
                 placeholder="Type questions and press enter",
             ).style(container=False)
         
-        msg.submit(
+        response = msg.submit(
             dom.pm_kisan_obj.langchain_utils_obj.user,
             [msg, chatbot],
-            [msg, chatbot]
+            [msg, chatbot],
+            # queue=False
         ).then(dom.pm_kisan_obj.langchain_utils_obj.bot,
             chatbot,
             chatbot
-        ).change(
-            dom.click_handler_for_get_indic_translation,
-            [answer, language],
-            indic_lang_answer,
         )
+
+        # response.then(lambda: gr.update(interactive=True), None, [msg], queue=False)
+        
+        # .change(
+        #     dom.click_handler_for_get_indic_translation,
+        #     [msg, language],
+        #     msg,
+        # )
 
     with gr.Row():
         clear = gr.Button("Clear")
@@ -82,4 +87,5 @@ with gr.Blocks(title='PM-Kisan', theme=gr.themes.Soft()) as demo:
     #############################################################################
 
 
+# demo.queue()
 demo.launch(share=True)
