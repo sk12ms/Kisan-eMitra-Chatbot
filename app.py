@@ -75,7 +75,7 @@ def build_demo():
         # Chatbot
         #############################################################################
         with gr.Row():
-            with gr.Column(scale=0.85):
+            with gr.Column():
                 # Select the language
                 language = gr.Dropdown(
                     list(constants_utils.INDIC_LANGUAGE.keys()),
@@ -99,27 +99,38 @@ def build_demo():
                     placeholder="Type questions and press enter",
                 ).style(container=False)
 
+        
         with gr.Row() as button_row:
+            clear = gr.Button(value="🗑️  Clear history", interactive=False)
             upvote = gr.Button(value="👍  Upvote", interactive=False)
             downvote = gr.Button(value="👎  Downvote", interactive=False)
             # flag = gr.Button(value="⚠️  Flag", interactive=False)
             regenerate = gr.Button(value="🔄  Regenerate", interactive=False)
-            clear = gr.Button(value="🗑️  Clear history", interactive=False)
 
 
         # Register listeners
-        btn_list = [upvote, downvote, regenerate, clear]
+        btn_list = [clear, upvote, downvote, regenerate]
 
+        # Clear history
+        clear.click(
+            dom.pm_kisan_obj.langchain_utils_obj.clear_history,
+            None,
+            [msg, chatbot] + btn_list
+        )
+
+        # Upvote the answer
         upvote.click(dom.upvote_last_response,
             [state],
             [msg, upvote, downvote, regenerate]
         )
 
+        # Downvote the answer
         downvote.click(dom.downvote_last_response,
             [state],
             [msg, upvote, downvote, regenerate]
         )
 
+        # Regenerate the answer
         regenerate.click(dom.regenerate_http_bot,
             [state],
             [msg, chatbot] + btn_list
@@ -129,14 +140,8 @@ def build_demo():
             [chatbot] + btn_list,
         )
 
-        # Clear history
-        clear.click(
-            dom.pm_kisan_obj.langchain_utils_obj.clear_history,
-            None,
-            [msg, chatbot] + btn_list
-        )
-        #############################################################################
-
+        
+        # Submit the query to get the answer by chatbot
         msg.submit(
             dom.pm_kisan_obj.langchain_utils_obj.user,
             [msg, chatbot],
@@ -146,10 +151,10 @@ def build_demo():
             [chatbot] + btn_list
         )
 
-        # response.then(lambda: gr.Button.update(interactive=True), None, btn_list, queue=False)
-
+        # NOTE This is just a temp variable which is needed for demo.load call
         url_params = gr.JSON(visible=False)
 
+        # Load gradio demo
         demo.load(dom.load_demo, [url_params], [
             chatbot, msg, button_row],
         )
@@ -167,7 +172,7 @@ if __name__ == "__main__":
     
     parser.add_argument(
         "--share",
-        action="store_true",
+        action="store_false",
         help="Whether to generate a public, shareable link.",
     )
 

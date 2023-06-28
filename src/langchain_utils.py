@@ -225,9 +225,10 @@ class LANGCHAIN_UTILS:
     def bot(self, history, request: gr.Request):
         logger.info(f"Generating response from machine IP: {request.client.host}")
         response, self.global_history = self.get_answer_bot(self.global_history)
+        # logger.info(response)
         for char in response:
             history[-1][1] += char
-            time.sleep(0.02)
+            time.sleep(0.01)
             yield [history] + [enable_btn,] * 4
     
 
