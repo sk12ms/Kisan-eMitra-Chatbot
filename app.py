@@ -1,3 +1,4 @@
+import argparse
 import gradio as gr
 import src.pm_kisan as pm_kisan
 import src.constants as constants_utils
@@ -35,6 +36,14 @@ class DomState:
         pass
 
 
+    def load_demo(self, url_params):
+        return (
+            gr.Chatbot.update(visible=True),
+            gr.Textbox.update(visible=True),
+            gr.Row.update(visible=True)
+        )
+
+
     def enable_btn(self, upvote, downvote, regenerate, clear):
         upvote.update(interactive=True)
         downvote.update(interactive=True)
@@ -56,84 +65,144 @@ class DomState:
         return self.indic_translation
 
 
-with gr.Blocks(title='PM Kisan', theme=gr.themes.Soft()) as demo:
-    dom = DomState()
-    
-    #############################################################################
-    # Chatbot
-    #############################################################################
-    with gr.Row():
-        with gr.Column(scale=0.85):
-            # Select the language
-            language = gr.Dropdown(
-                list(constants_utils.INDIC_LANGUAGE.keys()),
-                label="Select language",
-                value=list(constants_utils.INDIC_LANGUAGE.keys())[0],
-            )
+def build_demo():
+    with gr.Blocks(title='PM Kisan', theme=gr.themes.Soft()) as demo:
+        dom = DomState()
 
-            # Automatically change the current session language upon change in the language selection
-            language.change(
-                dom.click_handler_for_language_selection,
-                language
-            )
+        state = gr.State()
+        
+        #############################################################################
+        # Chatbot
+        #############################################################################
+        with gr.Row():
+            with gr.Column(scale=0.85):
+                # Select the language
+                language = gr.Dropdown(
+                    list(constants_utils.INDIC_LANGUAGE.keys()),
+                    label="Select language",
+                    value=list(constants_utils.INDIC_LANGUAGE.keys())[0],
+                )
 
-            chatbot = gr.Chatbot(value=dom.greeting_message, elem_id="chatbot").style(height=650)
-            msg = gr.Textbox(
-                show_label=False,
-                placeholder="Type questions and press enter",
-            ).style(container=False)
+                # Automatically change the current session language upon change in the language selection
+                language.change(
+                    dom.click_handler_for_language_selection,
+                    language
+                )
 
-    with gr.Row():
-        upvote = gr.Button(value="👍  Upvote", interactive=False)
-        downvote = gr.Button(value="👎  Downvote", interactive=False)
-        # flag = gr.Button(value="⚠️  Flag", interactive=False)
-        regenerate = gr.Button(value="🔄  Regenerate", interactive=False)
-        clear = gr.Button(value="🗑️  Clear history", interactive=False)
+                chatbot = gr.Chatbot(
+                    value=dom.greeting_message,
+                    elem_id="chatbot"
+                ).style(height=650)
+                
+                msg = gr.Textbox(
+                    show_label=False,
+                    placeholder="Type questions and press enter",
+                ).style(container=False)
+
+        with gr.Row() as button_row:
+            upvote = gr.Button(value="👍  Upvote", interactive=False)
+            downvote = gr.Button(value="👎  Downvote", interactive=False)
+            # flag = gr.Button(value="⚠️  Flag", interactive=False)
+            regenerate = gr.Button(value="🔄  Regenerate", interactive=False)
+            clear = gr.Button(value="🗑️  Clear history", interactive=False)
 
 
-    btn_list = [upvote, downvote, regenerate, clear]
+        # Register listeners
+        btn_list = [upvote, downvote, regenerate, clear]
 
-    upvote.click(dom.upvote_last_response,
-        [chatbot],
-        [msg, upvote, downvote, regenerate]
-    )
+        upvote.click(dom.upvote_last_response,
+            [state],
+            [msg, upvote, downvote, regenerate]
+        )
 
-    downvote.click(dom.downvote_last_response,
-        [chatbot],
-        [msg, upvote, downvote, regenerate]
-    )
+        downvote.click(dom.downvote_last_response,
+            [state],
+            [msg, upvote, downvote, regenerate]
+        )
 
-    regenerate.click(dom.regenerate_http_bot,
-        [chatbot],
-        [chatbot, chatbot, msg] + btn_list
-    )
+        regenerate.click(dom.regenerate_http_bot,
+            [state],
+            [msg, chatbot] + btn_list
+        ).then(
+            dom.pm_kisan_obj.langchain_utils_obj.bot,
+            [chatbot],
+            [chatbot] + btn_list,
+        )
 
-    # clear = gr.Button("Clear")
-    clear.click(
-        dom.pm_kisan_obj.langchain_utils_obj.clear_history,
-        None,
-        chatbot,
-        queue=False
-    )
-    #############################################################################
+        # Clear history
+        clear.click(
+            dom.pm_kisan_obj.langchain_utils_obj.clear_history,
+            None,
+            [msg, chatbot] + btn_list
+        )
+        #############################################################################
 
-    response = msg.submit(
+        msg.submit(
             dom.pm_kisan_obj.langchain_utils_obj.user,
             [msg, chatbot],
-            [msg, chatbot],
-            queue=False
+            [msg, chatbot] + btn_list
         ).then(dom.pm_kisan_obj.langchain_utils_obj.bot,
-            inputs=[chatbot],
-            outputs=chatbot,
+            [chatbot],
+            [chatbot] + btn_list
         )
+
+        # response.then(lambda: gr.Button.update(interactive=True), None, btn_list, queue=False)
+
+        url_params = gr.JSON(visible=False)
+
+        demo.load(dom.load_demo, [url_params], [
+            chatbot, msg, button_row],
+        )
+
+    return demo
+
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
     
-        # .change(
-        #     dom.enable_btn,
-        #     [btn_list]
-        # )
+    parser.add_argument("--host", type=str, default="0.0.0.0")
+    
+    parser.add_argument("--port", type=int)
+    
+    parser.add_argument(
+        "--share",
+        action="store_true",
+        help="Whether to generate a public, shareable link.",
+    )
 
-    # response.then(lambda: gr.Button.update(interactive=True), None, btn_list, queue=False)
+    parser.add_argument(
+        "--controller-url",
+        type=str,
+        default="http://localhost:21001",
+        help="The address of the controller.",
+    )
 
+    parser.add_argument(
+        "--concurrency-count",
+        type=int,
+        default=10,
+        help="The concurrency count of the gradio queue.",
+    )
 
-demo.queue()
-demo.launch(share=True)
+    parser.add_argument(
+        "--gradio-auth-path",
+        type=str,
+        help='Set the gradio authentication file path. The file should contain one or more user:password pairs in this format: "u1:p1,u2:p2,u3:p3"',
+        default=None,
+    )
+
+    args = parser.parse_args()
+    logger.info(f"args: {args}")
+
+    # Launch the demo
+    demo = build_demo()
+    demo.queue(
+        concurrency_count=args.concurrency_count, status_update_rate=10, api_open=False
+    ).launch(
+        server_name=args.host,
+        server_port=args.port,
+        share=args.share,
+        max_threads=200
+    )
+

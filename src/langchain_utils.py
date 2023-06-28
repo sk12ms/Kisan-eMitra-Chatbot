@@ -18,12 +18,16 @@ logger = logging.getLogger(__name__)
 import src.constants as constants_utils
 import src.query_response_template as query_response_template_utils
 
+import gradio as gr
 import time
 import warnings
 warnings.filterwarnings('ignore')
 
 
 # Voice assistant: https://python.langchain.com/en/latest/use_cases/chatbots/voice_assistant.html
+
+enable_btn = gr.Button.update(interactive=True)
+disable_btn = gr.Button.update(interactive=False)
 
 
 class LANGCHAIN_UTILS:
@@ -208,32 +212,28 @@ class LANGCHAIN_UTILS:
     def user(
         self,
         user_message,
-        history
+        history,
+        request: gr.Request
     ):
+        logger.info(f"Querying from machine IP: {request.client.host}")
+        logger.info(f"Query: {user_message}")
         history = history + [[user_message, ""]]
         self.global_history = self.global_history + [{"role": "user", "content": user_message}]
-        return "", history
+        return ("", history) + (disable_btn,) * 4
 
 
-    def bot(self, history):
+    def bot(self, history, request: gr.Request):
+        logger.info(f"Generating response from machine IP: {request.client.host}")
         response, self.global_history = self.get_answer_bot(self.global_history)
         for char in response:
             history[-1][1] += char
             time.sleep(0.02)
-            yield history
-        
-        # # return only LAST_N_HISTORY historical query-response
-        # return history[-constants_utils.LAST_N_HISTORY:]
+            yield [history] + [enable_btn,] * 4
     
 
-    def clear_history(self):
-        self.global_history = [
-            {
-                "role": "system",
-                "content": "You are a helpful AI assistant. You can converse in English. You are supposed to answer your questions only about grievances raised by the farmers. You should have knowledge about how to resolve the grievance query. Grievance query could be regarding Aadhar details not updated, Bank Account number is not Correct, Installment not received, Payment failure, Online Application is pending for Approval, Gender is not correct, etc. If you don't know the answer or any question not related to any of these grievance query type, just say that you don't know, don't try to make up an answer."
-            }
-        ]
-        return None
+    def clear_history(self, request: gr.Request):
+        logger.info(f"Clearing history for machine IP: {request.client.host}")
+        return ("", []) + (disable_btn,) * 4
 
 
     def generate_prompt_template(
