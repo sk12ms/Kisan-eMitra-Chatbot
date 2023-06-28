@@ -20,6 +20,27 @@ class DomState:
     ):
         self.pm_kisan_obj = pm_kisan.PM_KISAN()
 
+    
+    def greeting_message(self):
+        return [(None, constants_utils.GREETING_MESSAGE),]
+    
+
+    def upvote_last_response(self):
+        pass
+
+    def downvote_last_response(self):
+        pass
+
+    def regenerate_http_bot(self):
+        pass
+
+
+    def enable_btn(self, upvote, downvote, regenerate, clear):
+        upvote.update(interactive=True)
+        downvote.update(interactive=True)
+        regenerate.update(interactive=True)
+        clear.update(interactive=True)
+
 
     def click_handler_for_language_selection(self, language="Hindi"):
         self.pm_kisan_obj.langchain_utils_obj.language = language
@@ -56,36 +77,63 @@ with gr.Blocks(title='PM Kisan', theme=gr.themes.Soft()) as demo:
                 language
             )
 
-            chatbot = gr.Chatbot([], elem_id="chatbot").style(height=650)
+            chatbot = gr.Chatbot(value=dom.greeting_message, elem_id="chatbot").style(height=650)
             msg = gr.Textbox(
                 show_label=False,
                 placeholder="Type questions and press enter",
             ).style(container=False)
-        
-        response = msg.submit(
+
+    with gr.Row():
+        upvote = gr.Button(value="👍  Upvote", interactive=False)
+        downvote = gr.Button(value="👎  Downvote", interactive=False)
+        # flag = gr.Button(value="⚠️  Flag", interactive=False)
+        regenerate = gr.Button(value="🔄  Regenerate", interactive=False)
+        clear = gr.Button(value="🗑️  Clear history", interactive=False)
+
+
+    btn_list = [upvote, downvote, regenerate, clear]
+
+    upvote.click(dom.upvote_last_response,
+        [chatbot],
+        [msg, upvote, downvote, regenerate]
+    )
+
+    downvote.click(dom.downvote_last_response,
+        [chatbot],
+        [msg, upvote, downvote, regenerate]
+    )
+
+    regenerate.click(dom.regenerate_http_bot,
+        [chatbot],
+        [chatbot, chatbot, msg] + btn_list
+    )
+
+    # clear = gr.Button("Clear")
+    clear.click(
+        dom.pm_kisan_obj.langchain_utils_obj.clear_history,
+        None,
+        chatbot,
+        queue=False
+    )
+    #############################################################################
+
+    response = msg.submit(
             dom.pm_kisan_obj.langchain_utils_obj.user,
             [msg, chatbot],
             [msg, chatbot],
-            # queue=False
+            queue=False
         ).then(dom.pm_kisan_obj.langchain_utils_obj.bot,
-            chatbot,
-            chatbot
+            inputs=[chatbot],
+            outputs=chatbot,
         )
-
-        # response.then(lambda: gr.update(interactive=True), None, [msg], queue=False)
-        
+    
         # .change(
-        #     dom.click_handler_for_get_indic_translation,
-        #     [msg, language],
-        #     msg,
+        #     dom.enable_btn,
+        #     [btn_list]
         # )
 
-    with gr.Row():
-        clear = gr.Button("Clear")
-        clear.click(
-            dom.pm_kisan_obj.langchain_utils_obj.clear_history, None, chatbot, queue=False)
-    #############################################################################
+    # response.then(lambda: gr.Button.update(interactive=True), None, btn_list, queue=False)
 
 
-# demo.queue()
+demo.queue()
 demo.launch(share=True)

@@ -18,6 +18,7 @@ logger = logging.getLogger(__name__)
 import src.constants as constants_utils
 import src.query_response_template as query_response_template_utils
 
+import time
 import warnings
 warnings.filterwarnings('ignore')
 
@@ -116,6 +117,14 @@ class LANGCHAIN_UTILS:
 
         self.llm = HuggingFacePipeline(pipeline=pipeline, model_kwargs={'temperature': 0})
 
+
+    # Get the pre-context for the given beneficiary_id. Context comes from DB.
+    def get_precontext_from_db(self, beneficiary_id):
+        # 1. Initialize DB instance - should be done only once at the application level
+        # 2. Query DB using beneficiary_id to get the metadata to build the context
+        # 3. Build the context
+        pass
+
     
     # Get the context for the query. Context can come from DB or KB.
     def get_context_from_db(self, query):
@@ -172,10 +181,10 @@ class LANGCHAIN_UTILS:
         
         elif constants_utils.llm_model_type == "gpt-3.5":
             import openai
-            output = openai.ChatCompletion.create(
+            response = openai.ChatCompletion.create(
                 model=constants_utils.LLM_GPT_MODEL_NAME, messages=history
             )
-            result = output.choices[0].message.content
+            result = response.choices[0].message.content
         
         elif constants_utils.llm_model_type == "falcon-original":
             content = self.get_context_from_db(query)
@@ -190,12 +199,9 @@ class LANGCHAIN_UTILS:
         # Post process the answer
         result = self.post_process_answer(result)
         
-        # Update history
-        history.append(
-            {"role": "assistant", "content": result}
-        )
+        # Update global history
+        self.global_history = self.global_history + [{"role":'assistant', 'content': result}]
 
-        logger.info(history)
         return result, history
 
 
@@ -204,18 +210,20 @@ class LANGCHAIN_UTILS:
         user_message,
         history
     ):
-        history = history + [[user_message, None]]
-        self.global_history = self.global_history + [
-            {"role": "user", "content": user_message}
-        ]
+        history = history + [[user_message, ""]]
+        self.global_history = self.global_history + [{"role": "user", "content": user_message}]
         return "", history
-    
+
 
     def bot(self, history):
         response, self.global_history = self.get_answer_bot(self.global_history)
-        # import pdb; pdb.set_trace()
-        history[-1][1] = response
-        return history
+        for char in response:
+            history[-1][1] += char
+            time.sleep(0.02)
+            yield history
+        
+        # # return only LAST_N_HISTORY historical query-response
+        # return history[-constants_utils.LAST_N_HISTORY:]
     
 
     def clear_history(self):
