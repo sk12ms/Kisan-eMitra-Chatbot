@@ -1,11 +1,11 @@
 from langchain.chains.summarize import load_summarize_chain
 from langchain.docstore.document import Document
-
 from langchain import HuggingFacePipeline
 from transformers import AutoTokenizer, AutoModelForCausalLM, pipeline
 import torch
 from langchain import PromptTemplate, LLMChain
 from langchain.memory import ConversationBufferWindowMemory
+import openai
 
 import logging
 logging.basicConfig(
@@ -32,7 +32,7 @@ disable_btn = gr.Button.update(interactive=False)
 
 class LANGCHAIN_UTILS:
     def __init__(self):
-        self.language = constants_utils.DEFAULT_LANGUAGE
+        self.query_input_language = constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE
 
         # Clear CUDA cache
         torch.cuda.empty_cache()
@@ -41,7 +41,11 @@ class LANGCHAIN_UTILS:
         self.global_history = [
             {
                 "role": "system",
-                "content": "You are a helpful AI assistant. You can converse in English. You are supposed to answer your questions only about grievances raised by the farmers. You should have knowledge about how to resolve the grievance query. Grievance query could be regarding Aadhar details not updated, Bank Account number is not Correct, Installment not received, Payment failure, Online Application is pending for Approval, Gender is not correct, etc. If you don't know the answer or any question not related to any of these grievance query type, just say that you don't know, don't try to make up an answer."
+                "content": """You are a helpful AI assistant. You are supposed to answer questions only about grievances raised by the farmers about PM Kisan scheme in India. You should have knowledge about how to resolve the grievance query.
+                
+                Instructions:
+                - Grievance query could be regarding Aadhar details not updated, Bank Account number is not Correct, Installment not received, Payment failure, Online Application is pending for Approval, Gender is not correct, etc.
+                - If you don't know the answer or any question not related to any of these grievance query type, just say that "I don't know" or "I'm not sure", and recommend users go to the PM KISAN SAMMAN NIDHI website at https://pmkisan.gov.in/ for more information."""
             }
         ]
 
@@ -65,6 +69,72 @@ class LANGCHAIN_UTILS:
             # Load Original LLM
             self.load_original_llm()
     
+
+    def detect_query_intent(self, query):
+        logger.info(f"Detecting intent/type/category of the query")
+
+        conversations = [
+            {"role": "system", "content": "Assistant is an intelligent chatbot designed to detect the type of the query. Categorise query into any one of these categories: ['Installment not received', 'Gender is not correct', 'Account number is not correct', 'Farmer Profile correction', 'Surrender']. If the detected intent is not present in the list of categories, reply that I can't detect the intent."},
+            
+            # Installment not received type of queries
+            {"role": "user", "content": "My Installment is pending"},
+            {"role": "assistant", "content": "Installment not received"},
+            
+            {"role": "user", "content": "My bank account not receiving instalment amount"},
+            {"role": "assistant", "content": "Installment not received"},
+
+            {"role": "user", "content": "I have not received my Instalment"},
+            {"role": "assistant", "content": "Installment not received"},
+
+            # Gender is not correct type of queries
+            {"role": "user", "content": "Instalment not received as Gender is incorrect"},
+            {"role": "assistant", "content": "Gender is not correct"},
+
+            {"role": "user", "content": "Wrongly Mentioned Gender as Male"},
+            {"role": "assistant", "content": "Gender is not correct"},
+
+            {"role": "user", "content": "Correct Gender is not showing"},
+            {"role": "assistant", "content": "Gender is not correct"},
+
+            {"role": "user", "content": "Change my Gender Male to Female"},
+            {"role": "assistant", "content": "Gender is not correct"},
+
+            {"role": "user", "content": "As per Aadhar My Gender is Female, Correct my gender"},
+            {"role": "assistant", "content": "Gender is not correct"},
+
+            {"role": "user", "content": "Mistakenly entered gender as Female"},
+            {"role": "assistant", "content": "Gender is not correct"},
+            
+            # Account number is not correct type of queries
+            {"role": "user", "content": "Account Number changed but still showing old account"},
+            {"role": "assistant", "content": "Account number is not correct"},
+
+            {"role": "user", "content": "My PM KISAN benefit is going in the wrong account"},
+            {"role": "assistant", "content": "Account number is not correct"},
+
+            # Surrender type of queries
+            {"role": "user", "content": "I am not a Farmer, I want to Surrender my PM KISAN Benefit"},
+            {"role": "assistant", "content": "Surrender"},
+            
+            {"role": "user", "content": "I don’t want the benefit of the PM KISAN Scheme"},
+            {"role": "assistant", "content": "Surrender"},
+
+            {"role": "user", "content": "I am not Eligible for PM KISAN Scheme, I want to Surrender my PM KISAN Benefit"},
+            {"role": "assistant", "content": "Surrender"},
+        ]
+
+        conversations.append({"role": "user", "content": query})
+
+        # Call LLM API to detect the type/intent/category
+        response = openai.ChatCompletion.create(
+            model=constants_utils.LLM_GPT_MODEL_NAME,
+            messages=conversations
+        ).choices[0].message.content
+
+        conversations.append({"role": "assistant", "content": response})
+        logger.info(f"Intent of the query: {response}")
+        return response
+
 
     def load_finetuned_llm(self):
         # Initialize Custom LLM
@@ -161,8 +231,10 @@ class LANGCHAIN_UTILS:
         return answer
 
     
-    def get_answer_bot(self, history):
+    def get_answer(self, history):
         query = history[-1].get("content")
+        # Detect intent of the query
+        intent = self.detect_query_intent(query)
 
         if constants_utils.llm_model_type == "fine-tuned":
             input_ids = self.tokenizer(query, return_tensors="pt").input_ids
@@ -184,11 +256,9 @@ class LANGCHAIN_UTILS:
                 result = result.split("<|endoftext|>")[0]
         
         elif constants_utils.llm_model_type == "gpt-3.5":
-            import openai
-            response = openai.ChatCompletion.create(
+            result = openai.ChatCompletion.create(
                 model=constants_utils.LLM_GPT_MODEL_NAME, messages=history
-            )
-            result = response.choices[0].message.content
+            ).choices[0].message.content
         
         elif constants_utils.llm_model_type == "falcon-original":
             content = self.get_context_from_db(query)
@@ -209,22 +279,25 @@ class LANGCHAIN_UTILS:
         return result, history
 
 
-    def user(
+    def submit_bot_query(
         self,
-        user_message,
+        query,
         history,
-        request: gr.Request
+        # request: gr.Request
     ):
-        logger.info(f"Querying from machine IP: {request.client.host}")
-        logger.info(f"Query: {user_message}")
-        history = history + [[user_message, ""]]
-        self.global_history = self.global_history + [{"role": "user", "content": user_message}]
+        # logger.info(f"Querying from machine IP: {request.client.host}")
+        logger.info(f"Query: {query}")
+        history = history + [[query, ""]]
+        self.global_history = self.global_history + [{"role": "user", "content": query}]
         return ("", history) + (disable_btn,) * 4
 
 
-    def bot(self, history, request: gr.Request):
-        logger.info(f"Generating response from machine IP: {request.client.host}")
-        response, self.global_history = self.get_answer_bot(self.global_history)
+    def get_bot_response(self,
+            history,
+            # request: gr.Request
+        ):
+        # logger.info(f"Generating response from machine IP: {request.client.host}")
+        response, self.global_history = self.get_answer(self.global_history)
         # logger.info(response)
         for char in response:
             history[-1][1] += char

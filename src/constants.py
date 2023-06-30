@@ -15,7 +15,7 @@ alpaca_data_cleaned_filepath = "data/alpaca_data_cleaned.json"
 
 
 ######## PM Kisan application level flags #########
-DEFAULT_LANGUAGE = "English"
+DEFAULT_QUERY_INPUT_LANGUAGE = "English"
 
 
 ######## LLM Model #########
@@ -49,7 +49,7 @@ If you are still not satisfied, please contact PM Kisan Samman Nidhi helpline nu
 
 
 LLM_GPT_MODEL_NAME = "gpt-3.5-turbo"
-LLM_RESPONSE_MAX_TOKENS = 1024
+LLM_RESPONSE_MAX_TOKENS = 512
 
 # Supported Indian laguages for translating the English text to Indian language
 # NOTE: Add mappings here to add the support for any other Indic language

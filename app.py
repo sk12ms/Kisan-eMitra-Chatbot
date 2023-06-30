@@ -23,17 +23,19 @@ class DomState:
 
     
     def greeting_message(self):
-        return [(None, constants_utils.GREETING_MESSAGE),]
+        return self.pm_kisan_obj.get_greeting_message()
     
 
     def upvote_last_response(self):
-        pass
+        return self.pm_kisan_obj.get_upvote_last_response()
+
 
     def downvote_last_response(self):
-        pass
+        return self.pm_kisan_obj.get_downvote_last_response()
+
 
     def regenerate_http_bot(self):
-        pass
+        return self.pm_kisan_obj.get_regenerate_http_bot()
 
 
     def load_demo(self, url_params):
@@ -52,17 +54,12 @@ class DomState:
 
 
     def click_handler_for_language_selection(self, language="Hindi"):
-        self.pm_kisan_obj.langchain_utils_obj.language = language
-        logger.info(f"Language: {self.pm_kisan_obj.langchain_utils_obj.language}")
+        # Set query input language in langchain_utils_obj
+        self.pm_kisan_obj.set_query_input_language(language)
 
     
     def click_handler_for_get_indic_translation(self, eng_ans, language="Hindi"):
-        self.indic_translation = (
-            self.pm_kisan_obj.translator_utils_obj.get_indic_google_translate(
-                eng_ans, language
-            )
-        )
-        return self.indic_translation
+        return self.pm_kisan_obj.get_indic_google_translate(eng_ans, language)
 
 
 def build_demo():
@@ -94,7 +91,7 @@ def build_demo():
                     elem_id="chatbot"
                 ).style(height=650)
                 
-                msg = gr.Textbox(
+                query = gr.Textbox(
                     show_label=False,
                     placeholder="Type questions and press enter",
                 ).style(container=False)
@@ -113,40 +110,40 @@ def build_demo():
 
         # Clear history
         clear.click(
-            dom.pm_kisan_obj.langchain_utils_obj.clear_history,
+            dom.pm_kisan_obj.clear_history,
             None,
-            [msg, chatbot] + btn_list
+            [query, chatbot] + btn_list
         )
 
         # Upvote the answer
         upvote.click(dom.upvote_last_response,
             [state],
-            [msg, upvote, downvote, regenerate]
+            [query, upvote, downvote, regenerate]
         )
 
         # Downvote the answer
         downvote.click(dom.downvote_last_response,
             [state],
-            [msg, upvote, downvote, regenerate]
+            [query, upvote, downvote, regenerate]
         )
 
         # Regenerate the answer
         regenerate.click(dom.regenerate_http_bot,
             [state],
-            [msg, chatbot] + btn_list
+            [query, chatbot] + btn_list
         ).then(
-            dom.pm_kisan_obj.langchain_utils_obj.bot,
+            dom.pm_kisan_obj.get_bot_response,
             [chatbot],
             [chatbot] + btn_list,
         )
 
         
         # Submit the query to get the answer by chatbot
-        msg.submit(
-            dom.pm_kisan_obj.langchain_utils_obj.user,
-            [msg, chatbot],
-            [msg, chatbot] + btn_list
-        ).then(dom.pm_kisan_obj.langchain_utils_obj.bot,
+        query.submit(
+            dom.pm_kisan_obj.submit_bot_query,
+            [query, chatbot],
+            [query, chatbot] + btn_list
+        ).then(dom.pm_kisan_obj.langchain_utils_obj.get_bot_response,
             [chatbot],
             [chatbot] + btn_list
         )
@@ -156,7 +153,7 @@ def build_demo():
 
         # Load gradio demo
         demo.load(dom.load_demo, [url_params], [
-            chatbot, msg, button_row],
+            chatbot, query, button_row],
         )
 
     return demo
