@@ -34,15 +34,13 @@ LAST_N_HISTORY = 5      # Last N query-response to store in the history per sess
 GREETING_MESSAGE = """
 Dear Beneficiary, Welcome to the PM Kisan Grievance resolution system!
 
-The PM Kisan scheme is a government scheme launched in India in 2019. It is aimed at providing financial assistance to small and marginal farmers to support their livelihoods and to ensure their income security. Under the scheme, eligible farmers receive a direct income support of ₹6,000 per year in three equal installments of ₹2,000 each. The scheme is implemented by the Ministry of Agriculture and Farmers Welfare, Government of India, and is funded entirely by the Government of India. The scheme is open to all farmers except those who are already covered under similar schemes such as the National Pension Scheme and the Employees’ State insurance scheme. The scheme is expected to benefit around 12 crore small and marginal farmer families in the country.
+Pradhan Mantri Kisan Samman Nidhi(PM KISAN) is a scheme launched by the government of India in the year 2019 to provide eligible farmers with Rs. 6000 as benefit by the central government of India. The payment is done on quarterly basis with Rs. 2000 being deposited as direct benefit deposit mode to farmers bank account.
 
-If you have a grievance related to the PM Kisan scheme, you can raise it grievance by following these steps:
+If you have a grievance related to the PM Kisan scheme, you can raise it by following these steps:
 1. Visit the official website of the PM KISAN SAMMAN NIDHI https://pmkisan.gov.in/.
 2. Login to the portal with your credentials.
 3. Enter your name, email ID, phone number, and select the category of your grievance (Payment issues, Profile correction, Surrender the benefit, etc.).
-4. Describe your grievance in detail in the message box provided.
-5. Attach any supporting documents if required.
-6. Click on the “Submit” button to submit your grievance.
+4. Describe your grievance in detail, attach any supporting documents if required, and submit your grievance.
 
 If you are still not satisfied, please contact PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.
 """

@@ -16,18 +16,12 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 import src.constants as constants_utils
-import src.query_response_template as query_response_template_utils
+import src.query_response_template as query_response_template
 
-import gradio as gr
-import time
 import warnings
 warnings.filterwarnings('ignore')
 
-
 # Voice assistant: https://python.langchain.com/en/latest/use_cases/chatbots/voice_assistant.html
-
-enable_btn = gr.Button.update(interactive=True)
-disable_btn = gr.Button.update(interactive=False)
 
 
 class LANGCHAIN_UTILS:
@@ -68,72 +62,6 @@ class LANGCHAIN_UTILS:
         elif constants_utils.llm_model_type == "falcon-original":
             # Load Original LLM
             self.load_original_llm()
-    
-
-    def detect_query_intent(self, query):
-        logger.info(f"Detecting intent/type/category of the query")
-
-        conversations = [
-            {"role": "system", "content": "Assistant is an intelligent chatbot designed to detect the type of the query. Categorise query into any one of these categories: ['Installment not received', 'Gender is not correct', 'Account number is not correct', 'Farmer Profile correction', 'Surrender']. If the detected intent is not present in the list of categories, reply that I can't detect the intent."},
-            
-            # Installment not received type of queries
-            {"role": "user", "content": "My Installment is pending"},
-            {"role": "assistant", "content": "Installment not received"},
-            
-            {"role": "user", "content": "My bank account not receiving instalment amount"},
-            {"role": "assistant", "content": "Installment not received"},
-
-            {"role": "user", "content": "I have not received my Instalment"},
-            {"role": "assistant", "content": "Installment not received"},
-
-            # Gender is not correct type of queries
-            {"role": "user", "content": "Instalment not received as Gender is incorrect"},
-            {"role": "assistant", "content": "Gender is not correct"},
-
-            {"role": "user", "content": "Wrongly Mentioned Gender as Male"},
-            {"role": "assistant", "content": "Gender is not correct"},
-
-            {"role": "user", "content": "Correct Gender is not showing"},
-            {"role": "assistant", "content": "Gender is not correct"},
-
-            {"role": "user", "content": "Change my Gender Male to Female"},
-            {"role": "assistant", "content": "Gender is not correct"},
-
-            {"role": "user", "content": "As per Aadhar My Gender is Female, Correct my gender"},
-            {"role": "assistant", "content": "Gender is not correct"},
-
-            {"role": "user", "content": "Mistakenly entered gender as Female"},
-            {"role": "assistant", "content": "Gender is not correct"},
-            
-            # Account number is not correct type of queries
-            {"role": "user", "content": "Account Number changed but still showing old account"},
-            {"role": "assistant", "content": "Account number is not correct"},
-
-            {"role": "user", "content": "My PM KISAN benefit is going in the wrong account"},
-            {"role": "assistant", "content": "Account number is not correct"},
-
-            # Surrender type of queries
-            {"role": "user", "content": "I am not a Farmer, I want to Surrender my PM KISAN Benefit"},
-            {"role": "assistant", "content": "Surrender"},
-            
-            {"role": "user", "content": "I don’t want the benefit of the PM KISAN Scheme"},
-            {"role": "assistant", "content": "Surrender"},
-
-            {"role": "user", "content": "I am not Eligible for PM KISAN Scheme, I want to Surrender my PM KISAN Benefit"},
-            {"role": "assistant", "content": "Surrender"},
-        ]
-
-        conversations.append({"role": "user", "content": query})
-
-        # Call LLM API to detect the type/intent/category
-        response = openai.ChatCompletion.create(
-            model=constants_utils.LLM_GPT_MODEL_NAME,
-            messages=conversations
-        ).choices[0].message.content
-
-        conversations.append({"role": "assistant", "content": response})
-        logger.info(f"Intent of the query: {response}")
-        return response
 
 
     def load_finetuned_llm(self):
@@ -222,61 +150,171 @@ class LANGCHAIN_UTILS:
 
         return llm_chain
 
+
+    def detect_query_intent(self, query):
+        logger.info(f"Detecting intent/type/category of the query...")
+
+        conversations = [
+            {"role": "system", "content": "You are a helpful AI assistant. You are supposed to detect the type of the query. Categorise query into any one of these categories: ['Installment not received', 'Gender is not correct', 'Account number is not correct', 'Farmer Profile correction', 'Surrender']. If the detected intent is not present in the list of categories, reply that I can't detect the intent."},
+            
+            # Installment not received type of queries
+            {"role": "user", "content": "My Installment is pending"},
+            {"role": "assistant", "content": "Installment not received"},
+            
+            {"role": "user", "content": "My bank account not receiving instalment amount"},
+            {"role": "assistant", "content": "Installment not received"},
+
+            {"role": "user", "content": "I have not received my Instalment"},
+            {"role": "assistant", "content": "Installment not received"},
+
+            # Gender is not correct type of queries
+            {"role": "user", "content": "Instalment not received as Gender is incorrect"},
+            {"role": "assistant", "content": "Gender is not correct"},
+
+            {"role": "user", "content": "Wrongly Mentioned Gender as Male"},
+            {"role": "assistant", "content": "Gender is not correct"},
+
+            {"role": "user", "content": "Correct Gender is not showing"},
+            {"role": "assistant", "content": "Gender is not correct"},
+
+            {"role": "user", "content": "Change my Gender Male to Female"},
+            {"role": "assistant", "content": "Gender is not correct"},
+
+            {"role": "user", "content": "As per Aadhar My Gender is Female, Correct my gender"},
+            {"role": "assistant", "content": "Gender is not correct"},
+
+            {"role": "user", "content": "Mistakenly entered gender as Female"},
+            {"role": "assistant", "content": "Gender is not correct"},
+            
+            # Account number is not correct type of queries
+            {"role": "user", "content": "Account Number changed but still showing old account"},
+            {"role": "assistant", "content": "Account number is not correct"},
+
+            {"role": "user", "content": "My PM KISAN benefit is going in the wrong account"},
+            {"role": "assistant", "content": "Account number is not correct"},
+
+            # Surrender type of queries
+            {"role": "user", "content": "I am not a Farmer, I want to Surrender my PM KISAN Benefit"},
+            {"role": "assistant", "content": "Surrender"},
+            
+            {"role": "user", "content": "I don’t want the benefit of the PM KISAN Scheme"},
+            {"role": "assistant", "content": "Surrender"},
+
+            {"role": "user", "content": "I am not Eligible for PM KISAN Scheme, I want to Surrender my PM KISAN Benefit"},
+            {"role": "assistant", "content": "Surrender"},
+        ]
+
+        conversations.append({"role": "user", "content": query})
+
+        # Call LLM API to detect the type/intent/category
+        query_intent = openai.ChatCompletion.create(
+            model=constants_utils.LLM_GPT_MODEL_NAME,
+            messages=conversations
+        ).choices[0].message.content
+
+        conversations.append({"role": "assistant", "content": query_intent})
+        logger.info(f"Intent of the query: {query_intent}")
+        return query_intent
     
-    def post_process_answer(self, answer):
-        answer = answer.replace("Dear <>", "Dear Beneficiary")
-        # Replace PM Kisan Officer details
-        answer = answer.replace("please contact the PM KISAN Officer <> on <> or you can also visit the Officer at <>", "please contact the PM KISAN Officer Shri XYZ Kumar on +91-9898787898 or you can also visit the Officer at PM Kisan South Delhi.")
 
-        return answer
-
+    def post_process_response(self, response, farmer_profile):
+        logger.info(f"Post-processing the response...")
+        # Replace template tags with the actual farmer details extracted from DB
+        response = response.replace("<<Beneficiary Name>>", farmer_profile["beneficiary_name"])
+        response = response.replace("<<Name of Officer>>", farmer_profile["officer_name"])
+        response = response.replace("<<Phone Number>>", str(farmer_profile["officier_mobile_number"]))
+        response = response.replace("<<Office Address>>", farmer_profile["officer_address"])
+        response = response.strip()
+        return response
     
-    def get_answer(self, history):
-        query = history[-1].get("content")
-        # Detect intent of the query
-        intent = self.detect_query_intent(query)
 
-        if constants_utils.llm_model_type == "fine-tuned":
-            input_ids = self.tokenizer(query, return_tensors="pt").input_ids
-            result = self.llm.generate(
-                input_ids=input_ids,
-                max_new_tokens=constants_utils.max_new_tokens,
-                temperature=constants_utils.temperature,
-                top_p=constants_utils.top_p,
-                do_sample=constants_utils.do_sample
-            )
-            result = self.tokenizer.batch_decode(result[:,input_ids.shape[1]+1:-2])
-            # result = self.tokenizer.batch_decode(result)
-            # import pdb; pdb.set_trace()
-            if isinstance(result, list):
-                result = result[0]
-            if "### Output: " in result:
-                result = result.split("### Output: ")[-1]
-            if "<|endoftext|>" in result:
-                result = result.split("<|endoftext|>")[0]
+    def get_query_response(self, query: str, query_intent: str, farmer_profile):
+        logger.info(f"Generating query response using templates...")
+
+        response = "do not know"
         
-        elif constants_utils.llm_model_type == "gpt-3.5":
-            result = openai.ChatCompletion.create(
-                model=constants_utils.LLM_GPT_MODEL_NAME, messages=history
-            ).choices[0].message.content
-        
-        elif constants_utils.llm_model_type == "falcon-original":
-            content = self.get_context_from_db(query)
-            llm_chain = self.get_llm_chain()
-            result = llm_chain.run(query)
-        
-        result = result.strip()
-        if "do not know" in result or "don't know" in result:
-            result = f"{result} Please contact PM Kisan Samman Nidhi helpline number: 011-24300606."
-            return result, ""
-        
+        if farmer_profile["beneficiary_status"] == "Eligible":
+            # Payment pending at <<district/state/block>> level
+            if farmer_profile["bank_payment_status"] == "pending":
+                response = query_response_template.QUERY_RESPONSE_TEMPLATE[farmer_profile["beneficiary_status"]]["Payment pending at <<district/state/block>> level"]
+            
+            # Does not fulfil mandatory requirements
+            if farmer_profile["is_missing_requirements"] == True:
+                response = query_response_template.QUERY_RESPONSE_TEMPLATE[farmer_profile["beneficiary_status"]]["Does not fulfil mandatory requirements"]
+
+            # Marked as stop payment
+            if farmer_profile["stop_payment_status"] == 1:
+                response = query_response_template.QUERY_RESPONSE_TEMPLATE[farmer_profile["beneficiary_status"]]["Marked as stop payment"]
+            
+            # Marked as dead
+            if farmer_profile["death_flag"] == 1:
+                response = query_response_template.QUERY_RESPONSE_TEMPLATE[farmer_profile["beneficiary_status"]]["Marked as dead"]
+                response = response.replace("<<Date of Death>>", farmer_profile["date_of_death"])
+
+            # Marked as tax payer
+            if farmer_profile["income_tax_flag"] == 1:
+                response = query_response_template.QUERY_RESPONSE_TEMPLATE[farmer_profile["beneficiary_status"]]["Marked as tax payer"]
+
+        elif farmer_profile["beneficiary_status"] == "Ineligible":
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE[farmer_profile["beneficiary_status"]]["Ineligible"]
+            
         # Post process the answer
-        result = self.post_process_answer(result)
+        response = self.post_process_response(response, farmer_profile)
+        return response
+    
+    
+    def get_response(self, history, farmer_profile):
+        logger.info(f"Getting response from the chatbot...")
+        # Extract the current query from history
+        query = history[-1][0]
         
-        # Update global history
-        self.global_history = self.global_history + [{"role":'assistant', 'content': result}]
+        # Detect intent of the query
+        query_intent = self.detect_query_intent(query)
 
-        return result, history
+        # Get the Query response based on the Farmer profile metadata available from DB
+        response = self.get_query_response(query, query_intent, farmer_profile)
+
+        # Use LLM to generate the response
+        # NOTE: We're NOT using LLM bcoz we need template based responses as suggested by EY team
+        if False:
+            if constants_utils.llm_model_type == "fine-tuned":
+                input_ids = self.tokenizer(query, return_tensors="pt").input_ids
+                result = self.llm.generate(
+                    input_ids=input_ids,
+                    max_new_tokens=constants_utils.max_new_tokens,
+                    temperature=constants_utils.temperature,
+                    top_p=constants_utils.top_p,
+                    do_sample=constants_utils.do_sample
+                )
+                result = self.tokenizer.batch_decode(result[:,input_ids.shape[1]+1:-2])
+                # result = self.tokenizer.batch_decode(result)
+                # import pdb; pdb.set_trace()
+                if isinstance(result, list):
+                    result = result[0]
+                if "### Output: " in result:
+                    result = result.split("### Output: ")[-1]
+                if "<|endoftext|>" in result:
+                    result = result.split("<|endoftext|>")[0]
+            
+            elif constants_utils.llm_model_type == "gpt-3.5":
+                response = openai.ChatCompletion.create(
+                    model=constants_utils.LLM_GPT_MODEL_NAME, messages=history
+                ).choices[0].message.content
+            
+            elif constants_utils.llm_model_type == "falcon-original":
+                content = self.get_context_from_db(query)
+                llm_chain = self.get_llm_chain()
+                response = llm_chain.run(query)
+        
+        if "do not know" in response.lower() or "don't know" in response.lower():
+            response = f"{response} Please contact PM Kisan Samman Nidhi helpline number: 011-24300606."
+            return response, ""
+        
+        # Update history
+        # self.global_history = self.global_history + [{"role":'assistant', 'content': response}]
+        # history[-1][1] = response
+
+        return response
 
 
     def submit_bot_query(
@@ -288,26 +326,24 @@ class LANGCHAIN_UTILS:
         # logger.info(f"Querying from machine IP: {request.client.host}")
         logger.info(f"Query: {query}")
         history = history + [[query, ""]]
-        self.global_history = self.global_history + [{"role": "user", "content": query}]
-        return ("", history) + (disable_btn,) * 4
+        return history
 
 
     def get_bot_response(self,
-            history,
-            # request: gr.Request
-        ):
+        history,
+        farmer_profile,
+        # request: gr.Request
+    ):
         # logger.info(f"Generating response from machine IP: {request.client.host}")
-        response, self.global_history = self.get_answer(self.global_history)
-        # logger.info(response)
-        for char in response:
-            history[-1][1] += char
-            time.sleep(0.01)
-            yield [history] + [enable_btn,] * 4
+        response = self.get_response(history, farmer_profile)
+        return response, history
     
 
-    def clear_history(self, request: gr.Request):
-        logger.info(f"Clearing history for machine IP: {request.client.host}")
-        return ("", []) + (disable_btn,) * 4
+    def clear_history(self,
+        # request: gr.Request
+    ):
+        # logger.info(f"Clearing history for machine IP: {request.client.host}")
+        return ("", [])
 
 
     def generate_prompt_template(

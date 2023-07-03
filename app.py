@@ -143,7 +143,7 @@ def build_demo():
             dom.pm_kisan_obj.submit_bot_query,
             [query, chatbot],
             [query, chatbot] + btn_list
-        ).then(dom.pm_kisan_obj.langchain_utils_obj.get_bot_response,
+        ).then(dom.pm_kisan_obj.get_bot_response,
             [chatbot],
             [chatbot] + btn_list
         )

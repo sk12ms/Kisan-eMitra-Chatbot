@@ -1,10 +1,14 @@
 import logging
 import warnings
 
+import gradio as gr
+import time
+
 import src.constants as constants_utils
 import src.farmer_profile as farmer_profile_utils
 import src.langchain_utils as langchain_utils
 import src.translator as translator_utils
+import src.query_response_template as query_response_template
 
 logging.basicConfig(
     format="%(asctime)s %(levelname)s [%(name)s] %(message)s",
@@ -14,6 +18,11 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 warnings.filterwarnings("ignore")
+
+
+# Enable/Disable gradio buttons
+enable_btn = gr.Button.update(interactive=True)
+disable_btn = gr.Button.update(interactive=False)
 
 
 class PM_KISAN:
@@ -28,11 +37,10 @@ class PM_KISAN:
     
     def get_farmer_profile(self, format="dict"):
         if format == "dict":
-            return self.farmer_profile_obj.__dict__
+            return self.farmer_profile_obj.get_farmer_profile()
         else:
             return self.farmer_profile_obj
-            
-
+    
 
     def get_greeting_message(self):
         return [(None, constants_utils.GREETING_MESSAGE),]
@@ -61,18 +69,25 @@ class PM_KISAN:
 
     # Interface to submit the query to chatbot
     def submit_bot_query(self, query, history):
-        return self.langchain_utils_obj.submit_bot_query(query, history)
+        history = self.langchain_utils_obj.submit_bot_query(query, history)
+        return ("", history) + (disable_btn,) * 4
     
 
     # Interface to get the response from the chatbot
     def get_bot_response(self, history):
-        self.get_farmer_profile()
-        return self.langchain_utils_obj.get_bot_response(history)
+        # Get farmer profile
+        farmer_profile = self.get_farmer_profile()
+        # Get chatbot response
+        response, history = self.langchain_utils_obj.get_bot_response(history, farmer_profile)
+        for char in response:
+            history[-1][1] += char
+            time.sleep(0.01)
+            yield [history] + [enable_btn,] * 4
 
 
     # Interface to clear the chatbot history
     def clear_history(self):
-        return self.langchain_utils_obj.clear_history()    
+        return self.langchain_utils_obj.clear_history() + (disable_btn,) * 4
     
 
     # Interface to get the Indic language translation of the given input query

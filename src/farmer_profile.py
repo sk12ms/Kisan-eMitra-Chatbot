@@ -38,9 +38,9 @@ class FARMER_PROFILE:
         self.latest_installment_paid: int = 1     # which installments (1 to 13) have been paid.    NOTE how it is different from latest_installment_no?
         self.reason_not_transfer2PFMS: str = ""     # Reason for the non-transfer of funds to the Public Financial Management System (PFMS)
         self.reason_not_transfer2PFMS_status: int = 1     # Status for the non-transfer of funds to the Public Financial Management System (PFMS)
-        self.stop_payment_code: str = ""    # Reason why the payment has been stopped. Are there any criteria that the farmer has not fulfilled?
-        self.stop_payment_status: int = 1  # Status indicating why the payment has been stopped. Is there any criteria that the farmer has not fulfilled?
-        self.stop_payment_reason_code: int = 1      # reason for the payment suspension/stop
+        self.stop_payment_code: str = "Marked as stop payment"    # Reason why the payment has been stopped. Are there any criteria that the farmer has not fulfilled?
+        self.stop_payment_status: int = 0  # Status indicating why the payment has been stopped. Is there any criteria that the farmer has not fulfilled?
+        self.stop_payment_reason_code: int = 0      # reason for the payment suspension/stop
         self.stop_payment_installment: str = ""     # The installment number at which the stoppage of payment occurs.
         self.stop_payment_date: str = ""     # Installment payments are halted on a specific date due to a specific reason.
         self.stop_payment_release_date: str = ""     # The release date of the installment payment suspension.
@@ -65,14 +65,14 @@ class FARMER_PROFILE:
         self.ownership_single_joint: int = 1    # This is for land ownership type
 
         # Eligibility and Exclusion criteria related
-        self.beneficiary_status: str = "eligible"   # TODO: what all values possible? NULL, ACCP, PEND, RJCT?
+        self.beneficiary_status: str = "Eligible"   # TODO: what all values possible? NULL, ACCP, PEND, RJCT?
         self.is_active: bool = True     # Farmer is active or not
         self.date_of_eligibility: str = "2023-01-01"    # When beneficiary got eligible for this scheme
         self.ineligible_flag: int = 1   # whether he/she is eligible or not
         self.ineligibility_request_date: str = "2023-01-01"     # when did the beneficiary requested for ineligibility?
         self.date_of_ineligibility: str = "2023-01-01"      # NOTE: how this is different from ineligibility_request_date?
         self.ineligibility_revocation: bool = False     # Ineligiblity revocation flag: Yes or No.  NOTE when it is used?
-        self.income_tax_flag: int = 0   # Income tax filed or not
+        self.income_tax_flag: int = 1   # Income tax filed or not
         self.pensioners_flag: int = 0   # Does he/she qualify as a pensioner or not?
         self.death_flag: int = 0    # whether he/she is alive or deceased.
         self.date_of_death: str = "2023-01-01"  # when the beneficiary expired
@@ -98,5 +98,17 @@ class FARMER_PROFILE:
         self.is_PMKMY: bool = False     # if the beneficiary has availed the benefits of the Pradhan Mantri Kisan Maandhan Yojana or not?
         self.PMKMY_ID: int = 123123     # Pradhan Mantri Kisan Maandhan Yojna ID
         self.agency_id: str = "1231"    # Unique identifier for PM Kisan agency
-        self.agency_name: str = "ABC"    # The name of the agency responsible for managing the rollout of the PM Kisan Scheme.
+        self.agency_name: str = "PM Kisan Agency"    # The name of the agency responsible for managing the rollout of the PM Kisan Scheme.
         self.scheme_code: str = "ABC123"    # Scheme code of scheme
+
+        # PM Kisan Officer details (these details must be of the area officer nearby the farmer)
+        self.officer_name: str = "Officer ABC"
+        self.officier_mobile_number: int = 9878979789
+        self.officer_address: str = "PM Kisan Officer, XYZ town, ABC sub-district, DEF district, Gujarat, Pin code: 394101"
+
+        # Derived fields
+        self.is_missing_requirements: bool = False      # are there any missing requirements which beneficiary need to submit and fulfill
+
+
+    def get_farmer_profile(self):
+        return self.__dict__
