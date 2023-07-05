@@ -167,6 +167,16 @@ class LANGCHAIN_UTILS:
             {"role": "user", "content": "I have not received my Instalment"},
             {"role": "assistant", "content": "Installment not received"},
 
+            # Farmer profile correction
+            {"role": "user", "content": "Name Correction"},
+            {"role": "assistant", "content": "Farmer Profile correction"},
+
+            {"role": "user", "content": "Correct my e-KYC account"},
+            {"role": "assistant", "content": "Farmer Profile correction"},
+
+            {"role": "user", "content": "I want to update my DOB in PM KISAN as per my DOB in Aadhaar"},
+            {"role": "assistant", "content": "Farmer Profile correction"},
+
             # Gender is not correct type of queries
             {"role": "user", "content": "Instalment not received as Gender is incorrect"},
             {"role": "assistant", "content": "Gender is not correct"},
@@ -191,7 +201,8 @@ class LANGCHAIN_UTILS:
             {"role": "assistant", "content": "Account number is not correct"},
 
             {"role": "user", "content": "My PM KISAN benefit is going in the wrong account"},
-            {"role": "assistant", "content": "Account number is not correct"},
+            # {"role": "assistant", "content": "Account number is not correct"},
+            {"role": "assistant", "content": "Payment credited to wrong bank account"},
 
             # Surrender type of queries
             {"role": "user", "content": "I am not a Farmer, I want to Surrender my PM KISAN Benefit"},
@@ -224,40 +235,60 @@ class LANGCHAIN_UTILS:
         response = response.replace("<<Name of Officer>>", farmer_profile["officer_name"])
         response = response.replace("<<Phone Number>>", str(farmer_profile["officier_mobile_number"]))
         response = response.replace("<<Office Address>>", farmer_profile["officer_address"])
+        response = response.replace("<<Ineligibility Date>>", farmer_profile["date_of_ineligibility"])
+        response = response.replace("<<Ineligibility Reason>>", farmer_profile["ineligibility_reason"])
+        response = response.replace("<<Missing Mandatory Requirements>>", farmer_profile["missing_requirements_reason"])
+        response = response.replace("<<Account Number>>", farmer_profile["bank_account_number"])
+        response = response.replace("<<Bank Name>>", farmer_profile["bank_name"])
+        response = response.replace("<<Last Instalment Credit Date>>", farmer_profile["bank_credit_date"])
         response = response.strip()
         return response
     
 
     def get_query_response(self, query: str, query_intent: str, farmer_profile):
         logger.info(f"Generating query response using templates...")
+        logger.info(f"Farmer profile: {farmer_profile}")
 
         response = "do not know"
+
+        # Get the beneficiary eligibility status
+        beneficiary_eligibility_status = farmer_profile["beneficiary_status"]
+        ineligibility_flag = farmer_profile["ineligible_flag"]
+
+        if query_intent == "Surrender":
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["RJCT"]["Surrender"]
+        elif query_intent == "Account number is not correct":
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["KYS does not show bank account details"]
+        elif query_intent == "Payment credited to wrong bank account":
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Payment credited to wrong bank account"]
+        elif query_intent == "Gender is not correct":
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Gender correction"]
+        else:
+            if beneficiary_eligibility_status == "ACCP":
+                # Payment pending at <<district/state/block>> level
+                if farmer_profile["bank_payment_status"] == "pending":
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_eligibility_status]["Payment pending at <<district/state/block>> level"]
+                
+                # Does not fulfil mandatory requirements
+                elif farmer_profile["is_missing_requirements"] == True:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_eligibility_status]["Does not fulfil mandatory requirements"]
+
+                # Marked as stop payment
+                elif farmer_profile["stop_payment_status"] == 1:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_eligibility_status]["Marked as stop payment"]
+                
+                # Marked as dead
+                elif farmer_profile["death_flag"] == 1:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_eligibility_status]["Marked as dead"]
+                    response = response.replace("<<Date of Death>>", farmer_profile["date_of_death"])
+
+                # Marked as tax payer
+                elif farmer_profile["income_tax_flag"] == 1:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_eligibility_status]["Marked as tax payer"]
+
+            elif beneficiary_eligibility_status == "RJCT":
+                response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_eligibility_status]["Ineligible"]
         
-        if farmer_profile["beneficiary_status"] == "Eligible":
-            # Payment pending at <<district/state/block>> level
-            if farmer_profile["bank_payment_status"] == "pending":
-                response = query_response_template.QUERY_RESPONSE_TEMPLATE[farmer_profile["beneficiary_status"]]["Payment pending at <<district/state/block>> level"]
-            
-            # Does not fulfil mandatory requirements
-            if farmer_profile["is_missing_requirements"] == True:
-                response = query_response_template.QUERY_RESPONSE_TEMPLATE[farmer_profile["beneficiary_status"]]["Does not fulfil mandatory requirements"]
-
-            # Marked as stop payment
-            if farmer_profile["stop_payment_status"] == 1:
-                response = query_response_template.QUERY_RESPONSE_TEMPLATE[farmer_profile["beneficiary_status"]]["Marked as stop payment"]
-            
-            # Marked as dead
-            if farmer_profile["death_flag"] == 1:
-                response = query_response_template.QUERY_RESPONSE_TEMPLATE[farmer_profile["beneficiary_status"]]["Marked as dead"]
-                response = response.replace("<<Date of Death>>", farmer_profile["date_of_death"])
-
-            # Marked as tax payer
-            if farmer_profile["income_tax_flag"] == 1:
-                response = query_response_template.QUERY_RESPONSE_TEMPLATE[farmer_profile["beneficiary_status"]]["Marked as tax payer"]
-
-        elif farmer_profile["beneficiary_status"] == "Ineligible":
-            response = query_response_template.QUERY_RESPONSE_TEMPLATE[farmer_profile["beneficiary_status"]]["Ineligible"]
-            
         # Post process the answer
         response = self.post_process_response(response, farmer_profile)
         return response
