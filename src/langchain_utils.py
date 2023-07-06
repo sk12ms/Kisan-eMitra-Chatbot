@@ -38,7 +38,7 @@ class LANGCHAIN_UTILS:
                 "content": """You are a helpful AI assistant. You are supposed to answer questions only about grievances raised by the farmers about PM Kisan scheme in India. You should have knowledge about how to resolve the grievance query.
                 
                 Instructions:
-                - Grievance query could be regarding Aadhar details not updated, Bank Account number is not Correct, Installment not received, Payment failure, Online Application is pending for Approval, Gender is not correct, etc.
+                - Grievance query could be regarding Aadhar details not updated, Bank Account number is not Correct, Installment not received, Payment failure, Online Application is pending for Approval, Gender not correct, etc.
                 - If you don't know the answer or any question not related to any of these grievance query type, just say that "I don't know" or "I'm not sure", and recommend users go to the PM KISAN SAMMAN NIDHI website at https://pmkisan.gov.in/ for more information."""
             }
         ]
@@ -155,7 +155,7 @@ class LANGCHAIN_UTILS:
         logger.info(f"Detecting intent/type/category of the query...")
 
         conversations = [
-            {"role": "system", "content": "You are a helpful AI assistant. You are supposed to detect the type of the query. Categorise query into any one of these categories: ['Installment not received', 'Gender is not correct', 'Account number is not correct', 'Farmer Profile correction', 'Surrender']. If the detected intent is not present in the list of categories, reply that I can't detect the intent."},
+            {"role": "system", "content": "You are a helpful AI assistant. You are supposed to detect the type of the query. Categorise query into any one of these categories: ['Installment not received', 'Gender not correct', 'Account number is not correct', 'Farmer Profile correction', 'Surrender']. If the detected intent is not present in the list of categories, reply that I can't detect the intent."},
             
             # Installment not received type of queries
             {"role": "user", "content": "My Installment is pending"},
@@ -177,24 +177,24 @@ class LANGCHAIN_UTILS:
             {"role": "user", "content": "I want to update my DOB in PM KISAN as per my DOB in Aadhaar"},
             {"role": "assistant", "content": "Farmer Profile correction"},
 
-            # Gender is not correct type of queries
+            # Gender not correct type of queries
             {"role": "user", "content": "Instalment not received as Gender is incorrect"},
-            {"role": "assistant", "content": "Gender is not correct"},
+            {"role": "assistant", "content": "Gender not correct"},
 
             {"role": "user", "content": "Wrongly Mentioned Gender as Male"},
-            {"role": "assistant", "content": "Gender is not correct"},
+            {"role": "assistant", "content": "Gender not correct"},
 
             {"role": "user", "content": "Correct Gender is not showing"},
-            {"role": "assistant", "content": "Gender is not correct"},
+            {"role": "assistant", "content": "Gender not correct"},
 
             {"role": "user", "content": "Change my Gender Male to Female"},
-            {"role": "assistant", "content": "Gender is not correct"},
+            {"role": "assistant", "content": "Gender not correct"},
 
             {"role": "user", "content": "As per Aadhar My Gender is Female, Correct my gender"},
-            {"role": "assistant", "content": "Gender is not correct"},
+            {"role": "assistant", "content": "Gender not correct"},
 
             {"role": "user", "content": "Mistakenly entered gender as Female"},
-            {"role": "assistant", "content": "Gender is not correct"},
+            {"role": "assistant", "content": "Gender not correct"},
             
             # Account number is not correct type of queries
             {"role": "user", "content": "Account Number changed but still showing old account"},
@@ -255,15 +255,16 @@ class LANGCHAIN_UTILS:
         beneficiary_eligibility_status = farmer_profile["beneficiary_status"]
         ineligibility_flag = farmer_profile["ineligible_flag"]
 
+        # Some of the query responses depends directly on the query_intent like Surrender, Gender not correct, Aadhar details correction, Farmer Profile correction - for these kind of queries, we do NOT need the reasoning to be checked from DB
         if query_intent == "Surrender":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["RJCT"]["Surrender"]
         elif query_intent == "Account number is not correct":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["KYS does not show bank account details"]
         elif query_intent == "Payment credited to wrong bank account":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Payment credited to wrong bank account"]
-        elif query_intent == "Gender is not correct":
+        elif query_intent == "Gender not correct":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Gender correction"]
-        else:
+        else:   # queries that need REASONING from the farmer profile
             if beneficiary_eligibility_status == "ACCP":
                 # Payment pending at <<district/state/block>> level
                 if farmer_profile["bank_payment_status"] == "pending":
