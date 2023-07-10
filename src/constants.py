@@ -42,7 +42,7 @@ If you have a grievance related to the PM Kisan scheme, you can raise it by foll
 3. Enter your name, email ID, phone number, and select the category of your grievance (Payment issues, Profile correction, Surrender the benefit, etc.).
 4. Describe your grievance in detail, attach any supporting documents if required, and submit your grievance.
 
-If you are still not satisfied, please contact PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.
+If you are not satisfied, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.
 """
 
 

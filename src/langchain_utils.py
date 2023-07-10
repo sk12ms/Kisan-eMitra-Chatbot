@@ -28,9 +28,6 @@ class LANGCHAIN_UTILS:
     def __init__(self):
         self.query_input_language = constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE
 
-        # Clear CUDA cache
-        torch.cuda.empty_cache()
-
         # Global history
         self.global_history = [
             {
@@ -39,7 +36,7 @@ class LANGCHAIN_UTILS:
                 
                 Instructions:
                 - Grievance query could be regarding Aadhar details not updated, Bank Account number is not Correct, Installment not received, Payment failure, Online Application is pending for Approval, Gender not correct, etc.
-                - If you don't know the answer or any question not related to any of these grievance query type, just say that "I don't know" or "I'm not sure", and recommend users go to the PM KISAN SAMMAN NIDHI website at https://pmkisan.gov.in/ for more information."""
+                - If you don't know the answer or any question not related to any of these grievance query type, just say that "I don't know" or "I'm not sure", and recommend users go to the PM Kisan SAMMAN NIDHI website at https://pmkisan.gov.in/ for more information."""
             }
         ]
 
@@ -55,6 +52,9 @@ class LANGCHAIN_UTILS:
             Chatbot:"""
 
         self.history = self.global_history[:]
+
+        # Clear CUDA cache
+        torch.cuda.empty_cache()
 
         if constants_utils.llm_model_type == "fine-tuned":
             # Load Finetuned LLM
@@ -161,24 +161,26 @@ class LANGCHAIN_UTILS:
             {"role": "user", "content": "My Installment is pending"},
             {"role": "assistant", "content": "Installment not received"},
             
-            {"role": "user", "content": "My bank account not receiving instalment amount"},
+            {"role": "user", "content": "My bank account not receiving installment amount"},
             {"role": "assistant", "content": "Installment not received"},
 
-            {"role": "user", "content": "I have not received my Instalment"},
+            {"role": "user", "content": "I have not received my Installment"},
             {"role": "assistant", "content": "Installment not received"},
 
+            
             # Farmer profile correction
-            {"role": "user", "content": "Name Correction"},
+            {"role": "user", "content": "Name correction as per Aadhar"},
             {"role": "assistant", "content": "Farmer Profile correction"},
 
             {"role": "user", "content": "Correct my e-KYC account"},
             {"role": "assistant", "content": "Farmer Profile correction"},
 
-            {"role": "user", "content": "I want to update my DOB in PM KISAN as per my DOB in Aadhaar"},
+            {"role": "user", "content": "I want to update my DOB in PM Kisan as per my DOB in Aadhaar"},
             {"role": "assistant", "content": "Farmer Profile correction"},
 
+            
             # Gender not correct type of queries
-            {"role": "user", "content": "Instalment not received as Gender is incorrect"},
+            {"role": "user", "content": "Installment not received as Gender is incorrect"},
             {"role": "assistant", "content": "Gender not correct"},
 
             {"role": "user", "content": "Wrongly Mentioned Gender as Male"},
@@ -196,22 +198,24 @@ class LANGCHAIN_UTILS:
             {"role": "user", "content": "Mistakenly entered gender as Female"},
             {"role": "assistant", "content": "Gender not correct"},
             
+            
             # Account number is not correct type of queries
             {"role": "user", "content": "Account Number changed but still showing old account"},
             {"role": "assistant", "content": "Account number is not correct"},
 
-            {"role": "user", "content": "My PM KISAN benefit is going in the wrong account"},
+            {"role": "user", "content": "My PM Kisan benefit is going in the wrong account"},
             # {"role": "assistant", "content": "Account number is not correct"},
             {"role": "assistant", "content": "Payment credited to wrong bank account"},
 
+            
             # Surrender type of queries
-            {"role": "user", "content": "I am not a Farmer, I want to Surrender my PM KISAN Benefit"},
+            {"role": "user", "content": "I am not a Farmer, I want to Surrender my PM Kisan Benefit"},
             {"role": "assistant", "content": "Surrender"},
             
-            {"role": "user", "content": "I don’t want the benefit of the PM KISAN Scheme"},
+            {"role": "user", "content": "I don’t want the benefit of the PM Kisan Scheme"},
             {"role": "assistant", "content": "Surrender"},
 
-            {"role": "user", "content": "I am not Eligible for PM KISAN Scheme, I want to Surrender my PM KISAN Benefit"},
+            {"role": "user", "content": "I am not Eligible for PM Kisan Scheme, I want to Surrender my PM Kisan Benefit"},
             {"role": "assistant", "content": "Surrender"},
         ]
 
@@ -240,7 +244,7 @@ class LANGCHAIN_UTILS:
         response = response.replace("<<Missing Mandatory Requirements>>", farmer_profile["missing_requirements_reason"])
         response = response.replace("<<Account Number>>", farmer_profile["bank_account_number"])
         response = response.replace("<<Bank Name>>", farmer_profile["bank_name"])
-        response = response.replace("<<Last Instalment Credit Date>>", farmer_profile["bank_credit_date"])
+        response = response.replace("<<Last Installment Credit Date>>", farmer_profile["bank_credit_date"])
         response = response.strip()
         return response
     
@@ -255,16 +259,21 @@ class LANGCHAIN_UTILS:
         beneficiary_eligibility_status = farmer_profile["beneficiary_status"]
         ineligibility_flag = farmer_profile["ineligible_flag"]
 
-        # Some of the query responses depends directly on the query_intent like Surrender, Gender not correct, Aadhar details correction, Farmer Profile correction - for these kind of queries, we do NOT need the reasoning to be checked from DB
+        # Some of the query response depends directly on the query intent like Surrender, Gender not correct, Aadhar details correction, Farmer Profile correction - for these kind of queries, we do NOT need the reasoning to be checked from DB
         if query_intent == "Surrender":
-            response = query_response_template.QUERY_RESPONSE_TEMPLATE["RJCT"]["Surrender"]
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Surrender"]
+        
         elif query_intent == "Account number is not correct":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["KYS does not show bank account details"]
+        
         elif query_intent == "Payment credited to wrong bank account":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Payment credited to wrong bank account"]
+        
         elif query_intent == "Gender not correct":
-            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Gender correction"]
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Gender not correct"]
+        
         else:   # queries that need REASONING from the farmer profile
+            # Beneficiary Eligible
             if beneficiary_eligibility_status == "ACCP":
                 # Payment pending at <<district/state/block>> level
                 if farmer_profile["bank_payment_status"] == "pending":
@@ -278,6 +287,15 @@ class LANGCHAIN_UTILS:
                 elif farmer_profile["stop_payment_status"] == 1:
                     response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_eligibility_status]["Marked as stop payment"]
                 
+                # In case if none of the above conditions are satisfied, give the general response.
+                else:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE["General response"]
+
+            # Beneficiary Ineligible
+            elif beneficiary_eligibility_status == "RJCT":
+                if ineligibility_flag == 1:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_eligibility_status]["Ineligible"]
+
                 # Marked as dead
                 elif farmer_profile["death_flag"] == 1:
                     response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_eligibility_status]["Marked as dead"]
@@ -286,9 +304,10 @@ class LANGCHAIN_UTILS:
                 # Marked as tax payer
                 elif farmer_profile["income_tax_flag"] == 1:
                     response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_eligibility_status]["Marked as tax payer"]
-
-            elif beneficiary_eligibility_status == "RJCT":
-                response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_eligibility_status]["Ineligible"]
+            
+                # In case if none of the above conditions are satisfied, give the general response.
+                else:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE["General response"]
         
         # Post process the answer
         response = self.post_process_response(response, farmer_profile)
@@ -339,7 +358,7 @@ class LANGCHAIN_UTILS:
                 response = llm_chain.run(query)
         
         if "do not know" in response.lower() or "don't know" in response.lower():
-            response = f"{response} Please contact PM Kisan Samman Nidhi helpline number: 011-24300606."
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["General response"]
             return response, ""
         
         # Update history

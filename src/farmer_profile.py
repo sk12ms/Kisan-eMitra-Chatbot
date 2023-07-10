@@ -70,7 +70,7 @@ class FARMER_PROFILE:
         self.beneficiary_status: str = random.choice(["ACCP"])   # TODO: what all values possible? NULL, ACCP, PEND, RJCT?
         self.is_active: bool = random.choice([True, False])     # Farmer is active or not
         self.date_of_eligibility: str = "2023-01-01"    # When beneficiary got eligible for this scheme
-        self.ineligible_flag: int = 1   # whether he/she is eligible or not
+        self.ineligible_flag: int = random.randint(0, 1)   # whether he/she is eligible or not
         self.ineligibility_request_date: str = "2023-01-01"     # when did the beneficiary requested for ineligibility?
         self.date_of_ineligibility: str = "2023-01-01"      # NOTE: how this is different from ineligibility_request_date?
         self.ineligibility_revocation: bool = random.choice([True, False])     # Ineligiblity revocation flag: Yes or No.  NOTE when it is used?
@@ -110,7 +110,7 @@ class FARMER_PROFILE:
         self.officer_address: str = "PM Kisan Officer, XYZ town, ABC sub-district, DEF district, Gujarat, Pin code: 394101"
 
         # Derived fields
-        self.is_missing_requirements: bool = random.choice([True, False])      # are there any missing requirements which beneficiary need to submit and fulfill
+        self.is_missing_requirements: bool = False #random.choice([True, False])      # are there any missing requirements which beneficiary need to submit and fulfill
         self.missing_requirements_reason: str = random.choice(["aadhar to bank linking is pending", "mobile to aadhar seeding is missing", "bank details are missing", "e-KYC is missing"])    # What is missing in the beneficiary profile?
 
 
