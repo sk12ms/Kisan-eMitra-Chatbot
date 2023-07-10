@@ -58,8 +58,8 @@ class DomState:
         self.pm_kisan_obj.set_query_input_language(language)
 
     
-    def click_handler_for_get_indic_translation(self, eng_ans, language="Hindi"):
-        return self.pm_kisan_obj.get_indic_google_translate(eng_ans, language)
+    def click_handler_for_get_indic_translation(self, query, language="Hindi"):
+        return self.pm_kisan_obj.translator_utils_obj.get_indic_google_translate(query, language)
 
 
 def build_demo():
@@ -77,7 +77,7 @@ def build_demo():
                 language = gr.Dropdown(
                     list(constants_utils.INDIC_LANGUAGE.keys()),
                     label="Select language",
-                    value=list(constants_utils.INDIC_LANGUAGE.keys())[0],
+                    value="English",
                 )
 
                 # Automatically change the current session language upon change in the language selection
@@ -137,12 +137,12 @@ def build_demo():
             [chatbot] + btn_list,
         )
 
-        
+
         # Submit the query to get the answer by chatbot
         query.submit(
             dom.pm_kisan_obj.submit_bot_query,
             [query, chatbot],
-            [query, chatbot] + btn_list
+            [query, chatbot] + btn_list,
         ).then(dom.pm_kisan_obj.get_bot_response,
             [chatbot],
             [chatbot] + btn_list

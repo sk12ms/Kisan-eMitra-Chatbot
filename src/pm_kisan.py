@@ -34,6 +34,9 @@ class PM_KISAN:
         # Instantiate translator_utils class object
         self.translator_utils_obj = translator_utils.TRANSLATOR()
 
+        # Query input and response langauge
+        self.query_input_language = "English"
+
     
     def get_farmer_profile(self, format="dict"):
         if format == "dict":
@@ -63,8 +66,9 @@ class PM_KISAN:
 
     # Interface to set the query input language
     def set_query_input_language(self, language):
+        self.query_input_language = language
         self.langchain_utils_obj.query_input_language = language
-        logger.info(f"Language: {self.langchain_utils_obj.language}")
+        logger.info(f"Language: {self.langchain_utils_obj.query_input_language}")
     
 
     # Interface to submit the query to chatbot
@@ -77,8 +81,21 @@ class PM_KISAN:
     def get_bot_response(self, history):
         # Get farmer profile
         farmer_profile = self.get_farmer_profile()
+
+        # Translate Indic language query input to English for LLM and down-the-line tasks processing
+        query = history[-1][0]
+        logger.info(f"Query: {query}")
+        query = self.translator_utils_obj.get_indic_google_translate(text=query, language="English")
+        logger.info(f"Query coverted to English is: {query}")
+        
         # Get chatbot response
         response, history = self.langchain_utils_obj.get_bot_response(history, farmer_profile)
+        
+        # Translate English response to the Indic langauge
+        if self.query_input_language != "English":
+            response = self.translator_utils_obj.get_indic_google_translate(text=response, language=self.query_input_language)
+            logger.info(f"Response coverted to {self.query_input_language} is: {response}")
+        
         for char in response:
             history[-1][1] += char
             time.sleep(0.01)
