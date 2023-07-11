@@ -46,7 +46,8 @@ class PM_KISAN:
     
 
     def get_greeting_message(self):
-        return [(None, constants_utils.GREETING_MESSAGE),]
+        greeting_message = self.translator_utils_obj.get_indic_google_translate(constants_utils.GREETING_MESSAGE, self.query_input_language)
+        return [(None, greeting_message),]
     
 
     # Interface to Upvote the answer
