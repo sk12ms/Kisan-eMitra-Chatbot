@@ -103,9 +103,14 @@ class PM_KISAN:
             yield [history] + [enable_btn,] * 4
 
 
+    def get_asr_output(self, audio_file='x.mp3', language='English'):
+        return self.langchain_utils_obj.get_asr_output(audio_file, language)
+
+
     # Interface to clear the chatbot history
     def clear_history(self):
-        return self.langchain_utils_obj.clear_history() + (disable_btn,) * 4
+        greeting_message = self.translator_utils_obj.get_indic_google_translate(constants_utils.GREETING_MESSAGE, self.query_input_language)
+        return ("", [("", greeting_message),]) + (disable_btn,) * 4
     
 
     # Interface to get the Indic language translation of the given input query
