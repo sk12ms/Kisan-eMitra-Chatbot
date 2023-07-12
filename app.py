@@ -1,5 +1,6 @@
 import argparse
 import gradio as gr
+import time
 import src.pm_kisan as pm_kisan
 import src.constants as constants_utils
 
@@ -27,6 +28,19 @@ class DomState:
     
     def get_greeting_message(self):
         return self.pm_kisan_obj.get_greeting_message()
+
+
+    def submit_bot_query(self, query, history):
+        return self.pm_kisan_obj.submit_bot_query(query, history)
+
+    
+    def get_bot_response(self, history, language):
+        response, history, enable_btn = self.pm_kisan_obj.get_bot_response(history, language)
+        # Stream response like ChatGPT
+        for char in response:
+            history[-1][1] += char
+            time.sleep(0.01)
+            yield [history] + [enable_btn,] * 4
     
 
     def upvote_last_response(self):
@@ -75,11 +89,19 @@ class DomState:
     
     def get_asr_output(self, audio_file='x.mp3', language='English'):
         try:
-            query = self.pm_kisan_obj.get_asr_output(audio_file, language)
+            transcribed_query = self.pm_kisan_obj.get_asr_output(audio_file, language)
         except AttributeError:
             raise gr.Error("Please provide a valid audio file. Please speak your query again.")
             # return "Please provide a valid audio file."
-        return query
+        return transcribed_query
+
+    
+    def text_to_speech(self, user_audio, history, language):
+        try:
+            transcribed_audio = self.pm_kisan_obj.text_to_speech(user_audio, history, language)
+        except AttributeError:
+            raise gr.Error("Could not able to convert the response back into the audio format. Please try again later!")
+        return transcribed_audio
 
     
     def click_handler_for_language_selection(self, language="Hindi"):
@@ -101,8 +123,8 @@ def build_demo():
         with gr.Row():
             # Select the language
             language = gr.Dropdown(
-                list(constants_utils.INDIC_LANGUAGE.keys()),
-                label="Select language",
+                list(constants_utils.INDIC_LANGUAGES.keys()),
+                label="Select Language",
                 value=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE,
             )
 
@@ -117,37 +139,37 @@ def build_demo():
         
         chatbot = gr.Chatbot(
             value=dom.get_greeting_message,
-            elem_id="chatbot"
+            elem_id="chatbot",
+            label="Chatbot Window"
         ).style(height=650)
 
 
         # if query is in the AUDIO recorded format
         with gr.Column(visible=False) as colAudio:
-            user_audio = gr.Audio(source="microphone", type="filepath", label="Speak your query")
+            user_audio = gr.Audio(source="microphone", type="filepath", label="Speak Your Query")
             
-            transcribed_query = gr.Textbox(placeholder="Transcribed query will be shown here", name="Query Voice Transcription", show_label=False)
+            transcribed_query = gr.Textbox(
+                placeholder="Transcribed query will be shown here",
+                interactive=False,
+                label="Transcribed Query"
+            ).style(container=False)
 
-            get_text_from_audio = gr.Button("Transcribe Audio into Text")
-            get_text_from_audio.click(
+            # Automatically convert the audio into text after the user stops recording the query
+            user_audio.change(
                 dom.get_asr_output,
                 [user_audio, language],
-                [transcribed_query]
+                transcribed_query,
             )
 
-            get_audio = gr.Button('Speak out answer')
+            get_audio = gr.Button('Speak Out Answer')
             speak_audio = gr.Audio(autoplay=True)
-            get_audio.click(
-                dom.pm_kisan_obj.translator_utils_obj.text_to_speech,
-                [user_audio, chatbot],
-                speak_audio
-            )
 
 
         # if query is in the TEXT format
         with gr.Column(visible=True) as colText:
             query = gr.Textbox(
-                show_label=False,
-                placeholder="Type questions and press enter",
+                label="Query",
+                placeholder="Type your query here and press enter",
             ).style(container=False)
 
         
@@ -175,11 +197,12 @@ def build_demo():
         )
 
         # Regenerate the answer
-        regenerate.click(dom.regenerate_http_bot,
+        regenerate.click(
+            dom.regenerate_http_bot,
             [state],
             [query, chatbot] + btn_list
         ).then(
-            dom.pm_kisan_obj.get_bot_response,
+            dom.get_bot_response,
             [chatbot],
             [chatbot] + btn_list,
         )
@@ -187,21 +210,34 @@ def build_demo():
         
         # Automatically generate the response for the transcribed query
         transcribed_query.change(
-            dom.pm_kisan_obj.submit_bot_query,
+            dom.submit_bot_query,
             [transcribed_query, chatbot],
             [transcribed_query, chatbot] + btn_list,
-        ).then(dom.pm_kisan_obj.get_bot_response,
+        ).then(
+            dom.get_bot_response,
             [chatbot, language],
             [chatbot] + btn_list
+        ).then(
+            dom.text_to_speech,
+            [user_audio, chatbot, language],
+            [speak_audio] + btn_list
+        )
+
+        # Convert response from Text-to-Speech in the chosen language
+        get_audio.click(
+            dom.text_to_speech,
+            [user_audio, chatbot, language],
+            [speak_audio] + btn_list
         )
         
 
         # Submit the query to get the answer by chatbot
         query.submit(
-            dom.pm_kisan_obj.submit_bot_query,
+            dom.submit_bot_query,
             [query, chatbot],
             [query, chatbot] + btn_list,
-        ).then(dom.pm_kisan_obj.get_bot_response,
+        ).then(
+            dom.get_bot_response,
             [chatbot, language],
             [chatbot] + btn_list
         )
@@ -214,6 +250,7 @@ def build_demo():
         )
 
         # Clear history
+        # TODO: Need to clear Audio recordings in the Audio input format chat window
         clear_history.click(
             dom.pm_kisan_obj.clear_history,
             [language],
@@ -222,13 +259,14 @@ def build_demo():
 
         # NOTE This is just a temp variable which is needed for demo.load call
         url_params = gr.JSON(visible=False)
-
         # Load gradio demo
-        demo.load(dom.load_demo, [url_params], [
-            chatbot, query, button_row],
+        demo.load(
+            dom.load_demo,
+            [url_params],
+            [chatbot, query, button_row],
         )
 
-
+        # Radio button selection event trigger
         input_format.change(
             fn=dom.select_widget,
             inputs=input_format,
