@@ -161,8 +161,7 @@ def build_demo():
                 transcribed_query,
             )
 
-            get_audio = gr.Button('Speak Out Answer')
-            speak_audio = gr.Audio(autoplay=True)
+            response_audio = gr.Audio(autoplay=True)
 
 
         # if query is in the TEXT format
@@ -220,14 +219,7 @@ def build_demo():
         ).then(
             dom.text_to_speech,
             [user_audio, chatbot, language],
-            [speak_audio] + btn_list
-        )
-
-        # Convert response from Text-to-Speech in the chosen language
-        get_audio.click(
-            dom.text_to_speech,
-            [user_audio, chatbot, language],
-            [speak_audio] + btn_list
+            [response_audio] + btn_list
         )
         
 
