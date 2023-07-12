@@ -17,7 +17,7 @@ alpaca_data_cleaned_filepath = "data/alpaca_data_cleaned.json"
 
 
 ######## PM Kisan application level flags #########
-DEFAULT_QUERY_INPUT_LANGUAGE = "English"
+
 
 
 ######## LLM Model #########
@@ -52,6 +52,8 @@ LLM_GPT_MODEL_NAME = "gpt-3.5-turbo"
 LLM_RESPONSE_MAX_TOKENS = 512
 LLM_VOICE_MODEL_NAME = "whisper-1"
 
+
+DEFAULT_QUERY_INPUT_LANGUAGE = "English"
 # Supported Indian laguages for translating the English text to Indian language
 # NOTE: Add mappings here to add the support for any other Indic language
 INDIC_LANGUAGE = {
@@ -66,3 +68,7 @@ INDIC_LANGUAGE = {
     "Tamil": "ta",
     "Malayalam": "ml",
 }
+
+
+# AWS / S3 flags
+REGION_NAME = "ap-south-1"
