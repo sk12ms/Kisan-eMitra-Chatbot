@@ -1,8 +1,13 @@
+import os
+
+# Root directory
+root_dir = os.getcwd()
+
 ######## Dataset directory locations ########
 # PM-Kisan dataset base data directory
 data_dir = "/home/users/chintan/data/PM-Kisan/"
-audio_response_output_filepath = "/home/users/chintan/PM-Kisan/audio_responses/"
-logo_filepath = "images/PM Kisan Logo.png"
+audio_response_output_filepath = os.path.join(root_dir, "audio_responses")
+logo_filepath = os.path.join(root_dir, "images", "PM_Kisan_Logo.png")
 
 # Golden dataset
 # golden_dataset_filename = "Golden_records_grievances_Updated.xlsx"
