@@ -1,16 +1,11 @@
-import os
-
 from langchain.chains.summarize import load_summarize_chain
 from langchain.docstore.document import Document
 from langchain import HuggingFacePipeline
-from transformers import AutoTokenizer, AutoModelForCausalLM, pipeline, WhisperProcessor, WhisperForConditionalGeneration
+from transformers import AutoTokenizer, AutoModelForCausalLM, pipeline
 import torch
 from langchain import PromptTemplate, LLMChain
 from langchain.memory import ConversationBufferWindowMemory
 import openai
-from pydub import AudioSegment
-import boto3
-polly = boto3.client('polly', region_name='ap-south-1')
 
 import logging
 logging.basicConfig(
@@ -31,8 +26,6 @@ warnings.filterwarnings('ignore')
 
 class LANGCHAIN_UTILS:
     def __init__(self):
-        self.query_input_language = constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE
-
         # Global history
         self.global_history = [
             {
@@ -319,7 +312,7 @@ class LANGCHAIN_UTILS:
         return response
     
     
-    def get_response(self, history, farmer_profile):
+    def get_response(self, history, language, farmer_profile):
         logger.info(f"Getting response from the chatbot...")
 
         # Extract the current query from history
@@ -389,53 +382,13 @@ class LANGCHAIN_UTILS:
 
     def get_bot_response(self,
         history,
+        language,
         farmer_profile,
         # request: gr.Request
     ):
         # logger.info(f"Generating response from machine IP: {request.client.host}")
-        response = self.get_response(history, farmer_profile)
+        response = self.get_response(history, language, farmer_profile)
         return response, history
-    
-
-    def get_asr_output(self, audio_path, language):
-        logger.info(f"audio_path: {audio_path}")
-        audio = AudioSegment.from_file(audio_path)
-        audio.export("temp.wav", format="wav")
-        file = open("temp.wav", "rb")
-        if language == "English":
-            transcription = openai.Audio.translate(constants_utils.LLM_VOICE_MODEL_NAME, file, language=constants_utils.INDIC_LANGUAGE.get(language, "en")).text
-        else:
-            transcription = openai.Audio.transcribe(constants_utils.LLM_VOICE_MODEL_NAME, file, language=constants_utils.INDIC_LANGUAGE.get(language, "en")).text
-        logger.info(f"Transcription in {language} is: {transcription}")
-        return transcription
-    
-
-    def text_to_speech(self, user_audio, history, language='en-IN', polly=polly):
-        """
-        Converts text to speech
-        """
-        response = history[-1][1]
-        synthesis_request = {
-            'Engine': 'standard',
-            'Text': response,
-            'VoiceId': 'Aditi',
-            'OutputFormat': 'mp3',
-            'LanguageCode': language
-        }
-
-        response = polly.synthesize_speech(**synthesis_request)
-        audio_stream = response['AudioStream']
-
-        filename = user_audio.split('/')[-2]
-        if not os.path.exists(constants_utils.audio_response_output_filepath):
-            os.makedirs(constants_utils.audio_response_output_filepath)
-        audio_output_filepath = f"{os.path.join(constants_utils.audio_response_output_filepath, filename)}.mp3"
-        with open(audio_output_filepath, 'wb') as f:
-            f.write(audio_stream.read())
-
-        # os.system('mpg123 ' + filename + '.mp3')
-        # import pdb; pdb.set_trace()
-        return audio_output_filepath
 
 
     def generate_prompt_template(

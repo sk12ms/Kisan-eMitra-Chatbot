@@ -25,7 +25,7 @@ class DomState:
         self.pm_kisan_obj = pm_kisan.PM_KISAN()
 
     
-    def greeting_message(self):
+    def get_greeting_message(self):
         return self.pm_kisan_obj.get_greeting_message()
     
 
@@ -54,15 +54,6 @@ class DomState:
         downvote.update(interactive=True)
         regenerate.update(interactive=True)
         clear.update(interactive=True)
-
-
-    def click_handler_for_language_selection(self, language="Hindi"):
-        # Set query input language in langchain_utils_obj
-        self.pm_kisan_obj.set_query_input_language(language)
-
-    
-    def click_handler_for_get_indic_translation(self, query, language="Hindi"):
-        return self.pm_kisan_obj.translator_utils_obj.get_indic_google_translate(query, language)
     
 
     def select_widget(self, choice):
@@ -86,8 +77,13 @@ class DomState:
         try:
             query = self.pm_kisan_obj.get_asr_output(audio_file, language)
         except AttributeError:
-            return "Please provide a valid audio file."
+            raise gr.Error("Please provide a valid audio file. Please speak your query again.")
+            # return "Please provide a valid audio file."
         return query
+
+    
+    def click_handler_for_language_selection(self, language="Hindi"):
+        return self.pm_kisan_obj.clear_history(language=language)
 
 
 def build_demo():
@@ -107,13 +103,7 @@ def build_demo():
             language = gr.Dropdown(
                 list(constants_utils.INDIC_LANGUAGE.keys()),
                 label="Select language",
-                value="English",
-            )
-
-            # Automatically change the current session language upon change in the language selection
-            language.change(
-                dom.click_handler_for_language_selection,
-                language
+                value=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE,
             )
 
             input_format = gr.Radio(
@@ -126,7 +116,7 @@ def build_demo():
             )
         
         chatbot = gr.Chatbot(
-            value=dom.greeting_message,
+            value=dom.get_greeting_message,
             elem_id="chatbot"
         ).style(height=650)
 
@@ -136,7 +126,7 @@ def build_demo():
             user_audio = gr.Audio(source="microphone", type="filepath", label="Speak your query")
             
             transcribed_query = gr.Textbox(placeholder="Transcribed query will be shown here", name="Query Voice Transcription", show_label=False)
-            
+
             get_text_from_audio = gr.Button("Transcribe Audio into Text")
             get_text_from_audio.click(
                 dom.get_asr_output,
@@ -145,8 +135,12 @@ def build_demo():
             )
 
             get_audio = gr.Button('Speak out answer')
-            audio = gr.Audio()
-            get_audio.click(dom.pm_kisan_obj.langchain_utils_obj.text_to_speech, [user_audio, chatbot], audio)
+            speak_audio = gr.Audio(autoplay=True)
+            get_audio.click(
+                dom.pm_kisan_obj.translator_utils_obj.text_to_speech,
+                [user_audio, chatbot],
+                speak_audio
+            )
 
 
         # if query is in the TEXT format
@@ -197,7 +191,7 @@ def build_demo():
             [transcribed_query, chatbot],
             [transcribed_query, chatbot] + btn_list,
         ).then(dom.pm_kisan_obj.get_bot_response,
-            [chatbot],
+            [chatbot, language],
             [chatbot] + btn_list
         )
         
@@ -208,14 +202,21 @@ def build_demo():
             [query, chatbot],
             [query, chatbot] + btn_list,
         ).then(dom.pm_kisan_obj.get_bot_response,
-            [chatbot],
+            [chatbot, language],
             [chatbot] + btn_list
+        )
+
+        # Automatically change the current session language upon change in the language selection
+        language.change(
+            dom.click_handler_for_language_selection,
+            [language],
+            [query, chatbot] + btn_list
         )
 
         # Clear history
         clear_history.click(
             dom.pm_kisan_obj.clear_history,
-            None,
+            [language],
             [query, chatbot] + btn_list
         )
 

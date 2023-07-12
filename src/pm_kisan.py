@@ -34,20 +34,16 @@ class PM_KISAN:
         # Instantiate translator_utils class object
         self.translator_utils_obj = translator_utils.TRANSLATOR()
 
-        # Query input and response langauge
-        self.query_input_language = "English"
-
     
     def get_farmer_profile(self, format="dict"):
         if format == "dict":
             return self.farmer_profile_obj.get_farmer_profile()
         else:
             return self.farmer_profile_obj
-    
 
+    
     def get_greeting_message(self):
-        greeting_message = self.translator_utils_obj.get_indic_google_translate(constants_utils.GREETING_MESSAGE, self.query_input_language)
-        return [(None, greeting_message),]
+        return [(None, constants_utils.GREETING_MESSAGE),]
     
 
     # Interface to Upvote the answer
@@ -65,13 +61,6 @@ class PM_KISAN:
         return None
     
 
-    # Interface to set the query input language
-    def set_query_input_language(self, language):
-        self.query_input_language = language
-        self.langchain_utils_obj.query_input_language = language
-        logger.info(f"Language: {self.langchain_utils_obj.query_input_language}")
-    
-
     # Interface to submit the query to chatbot
     def submit_bot_query(self, query, history):
         history = self.langchain_utils_obj.submit_bot_query(query, history)
@@ -79,7 +68,7 @@ class PM_KISAN:
     
 
     # Interface to get the response from the chatbot
-    def get_bot_response(self, history):
+    def get_bot_response(self, history, language):
         # Get farmer profile
         farmer_profile = self.get_farmer_profile()
 
@@ -90,12 +79,12 @@ class PM_KISAN:
         logger.info(f"Query coverted to English is: {query}")
         
         # Get chatbot response
-        response, history = self.langchain_utils_obj.get_bot_response(history, farmer_profile)
+        response, history = self.langchain_utils_obj.get_bot_response(history, language, farmer_profile)
         
-        # Translate English response to the Indic langauge
-        if self.query_input_language != "English":
-            response = self.translator_utils_obj.get_indic_google_translate(text=response, language=self.query_input_language)
-            logger.info(f"Response coverted to {self.query_input_language} is: {response}")
+        # Translate English response to the Indic language
+        if language != "English":
+            response = self.translator_utils_obj.get_indic_google_translate(text=response, language=language)
+            logger.info(f"Response coverted to {language} is: {response}")
         
         for char in response:
             history[-1][1] += char
@@ -104,12 +93,12 @@ class PM_KISAN:
 
 
     def get_asr_output(self, audio_file='x.mp3', language='English'):
-        return self.langchain_utils_obj.get_asr_output(audio_file, language)
+        return self.translator_utils_obj.get_asr_output(audio_file, language)
 
 
     # Interface to clear the chatbot history
-    def clear_history(self):
-        greeting_message = self.translator_utils_obj.get_indic_google_translate(constants_utils.GREETING_MESSAGE, self.query_input_language)
+    def clear_history(self, language):
+        greeting_message = self.translator_utils_obj.get_indic_google_translate(constants_utils.GREETING_MESSAGE, language)
         return ("", [("", greeting_message),]) + (disable_btn,) * 4
     
 
