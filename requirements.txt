@@ -15,3 +15,6 @@ lxml
 seaborn
 einops
 xformers
+ffmpeg
+ffprobe
+boto3

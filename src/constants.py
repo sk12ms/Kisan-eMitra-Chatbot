@@ -1,6 +1,8 @@
 ######## Dataset directory locations ########
 # PM-Kisan dataset base data directory
 data_dir = "/home/users/chintan/data/PM-Kisan/"
+audio_response_output_filepath = "/home/users/chintan/PM-Kisan/audio_responses/"
+logo_filepath = "images/PM Kisan Logo.png"
 
 # Golden dataset
 # golden_dataset_filename = "Golden_records_grievances_Updated.xlsx"
@@ -48,10 +50,12 @@ If you are not satisfied, please contact on the PM Kisan Samman Nidhi helpline n
 
 LLM_GPT_MODEL_NAME = "gpt-3.5-turbo"
 LLM_RESPONSE_MAX_TOKENS = 512
+LLM_VOICE_MODEL_NAME = "whisper-1"
 
 # Supported Indian laguages for translating the English text to Indian language
 # NOTE: Add mappings here to add the support for any other Indic language
 INDIC_LANGUAGE = {
+    "English": "en",
     "Hindi": "hi",
     "Gujarati": "gu",
     "Kannada": "kn",
