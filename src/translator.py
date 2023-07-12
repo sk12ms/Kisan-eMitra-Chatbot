@@ -25,7 +25,7 @@ class TRANSLATOR:
         # Init the Google API translator
         translator = Translator()
         translations = translator.translate(
-            text, dest=constants_utils.INDIC_LANGUAGE.get(language, "en")
+            text, dest=constants_utils.INDIC_LANGUAGES.get(language, "en")
         )
         return str(translations.text)
 
@@ -40,30 +40,33 @@ class TRANSLATOR:
         audio.export(audio_export_filepath, format="wav")
         file = open(audio_export_filepath, "rb")
         if language == "English":
-            transcription = openai.Audio.translate(constants_utils.LLM_VOICE_MODEL_NAME, file, language=constants_utils.INDIC_LANGUAGE.get(language, "en")).text
+            transcription = openai.Audio.translate(constants_utils.LLM_VOICE_MODEL_NAME, file, language=constants_utils.INDIC_LANGUAGES.get(language, "en")).text
         else:
-            transcription = openai.Audio.transcribe(constants_utils.LLM_VOICE_MODEL_NAME, file, language=constants_utils.INDIC_LANGUAGE.get(language, "en")).text
+            transcription = openai.Audio.transcribe(constants_utils.LLM_VOICE_MODEL_NAME, file, language=constants_utils.INDIC_LANGUAGES.get(language, "en")).text
         logger.info(f"Transcription in {language} is: {transcription}")
         return transcription
     
 
-    def text_to_speech(self, user_audio, history, language='en-IN', polly=polly):
+    def text_to_speech(self, audio_file, history, language='English', polly=polly):
         """
         Converts text to speech
         """
+        logger.info(f"Converting Text-to-Speech into {language}...")
+        logger.info(f"audio_file: {audio_file}")
+
         response = history[-1][1]
         synthesis_request = {
             'Engine': 'standard',
             'Text': response,
             'VoiceId': 'Aditi',
             'OutputFormat': 'mp3',
-            'LanguageCode': language
+            'LanguageCode': constants_utils.TEXT_TO_SPEECH_INDIC_LANGUAGES.get(language, "en-IN")
         }
 
         response = polly.synthesize_speech(**synthesis_request)
         audio_stream = response['AudioStream']
 
-        filename = user_audio.split('/')[-2]
+        filename = audio_file.split('/')[-2]
         if not os.path.exists(constants_utils.audio_response_output_filepath):
             os.makedirs(constants_utils.audio_response_output_filepath)
         audio_output_filepath = f"{os.path.join(constants_utils.audio_response_output_filepath, filename)}.mp3"

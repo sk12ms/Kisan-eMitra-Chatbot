@@ -2,7 +2,6 @@ import logging
 import warnings
 
 import gradio as gr
-import time
 
 import src.constants as constants_utils
 import src.farmer_profile as farmer_profile_utils
@@ -86,14 +85,15 @@ class PM_KISAN:
             response = self.translator_utils_obj.get_indic_google_translate(text=response, language=language)
             logger.info(f"Response coverted to {language} is: {response}")
         
-        for char in response:
-            history[-1][1] += char
-            time.sleep(0.01)
-            yield [history] + [enable_btn,] * 4
+        return response, history, enable_btn
 
 
-    def get_asr_output(self, audio_file='x.mp3', language='English'):
+    def get_asr_output(self, audio_file="x.mp3", language="English"):
         return self.translator_utils_obj.get_asr_output(audio_file, language)
+
+    
+    def text_to_speech(self, audio_file="x.mp3", history=[], language="English"):
+        return [self.translator_utils_obj.text_to_speech(audio_file, history, language)] + [enable_btn,] * 4
 
 
     # Interface to clear the chatbot history

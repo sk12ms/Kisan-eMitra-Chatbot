@@ -56,7 +56,7 @@ LLM_VOICE_MODEL_NAME = "whisper-1"
 DEFAULT_QUERY_INPUT_LANGUAGE = "English"
 # Supported Indian laguages for translating the English text to Indian language
 # NOTE: Add mappings here to add the support for any other Indic language
-INDIC_LANGUAGE = {
+INDIC_LANGUAGES = {
     "English": "en",
     "Hindi": "hi",
     "Gujarati": "gu",
@@ -67,6 +67,12 @@ INDIC_LANGUAGE = {
     "Telugu": "te",
     "Tamil": "ta",
     "Malayalam": "ml",
+}
+
+# Supported Indic languages for Text-to-Speech coversion
+TEXT_TO_SPEECH_INDIC_LANGUAGES = {
+    "English": "en-IN",
+    "Hindi": "hi-IN",
 }
 
 
