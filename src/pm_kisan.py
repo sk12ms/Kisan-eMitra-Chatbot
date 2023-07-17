@@ -1,4 +1,5 @@
 import logging
+import random
 import warnings
 
 import gradio as gr
@@ -7,7 +8,6 @@ import src.constants as constants_utils
 import src.farmer_profile as farmer_profile_utils
 import src.langchain_utils as langchain_utils
 import src.translator as translator_utils
-import src.query_response_template as query_response_template
 
 logging.basicConfig(
     format="%(asctime)s %(levelname)s [%(name)s] %(message)s",
@@ -33,12 +33,22 @@ class PM_KISAN:
         # Instantiate translator_utils class object
         self.translator_utils_obj = translator_utils.TRANSLATOR()
 
+        # Load farmer profile from DB
+        self.load_farmer_profile()
+
     
-    def get_farmer_profile(self, format="dict"):
-        if format == "dict":
-            return self.farmer_profile_obj.get_farmer_profile()
+    def get_farmer_profile(self, farmer_sr_no, source="db", format="dict"):
+        if source == "db":
+            return self.farmer_profile_obj.get_farmer_profile_from_db(farmer_sr_no=farmer_sr_no, format=format)
+        elif source == "dummy":
+            return self.farmer_profile_obj.get_dummy_farmer_profile(format=format, farmer_sr_no=farmer_sr_no)
         else:
+            # By default return as the FARMER_PROFILE object
             return self.farmer_profile_obj
+        
+    
+    def load_farmer_profile(self):
+        return self.farmer_profile_obj.load_farmer_profile()
 
     
     def get_greeting_message(self):
@@ -67,9 +77,14 @@ class PM_KISAN:
     
 
     # Interface to get the response from the chatbot
-    def get_bot_response(self, history, language):
+    def get_bot_response(self, history, language, farmer_sr_no):
         # Get farmer profile
-        farmer_profile = self.get_farmer_profile()
+        farmer_profile = self.get_farmer_profile(
+            farmer_sr_no=farmer_sr_no,
+            source="db",
+            format="dict"
+        )
+        logger.info(f"Total attributes in farmer_profile: {len(farmer_profile)}")
 
         # Translate Indic language query input to English for LLM and down-the-line tasks processing
         query = history[-1][0]

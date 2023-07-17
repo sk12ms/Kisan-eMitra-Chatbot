@@ -127,6 +127,6 @@ QUERY_RESPONSE_TEMPLATE = {
     },
 
 
-    # General response if none of the above intents
-    "General response": "Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. For information regarding the PM Kisan scheme and exclusion criteria, please visit https://pmkisan.gov.in/. If you are not satisfied, please contact the PM Kisan Officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. If you are still not satisfied, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
+    # Default response if none of the above intents
+    "Default response": "Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. For information regarding the PM Kisan scheme and exclusion criteria, please visit https://pmkisan.gov.in/. If you are not satisfied, please contact the PM Kisan Officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. If you are still not satisfied, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
 }

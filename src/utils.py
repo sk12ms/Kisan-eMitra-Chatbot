@@ -1,7 +1,8 @@
-import logging
 import re
 from urllib.parse import urlparse
+import pandas as pd
 
+import logging
 logging.basicConfig(
     format="%(asctime)s %(levelname)s [%(name)s] %(message)s",
     level=logging.INFO,
@@ -33,15 +34,70 @@ class UTILS:
         # Replace multiple spaces with a single space
         text = re.sub(" +", " ", text)
         return text
+    
+
+    def load_data_to_df(
+        self,
+        filename,
+        file_type="csv",
+        sep=",",
+        columns=[],
+        sheet_name=None,
+        clean_df=True,
+        dropna=False,
+        fillna=False,
+        fillna_value="",
+    ):
+        if file_type in ["csv", "tsv"]:
+            if columns:
+                df = pd.read_csv(filename, sep=sep, names=columns)
+            else:
+                df = pd.read_csv(filename, sep=sep)
+        elif file_type == "xlsx":
+            if sheet_name:
+                df = pd.read_excel(filename, engine='openpyxl', sheet_name=sheet_name)
+            else:
+                df = pd.read_excel(filename, engine='openpyxl')
+        logger.info(f"df shape: {df.shape}")
+        if clean_df:
+            # Clean df
+            df = self.clean_df(df, dropna=dropna, fillna=fillna, fillna_value=fillna_value)
+        logger.info(f"df shape after cleaning: {df.shape}")
+        return df
+    
+
+    def df_to_dict_or_json(self, df, dict_or_json="dict"):
+        if dict_or_json == "dict":
+            return df.to_dict(orient='records')
+        elif dict_or_json == "json":
+            return df.to_json(orient='records', lines=True)
 
 
-    def clean_df(self, df, dropna=True, fillna=False):
+    def clean_df(self, df, dropna=False, fillna=False, fillna_value=""):
+        # import pdb; pdb.set_trace()
         if fillna:
-            df.fillna("", inplace=True)
+            df.fillna(fillna_value, inplace=True)
         if dropna:
             df.dropna(inplace=True)
             # df = df[~df.isna()]
         df = df.drop_duplicates().reset_index(drop=True)
+        return df
+    
+
+    def convert_datetimestamp_columns_to_datetime_string(self,
+        df,
+        datetime_types=["datetime", "datetime64", "datetime64[ns]", "datetimetz"],
+        fillna=False,
+        fillna_value=""
+    ):
+        # Convert all Datetime timestamp columns to string datetime format
+        for col in df.select_dtypes(include=datetime_types).columns:
+            col_series = pd.to_datetime(df[col], errors='coerce').dt.strftime('%Y-%m-%d %H:%M:%S')
+            df[col] = col_series.fillna(fillna_value) if fillna else col_series
+            # df[col] = df[col].apply(
+            #     lambda x: pd.to_datetime(x, errors='coerce').strftime('%Y-%m-%d %H:%M:%S')
+            #     # lambda x: pd.Timestamp(x).strftime("%d-%m-%Y %H:%M:%S")
+            # )
         return df
 
 
