@@ -166,10 +166,12 @@ class LANGCHAIN_UTILS:
             {"role": "assistant", "content": "Installment not received"},
 
             
-            # Farmer profile correction
-            {"role": "user", "content": "Name correction as per Aadhar"},
-            {"role": "assistant", "content": "Farmer Profile correction"},
+            # Name correction as per Aadhar
+            {"role": "user", "content": "I want to update the name as per Aadhar"},
+            {"role": "assistant", "content": "Update name as per Aadhar"},
 
+            
+            # Farmer profile correction
             {"role": "user", "content": "Correct my e-KYC account"},
             {"role": "assistant", "content": "Farmer Profile correction"},
 
@@ -275,6 +277,18 @@ class LANGCHAIN_UTILS:
                 # Payment pending at <<district/state/block>> level
                 if farmer_profile["BankPaymentStatus"] == "pending":
                     response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Payment pending at <<district/state/block>> level"]
+
+                # Insufficient funds
+                elif farmer_profile["PaymentFailureReason"] == "INSUFFICIENT FUNDS":
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Insufficient funds"]
+
+                # Account Blocked or Frozen
+                elif farmer_profile["PaymentFailureReason"] == "A/c Blocked or Frozen":
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Account Blocked or Frozen"]
+
+                # Account closed
+                elif farmer_profile["PaymentFailureReason"] == "Account Closed or Transferred":
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Account closed"]
                 
                 # Does not fulfil mandatory requirements
                 elif farmer_profile["is_missing_requirements"] == True:
@@ -284,6 +298,38 @@ class LANGCHAIN_UTILS:
                 # TODO: It's seen that farmer_profile["StopPaymentStatus"] comes as FLOAT whem loading DB data into dataframe. Need to handle properly.
                 elif farmer_profile["StopPaymentStatus"] == 1:
                     response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Marked as stop payment"]
+
+                # Name mismatch as per Aadhar and hence required Name correction
+                elif farmer_profile["Ekyc_DemoAuth_NameMismatch"] == 1:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Name Correction Required"]
+                
+                # Internal stopped by State Department
+                elif farmer_profile["internal_stop_dtm"] == 1:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Internal stopped by State Department"]
+
+                # Benefit Surrendered
+                elif farmer_profile["BenefitSurrender_flag"] == 1:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Benefit Surrendered"]
+
+                # Invalid Gender found from DB
+                elif farmer_profile["Gender"] not in ["M", "F", "T"]:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Invalid gender"]
+
+                # UID not enabled for DBT
+                elif farmer_profile["Reason_NotTransfer2PFMS_Status"] == 1:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["UID not enabled for DBT"]
+
+                # Aadhaar Number is not seeded in NPCI
+                elif farmer_profile["Reason_NotTransfer2PFMS_Status"] == 2:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Aadhaar Number not seeded in NPCI"]
+
+                # UID disabled for DBT
+                elif farmer_profile["Reason_NotTransfer2PFMS_Status"] == 3:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["UID disabled for DBT"]
+                
+                # UID cancelled by UIDAI
+                elif farmer_profile["Reason_NotTransfer2PFMS_Status"] == 4:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["UID cancelled by UIDAI"]
                 
                 # In case if none of the above conditions are satisfied, give the Default response.
                 else:
@@ -291,17 +337,74 @@ class LANGCHAIN_UTILS:
 
             # Beneficiary Ineligible
             elif beneficiary_status == "RJCT":
+                # Institutional Land holder
                 if farmer_profile["InEligible_Flag"] == 1:
-                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Ineligible"]
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Institutional Land holder"]
+
+                # Former Constitutional Post Holder
+                elif farmer_profile["InEligible_Flag"] == 2:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Former Constitutional Post Holder"]
+
+                # Constitutional Position Holder
+                elif farmer_profile["InEligible_Flag"] == 3:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Constitutional Position Holder"]
+
+                # Employees of State/Central/Local Bodies/PSU
+                elif farmer_profile["InEligible_Flag"] == 4:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Employees of State/Central/Local Bodies/PSU"]
+
+                # Superannuated/Retired Pensioner
+                elif farmer_profile["InEligible_Flag"] == 5:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Superannuated/Retired Pensioner"]
+
+                # Registered Professional
+                elif farmer_profile["InEligible_Flag"] == 6:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Registered Professional"]
+
+                # NRI
+                elif farmer_profile["InEligible_Flag"] == 7:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["NRI"]
+
+                # Beneficiary does not belongs to our state
+                elif farmer_profile["InEligible_Flag"] == 8:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Beneficiary does not belongs to our state"]
+
+                # Land Ownership does not stand in his/her name
+                elif farmer_profile["InEligible_Flag"] == 9:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Land Ownership does not stand in his/her name"]
+
+                # Head of the family already receives the benefit of the scheme
+                elif farmer_profile["InEligible_Flag"] == 10:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Head of the family already receives the benefit of the scheme"]
+
+                # Farmer got land less
+                elif farmer_profile["InEligible_Flag"] == 11:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Farmer got land less"]
+
+                # Land use other than agriculture
+                elif farmer_profile["InEligible_Flag"] == 12:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Land use other than agriculture"]
+
+                # Untraceable Beneficiary
+                elif farmer_profile["InEligible_Flag"] == 13:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Untraceable Beneficiary"]
+
+                # Underage
+                elif farmer_profile["InEligible_Flag"] == 16:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Underage"]
+
+                # Land Owner After 01-02-2019
+                elif farmer_profile["InEligible_Flag"] == 18:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Land Owner After 01-02-2019"]
 
                 # Marked as dead
                 elif farmer_profile["Death_flag"] == 1:
                     response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Marked as dead"]
                     response = response.replace("<<Date of Death>>", farmer_profile["Date_of_Death"])
 
-                # Marked as tax payer
+                # Income Tax Payee
                 elif farmer_profile["IncomeTax_Flag"] == 1:
-                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Marked as tax payer"]
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Income Tax Payee"]
             
                 # In case if none of the above conditions are satisfied, give the Default response.
                 else:
