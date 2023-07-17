@@ -233,16 +233,16 @@ class LANGCHAIN_UTILS:
     def post_process_response(self, response, farmer_profile):
         logger.info(f"Post-processing the response...")
         # Replace template tags with the actual farmer details extracted from DB
-        response = response.replace("<<Beneficiary Name>>", farmer_profile["beneficiary_name"])
-        response = response.replace("<<Name of Officer>>", farmer_profile["officer_name"])
-        response = response.replace("<<Phone Number>>", str(farmer_profile["officier_mobile_number"]))
-        response = response.replace("<<Office Address>>", farmer_profile["officer_address"])
-        response = response.replace("<<Ineligibility Date>>", farmer_profile["date_of_ineligibility"])
-        response = response.replace("<<Ineligibility Reason>>", farmer_profile["ineligibility_reason"])
-        response = response.replace("<<Missing Mandatory Requirements>>", farmer_profile["missing_requirements_reason"])
-        response = response.replace("<<Account Number>>", farmer_profile["bank_account_number"])
-        response = response.replace("<<Bank Name>>", farmer_profile["bank_name"])
-        response = response.replace("<<Last Installment Credit Date>>", farmer_profile["bank_credit_date"])
+        response = response.replace("<<Beneficiary Name>>", farmer_profile["Farmer_Name"])
+        response = response.replace("<<Name of Officer>>", farmer_profile["OfficerName"])
+        response = response.replace("<<Phone Number>>", str(farmer_profile["OfficerMobileNumber"]))
+        response = response.replace("<<Office Address>>", farmer_profile["OfficerAddress"])
+        response = response.replace("<<Ineligibility Date>>", farmer_profile["Date_Of_Ineligibility"])
+        response = response.replace("<<Ineligibility Reason>>", farmer_profile.get("ineligibility_reason", "you don't own any land"))
+        response = response.replace("<<Missing Mandatory Requirements>>", farmer_profile.get("missing_requirements_reason", "bank details are missing"))
+        response = response.replace("<<Account Number>>", farmer_profile["Bank_Account_Number"])
+        response = response.replace("<<Bank Name>>", farmer_profile["BankName"])
+        response = response.replace("<<Last Installment Credit Date>>", farmer_profile["Bank_CreditDate"])
         response = response.strip()
         return response
     
@@ -254,8 +254,7 @@ class LANGCHAIN_UTILS:
         response = "do not know"
 
         # Get the beneficiary eligibility status
-        beneficiary_eligibility_status = farmer_profile["beneficiary_status"]
-        ineligibility_flag = farmer_profile["ineligible_flag"]
+        beneficiary_status = farmer_profile["BeneficiaryStatus"]
 
         # Some of the query response depends directly on the query intent like Surrender, Gender not correct, Aadhar details correction, Farmer Profile correction - for these kind of queries, we do NOT need the reasoning to be checked from DB
         if query_intent == "Surrender":
@@ -272,40 +271,41 @@ class LANGCHAIN_UTILS:
         
         else:   # queries that need REASONING from the farmer profile
             # Beneficiary Eligible
-            if beneficiary_eligibility_status == "ACCP":
+            if beneficiary_status == "ACCP":
                 # Payment pending at <<district/state/block>> level
-                if farmer_profile["bank_payment_status"] == "pending":
-                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_eligibility_status]["Payment pending at <<district/state/block>> level"]
+                if farmer_profile["BankPaymentStatus"] == "pending":
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Payment pending at <<district/state/block>> level"]
                 
                 # Does not fulfil mandatory requirements
                 elif farmer_profile["is_missing_requirements"] == True:
-                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_eligibility_status]["Does not fulfil mandatory requirements"]
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Does not fulfil mandatory requirements"]
 
                 # Marked as stop payment
-                elif farmer_profile["stop_payment_status"] == 1:
-                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_eligibility_status]["Marked as stop payment"]
+                # TODO: It's seen that farmer_profile["StopPaymentStatus"] comes as FLOAT whem loading DB data into dataframe. Need to handle properly.
+                elif farmer_profile["StopPaymentStatus"] == 1:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Marked as stop payment"]
                 
-                # In case if none of the above conditions are satisfied, give the general response.
+                # In case if none of the above conditions are satisfied, give the Default response.
                 else:
-                    response = query_response_template.QUERY_RESPONSE_TEMPLATE["General response"]
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE["Default response"]
 
             # Beneficiary Ineligible
-            elif beneficiary_eligibility_status == "RJCT":
-                if ineligibility_flag == 1:
-                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_eligibility_status]["Ineligible"]
+            elif beneficiary_status == "RJCT":
+                if farmer_profile["InEligible_Flag"] == 1:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Ineligible"]
 
                 # Marked as dead
-                elif farmer_profile["death_flag"] == 1:
-                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_eligibility_status]["Marked as dead"]
-                    response = response.replace("<<Date of Death>>", farmer_profile["date_of_death"])
+                elif farmer_profile["Death_flag"] == 1:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Marked as dead"]
+                    response = response.replace("<<Date of Death>>", farmer_profile["Date_of_Death"])
 
                 # Marked as tax payer
-                elif farmer_profile["income_tax_flag"] == 1:
-                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_eligibility_status]["Marked as tax payer"]
+                elif farmer_profile["IncomeTax_Flag"] == 1:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Marked as tax payer"]
             
-                # In case if none of the above conditions are satisfied, give the general response.
+                # In case if none of the above conditions are satisfied, give the Default response.
                 else:
-                    response = query_response_template.QUERY_RESPONSE_TEMPLATE["General response"]
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE["Default response"]
         
         # Post process the answer
         response = self.post_process_response(response, farmer_profile)
@@ -358,7 +358,7 @@ class LANGCHAIN_UTILS:
                 response = llm_chain.run(query)
         
         if "do not know" in response.lower() or "don't know" in response.lower():
-            response = query_response_template.QUERY_RESPONSE_TEMPLATE["General response"]
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["Default response"]
             return response, ""
         
         # Update history

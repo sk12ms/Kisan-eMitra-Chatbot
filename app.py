@@ -1,6 +1,7 @@
 import argparse
 import gradio as gr
 import time
+import random
 import src.pm_kisan as pm_kisan
 import src.constants as constants_utils
 
@@ -23,6 +24,7 @@ class DomState:
     def __init__(
         self
     ):
+        self.farmer_sr_no = random.choice([19877818, 77536629, 27918510, 46572514, 29123085, 7939825, 26119179, 913112, 7533641, 19801917])
         self.pm_kisan_obj = pm_kisan.PM_KISAN()
 
     
@@ -35,7 +37,11 @@ class DomState:
 
     
     def get_bot_response(self, history, language):
-        response, history, enable_btn = self.pm_kisan_obj.get_bot_response(history, language)
+        response, history, enable_btn = self.pm_kisan_obj.get_bot_response(
+            history,
+            language,
+            farmer_sr_no=self.farmer_sr_no
+        )
         # Stream response like ChatGPT
         for char in response:
             history[-1][1] += char
