@@ -40,7 +40,7 @@ class DomState:
         response, history, enable_btn = self.pm_kisan_obj.get_bot_response(
             history,
             language,
-            farmer_sr_no=self.farmer_sr_no
+            self.farmer_sr_no
         )
         # Stream response like ChatGPT
         for char in response:
@@ -208,7 +208,7 @@ def build_demo():
             [query, chatbot] + btn_list
         ).then(
             dom.get_bot_response,
-            [chatbot],
+            [chatbot, language],
             [chatbot] + btn_list,
         )
 

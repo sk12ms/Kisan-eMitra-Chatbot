@@ -141,18 +141,19 @@ class FARMER_PROFILE:
         # Load Kisan details data
         logger.info(f"Loading data from dbt_kisan_details table...")
         self.kisan_details = self.utils_obj.load_data_to_df(filename, file_type="xlsx", sheet_name="dbt_kisan_details", fillna=True)
-        
-        # Load Kisan Details Flag data
-        self.kisan_details_flag = self.utils_obj.load_data_to_df(filename, file_type="xlsx", sheet_name="DBT_Kisan_Details_Flag", fillna=True)
-        logger.info(f"Loading data from DBT_Kisan_Details_Flag table...")
-        
-        # Load beneficiary installments transactions data
-        self.beneficiary_installments_transactions = self.utils_obj.load_data_to_df(filename, file_type="xlsx", sheet_name="BenTransactionInstallments_1", fillna=True)
-        logger.info(f"Loading data from BenTransactionInstallments_1 table...")
-
         # Convert all Datetime timestamp columns to string datetime format
         self.kisan_details = self.utils_obj.convert_datetimestamp_columns_to_datetime_string(self.kisan_details, fillna=True)
+        
+        # Load Kisan Details Flag data
+        logger.info(f"Loading data from DBT_Kisan_Details_Flag table...")
+        self.kisan_details_flag = self.utils_obj.load_data_to_df(filename, file_type="xlsx", sheet_name="DBT_Kisan_Details_Flag", fillna=True)
+        # Convert all Datetime timestamp columns to string datetime format
         self.kisan_details_flag = self.utils_obj.convert_datetimestamp_columns_to_datetime_string(self.kisan_details_flag, fillna=True)
+        
+        # Load beneficiary installments transactions data
+        logger.info(f"Loading data from BenTransactionInstallments_1 table...")
+        self.beneficiary_installments_transactions = self.utils_obj.load_data_to_df(filename, file_type="xlsx", sheet_name="BenTransactionInstallments_1", fillna=True)
+        # Convert all Datetime timestamp columns to string datetime format
         self.beneficiary_installments_transactions = self.utils_obj.convert_datetimestamp_columns_to_datetime_string(self.beneficiary_installments_transactions, fillna=True)
 
     

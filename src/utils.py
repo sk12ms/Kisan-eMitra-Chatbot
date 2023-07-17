@@ -90,14 +90,11 @@ class UTILS:
         fillna=False,
         fillna_value=""
     ):
+        logger.info(f"Converting date timestamp columns to date time string format...")
         # Convert all Datetime timestamp columns to string datetime format
         for col in df.select_dtypes(include=datetime_types).columns:
             col_series = pd.to_datetime(df[col], errors='coerce').dt.strftime('%Y-%m-%d %H:%M:%S')
             df[col] = col_series.fillna(fillna_value) if fillna else col_series
-            # df[col] = df[col].apply(
-            #     lambda x: pd.to_datetime(x, errors='coerce').strftime('%Y-%m-%d %H:%M:%S')
-            #     # lambda x: pd.Timestamp(x).strftime("%d-%m-%Y %H:%M:%S")
-            # )
         return df
 
 
