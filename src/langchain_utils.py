@@ -7,6 +7,7 @@ from langchain import PromptTemplate, LLMChain
 from langchain.memory import ConversationBufferWindowMemory
 import openai
 
+import  time
 import logging
 logging.basicConfig(
     format="%(asctime)s %(levelname)s [%(name)s] %(message)s",
@@ -53,6 +54,12 @@ class LANGCHAIN_UTILS:
 
         # Clear CUDA cache
         torch.cuda.empty_cache()
+
+        if constants_utils.LLM_QUERY_INTENT_DETECTION_MODEL_NAME == "facebook/bart-large-mnli":
+            self.classifier = pipeline(
+                "zero-shot-classification",
+                model=constants_utils.LLM_QUERY_INTENT_DETECTION_MODEL_NAME,
+            )
 
         if constants_utils.llm_model_type == "fine-tuned":
             # Load Finetuned LLM
@@ -152,82 +159,101 @@ class LANGCHAIN_UTILS:
     def detect_query_intent(self, query):
         logger.info(f"Detecting intent/type/category of the query...")
 
-        conversations = [
-            {"role": "system", "content": "You are a helpful AI assistant. You are supposed to detect the type of the query. Categorise query into any one of these categories: ['Installment not received', 'Gender not correct', 'Account number is not correct', 'Farmer Profile correction', 'Surrender']. If the detected intent is not present in the list of categories, reply that I can't detect the intent."},
+        query_intent = ""
+
+        if constants_utils.LLM_QUERY_INTENT_DETECTION_MODEL_NAME == "gpt-3.5-turbo":
+            conversations = [
+                {"role": "system", "content": "You are a helpful AI assistant. You are supposed to detect the type of the query. Categorise query into any one of these categories: ['Installment not received', 'Gender not correct', 'Account number is not correct', 'Farmer Profile correction', 'Surrender']. If the detected intent is not present in the list of categories, reply that I can't detect the intent."},
+                
+                # Installment not received type of queries
+                {"role": "user", "content": "My Installment is pending"},
+                {"role": "assistant", "content": "Installment not received"},
+                
+                {"role": "user", "content": "My bank account not receiving installment amount"},
+                {"role": "assistant", "content": "Installment not received"},
+
+                {"role": "user", "content": "I have not received my Installment"},
+                {"role": "assistant", "content": "Installment not received"},
+
+                
+                # Name correction as per Aadhar
+                {"role": "user", "content": "I want to update the name as per Aadhar"},
+                {"role": "assistant", "content": "Update name as per Aadhar"},
+
+                
+                # Farmer profile correction
+                {"role": "user", "content": "Correct my e-KYC account"},
+                {"role": "assistant", "content": "Farmer Profile correction"},
+
+                {"role": "user", "content": "I want to update my DOB in PM Kisan as per my DOB in Aadhaar"},
+                {"role": "assistant", "content": "Farmer Profile correction"},
+
+                
+                # Gender not correct type of queries
+                {"role": "user", "content": "Installment not received as Gender is incorrect"},
+                {"role": "assistant", "content": "Gender not correct"},
+
+                {"role": "user", "content": "Wrongly Mentioned Gender as Male"},
+                {"role": "assistant", "content": "Gender not correct"},
+
+                {"role": "user", "content": "Correct Gender is not showing"},
+                {"role": "assistant", "content": "Gender not correct"},
+
+                {"role": "user", "content": "Change my Gender Male to Female"},
+                {"role": "assistant", "content": "Gender not correct"},
+
+                {"role": "user", "content": "As per Aadhar My Gender is Female, Correct my gender"},
+                {"role": "assistant", "content": "Gender not correct"},
+
+                {"role": "user", "content": "Mistakenly entered gender as Female"},
+                {"role": "assistant", "content": "Gender not correct"},
+                
+                
+                # Account number is not correct type of queries
+                {"role": "user", "content": "Account Number changed but still showing old account"},
+                {"role": "assistant", "content": "Account number is not correct"},
+
+                {"role": "user", "content": "My PM Kisan benefit is going in the wrong account"},
+                # {"role": "assistant", "content": "Account number is not correct"},
+                {"role": "assistant", "content": "Payment credited to wrong bank account"},
+
+                
+                # Surrender type of queries
+                {"role": "user", "content": "I am not a Farmer, I want to Surrender my PM Kisan Benefit"},
+                {"role": "assistant", "content": "Surrender"},
+                
+                {"role": "user", "content": "I don’t want the benefit of the PM Kisan Scheme"},
+                {"role": "assistant", "content": "Surrender"},
+
+                {"role": "user", "content": "I am not Eligible for PM Kisan Scheme, I want to Surrender my PM Kisan Benefit"},
+                {"role": "assistant", "content": "Surrender"},
+            ]
+
+            conversations.append({"role": "user", "content": query})
+
+            # record the time before the request is sent
+            start_time = time.time()
             
-            # Installment not received type of queries
-            {"role": "user", "content": "My Installment is pending"},
-            {"role": "assistant", "content": "Installment not received"},
-            
-            {"role": "user", "content": "My bank account not receiving installment amount"},
-            {"role": "assistant", "content": "Installment not received"},
+            # Call LLM API to detect the type/intent/category
+            # TODO: Need to deprecate using OpenAI's API and use the in-house fine-tune open-source LLM
+            query_intent = openai.ChatCompletion.create(
+                model=constants_utils.LLM_GPT_MODEL_NAME,
+                messages=conversations,
+                temperature=0,
+            ).choices[0].message.content
 
-            {"role": "user", "content": "I have not received my Installment"},
-            {"role": "assistant", "content": "Installment not received"},
+            # calculate the time it took to receive the response
+            response_time = time.time() - start_time
+            logger.info(f"Response received {response_time:.2f} seconds after the request to API")
 
-            
-            # Name correction as per Aadhar
-            {"role": "user", "content": "I want to update the name as per Aadhar"},
-            {"role": "assistant", "content": "Update name as per Aadhar"},
+            conversations.append({"role": "assistant", "content": query_intent})
+        
+        elif constants_utils.LLM_QUERY_INTENT_DETECTION_MODEL_NAME == "facebook/bart-large-mnli":
+            # Detect query intent. Classifier always returns the lables in descending order of the relevancy score.
+            query_intent = self.classifier(query, constants_utils.QUERY_TYPES)
+            logger.info(f"query_intent: {query_intent}")
+            query_intent = query_intent["labels"][0]
 
-            
-            # Farmer profile correction
-            {"role": "user", "content": "Correct my e-KYC account"},
-            {"role": "assistant", "content": "Farmer Profile correction"},
-
-            {"role": "user", "content": "I want to update my DOB in PM Kisan as per my DOB in Aadhaar"},
-            {"role": "assistant", "content": "Farmer Profile correction"},
-
-            
-            # Gender not correct type of queries
-            {"role": "user", "content": "Installment not received as Gender is incorrect"},
-            {"role": "assistant", "content": "Gender not correct"},
-
-            {"role": "user", "content": "Wrongly Mentioned Gender as Male"},
-            {"role": "assistant", "content": "Gender not correct"},
-
-            {"role": "user", "content": "Correct Gender is not showing"},
-            {"role": "assistant", "content": "Gender not correct"},
-
-            {"role": "user", "content": "Change my Gender Male to Female"},
-            {"role": "assistant", "content": "Gender not correct"},
-
-            {"role": "user", "content": "As per Aadhar My Gender is Female, Correct my gender"},
-            {"role": "assistant", "content": "Gender not correct"},
-
-            {"role": "user", "content": "Mistakenly entered gender as Female"},
-            {"role": "assistant", "content": "Gender not correct"},
-            
-            
-            # Account number is not correct type of queries
-            {"role": "user", "content": "Account Number changed but still showing old account"},
-            {"role": "assistant", "content": "Account number is not correct"},
-
-            {"role": "user", "content": "My PM Kisan benefit is going in the wrong account"},
-            # {"role": "assistant", "content": "Account number is not correct"},
-            {"role": "assistant", "content": "Payment credited to wrong bank account"},
-
-            
-            # Surrender type of queries
-            {"role": "user", "content": "I am not a Farmer, I want to Surrender my PM Kisan Benefit"},
-            {"role": "assistant", "content": "Surrender"},
-            
-            {"role": "user", "content": "I don’t want the benefit of the PM Kisan Scheme"},
-            {"role": "assistant", "content": "Surrender"},
-
-            {"role": "user", "content": "I am not Eligible for PM Kisan Scheme, I want to Surrender my PM Kisan Benefit"},
-            {"role": "assistant", "content": "Surrender"},
-        ]
-
-        conversations.append({"role": "user", "content": query})
-
-        # Call LLM API to detect the type/intent/category
-        query_intent = openai.ChatCompletion.create(
-            model=constants_utils.LLM_GPT_MODEL_NAME,
-            messages=conversations
-        ).choices[0].message.content
-
-        conversations.append({"role": "assistant", "content": query_intent})
         logger.info(f"Intent of the query: {query_intent}")
         return query_intent
     
@@ -270,6 +296,9 @@ class LANGCHAIN_UTILS:
         
         elif query_intent == "Gender not correct":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Gender not correct"]
+
+        elif query_intent == "Mobile number correction":
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Mobile number correction"]
         
         else:   # queries that need REASONING from the farmer profile
             # Beneficiary Eligible
@@ -410,8 +439,6 @@ class LANGCHAIN_UTILS:
                 else:
                     response = query_response_template.QUERY_RESPONSE_TEMPLATE["Default response"]
         
-        # Post process the answer
-        response = self.post_process_response(response, farmer_profile)
         return response
     
     
@@ -462,12 +489,9 @@ class LANGCHAIN_UTILS:
         
         if "do not know" in response.lower() or "don't know" in response.lower():
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["Default response"]
-            return response, ""
         
-        # Update history
-        # self.global_history = self.global_history + [{"role":'assistant', 'content': response}]
-        # history[-1][1] = response
-
+        # Post process the answer
+        response = self.post_process_response(response, farmer_profile)
         return response
 
 

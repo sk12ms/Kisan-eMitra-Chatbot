@@ -35,14 +35,26 @@ class TRANSLATOR:
         Converts speech to text
         """
         logger.info(f"audio_file: {audio_file}")
+        
         audio = AudioSegment.from_file(audio_file)
         audio_export_filepath = os.path.join(constants_utils.audio_response_output_filepath, "temp.wav")
         audio.export(audio_export_filepath, format="wav")
         file = open(audio_export_filepath, "rb")
+        
         if language == "English":
-            transcription = openai.Audio.translate(constants_utils.LLM_VOICE_MODEL_NAME, file, language=constants_utils.INDIC_LANGUAGES.get(language, "en")).text
+            transcription = openai.Audio.translate(
+                constants_utils.LLM_VOICE_MODEL_NAME,
+                file,
+                language=constants_utils.INDIC_LANGUAGES.get(language, "en")
+            ).text
         else:
-            transcription = openai.Audio.transcribe(constants_utils.LLM_VOICE_MODEL_NAME, file, language=constants_utils.INDIC_LANGUAGES.get(language, "en")).text
+            # Call transcribe method for non-English language
+            transcription = openai.Audio.transcribe(
+                constants_utils.LLM_VOICE_MODEL_NAME,
+                file,
+                language=constants_utils.INDIC_LANGUAGES.get(language, "en")
+            ).text
+        
         logger.info(f"Transcription in {language} is: {transcription}")
         return transcription
     

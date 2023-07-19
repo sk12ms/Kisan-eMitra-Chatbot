@@ -56,7 +56,17 @@ If you are not satisfied, please contact on the PM Kisan Samman Nidhi helpline n
 LLM_GPT_MODEL_NAME = "gpt-3.5-turbo"
 LLM_RESPONSE_MAX_TOKENS = 512
 LLM_VOICE_MODEL_NAME = "whisper-1"
-
+LLM_QUERY_INTENT_DETECTION_MODEL_NAME = "facebook/bart-large-mnli"
+QUERY_TYPES = [
+    "Installment not received",
+    "Update name as per Aadhar",
+    "Farmer Profile correction",
+    "Gender not correct",
+    "Account number is not correct",
+    "Payment credited to wrong bank account",
+    "Surrender",
+    "Mobile number correction",
+]
 
 DEFAULT_QUERY_INPUT_LANGUAGE = "English"
 # Supported Indian laguages for translating the English text to Indian language
