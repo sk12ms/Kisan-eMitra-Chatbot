@@ -115,7 +115,7 @@ QUERY_RESPONSE_TEMPLATE = {
 
         ##### Profile correction related templates
         # Mobile number correction
-        "Mobile number correction": "Dear <<Beneficiary Name>>, you can update your mobile number by visiting the <<Updation Module Link>> available on the PM Kisan portal.",
+        "Mobile number correction": "Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://exlink.pmkisan.gov.in/aadharekyc.aspx on the PM Kisan portal.",
 
         
         # Incorrect aadhar details
