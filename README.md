@@ -59,3 +59,13 @@ evolving needs
 - Authorities gain insights into patterns and trends in grievances, enabling more decision making.
 - The grievance management system should continuously learn from new grievance data, user feedback, and
 outcome data to improve their performance over time.
+
+
+# How to setup
+- `git clone git@github.com:WadhwaniAI/PM-Kisan.git`
+- Create and activate the Virtual environment:
+    - `pip install virtualenv`
+    - `virtualenv -p /usr/bin/python venv_pm_kisan`
+    - `source venv_pm_kisan/bin/activate`
+- `pip install -r requirements.txt`
+- `python app.py`
