@@ -27,18 +27,6 @@ warnings.filterwarnings('ignore')
 
 class LANGCHAIN_UTILS:
     def __init__(self):
-        # Global history
-        self.global_history = [
-            {
-                "role": "system",
-                "content": """You are a helpful AI assistant. You are supposed to answer questions only about grievances raised by the farmers about PM Kisan scheme in India. You should have knowledge about how to resolve the grievance query.
-                
-                Instructions:
-                - Grievance query could be regarding Aadhar details not updated, Bank Account number is not Correct, Installment not received, Payment failure, Online Application is pending for Approval, Gender not correct, etc.
-                - If you don't know the answer or any question not related to any of these grievance query type, just say that "I don't know" or "I'm not sure", and recommend users go to the PM Kisan SAMMAN NIDHI website at https://pmkisan.gov.in/ for more information."""
-            }
-        ]
-
         self.template = """Assistant is a large language model.
 
             Assistant is designed to be able to assist with a wide range of tasks, from answering simple questions to providing in-depth explanations and discussions on a wide range of topics. As a language model, Assistant is able to generate human-like text based on the input it receives, allowing it to engage in natural-sounding conversations and provide responses that are coherent and relevant to the topic at hand.
@@ -49,8 +37,6 @@ class LANGCHAIN_UTILS:
 
             Question: {human_input}
             Chatbot:"""
-
-        self.history = self.global_history[:]
 
         # Clear CUDA cache
         torch.cuda.empty_cache()
@@ -161,7 +147,15 @@ class LANGCHAIN_UTILS:
 
         query_intent = ""
 
-        if constants_utils.LLM_QUERY_INTENT_DETECTION_MODEL_NAME == "gpt-3.5-turbo":
+        # With Open-source LLM
+        if constants_utils.LLM_QUERY_INTENT_DETECTION_MODEL_NAME == "facebook/bart-large-mnli":
+            # Detect query intent. Classifier always returns the lables in descending order of the relevancy score.
+            query_intent = self.classifier(query, constants_utils.QUERY_TYPES)
+            logger.info(f"query_intent: {query_intent}")
+            query_intent = query_intent["labels"][0]
+        
+        # With Closed-source Paid LLM
+        elif constants_utils.LLM_QUERY_INTENT_DETECTION_MODEL_NAME == "gpt-3.5-turbo":
             conversations = [
                 {"role": "system", "content": "You are a helpful AI assistant. You are supposed to detect the type of the query. Categorise query into any one of these categories: ['Installment not received', 'Gender not correct', 'Account number is not correct', 'Farmer Profile correction', 'Surrender']. If the detected intent is not present in the list of categories, reply that I can't detect the intent."},
                 
@@ -247,12 +241,6 @@ class LANGCHAIN_UTILS:
             logger.info(f"Response received {response_time:.2f} seconds after the request to API")
 
             conversations.append({"role": "assistant", "content": query_intent})
-        
-        elif constants_utils.LLM_QUERY_INTENT_DETECTION_MODEL_NAME == "facebook/bart-large-mnli":
-            # Detect query intent. Classifier always returns the lables in descending order of the relevancy score.
-            query_intent = self.classifier(query, constants_utils.QUERY_TYPES)
-            logger.info(f"query_intent: {query_intent}")
-            query_intent = query_intent["labels"][0]
 
         logger.info(f"Intent of the query: {query_intent}")
         return query_intent
@@ -516,53 +504,3 @@ class LANGCHAIN_UTILS:
         # logger.info(f"Generating response from machine IP: {request.client.host}")
         response = self.get_response(history, language, farmer_profile)
         return response, history
-
-
-    def generate_prompt_template(
-        self,
-        prompt_type,
-        input_variables
-    ):
-        prompt_template = ''
-
-        if prompt_type == 'summarize':
-            prompt_template = """Write a concise summary of the following:
-
-            {text}
-
-            SUMMARIZE IN ENGLISH:"""
-
-        elif prompt_type == 'qa':
-            prompt_template = """You are a helpful AI assistant. Use the following pieces of context to answer the question at the end. If you don't know the answer, just say that you don't know, don't try to make up an answer. If the question is not related to the context, politely respond that you are tuned to only answer questions that are related to the context.
-
-                {context}
-
-                Question: {question}
-                
-                Answer in English:"""
-
-        PROMPT = PromptTemplate(template=prompt_template, input_variables=input_variables)
-        return PROMPT
-
-
-    def get_textual_summary(
-        self,
-        text,
-        chain_type="stuff",
-        custom_prompt=True,
-        prompt_type='summarize'
-    ):
-        texts = [text]
-        docs = [Document(page_content=t) for t in texts[:3]]
-
-        if custom_prompt:
-            PROMPT = self.generate_prompt_template(
-                prompt_type=prompt_type,
-                input_variables=["text"]
-            )
-            chain = load_summarize_chain(self.llm, chain_type=chain_type, prompt=PROMPT)
-        else:
-            chain = load_summarize_chain(self.llm, chain_type=chain_type)
-
-        text_summary = chain.run(docs)
-        return text_summary
