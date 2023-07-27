@@ -134,14 +134,14 @@ def build_demo():
                 value=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE,
             )
 
-            input_format = gr.Radio(
-                [
-                    "Text",
-                    "Audio",
-                ],
-                label="Select Input Format",
-                value="Text"
-            )
+            # input_format = gr.Radio(
+            #     [
+            #         "Text",
+            #         "Audio",
+            #     ],
+            #     label="Select Input Format",
+            #     value="Text"
+            # )
         
         chatbot = gr.Chatbot(
             value=dom.get_greeting_message,
@@ -265,14 +265,14 @@ def build_demo():
         )
 
         # Radio button selection event trigger
-        input_format.change(
-            fn=dom.select_widget,
-            inputs=input_format,
-            outputs=[
-                colText,
-                colAudio
-            ],
-        )
+        # input_format.change(
+        #     fn=dom.select_widget,
+        #     inputs=input_format,
+        #     outputs=[
+        #         colText,
+        #         colAudio
+        #     ],
+        # )
 
     return demo
 
