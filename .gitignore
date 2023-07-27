@@ -1,0 +1,6 @@
+.ipynb_checkpoints
+.DS_Store
+*.pyc
+data/
+src/__pycache__/
+venv_pm_kisan/
