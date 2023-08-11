@@ -1,0 +1,485 @@
+import os
+
+from langchain.chains.summarize import load_summarize_chain
+from langchain.docstore.document import Document
+from langchain import HuggingFacePipeline
+from transformers import AutoTokenizer, AutoModelForCausalLM, pipeline, WhisperProcessor, WhisperForConditionalGeneration
+import torch
+from langchain import PromptTemplate, LLMChain
+from langchain.memory import ConversationBufferWindowMemory
+import openai
+from pydub import AudioSegment
+import boto3
+polly = boto3.client('polly', region_name='ap-south-1')
+
+import logging
+logging.basicConfig(
+    format="%(asctime)s %(levelname)s [%(name)s] %(message)s",
+    level=logging.INFO,
+    datefmt="%Y-%m-%d %H:%M:%S"
+)
+logger = logging.getLogger(__name__)
+
+import src.constants as constants_utils
+import src.query_response_template as query_response_template
+
+import warnings
+warnings.filterwarnings('ignore')
+
+# Voice assistant: https://python.langchain.com/en/latest/use_cases/chatbots/voice_assistant.html
+
+
+class LANGCHAIN_UTILS:
+    def __init__(self):
+        self.query_input_language = constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE
+
+        # Global history
+        self.global_history = [
+            {
+                "role": "system",
+                "content": """You are a helpful AI assistant. You are supposed to answer questions only about grievances raised by the farmers about PM Kisan scheme in India. You should have knowledge about how to resolve the grievance query.
+                
+                Instructions:
+                - Grievance query could be regarding Aadhar details not updated, Bank Account number is not Correct, Installment not received, Payment failure, Online Application is pending for Approval, Gender not correct, etc.
+                - If you don't know the answer or any question not related to any of these grievance query type, just say that "I don't know" or "I'm not sure", and recommend users go to the PM Kisan SAMMAN NIDHI website at https://pmkisan.gov.in/ for more information."""
+            }
+        ]
+
+        self.template = """Assistant is a large language model.
+
+            Assistant is designed to be able to assist with a wide range of tasks, from answering simple questions to providing in-depth explanations and discussions on a wide range of topics. As a language model, Assistant is able to generate human-like text based on the input it receives, allowing it to engage in natural-sounding conversations and provide responses that are coherent and relevant to the topic at hand.
+
+            Assistant is constantly learning and improving, and its capabilities are constantly evolving. It is able to process and understand large amounts of text, and can use this knowledge to provide accurate and informative responses to a wide range of questions. Additionally, Assistant is able to generate its own text based on the input it receives, allowing it to engage in discussions and provide explanations and descriptions on a wide range of topics.
+
+            Overall, Assistant is a powerful tool that can help with a wide range of tasks and provide valuable insights and information on a wide range of topics. Whether you need help with a specific question or just want to have a conversation about a particular topic, Assistant is here to assist.
+
+            Question: {human_input}
+            Chatbot:"""
+
+        self.history = self.global_history[:]
+
+        # Clear CUDA cache
+        torch.cuda.empty_cache()
+
+        if constants_utils.llm_model_type == "fine-tuned":
+            # Load Finetuned LLM
+            self.load_finetuned_llm()
+        elif constants_utils.llm_model_type == "falcon-original":
+            # Load Original LLM
+            self.load_original_llm()
+
+
+    def load_finetuned_llm(self):
+        # Initialize Custom LLM
+        self.model_name = constants_utils.llm_finetuned_model_name
+        from transformers import BitsAndBytesConfig
+        from peft import (
+            prepare_model_for_kbit_training,
+            PeftModel
+        )
+
+        bnb_config = BitsAndBytesConfig(
+            load_in_4bit=True,
+            bnb_4bit_quant_type="nf4",
+            bnb_4bit_compute_dtype="bfloat16",
+            bnb_4bit_use_double_quant=False,
+        )
+
+        self.tokenizer = AutoTokenizer.from_pretrained(constants_utils.llm_finetuned_model_name)
+        model = AutoModelForCausalLM.from_pretrained(
+            constants_utils.llm_finetuned_model_name, quantization_config=bnb_config, device_map="auto", trust_remote_code=True
+        )
+        model = prepare_model_for_kbit_training(model, use_gradient_checkpointing=False)
+        
+        self.llm = PeftModel.from_pretrained(model, constants_utils.llm_model_checkpoint)
+
+
+    def load_original_llm(self):
+        # Initialize Custom LLM
+        self.model_name = constants_utils.llm_original_model_name
+        
+        self.tokenizer = AutoTokenizer.from_pretrained(self.model_name)
+        
+        self.model = AutoModelForCausalLM.from_pretrained(
+            self.model_name,
+            trust_remote_code=True,
+            torch_dtype=torch.bfloat16,
+            device_map="auto",
+        )
+
+        self.pipeline = pipeline(
+            "text-generation", # task
+            model=self.model,
+            tokenizer=self.tokenizer,
+            torch_dtype=torch.bfloat16,
+            trust_remote_code=True,
+            # load_in_4bit=True,
+            device_map="auto",
+            max_length=200,
+            do_sample=True,
+            top_k=10,
+            num_return_sequences=1,
+            eos_token_id=self.tokenizer.eos_token_id
+        )
+
+        self.llm = HuggingFacePipeline(pipeline=pipeline, model_kwargs={'temperature': 0})
+
+
+    # Get the pre-context for the given beneficiary_id. Context comes from DB.
+    def get_precontext_from_db(self, beneficiary_id):
+        # 1. Initialize DB instance - should be done only once at the application level
+        # 2. Query DB using beneficiary_id to get the metadata to build the context
+        # 3. Build the context
+        pass
+
+    
+    # Get the context for the query. Context can come from DB or KB.
+    def get_context_from_db(self, query):
+        return f"Human: {query}"
+
+    
+    def get_llm_chain(self):
+        prompt = PromptTemplate(
+            input_variables=["human_input"],
+            template=self.template
+        )
+
+        memory = ConversationBufferWindowMemory(k=3, return_messages=True, memory_key="chat_history",ai_prefix = "Chatbot")
+
+        llm_chain = LLMChain(
+            llm=self.llm,
+            prompt=prompt,
+            memory=memory,
+            verbose=False
+        )
+
+        return llm_chain
+
+
+    def detect_query_intent(self, query):
+        logger.info(f"Detecting intent/type/category of the query...")
+
+        conversations = [
+            {"role": "system", "content": "You are a helpful AI assistant. You are supposed to detect the type of the query. Categorise query into any one of these categories: ['Installment not received', 'Gender not correct', 'Account number is not correct', 'Farmer Profile correction', 'Surrender']. If the detected intent is not present in the list of categories, reply that I can't detect the intent."},
+            
+            # Installment not received type of queries
+            {"role": "user", "content": "My Installment is pending"},
+            {"role": "assistant", "content": "Installment not received"},
+            
+            {"role": "user", "content": "My bank account not receiving installment amount"},
+            {"role": "assistant", "content": "Installment not received"},
+
+            {"role": "user", "content": "I have not received my Installment"},
+            {"role": "assistant", "content": "Installment not received"},
+
+            
+            # Farmer profile correction
+            {"role": "user", "content": "Name correction as per Aadhar"},
+            {"role": "assistant", "content": "Farmer Profile correction"},
+
+            {"role": "user", "content": "Correct my e-KYC account"},
+            {"role": "assistant", "content": "Farmer Profile correction"},
+
+            {"role": "user", "content": "I want to update my DOB in PM Kisan as per my DOB in Aadhaar"},
+            {"role": "assistant", "content": "Farmer Profile correction"},
+
+            
+            # Gender not correct type of queries
+            {"role": "user", "content": "Installment not received as Gender is incorrect"},
+            {"role": "assistant", "content": "Gender not correct"},
+
+            {"role": "user", "content": "Wrongly Mentioned Gender as Male"},
+            {"role": "assistant", "content": "Gender not correct"},
+
+            {"role": "user", "content": "Correct Gender is not showing"},
+            {"role": "assistant", "content": "Gender not correct"},
+
+            {"role": "user", "content": "Change my Gender Male to Female"},
+            {"role": "assistant", "content": "Gender not correct"},
+
+            {"role": "user", "content": "As per Aadhar My Gender is Female, Correct my gender"},
+            {"role": "assistant", "content": "Gender not correct"},
+
+            {"role": "user", "content": "Mistakenly entered gender as Female"},
+            {"role": "assistant", "content": "Gender not correct"},
+            
+            
+            # Account number is not correct type of queries
+            {"role": "user", "content": "Account Number changed but still showing old account"},
+            {"role": "assistant", "content": "Account number is not correct"},
+
+            {"role": "user", "content": "My PM Kisan benefit is going in the wrong account"},
+            # {"role": "assistant", "content": "Account number is not correct"},
+            {"role": "assistant", "content": "Payment credited to wrong bank account"},
+
+            
+            # Surrender type of queries
+            {"role": "user", "content": "I am not a Farmer, I want to Surrender my PM Kisan Benefit"},
+            {"role": "assistant", "content": "Surrender"},
+            
+            {"role": "user", "content": "I don’t want the benefit of the PM Kisan Scheme"},
+            {"role": "assistant", "content": "Surrender"},
+
+            {"role": "user", "content": "I am not Eligible for PM Kisan Scheme, I want to Surrender my PM Kisan Benefit"},
+            {"role": "assistant", "content": "Surrender"},
+        ]
+
+        conversations.append({"role": "user", "content": query})
+
+        # Call LLM API to detect the type/intent/category
+        query_intent = openai.ChatCompletion.create(
+            model=constants_utils.LLM_GPT_MODEL_NAME,
+            messages=conversations
+        ).choices[0].message.content
+
+        conversations.append({"role": "assistant", "content": query_intent})
+        logger.info(f"Intent of the query: {query_intent}")
+        return query_intent
+    
+
+    def post_process_response(self, response, farmer_profile):
+        logger.info(f"Post-processing the response...")
+        # Replace template tags with the actual farmer details extracted from DB
+        response = response.replace("<<Beneficiary Name>>", farmer_profile["beneficiary_name"])
+        response = response.replace("<<Name of Officer>>", farmer_profile["officer_name"])
+        response = response.replace("<<Phone Number>>", str(farmer_profile["officier_mobile_number"]))
+        response = response.replace("<<Office Address>>", farmer_profile["officer_address"])
+        response = response.replace("<<Ineligibility Date>>", farmer_profile["date_of_ineligibility"])
+        response = response.replace("<<Ineligibility Reason>>", farmer_profile["ineligibility_reason"])
+        response = response.replace("<<Missing Mandatory Requirements>>", farmer_profile["missing_requirements_reason"])
+        response = response.replace("<<Account Number>>", farmer_profile["bank_account_number"])
+        response = response.replace("<<Bank Name>>", farmer_profile["bank_name"])
+        response = response.replace("<<Last Installment Credit Date>>", farmer_profile["bank_credit_date"])
+        response = response.strip()
+        return response
+    
+
+    def get_query_response(self, query: str, query_intent: str, farmer_profile):
+        logger.info(f"Generating query response using templates...")
+        logger.info(f"Farmer profile: {farmer_profile}")
+
+        response = "do not know"
+
+        # Get the beneficiary eligibility status
+        beneficiary_eligibility_status = farmer_profile["beneficiary_status"]
+        ineligibility_flag = farmer_profile["ineligible_flag"]
+
+        # Some of the query response depends directly on the query intent like Surrender, Gender not correct, Aadhar details correction, Farmer Profile correction - for these kind of queries, we do NOT need the reasoning to be checked from DB
+        if query_intent == "Surrender":
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Surrender"]
+        
+        elif query_intent == "Account number is not correct":
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["KYS does not show bank account details"]
+        
+        elif query_intent == "Payment credited to wrong bank account":
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Payment credited to wrong bank account"]
+        
+        elif query_intent == "Gender not correct":
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Gender not correct"]
+        
+        else:   # queries that need REASONING from the farmer profile
+            # Beneficiary Eligible
+            if beneficiary_eligibility_status == "ACCP":
+                # Payment pending at <<district/state/block>> level
+                if farmer_profile["bank_payment_status"] == "pending":
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_eligibility_status]["Payment pending at <<district/state/block>> level"]
+                
+                # Does not fulfil mandatory requirements
+                elif farmer_profile["is_missing_requirements"] == True:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_eligibility_status]["Does not fulfil mandatory requirements"]
+
+                # Marked as stop payment
+                elif farmer_profile["stop_payment_status"] == 1:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_eligibility_status]["Marked as stop payment"]
+                
+                # In case if none of the above conditions are satisfied, give the general response.
+                else:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE["General response"]
+
+            # Beneficiary Ineligible
+            elif beneficiary_eligibility_status == "RJCT":
+                if ineligibility_flag == 1:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_eligibility_status]["Ineligible"]
+
+                # Marked as dead
+                elif farmer_profile["death_flag"] == 1:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_eligibility_status]["Marked as dead"]
+                    response = response.replace("<<Date of Death>>", farmer_profile["date_of_death"])
+
+                # Marked as tax payer
+                elif farmer_profile["income_tax_flag"] == 1:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_eligibility_status]["Marked as tax payer"]
+            
+                # In case if none of the above conditions are satisfied, give the general response.
+                else:
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE["General response"]
+        
+        # Post process the answer
+        response = self.post_process_response(response, farmer_profile)
+        return response
+    
+    
+    def get_response(self, history, farmer_profile):
+        logger.info(f"Getting response from the chatbot...")
+
+        # Extract the current query from history
+        query = history[-1][0]
+        logger.info(f"Query: {query}")
+        
+        # Detect intent of the query
+        query_intent = self.detect_query_intent(query)
+
+        # Get the Query response based on the Farmer profile metadata available from DB
+        response = self.get_query_response(query, query_intent, farmer_profile)
+
+        # Use LLM to generate the response
+        # NOTE: We're NOT using LLM bcoz we need template based responses as suggested by EY team
+        if False:
+            if constants_utils.llm_model_type == "fine-tuned":
+                input_ids = self.tokenizer(query, return_tensors="pt").input_ids
+                result = self.llm.generate(
+                    input_ids=input_ids,
+                    max_new_tokens=constants_utils.max_new_tokens,
+                    temperature=constants_utils.temperature,
+                    top_p=constants_utils.top_p,
+                    do_sample=constants_utils.do_sample
+                )
+                result = self.tokenizer.batch_decode(result[:,input_ids.shape[1]+1:-2])
+                # result = self.tokenizer.batch_decode(result)
+                # import pdb; pdb.set_trace()
+                if isinstance(result, list):
+                    result = result[0]
+                if "### Output: " in result:
+                    result = result.split("### Output: ")[-1]
+                if "<|endoftext|>" in result:
+                    result = result.split("<|endoftext|>")[0]
+            
+            elif constants_utils.llm_model_type == "gpt-3.5":
+                response = openai.ChatCompletion.create(
+                    model=constants_utils.LLM_GPT_MODEL_NAME, messages=history
+                ).choices[0].message.content
+            
+            elif constants_utils.llm_model_type == "falcon-original":
+                content = self.get_context_from_db(query)
+                llm_chain = self.get_llm_chain()
+                response = llm_chain.run(query)
+        
+        if "do not know" in response.lower() or "don't know" in response.lower():
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["General response"]
+            return response, ""
+        
+        # Update history
+        # self.global_history = self.global_history + [{"role":'assistant', 'content': response}]
+        # history[-1][1] = response
+
+        return response
+
+
+    def submit_bot_query(
+        self,
+        query,
+        history,
+        # request: gr.Request
+    ):
+        # logger.info(f"Querying from machine IP: {request.client.host}")
+        logger.info(f"Query: {query}")
+        history = history + [[query, ""]]
+        return history
+
+
+    def get_bot_response(self,
+        history,
+        farmer_profile,
+        # request: gr.Request
+    ):
+        # logger.info(f"Generating response from machine IP: {request.client.host}")
+        response = self.get_response(history, farmer_profile)
+        return response, history
+    
+
+    def get_asr_output(self, audio_path, language):
+        import pdb; pdb.set_trace()
+        logger.info(f"audio_path: {audio_path}")
+        audio = AudioSegment.from_file(audio_path)
+        audio.export("temp.wav", format="wav")
+        file = open("temp.wav", "rb")
+        if language == "English":
+            transcription = openai.Audio.translate("whisper-1", file, language=constants_utils.INDIC_LANGUAGE.get(language, "en")).text
+        else:
+            transcription = openai.Audio.transcribe("whisper-1", file, language=constants_utils.INDIC_LANGUAGE.get(language, "en")).text
+        logger.info(f"transcription: {transcription}")
+        return transcription
+    
+
+    def text_to_speech(self, user_audio, text, language='en-IN', polly=polly):
+        """
+        Function to convert text to speech
+        """
+        synthesis_request = {
+            'Engine': 'standard',
+            'Text': text,
+            'VoiceId': 'PM-Kisan',
+            'OutputFormat': 'mp3',
+            'LanguageCode': language
+        }
+
+        filepath = user_audio.split('/')[-2]
+
+        response = polly.synthesize_speech(**synthesis_request)
+        audio_stream = response['AudioStream']
+        with open(os.getcwd() + filepath + '.mp3', 'wb') as f:
+            f.write(audio_stream.read())
+
+        os.system('mpg123 ' + filepath + '.mp3')
+
+        return '/home/ubuntu/cdss-assistant/src/ASHAassistant/output_audio/' + filepath + '.mp3'
+
+
+    def generate_prompt_template(
+        self,
+        prompt_type,
+        input_variables
+    ):
+        prompt_template = ''
+
+        if prompt_type == 'summarize':
+            prompt_template = """Write a concise summary of the following:
+
+            {text}
+
+            SUMMARIZE IN ENGLISH:"""
+
+        elif prompt_type == 'qa':
+            prompt_template = """You are a helpful AI assistant. Use the following pieces of context to answer the question at the end. If you don't know the answer, just say that you don't know, don't try to make up an answer. If the question is not related to the context, politely respond that you are tuned to only answer questions that are related to the context.
+
+                {context}
+
+                Question: {question}
+                
+                Answer in English:"""
+
+        PROMPT = PromptTemplate(template=prompt_template, input_variables=input_variables)
+        return PROMPT
+
+
+    def get_textual_summary(
+        self,
+        text,
+        chain_type="stuff",
+        custom_prompt=True,
+        prompt_type='summarize'
+    ):
+        texts = [text]
+        docs = [Document(page_content=t) for t in texts[:3]]
+
+        if custom_prompt:
+            PROMPT = self.generate_prompt_template(
+                prompt_type=prompt_type,
+                input_variables=["text"]
+            )
+            chain = load_summarize_chain(self.llm, chain_type=chain_type, prompt=PROMPT)
+        else:
+            chain = load_summarize_chain(self.llm, chain_type=chain_type)
+
+        text_summary = chain.run(docs)
+        return text_summary

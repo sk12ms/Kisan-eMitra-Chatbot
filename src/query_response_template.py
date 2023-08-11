@@ -64,7 +64,7 @@ QUERY_RESPONSE_TEMPLATE = {
         "Marked as dead": "Dear <<Beneficiary Name>>, your payment has been suspended due to an unfortunate circumstance of a ""Death"" status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. If this status is incorrect, we kindly request you to undergo e-KYC through biometric or face authentication to continue receiving the benefits in the scheme.",
 
         # Income Tax payer
-        "Income Tax Payee": "Dear <<Beneficiary Name>> your payment has been stopped as you have been identified as a taxpayer. According to the guidelines of the PM Kisan scheme, individuals who are income tax payees are ineligible to avail the benefits of the scheme.",
+        "Income Tax Payee": "Dear <<Beneficiary Name>>, your payment has been stopped as you have been identified as a taxpayer. According to the guidelines of the PM Kisan scheme, individuals who are income tax payees are ineligible to avail the benefits of the scheme.",
 
         # Inactive
         "Marked inactive": "Dear <<Beneficiary Name>>, your are marked inactive due to <<Inactive Reason>>. If you are not satisfied with the reason, please contact the PM Kisan Officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>.",
@@ -74,7 +74,7 @@ QUERY_RESPONSE_TEMPLATE = {
         # Payment pending
         "Payment pending at <<district/state/block>> level": "Dear <<Beneficiary Name>>, your payment is pending at the <<district/state/block>> level. Your payment will be paid once your application is approved by the <<district/state/block>> officer. If you are not satisfied with the stop payment reason, please contact the PM Kisan Officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>.",
 
-        "Payment pending due to inactive status": "Kindly check KYS (Know Your Status) module in Farmer’s Corner at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. Please ensure that your Aadhaar number is linked with your Bank Account at your bank branch.",
+        "Payment pending due to inactive status": "Dear <<Beneficiary Name>>, kindly check KYS (Know Your Status) module in Farmer’s Corner at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. Please ensure that your Aadhaar number is linked with your Bank Account at your bank branch.",
 
         
         # Payment issue and failure
@@ -87,10 +87,10 @@ QUERY_RESPONSE_TEMPLATE = {
         "Insufficient funds": "Dear <<Beneficiary Name>>, your payment will be processed soon.",
 
         # Account Blocked or Frozen
-        "Account Blocked or Frozen": "Dear <<Beneficiary Name>>, As per our records, your bank account has been blocked by the Bank. Therefore, benefits could not be released. Please link your Aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "Account Blocked or Frozen": "Dear <<Beneficiary Name>>, as per our records, your bank account has been blocked by the Bank. Therefore, benefits could not be released. Please link your Aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
 
         # Account closed
-        "Account closed": "Dear <<Beneficiary Name>>, As per our records, your bank account has been closed by Bank. Therefore, benefits could not be released. Please link your Aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "Account closed": "Dear <<Beneficiary Name>>, as per our records, your bank account has been closed by Bank. Therefore, benefits could not be released. Please link your Aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
 
         
         # Payment status
@@ -119,7 +119,7 @@ QUERY_RESPONSE_TEMPLATE = {
 
         
         # Incorrect aadhar details
-        "Incorrect aadhar details": "Dear <<Beneficiary Name>> To receive the benefits under PM Kisan, you can correct your Aadhar number using the <<Aadhar number Correction Module Link>>. In case of any issue in the above link, you can visit the nearest bank branch and ensure that your Aadhaar number is linked with your Bank Account. But if you are from Assam, Meghalaya, or Jammu & Kashmir, you are requested to correct your Aadhaar number by using “Edit Aadhaar” functionality on the PM Kisan portal and complete your e-KYC.",
+        "Incorrect aadhar details": "Dear <<Beneficiary Name>>, to receive the benefits under PM Kisan, you can correct your Aadhar number using the <<Aadhar number Correction Module Link>>. In case of any issue in the above link, you can visit the nearest bank branch and ensure that your Aadhaar number is linked with your Bank Account. But if you are from Assam, Meghalaya, or Jammu & Kashmir, you are requested to correct your Aadhaar number by using “Edit Aadhaar” functionality on the PM Kisan portal and complete your e-KYC.",
 
         
         # Aadhar not linked with bank account
@@ -131,7 +131,7 @@ QUERY_RESPONSE_TEMPLATE = {
 
         "UID not enabled for DBT": "Dear <<Beneficiary Name>>, you have not received your payment as your Aadhaar number is not enabled for DBT. To receive the benefit under PM KISAN scheme, you are requested to visit your bank and enable DBT for your bank account number which is seeded with your Aadhaar number.",
 
-        "Aadhaar Number not seeded in NPCI": "Dear <<Beneficiary Name>>, As per our records, your bank account is not linked with your Aadhaar number. Therefore, benefits have not been released. Please link your Aadhaar with your bank account from your nearest bank branch and enable it for DBT.",
+        "Aadhaar Number not seeded in NPCI": "Dear <<Beneficiary Name>>, as per our records, your bank account is not linked with your Aadhaar number. Therefore, benefits have not been released. Please link your Aadhaar with your bank account from your nearest bank branch and enable it for DBT.",
 
         "UID disabled for DBT": "Dear <<Beneficiary Name>>, you have not received your payment as your Aadhaar Number is not seeded with your bank account. To receive the benefit under PM KISAN scheme, you are requested to visit your bank and enable DBT for your bank account number which is seeded with your Aadhaar number.",
 
@@ -155,21 +155,21 @@ QUERY_RESPONSE_TEMPLATE = {
 
         
         # e-KYC correction
-        "e-KYC correction": "Kindly update your KYC at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your Aadhaar number is linked with your Bank Account at your bank branch.",
+        "e-KYC correction": "Dear <<Beneficiary Name>>, kindly update your KYC at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your Aadhaar number is linked with your Bank Account at your bank branch.",
 
         # DOB correction
         "DOB correction": "Dear <<Beneficiary Name>>, you can correct/update your DOB in PM Kisan using the <<DOB Correction Module Link>>",
 
         
         # Address correction
-        "Address correction": "Dear <<Beneficiary Name>> by visiting the nearest office, you can provide the updated and accurate location details, ensuring that your information aligns with your current address.",
+        "Address correction": "Dear <<Beneficiary Name>>, by visiting the nearest office, you can provide the updated and accurate location details, ensuring that your information aligns with your current address.",
 
         
         # Social category correction
         "Social category correction": "Dear <<Beneficiary Name>>, please contact the PM Kisan Officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>.",
 
         # Beneficiary does not belong to panchayat
-        "Does not belong to panchayat": "Kindly provide account No. / registration number, state, district, subDistrict. and check with List/RFT/FTO link.",
+        "Does not belong to panchayat": "Dear <<Beneficiary Name>>, kindly provide account No. / registration number, state, district, subDistrict. and check with List/RFT/FTO link.",
 
 
         ##### Verification pending
@@ -190,13 +190,13 @@ QUERY_RESPONSE_TEMPLATE = {
 
         "Rejected by PFMS or Bank": "Dear <<Beneficiary name>>, you have not received your payment as your Aadhaar number is not enabled for DBT. To receive the benefit under PM Kisan scheme, you are requested to visit your bank and enable DBT for your bank account number which is seeded with your Aadhaar number.",
 
-        "PFMS Registration": "Dear <<Beneficiary Name>>, Your payment would be credited to Aadhar linked bank account. Please link your Aadhaar no. with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated.",
+        "PFMS Registration": "Dear <<Beneficiary Name>>, your payment would be credited to Aadhar linked bank account. Please link your Aadhaar no. with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated.",
 
 
         ##### Bank related query types
-        "Bank details correction": "Dear <<Beneficiary Name>>, Your payment would be credited to Aadhar linked bank account. Please link your Aadhaar no. with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated.",
+        "Bank details correction": "Dear <<Beneficiary Name>>, your payment would be credited to Aadhar linked bank account. Please link your Aadhaar no. with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated.",
 
-        "Payment credited to wrong bank account": "Your PM Kisan benefit was credited in the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your Aadhaar is seeded with your active bank account or contact the PM Kisan Officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>.",
+        "Payment credited to wrong bank account": "Dear <<Beneficiary Name>>, your PM Kisan benefit was credited in the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your Aadhaar is seeded with your active bank account or contact the PM Kisan Officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>.",
 
         "KYS does not show bank account details": "Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. Currently payment is credited to Aadhar linked bank account. The 4 digit of the bank number will be visible in KYS after status is received from Bank.",
 

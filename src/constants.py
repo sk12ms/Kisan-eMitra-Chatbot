@@ -57,15 +57,32 @@ LLM_GPT_MODEL_NAME = "gpt-3.5-turbo"
 LLM_RESPONSE_MAX_TOKENS = 512
 LLM_VOICE_MODEL_NAME = "whisper-1"
 LLM_QUERY_INTENT_DETECTION_MODEL_NAME = "facebook/bart-large-mnli"
+# Query intent types. We can have multiple class labels for a single query and handle it in the query intent detection.
 QUERY_TYPES = [
+    # Installment pending, not received,
     "Installment not received",
+
+    # Update KYC
     "Update name as per Aadhar",
     "Farmer Profile correction",
+
+    # Gender correction
     "Gender not correct",
+
+    # Bank account number correction
     "Account number is not correct",
+
+    # Payment credited to wrong bank account
     "Payment credited to wrong bank account",
+
+    # Surrender
     "Surrender",
+    "don’t want benefit",
+
+    # Mobile number correction
     "Mobile number correction",
+    "Wrong mobile number",
+    "Mobile number mistake",
 ]
 
 DEFAULT_QUERY_INPUT_LANGUAGE = "English"

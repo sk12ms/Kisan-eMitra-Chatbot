@@ -57,10 +57,6 @@ class DomState:
         return self.pm_kisan_obj.get_downvote_last_response()
 
 
-    def regenerate_http_bot(self):
-        return self.pm_kisan_obj.get_regenerate_http_bot()
-
-
     def load_demo(self, url_params):
         return (
             gr.Chatbot.update(visible=True),
@@ -114,6 +110,7 @@ class DomState:
         return self.pm_kisan_obj.clear_history(language=language)
 
 
+
 def build_demo():
     with gr.Blocks(title='PM Kisan', theme=gr.themes.Soft()) as demo:
         dom = DomState()
@@ -147,7 +144,7 @@ def build_demo():
             value=dom.get_greeting_message,
             elem_id="chatbot",
             label="Chatbot Window"
-        ).style(height=650)
+        ).style(height=500)
 
 
         # if query is in the AUDIO recorded format
@@ -162,9 +159,9 @@ def build_demo():
 
             # Automatically convert the audio into text after the user stops recording the query
             user_audio.change(
-                dom.get_asr_output,
-                [user_audio, language],
-                transcribed_query,
+                fn=dom.get_asr_output,
+                inputs=[user_audio, language],
+                outputs=transcribed_query,
             )
 
             response_audio = gr.Audio(autoplay=True)
@@ -190,28 +187,27 @@ def build_demo():
         btn_list = [clear_history, upvote, downvote, regenerate]
 
         # Upvote the answer
-        upvote.click(dom.upvote_last_response,
-            [state],
-            [query, upvote, downvote, regenerate]
+        upvote.click(
+            fn=dom.upvote_last_response,
+            outputs=[query] + btn_list[1:]
         )
 
         # Downvote the answer
-        downvote.click(dom.downvote_last_response,
-            [state],
-            [query, upvote, downvote, regenerate]
+        downvote.click(
+            fn=dom.downvote_last_response,
+            outputs=[query] + btn_list[1:]
         )
 
         # Regenerate the answer
         regenerate.click(
-            dom.regenerate_http_bot,
-            [state],
-            [query, chatbot] + btn_list
+            fn=dom.submit_bot_query,
+            inputs=[query, chatbot],
+            outputs=[query, chatbot] + btn_list[1:]
         ).then(
-            dom.get_bot_response,
-            [chatbot, language],
-            [chatbot] + btn_list,
+            fn=dom.get_bot_response,
+            inputs=[chatbot, language],
+            outputs=[chatbot] + btn_list[1:],
         )
-
         
         # Automatically generate the response for the transcribed query
         transcribed_query.change(
@@ -321,7 +317,7 @@ if __name__ == "__main__":
         concurrency_count=args.concurrency_count, status_update_rate=10, api_open=False
     ).launch(
         server_name=args.host,
-        server_port=args.port,
+        # server_port=args.port,
         share=args.share,
-        max_threads=200
+        max_threads=10
     )

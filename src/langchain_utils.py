@@ -273,7 +273,7 @@ class LANGCHAIN_UTILS:
         beneficiary_status = farmer_profile["BeneficiaryStatus"]
 
         # Some of the query response depends directly on the query intent like Surrender, Gender not correct, Aadhar details correction, Farmer Profile correction - for these kind of queries, we do NOT need the reasoning to be checked from DB
-        if query_intent == "Surrender":
+        if query_intent in ["Surrender", "don’t want benefit"]:
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Surrender"]
         
         elif query_intent == "Account number is not correct":
@@ -285,7 +285,7 @@ class LANGCHAIN_UTILS:
         elif query_intent == "Gender not correct":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Gender not correct"]
 
-        elif query_intent == "Mobile number correction":
+        elif query_intent in ["Mobile number correction", "Wrong mobile number", "Mobile number mistake"]:
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Mobile number correction"]
         
         else:   # queries that need REASONING from the farmer profile
@@ -429,8 +429,25 @@ class LANGCHAIN_UTILS:
         
         return response
     
-    
-    def get_response(self, history, language, farmer_profile):
+
+    def submit_bot_query(
+        self,
+        query,
+        history,
+        # request: gr.Request
+    ):
+        # logger.info(f"Querying from machine IP: {request.client.host}")
+        logger.info(f"Query: {query}")
+        history = history + [[query, ""]]
+        return history
+
+
+    def get_bot_response(self,
+        history,
+        farmer_profile,
+        # request: gr.Request
+    ):
+        # logger.info(f"Generating response from machine IP: {request.client.host}")
         logger.info(f"Getting response from the chatbot...")
 
         # Extract the current query from history
@@ -480,27 +497,5 @@ class LANGCHAIN_UTILS:
         
         # Post process the answer
         response = self.post_process_response(response, farmer_profile)
-        return response
 
-
-    def submit_bot_query(
-        self,
-        query,
-        history,
-        # request: gr.Request
-    ):
-        # logger.info(f"Querying from machine IP: {request.client.host}")
-        logger.info(f"Query: {query}")
-        history = history + [[query, ""]]
-        return history
-
-
-    def get_bot_response(self,
-        history,
-        language,
-        farmer_profile,
-        # request: gr.Request
-    ):
-        # logger.info(f"Generating response from machine IP: {request.client.host}")
-        response = self.get_response(history, language, farmer_profile)
         return response, history

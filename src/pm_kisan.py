@@ -57,18 +57,15 @@ class PM_KISAN:
 
     # Interface to Upvote the answer
     def get_upvote_last_response(self):
-        return None
+        logger.info(f"Upvote answer")
+        return [""] + [disable_btn,] * 3
     
 
     # Interface to Downvote the answer
     def get_downvote_last_response(self):
-        return None
-    
+        logger.info(f"Downvote answer")
+        return [""] + [disable_btn,] * 3
 
-    # Interface to Regenerate the answer
-    def get_regenerate_http_bot(self):
-        return None
-    
 
     # Interface to submit the query to chatbot
     def submit_bot_query(self, query, history):
@@ -93,7 +90,7 @@ class PM_KISAN:
         logger.info(f"Query coverted to English is: {query}")
         
         # Get chatbot response
-        response, history = self.langchain_utils_obj.get_bot_response(history, language, farmer_profile)
+        response, history = self.langchain_utils_obj.get_bot_response(history, farmer_profile)
         
         # Translate English response to the Indic language
         if language != "English":
