@@ -106,7 +106,7 @@ class DomState:
         return transcribed_audio
 
     
-    def click_handler_for_language_selection(self, language="Hindi"):
+    def click_handler_for_language_selection(self, language):
         return self.pm_kisan_obj.clear_history(language=language)
 
 
@@ -180,12 +180,13 @@ def build_demo():
             ).style(container=False)
 
             # Show most frequently asked queries
-            most_frequent_queries = gr.Examples(
+            gr.Examples(
                 label="Most frequently asked queries",
                 examples=constants_utils.MOST_FREQUENT_QUERIES,
                 fn=dom.click_handler_for_most_frequent_query_selection,
                 inputs=query,
-                outputs=query
+                outputs=query,
+                cache_examples=True
             )
 
         
