@@ -91,11 +91,10 @@ class DomState:
     
     def get_asr_output(self, audio_file='x.mp3', language='English'):
         try:
-            transcribed_query = self.pm_kisan_obj.get_asr_output(audio_file, language)
+            return self.pm_kisan_obj.get_asr_output(audio_file, language)
         except AttributeError:
             raise gr.Error("Please provide a valid audio file. Please speak your query again.")
             # return "Please provide a valid audio file."
-        return transcribed_query
 
     
     def text_to_speech(self, user_audio, history, language):
@@ -157,16 +156,17 @@ def build_demo():
             user_audio = gr.Audio(source="microphone", type="filepath", label="Speak Your Query")
             
             transcribed_query = gr.Textbox(
-                placeholder="Transcribed query will be shown here",
+                label="Transcribed Query",
+                placeholder="Transcribed query would appear here",
                 interactive=False,
-                label="Transcribed Query"
+                visible=False
             ).style(container=False)
 
             # Automatically convert the audio into text after the user stops recording the query
             user_audio.change(
                 fn=dom.get_asr_output,
                 inputs=[user_audio, language],
-                outputs=transcribed_query,
+                outputs=transcribed_query
             )
 
             response_audio = gr.Audio(autoplay=True)
@@ -330,7 +330,7 @@ if __name__ == "__main__":
         concurrency_count=args.concurrency_count, status_update_rate=10, api_open=False
     ).launch(
         server_name=args.host,
-        # server_port=args.port,
+        server_port=args.port,
         share=args.share,
         max_threads=10
     )

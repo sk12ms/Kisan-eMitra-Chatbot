@@ -90,7 +90,7 @@ class PM_KISAN:
         logger.info(f"Query coverted to English is: {query}")
         
         # Get chatbot response
-        response, history = self.langchain_utils_obj.get_bot_response(history, farmer_profile)
+        response, history = self.langchain_utils_obj.get_bot_response(history, query, farmer_profile)
         
         # Translate English response to the Indic language
         if language != "English":

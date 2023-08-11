@@ -444,6 +444,7 @@ class LANGCHAIN_UTILS:
 
     def get_bot_response(self,
         history,
+        query,
         farmer_profile,
         # request: gr.Request
     ):
@@ -451,7 +452,7 @@ class LANGCHAIN_UTILS:
         logger.info(f"Getting response from the chatbot...")
 
         # Extract the current query from history
-        query = history[-1][0]
+        # query = history[-1][0]
         logger.info(f"Query: {query}")
         
         # Detect intent of the query

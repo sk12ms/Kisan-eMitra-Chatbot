@@ -57,6 +57,17 @@ class TRANSLATOR:
         
         logger.info(f"Transcription in {language} is: {transcription}")
         return transcription
+
+    
+    def _post_process_response_from_chatbot(self, response):
+        # response = "Dear Bauri Bandhu Bariki, you can surrender your PM Kisan benefit by visiting https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx."
+        if "<a href=" in response:
+            pre_text = response.split("\"_blank\">")[0].split("<a href=")[0]
+            url = response.split("\"_blank\">")[-1].split("</a>")[0]
+            post_text = response.split("</a>")[-1]
+            return pre_text + url + post_text
+        else:
+            return response
     
 
     def text_to_speech(self, audio_file, history, language='English', polly=polly):
@@ -67,6 +78,9 @@ class TRANSLATOR:
         logger.info(f"audio_file: {audio_file}")
 
         response = history[-1][1]
+        response = self._post_process_response_from_chatbot(response)
+        logger.info(f"Response input to TTS model: {response}")
+
         synthesis_request = {
             'Engine': 'standard',
             'Text': response,
@@ -81,6 +95,7 @@ class TRANSLATOR:
         filename = audio_file.split('/')[-2]
         if not os.path.exists(constants_utils.audio_response_output_filepath):
             os.makedirs(constants_utils.audio_response_output_filepath)
+        
         audio_output_filepath = f"{os.path.join(constants_utils.audio_response_output_filepath, filename)}.mp3"
         with open(audio_output_filepath, 'wb') as f:
             f.write(audio_stream.read())
