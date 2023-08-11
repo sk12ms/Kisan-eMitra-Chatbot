@@ -85,6 +85,30 @@ QUERY_TYPES = [
     "Mobile number mistake",
 ]
 
+
+# Most frequently asked queries
+MOST_FREQUENT_QUERIES = [
+    # Installment not received
+    ["Installment is not received"],
+    
+    # Surrender
+    ["Surrender PM KISAN Benefit"],
+
+    # Gender correction
+    ["Gender incorrect"],
+    ["Update gender"],
+
+    # Mobile number / KYC correction
+    ["Mobile number correction"],
+
+    # Bank account correction
+    ["Wrong bank account number"],
+
+    # Installment credited to wrong bank account
+    ["PM KISAN benefit going in wrong bank account"],
+]
+
+
 DEFAULT_QUERY_INPUT_LANGUAGE = "English"
 # Supported Indian laguages for translating the English text to Indian language
 # NOTE: Add mappings here to add the support for any other Indic language

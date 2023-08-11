@@ -110,6 +110,11 @@ class DomState:
         return self.pm_kisan_obj.clear_history(language=language)
 
 
+    def click_handler_for_most_frequent_query_selection(self, query):
+        return query
+
+
+
 
 def build_demo():
     with gr.Blocks(title='PM Kisan', theme=gr.themes.Soft()) as demo:
@@ -144,7 +149,7 @@ def build_demo():
             value=dom.get_greeting_message,
             elem_id="chatbot",
             label="Chatbot Window"
-        ).style(height=500)
+        ).style(height=400)
 
 
         # if query is in the AUDIO recorded format
@@ -174,14 +179,21 @@ def build_demo():
                 placeholder="Type your query here and press enter",
             ).style(container=False)
 
+            # Show most frequently asked queries
+            most_frequent_queries = gr.Examples(
+                label="Most frequently asked queries",
+                examples=constants_utils.MOST_FREQUENT_QUERIES,
+                fn=dom.click_handler_for_most_frequent_query_selection,
+                inputs=query,
+                outputs=query
+            )
+
         
         with gr.Row() as button_row:
             clear_history = gr.Button(value="🗑️  Clear history", interactive=False)
             upvote = gr.Button(value="👍  Upvote", interactive=False)
             downvote = gr.Button(value="👎  Downvote", interactive=False)
-            # flag = gr.Button(value="⚠️  Flag", interactive=False)
             regenerate = gr.Button(value="🔄  Regenerate", interactive=False)
-
 
         # Register listeners
         btn_list = [clear_history, upvote, downvote, regenerate]
