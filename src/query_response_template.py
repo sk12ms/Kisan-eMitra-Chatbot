@@ -147,7 +147,7 @@ QUERY_RESPONSE_TEMPLATE = {
 
         
         # Update name as per Aadhar
-        "Update name as per Aadhar": "Dear <<Beneficiary Name>>, you can update your name as per the Aadhaar at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "Update name as per Aadhar": "Dear <<Beneficiary Name>>, you can update your name as per the Aadhaar by visiting https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
 
         
         # Required name correction due to failure of demo authentication for your Aadhaar
@@ -155,10 +155,10 @@ QUERY_RESPONSE_TEMPLATE = {
 
         
         # e-KYC correction
-        "e-KYC correction": "Dear <<Beneficiary Name>>, kindly update your KYC at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your Aadhaar number is linked with your Bank Account at your bank branch.",
+        "e-KYC correction": "Dear <<Beneficiary Name>>, kindly update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
 
         # DOB correction
-        "DOB correction": "Dear <<Beneficiary Name>>, you can correct/update your DOB in PM Kisan using the <<DOB Correction Module Link>>",
+        "DOB correction": "Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx.",
 
         
         # Address correction

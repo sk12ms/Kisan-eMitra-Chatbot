@@ -1,4 +1,5 @@
 import os
+import re
 import src.constants as constants_utils
 from googletrans import Translator
 import openai
@@ -63,6 +64,8 @@ class TRANSLATOR:
         # response = "Dear Bauri Bandhu Bariki, you can surrender your PM Kisan benefit by visiting https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx."
         if "<a href=" in response:
             pre_text = response.split("\"_blank\">")[0].split("<a href=")[0]
+            # url = re.search("(?P<url>https?://[^\s]+)", response).group("url")    # can find only 1 (first occurance) URL from text
+            # urls = re.findall("(?P<url>https?://[^\s]+)", response)      # can find multiple URLs from text
             url = response.split("\"_blank\">")[-1].split("</a>")[0]
             post_text = response.split("</a>")[-1]
             return pre_text + url + post_text

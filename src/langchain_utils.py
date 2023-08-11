@@ -281,6 +281,15 @@ class LANGCHAIN_UTILS:
         
         elif query_intent == "Payment credited to wrong bank account":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Payment credited to wrong bank account"]
+
+        elif query_intent == "e-KYC correction":
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["e-KYC correction"]
+        
+        elif query_intent in ["Name correction", "Update name as per Aadhar"]:
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Update name as per Aadhar"]
+
+        elif query_intent in ["Date of birth correction", "DOB correction"]:
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["DOB correction"]
         
         elif query_intent == "Gender not correct":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Gender not correct"]

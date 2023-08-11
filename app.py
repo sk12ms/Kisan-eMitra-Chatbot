@@ -185,8 +185,7 @@ def build_demo():
                 examples=constants_utils.MOST_FREQUENT_QUERIES,
                 fn=dom.click_handler_for_most_frequent_query_selection,
                 inputs=query,
-                outputs=query,
-                cache_examples=True
+                outputs=query
             )
 
         
