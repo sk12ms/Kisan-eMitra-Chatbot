@@ -52,6 +52,11 @@ If you have a grievance related to the PM Kisan scheme, you can raise it by foll
 If you are not satisfied, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.
 """
 
+# Greeting message on the 1st query from farmer
+GREETING_MESSAGE_AFTER_1st_QUERY = """
+Dear Beneficiary, thank you for reaching out to us! In order to provide you with the correct resolution, we kindly request you to provide your Aadhaar number, PM Kisan ID or Mobile number.
+"""
+
 
 LLM_GPT_MODEL_NAME = "gpt-3.5-turbo"
 LLM_RESPONSE_MAX_TOKENS = 512
