@@ -48,7 +48,7 @@ class DomState:
         for char in response:
             history[-1][1] += char
             time.sleep(0.01)
-            yield [history] + [enable_btn,] * 4
+            yield [history] + [enable_btn]*3
     
 
     def upvote_last_response(self):
@@ -67,11 +67,10 @@ class DomState:
         )
 
 
-    def enable_btn(self, upvote, downvote, regenerate, clear):
+    def enable_btn(self, upvote, downvote, regenerate):
         upvote.update(interactive=True)
         downvote.update(interactive=True)
         regenerate.update(interactive=True)
-        clear.update(interactive=True)
     
 
     def select_widget(self, choice):
@@ -112,7 +111,7 @@ class DomState:
 
 
     def click_handler_for_most_frequent_query_selection(self, query, history, language):
-        query, history, _, _, _, _ = self.submit_bot_query(query, history)
+        query, history, _, _, _ = self.submit_bot_query(query, history)
         
         response, history, enable_btn = self.pm_kisan_obj.get_bot_response(
             history,
@@ -125,7 +124,7 @@ class DomState:
         for char in response:
             history[-1][1] += char
             time.sleep(0.01)
-            yield [query, history]
+            yield [query, history] + [enable_btn]*3
 
 
 
@@ -194,48 +193,47 @@ def build_demo():
                 placeholder="Type your query here and press enter",
             ).style(container=False)
 
+            with gr.Row() as button_row:
+                clear_history = gr.Button(value="🗑️  Clear history", interactive=True)
+                upvote = gr.Button(value="👍  Upvote", interactive=False)
+                downvote = gr.Button(value="👎  Downvote", interactive=False)
+                regenerate = gr.Button(value="🔄  Regenerate", interactive=False)
+
+            # Register listeners
+            btn_list = [upvote, downvote, regenerate]
+
             # Show most frequently asked queries
             gr.Examples(
                 label="Most frequently asked queries",
                 examples=constants_utils.MOST_FREQUENT_QUERIES,
                 fn=dom.click_handler_for_most_frequent_query_selection,
                 inputs=[query, chatbot, language],
-                outputs=[query, chatbot],
+                outputs=[query, chatbot] + btn_list,
                 cache_examples=False,
                 run_on_click=True,
             )
 
-        
-        with gr.Row() as button_row:
-            clear_history = gr.Button(value="🗑️  Clear history", interactive=False)
-            upvote = gr.Button(value="👍  Upvote", interactive=False)
-            downvote = gr.Button(value="👎  Downvote", interactive=False)
-            regenerate = gr.Button(value="🔄  Regenerate", interactive=False)
-
-        # Register listeners
-        btn_list = [clear_history, upvote, downvote, regenerate]
-
         # Upvote the answer
         upvote.click(
             fn=dom.upvote_last_response,
-            outputs=[query] + btn_list[1:]
+            outputs=[query] + btn_list
         )
 
         # Downvote the answer
         downvote.click(
             fn=dom.downvote_last_response,
-            outputs=[query] + btn_list[1:]
+            outputs=[query] + btn_list
         )
 
         # Regenerate the answer
         regenerate.click(
             fn=dom.submit_bot_query,
             inputs=[query, chatbot],
-            outputs=[query, chatbot] + btn_list[1:]
+            outputs=[query, chatbot] + btn_list
         ).then(
             fn=dom.get_bot_response,
             inputs=[chatbot, language],
-            outputs=[chatbot] + btn_list[1:],
+            outputs=[chatbot] + btn_list
         )
         
         # Automatically generate the response for the transcribed query

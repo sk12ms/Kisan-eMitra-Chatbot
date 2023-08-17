@@ -70,7 +70,7 @@ class PM_KISAN:
     # Interface to submit the query to chatbot
     def submit_bot_query(self, query, history):
         history = self.langchain_utils_obj.submit_bot_query(query, history)
-        return ("", history) + (disable_btn,) * 4
+        return ("", history) + (disable_btn,) * 3
     
 
     # Interface to get the response from the chatbot
