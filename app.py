@@ -42,6 +42,8 @@ class DomState:
             language,
             self.farmer_sr_no
         )
+
+        history[-1][1] = ""
         # Stream response like ChatGPT
         for char in response:
             history[-1][1] += char
@@ -109,8 +111,21 @@ class DomState:
         return self.pm_kisan_obj.clear_history(language=language)
 
 
-    def click_handler_for_most_frequent_query_selection(self, query):
-        return query
+    def click_handler_for_most_frequent_query_selection(self, query, history, language):
+        query, history, _, _, _, _ = self.submit_bot_query(query, history)
+        
+        response, history, enable_btn = self.pm_kisan_obj.get_bot_response(
+            history,
+            language,
+            self.farmer_sr_no
+        )
+
+        history[-1][1] = ""
+        # Stream response like ChatGPT
+        for char in response:
+            history[-1][1] += char
+            time.sleep(0.01)
+            yield [query, history]
 
 
 
@@ -184,8 +199,10 @@ def build_demo():
                 label="Most frequently asked queries",
                 examples=constants_utils.MOST_FREQUENT_QUERIES,
                 fn=dom.click_handler_for_most_frequent_query_selection,
-                inputs=query,
-                outputs=query
+                inputs=[query, chatbot, language],
+                outputs=[query, chatbot],
+                cache_examples=False,
+                run_on_click=True,
             )
 
         
