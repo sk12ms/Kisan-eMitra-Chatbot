@@ -26,6 +26,7 @@ class DomState:
     ):
         self.farmer_sr_no = random.choice([19877818, 77536629, 27918510, 46572514, 29123085, 7939825, 26119179, 913112, 7533641, 19801917])
         self.pm_kisan_obj = pm_kisan.PM_KISAN()
+        self.query = ""
 
     
     def get_greeting_message(self):
@@ -33,7 +34,9 @@ class DomState:
 
 
     def submit_bot_query(self, query, history):
-        return self.pm_kisan_obj.submit_bot_query(query, history)
+        if query != "":
+            self.query = query
+        return self.pm_kisan_obj.submit_bot_query(query if query != "" else self.query, history)
 
     
     def get_bot_response(self, history, language):
@@ -212,7 +215,37 @@ def build_demo():
                 cache_examples=False,
                 run_on_click=True,
             )
+        
+        
+        # Audio query submission
+        transcribed_query.change(
+            dom.submit_bot_query,
+            [transcribed_query, chatbot],
+            [transcribed_query, chatbot] + btn_list,
+        ).then(
+            dom.get_bot_response,
+            [chatbot, language],
+            [chatbot] + btn_list
+        ).then(
+            dom.text_to_speech,
+            [user_audio, chatbot, language],
+            [response_audio] + btn_list
+        )
+        
 
+        # Text query submission
+        query.submit(
+            dom.submit_bot_query,
+            [query, chatbot],
+            [query, chatbot] + btn_list,
+        ).then(
+            dom.get_bot_response,
+            [chatbot, language],
+            [chatbot] + btn_list
+        )
+
+        
+        # Feedback submission
         # Upvote the answer
         upvote.click(
             fn=dom.upvote_last_response,
@@ -234,33 +267,6 @@ def build_demo():
             fn=dom.get_bot_response,
             inputs=[chatbot, language],
             outputs=[chatbot] + btn_list
-        )
-        
-        # Automatically generate the response for the transcribed query
-        transcribed_query.change(
-            dom.submit_bot_query,
-            [transcribed_query, chatbot],
-            [transcribed_query, chatbot] + btn_list,
-        ).then(
-            dom.get_bot_response,
-            [chatbot, language],
-            [chatbot] + btn_list
-        ).then(
-            dom.text_to_speech,
-            [user_audio, chatbot, language],
-            [response_audio] + btn_list
-        )
-        
-
-        # Submit the query to get the answer by chatbot
-        query.submit(
-            dom.submit_bot_query,
-            [query, chatbot],
-            [query, chatbot] + btn_list,
-        ).then(
-            dom.get_bot_response,
-            [chatbot, language],
-            [chatbot] + btn_list
         )
 
         # Automatically change the current session language upon change in the language selection
