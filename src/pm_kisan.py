@@ -2,8 +2,6 @@ import logging
 import random
 import warnings
 
-import gradio as gr
-
 import src.constants as constants_utils
 import src.farmer_profile as farmer_profile_utils
 import src.langchain_utils as langchain_utils
@@ -17,11 +15,6 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 warnings.filterwarnings("ignore")
-
-
-# Enable/Disable gradio buttons
-enable_btn = gr.Button.update(interactive=True)
-disable_btn = gr.Button.update(interactive=False)
 
 
 class PM_KISAN:
@@ -58,25 +51,25 @@ class PM_KISAN:
     # Interface to Upvote the answer
     def upvote_response(self):
         logger.info(f"Upvote answer")
-        return [""] + [disable_btn,] * 3
+        return [""]
     
 
     # Interface to Downvote the answer
     def downvote_response(self):
         logger.info(f"Downvote answer")
-        return [""] + [disable_btn,] * 3
+        return [""]
     
 
     # Interface to submit Harmful and Unethical answer
     def harmful_unethical_response(self):
         logger.info(f"Harmful or Unethical answer")
-        return [""] + [disable_btn,] * 3
+        return [""]
 
 
     # Interface to submit the query to chatbot
     def submit_bot_query(self, query, history):
         history = self.langchain_utils_obj.submit_bot_query(query, history)
-        return ("", history) + (disable_btn,) * 3
+        return ("", history)
     
 
     # Interface to get the response from the chatbot
@@ -106,7 +99,7 @@ class PM_KISAN:
             response = self.translator_utils_obj.get_indic_google_translate(text=response, language=language)
         
         logger.info(f"Response: {response}")
-        return response, history, enable_btn
+        return response, history
 
 
     def get_asr_output(self, audio_file="x.mp3", language="English"):
@@ -114,13 +107,13 @@ class PM_KISAN:
 
     
     def text_to_speech(self, audio_file="x.mp3", history=[], language="English"):
-        return [self.translator_utils_obj.text_to_speech(audio_file, history, language)] + [enable_btn,] * 4
+        return [self.translator_utils_obj.text_to_speech(audio_file, history, language)]
 
 
     # Interface to clear the chatbot history
     def clear_history(self, language):
         greeting_message = self.translator_utils_obj.get_indic_google_translate(constants_utils.GREETING_MESSAGE, language)
-        return ("", [("", greeting_message),]) + (disable_btn,)*4
+        return ("", [("", greeting_message),])
     
 
     def clear_audios(self):

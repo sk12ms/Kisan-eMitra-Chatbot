@@ -20,6 +20,11 @@ import warnings
 warnings.filterwarnings('ignore')
 
 
+# Enable/Disable gradio buttons
+enable_btn = gr.Button.update(interactive=True)
+disable_btn = gr.Button.update(interactive=False)
+
+
 class DomState:
     def __init__(
         self
@@ -33,7 +38,7 @@ class DomState:
 
 
     def clear_history(self, language):
-        return self.pm_kisan_obj.clear_history(language)
+        return self.pm_kisan_obj.clear_history(language) + (disable_btn,)*4
 
     
     def clear_audios(self):
@@ -41,11 +46,11 @@ class DomState:
 
 
     def submit_bot_query(self, query, history):
-        return self.pm_kisan_obj.submit_bot_query(query, history)
+        return self.pm_kisan_obj.submit_bot_query(query, history) + (disable_btn,)*3
 
     
     def get_bot_response(self, history, language):
-        response, history, enable_btn = self.pm_kisan_obj.get_bot_response(
+        response, history = self.pm_kisan_obj.get_bot_response(
             history,
             language,
             self.farmer_sr_no
@@ -60,18 +65,18 @@ class DomState:
     
 
     def upvote_response(self):
-        return self.pm_kisan_obj.upvote_response()
+        return self.pm_kisan_obj.upvote_response() + [disable_btn,] * 3
 
 
     def downvote_response(self):
-        return self.pm_kisan_obj.downvote_response()
+        return self.pm_kisan_obj.downvote_response() + [disable_btn,] * 3
 
 
     def harmful_unethical_response(self):
-        return self.pm_kisan_obj.harmful_unethical_response()
+        return self.pm_kisan_obj.harmful_unethical_response() + [disable_btn,] * 3
     
 
-    def load_demo(self, url_params):
+    def load_demo(self):
         return (
             gr.Chatbot.update(visible=True),
             gr.Textbox.update(visible=True),
@@ -112,7 +117,7 @@ class DomState:
     
     def text_to_speech(self, user_audio, history, language):
         try:
-            transcribed_audio = self.pm_kisan_obj.text_to_speech(user_audio, history, language)
+            transcribed_audio = self.pm_kisan_obj.text_to_speech(user_audio, history, language) + [enable_btn,]*4
         except AttributeError:
             raise gr.Error("Could not able to convert the response back into the audio format. Please try again later!")
         return transcribed_audio
@@ -125,7 +130,7 @@ class DomState:
     def click_handler_for_most_frequent_query_selection(self, query, history, language):
         query, history, _, _, _ = self.submit_bot_query(query, history)
         
-        response, history, enable_btn = self.pm_kisan_obj.get_bot_response(
+        response, history = self.pm_kisan_obj.get_bot_response(
             history,
             language,
             self.farmer_sr_no
@@ -284,7 +289,7 @@ def build_demo():
                 outputs=[query, chatbot] + btn_list,
                 cache_examples=False,
                 run_on_click=True,
-                examples_per_page=15,
+                examples_per_page=20,
             )
 
             # Text query submission
@@ -331,15 +336,6 @@ def build_demo():
                 [query, chatbot] + btn_list
             )
 
-        
-        # NOTE This is just a temp variable which is needed for demo.load call
-        url_params = gr.JSON(visible=False)
-        # Load gradio demo
-        demo.load(
-            dom.load_demo,
-            [url_params],
-            [chatbot, query, button_row],
-        )
 
         # Radio button selection event trigger
         input_format.change(
@@ -349,6 +345,14 @@ def build_demo():
                 colText,
                 colAudio
             ],
+        )
+
+
+        # Load gradio demo
+        demo.load(
+            dom.load_demo,
+            [],
+            [chatbot, query, button_row],
         )
 
     return demo
