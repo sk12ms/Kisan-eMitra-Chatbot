@@ -69,7 +69,7 @@ class PM_KISAN:
     # Interface to submit the query to chatbot
     def submit_bot_query(self, query, history):
         history = self.langchain_utils_obj.submit_bot_query(query, history)
-        return ("", history)
+        return ["", history]
     
 
     # Interface to get the response from the chatbot
@@ -113,7 +113,7 @@ class PM_KISAN:
     # Interface to clear the chatbot history
     def clear_history(self, language):
         greeting_message = self.translator_utils_obj.get_indic_google_translate(constants_utils.GREETING_MESSAGE, language)
-        return ("", [("", greeting_message),])
+        return ["", [("", greeting_message),]]
     
 
     def clear_audios(self):

@@ -38,7 +38,7 @@ class DomState:
 
 
     def clear_history(self, language):
-        return self.pm_kisan_obj.clear_history(language) + (disable_btn,)*4
+        return self.pm_kisan_obj.clear_history(language) + [disable_btn,]*3
 
     
     def clear_audios(self):
@@ -46,7 +46,7 @@ class DomState:
 
 
     def submit_bot_query(self, query, history):
-        return self.pm_kisan_obj.submit_bot_query(query, history) + (disable_btn,)*3
+        return self.pm_kisan_obj.submit_bot_query(query, history) + [disable_btn,]*3
 
     
     def get_bot_response(self, history, language):
@@ -61,19 +61,36 @@ class DomState:
         for char in response:
             history[-1][1] += char
             time.sleep(0.01)
-            yield [history] + [enable_btn]*3
+            yield [history] + [enable_btn,]*3
+    
+
+    def click_handler_for_most_frequent_query_selection(self, query, history, language):
+        query, history, _, _, _ = self.submit_bot_query(query, history)
+        
+        response, history = self.pm_kisan_obj.get_bot_response(
+            history,
+            language,
+            self.farmer_sr_no
+        )
+
+        history[-1][1] = ""
+        # Stream response like ChatGPT
+        for char in response:
+            history[-1][1] += char
+            time.sleep(0.01)
+            yield [query, history] + [enable_btn,]*3
     
 
     def upvote_response(self):
-        return self.pm_kisan_obj.upvote_response() + [disable_btn,] * 3
+        return self.pm_kisan_obj.upvote_response() + [disable_btn,]*3
 
 
     def downvote_response(self):
-        return self.pm_kisan_obj.downvote_response() + [disable_btn,] * 3
+        return self.pm_kisan_obj.downvote_response() + [disable_btn,]*3
 
 
     def harmful_unethical_response(self):
-        return self.pm_kisan_obj.harmful_unethical_response() + [disable_btn,] * 3
+        return self.pm_kisan_obj.harmful_unethical_response() + [disable_btn,]*3
     
 
     def load_demo(self):
@@ -117,31 +134,14 @@ class DomState:
     
     def text_to_speech(self, user_audio, history, language):
         try:
-            transcribed_audio = self.pm_kisan_obj.text_to_speech(user_audio, history, language) + [enable_btn,]*4
+            transcribed_audio = self.pm_kisan_obj.text_to_speech(user_audio, history, language) + [enable_btn,]*3
         except AttributeError:
             raise gr.Error("Could not able to convert the response back into the audio format. Please try again later!")
         return transcribed_audio
 
     
     def click_handler_for_language_selection(self, language):
-        return self.pm_kisan_obj.clear_history(language)
-
-
-    def click_handler_for_most_frequent_query_selection(self, query, history, language):
-        query, history, _, _, _ = self.submit_bot_query(query, history)
-        
-        response, history = self.pm_kisan_obj.get_bot_response(
-            history,
-            language,
-            self.farmer_sr_no
-        )
-
-        history[-1][1] = ""
-        # Stream response like ChatGPT
-        for char in response:
-            history[-1][1] += char
-            time.sleep(0.01)
-            yield [query, history] + [enable_btn]*3
+        return self.clear_history(language)
 
 
 
