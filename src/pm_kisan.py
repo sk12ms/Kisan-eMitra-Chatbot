@@ -56,14 +56,20 @@ class PM_KISAN:
     
 
     # Interface to Upvote the answer
-    def get_upvote_last_response(self):
+    def upvote_response(self):
         logger.info(f"Upvote answer")
         return [""] + [disable_btn,] * 3
     
 
     # Interface to Downvote the answer
-    def get_downvote_last_response(self):
+    def downvote_response(self):
         logger.info(f"Downvote answer")
+        return [""] + [disable_btn,] * 3
+    
+
+    # Interface to submit Harmful and Unethical answer
+    def harmful_unethical_response(self):
+        logger.info(f"Harmful or Unethical answer")
         return [""] + [disable_btn,] * 3
 
 

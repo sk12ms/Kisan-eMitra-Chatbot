@@ -26,17 +26,18 @@ class DomState:
     ):
         self.farmer_sr_no = random.choice([19877818, 77536629, 27918510, 46572514, 29123085, 7939825, 26119179, 913112, 7533641, 19801917])
         self.pm_kisan_obj = pm_kisan.PM_KISAN()
-        self.query = ""
 
     
     def get_greeting_message(self):
         return self.pm_kisan_obj.get_greeting_message()
 
 
+    def clear_history(self, language):
+        return self.pm_kisan_obj.clear_history(language)
+
+
     def submit_bot_query(self, query, history):
-        if query != "":
-            self.query = query
-        return self.pm_kisan_obj.submit_bot_query(query if query != "" else self.query, history)
+        return self.pm_kisan_obj.submit_bot_query(query, history)
 
     
     def get_bot_response(self, history, language):
@@ -54,13 +55,17 @@ class DomState:
             yield [history] + [enable_btn]*3
     
 
-    def upvote_last_response(self):
-        return self.pm_kisan_obj.get_upvote_last_response()
+    def upvote_response(self):
+        return self.pm_kisan_obj.upvote_response()
 
 
-    def downvote_last_response(self):
-        return self.pm_kisan_obj.get_downvote_last_response()
+    def downvote_response(self):
+        return self.pm_kisan_obj.downvote_response()
 
+
+    def harmful_unethical_response(self):
+        return self.pm_kisan_obj.harmful_unethical_response()
+    
 
     def load_demo(self, url_params):
         return (
@@ -110,7 +115,7 @@ class DomState:
 
     
     def click_handler_for_language_selection(self, language):
-        return self.pm_kisan_obj.clear_history(language=language)
+        return self.pm_kisan_obj.clear_history(language)
 
 
     def click_handler_for_most_frequent_query_selection(self, query, history, language):
@@ -188,6 +193,15 @@ def build_demo():
 
             response_audio = gr.Audio(autoplay=True)
 
+            with gr.Row() as button_row:
+                clear_history = gr.Button(value="🗑️  Clear history", interactive=True)
+                upvote = gr.Button(value="👍  Upvote", interactive=False)
+                downvote = gr.Button(value="👎  Downvote", interactive=False)
+                harmful_unethical = gr.Button(value="⛔️ Harmful or Unethical", interactive=False)
+
+            # Register listeners
+            btn_list = [upvote, downvote, harmful_unethical]
+
 
         # if query is in the TEXT format
         with gr.Column(visible=True) as colText:
@@ -200,10 +214,10 @@ def build_demo():
                 clear_history = gr.Button(value="🗑️  Clear history", interactive=True)
                 upvote = gr.Button(value="👍  Upvote", interactive=False)
                 downvote = gr.Button(value="👎  Downvote", interactive=False)
-                regenerate = gr.Button(value="🔄  Regenerate", interactive=False)
+                harmful_unethical = gr.Button(value="⛔️ Harmful or Unethical", interactive=False)
 
             # Register listeners
-            btn_list = [upvote, downvote, regenerate]
+            btn_list = [upvote, downvote, harmful_unethical]
 
             # Show most frequently asked queries
             gr.Examples(
@@ -248,25 +262,20 @@ def build_demo():
         # Feedback submission
         # Upvote the answer
         upvote.click(
-            fn=dom.upvote_last_response,
+            fn=dom.upvote_response,
             outputs=[query] + btn_list
         )
 
         # Downvote the answer
         downvote.click(
-            fn=dom.downvote_last_response,
+            fn=dom.downvote_response,
             outputs=[query] + btn_list
         )
 
-        # Regenerate the answer
-        regenerate.click(
-            fn=dom.submit_bot_query,
-            inputs=[query, chatbot],
-            outputs=[query, chatbot] + btn_list
-        ).then(
-            fn=dom.get_bot_response,
-            inputs=[chatbot, language],
-            outputs=[chatbot] + btn_list
+        # Harmful or Unethical answer
+        harmful_unethical.click(
+            fn=dom.harmful_unethical_response,
+            outputs=[query] + btn_list
         )
 
         # Automatically change the current session language upon change in the language selection
@@ -279,7 +288,7 @@ def build_demo():
         # Clear history
         # TODO: Need to clear Audio recordings in the Audio input format chat window
         clear_history.click(
-            dom.pm_kisan_obj.clear_history,
+            dom.clear_history,
             [language],
             [query, chatbot] + btn_list
         )
