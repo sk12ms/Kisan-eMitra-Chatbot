@@ -92,8 +92,11 @@ class PM_KISAN:
         # Translate Indic language query input to English for LLM and down-the-line tasks processing
         query = history[-1][0]
         logger.info(f"Query: {query}")
-        query = self.translator_utils_obj.get_indic_google_translate(text=query, language="English")
-        logger.info(f"Query coverted to English is: {query}")
+        
+        # Translate non-English query to English to be processed by the LLM
+        if language != "English":
+            query = self.translator_utils_obj.get_indic_google_translate(text=query, language="English")
+            logger.info(f"Query coverted to English is: {query}")
         
         # Get chatbot response
         response, history = self.langchain_utils_obj.get_bot_response(history, query, farmer_profile)
@@ -117,7 +120,11 @@ class PM_KISAN:
     # Interface to clear the chatbot history
     def clear_history(self, language):
         greeting_message = self.translator_utils_obj.get_indic_google_translate(constants_utils.GREETING_MESSAGE, language)
-        return ("", [("", greeting_message),]) + (disable_btn,) * 4
+        return ("", [("", greeting_message),]) + (disable_btn,)*4
+    
+
+    def clear_audios(self):
+        return [None]*2
     
 
     # Interface to get the Indic language translation of the given input query

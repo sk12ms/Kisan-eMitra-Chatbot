@@ -35,6 +35,10 @@ class DomState:
     def clear_history(self, language):
         return self.pm_kisan_obj.clear_history(language)
 
+    
+    def clear_audios(self):
+        return self.pm_kisan_obj.clear_audios()
+
 
     def submit_bot_query(self, query, history):
         return self.pm_kisan_obj.submit_bot_query(query, history)
@@ -217,12 +221,15 @@ def build_demo():
                 [response_audio] + btn_list
             )
 
-            # Clear history
-            # TODO: Need to clear Audio recordings in the Audio input format chat window
+            # Clear chatbot history and audio recordings
             clear_history.click(
                 dom.clear_history,
                 [language],
                 [transcribed_query, chatbot] + btn_list
+            ).then(
+                dom.clear_audios,
+                [],
+                [user_audio, response_audio]
             )
 
             # Feedback submission

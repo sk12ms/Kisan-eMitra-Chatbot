@@ -273,7 +273,7 @@ class LANGCHAIN_UTILS:
         beneficiary_status = farmer_profile["BeneficiaryStatus"]
 
         # Some of the query response depends directly on the query intent like Surrender, Gender not correct, Aadhar details correction, Farmer Profile correction - for these kind of queries, we do NOT need the reasoning to be checked from DB
-        if query_intent in ["Surrender", "don’t want benefit"]:
+        if query_intent in ["Surrender", "Don’t want benefit", "Give up benefit"]:
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Surrender"]
         
         elif query_intent == "Account number is not correct":
@@ -291,7 +291,7 @@ class LANGCHAIN_UTILS:
         elif query_intent in ["Date of birth correction", "DOB correction"]:
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["DOB correction"]
         
-        elif query_intent == "Gender not correct":
+        elif query_intent in ["Gender not correct", "Change gender", "Update gender", "Gender wrong"]:
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Gender not correct"]
 
         elif query_intent in ["Mobile number correction", "Wrong mobile number", "Mobile number mistake"]:

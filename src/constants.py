@@ -77,6 +77,9 @@ QUERY_TYPES = [
 
     # Gender correction
     "Gender not correct",
+    "Gender wrong",
+    "Change gender",
+    "Update gender",
 
     # Bank account number correction
     "Account number is not correct",
@@ -86,7 +89,8 @@ QUERY_TYPES = [
 
     # Surrender
     "Surrender",
-    "don’t want benefit",
+    "Don’t want benefit",
+    "Give up benefit",
 
     # Mobile number correction
     "Mobile number correction",
