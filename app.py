@@ -195,7 +195,7 @@ def build_demo():
                 outputs=transcribed_query
             )
 
-            response_audio = gr.Audio(autoplay=True)
+            response_audio = gr.Audio(autoplay=True, label="Response Audio")
 
             with gr.Row() as button_row:
                 clear_history = gr.Button(value="🗑️  Clear history", interactive=True)
