@@ -104,8 +104,8 @@ class PM_KISAN:
         # Translate English response to the Indic language
         if language != "English":
             response = self.translator_utils_obj.get_indic_google_translate(text=response, language=language)
-            logger.info(f"Response coverted to {language} is: {response}")
         
+        logger.info(f"Response: {response}")
         return response, history, enable_btn
 
 

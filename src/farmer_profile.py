@@ -66,7 +66,12 @@ class FARMER_PROFILE:
         self.TransactionFailureCode: str = random.choice(["E002", "NULL"])     # If a payment fails, what is the failure code
         self.TransactionFailureStatus: int = random.randint(0, 1)    # If a payment fails, what is the failure status
         self.PaymentFailureCode: str = random.choice(["71", "R13", "R90", "68"])     # NOTE: it is same as transaction_failure_code
-        self.PaymentFailureReason: str = random.choice(["Invalid account(NRE/PPF/CC/Loan/FD)", "INSUFFICIENT FUNDS", "DEEMED SUCCESS", "A/c Blocked or Frozen"])     # why the payment failed?
+        self.PaymentFailureReason: str = random.choice([
+            "Invalid account(NRE/PPF/CC/Loan/FD)",
+            "INSUFFICIENT FUNDS",
+            "DEEMED SUCCESS",
+            "A/c Blocked or Frozen",
+        ])     # why the payment failed?
         self.InvalidAccountTypeCode: str = ""    # Suggests that there is an issue with the account type and it's code
         self.InvalidAccountTypeStatus: int = random.randint(1, 4)   # Suggests that there is an issue with the account type and it's status
         self.NPCI_Status: int = random.randint(0, 4)   # Aadhaar based payment  status from NPCI
@@ -125,9 +130,33 @@ class FARMER_PROFILE:
         self.OfficerAddress: str = "PM Kisan Officer, XYZ town, ABC sub-district, DEF district, Gujarat, Pin code: 394101"
 
         # Derived fields
-        self.ineligibility_reason: str = random.choice(["there are multiple beneficiaries from the same family", "you don't own any land", "your e-KYC is pending as"])    # Reason why the beneficiary is ineligible. TODO: This reason has to be DERIVED based on the value/status of other fields.
+        self.ineligibility_reason: str = random.choice([
+            "there are multiple beneficiaries from the same family",
+            "you don't own any land as per our records",
+            "your e-KYC is pending",
+            "you have been identified as a tax payer",
+            "you are an institutional land holder",
+            "you are a Former Constitutional Post Holder",
+            "you are a Constitutional Position Holder",
+            "you are an employer of State/Central/ Local Bodies/ PSU",
+            "you are a Superannuated/Retired Pensioner",
+            "you are a Registered Professional",
+            "you are an NRI",
+            "the beneficairy does not belongs to our state",
+            "the land ownership does not stand in the beneficiary's name",
+            "the head of the family already receives the benefit of the scheme",
+            "you are using the land other than agriculture",
+            "you are an underage",
+            "you are a land owner after 01-02-2019",
+        ])    # Reason why the beneficiary is ineligible. TODO: This reason has to be DERIVED based on the value/status of other fields.
+
         self.is_missing_requirements: bool = False #random.choice([True, False])      # are there any missing requirements which beneficiary need to submit and fulfill
-        self.missing_requirements_reason: str = random.choice(["aadhar to bank linking is pending", "mobile to aadhar seeding is missing", "bank details are missing", "e-KYC is missing"])    # What is missing in the beneficiary profile?
+        self.missing_requirements_reason: str = random.choice([
+            "aadhar to bank linking is pending",
+            "mobile to aadhar seeding is missing",
+            "bank details are missing",
+            "e-KYC is missing",
+        ])    # What is missing in the beneficiary profile?
 
         if format == "dict":
             return self.__dict__
@@ -185,17 +214,39 @@ class FARMER_PROFILE:
         # Add dummy fields. TODO: these fields should come from DB or Predefined
         if "OfficerName" not in farmer_profile:
             farmer_profile["OfficerName"] = "Shri ABC"
+        
         if "OfficerMobileNumber" not in farmer_profile:
             farmer_profile["OfficerMobileNumber"] = 9809898989
+        
         if "OfficerAddress" not in farmer_profile:
             farmer_profile["OfficerAddress"] = f"PM Kisan Officer, {farmer_profile['VillageCode']} village, {farmer_profile['BlockCode']} block, {farmer_profile['Sub_District_Code']} sub-district, {farmer_profile['DistrictCode']} district, {farmer_profile['StateCode']}, Pincode: {farmer_profile['PinCode']}"
 
         if "is_missing_requirements" not in farmer_profile:
             farmer_profile["is_missing_requirements"] = False
-        if "ineligibility_reason" not in farmer_profile:
-            farmer_profile["ineligibility_reason"] = random.choice(["there are multiple beneficiaries from the same family", "you don't own any land", "your e-KYC is pending as"])
+        
         if "missing_requirements_reason" not in farmer_profile:
             farmer_profile["missing_requirements_reason"] = random.choice(["aadhar to bank linking is pending", "mobile to aadhar seeding is missing", "bank details are missing", "e-KYC is missing"])
+        
+        if "ineligibility_reason" not in farmer_profile:
+            farmer_profile["ineligibility_reason"] = random.choice([
+                "there are multiple beneficiaries from the same family",
+                "you don't own any land as per our records",
+                "your e-KYC is pending",
+                "you have been identified as a tax payer",
+                "you are an institutional land holder",
+                "you are a Former Constitutional Post Holder",
+                "you are a Constitutional Position Holder",
+                "you are an employer of State/Central/ Local Bodies/ PSU",
+                "you are a Superannuated/Retired Pensioner",
+                "you are a Registered Professional",
+                "you are an NRI",
+                "the beneficairy does not belongs to our state",
+                "the land ownership does not stand in the beneficiary's name",
+                "the head of the family already receives the benefit of the scheme",
+                "you are using the land other than agriculture",
+                "you are an underage",
+                "you are a land owner after 01-02-2019",
+            ])    # Reason why the beneficiary is ineligible. TODO: This reason has to be DERIVED based on the value/status of other fields.
         
         # ############# TODO: Above code need to be removed and replaced by the DB extracted values #############
 

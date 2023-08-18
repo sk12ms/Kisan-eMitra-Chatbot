@@ -273,20 +273,32 @@ class LANGCHAIN_UTILS:
         beneficiary_status = farmer_profile["BeneficiaryStatus"]
 
         # Some of the query response depends directly on the query intent like Surrender, Gender not correct, Aadhar details correction, Farmer Profile correction - for these kind of queries, we do NOT need the reasoning to be checked from DB
-        if query_intent in ["Surrender", "Don’t want benefit", "Give up benefit"]:
+        if query_intent in ["Surrender", "Don’t want benefit", "Give up benefit", "Close account"]:
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Surrender"]
         
-        elif query_intent == "Account number is not correct":
-            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["KYS does not show bank account details"]
+        elif query_intent in ["Farmer dead, close account", "Beneficiary become dead"]:
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["RJCT"]["Dead"]
+        
+        elif query_intent in ["Account number is not correct", "Bank account details correction"]:
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Bank account details correction"]
+
+        elif query_intent in ["Bank account not linked with aadhaar", "Bank account not enabled for DBT"]:
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Bank account not linked with aadhaar"]
+
+        elif query_intent in ["Beneficiary rejected by PFMS", "Beneficiary rejected by bank", "Beneficiary rejected by bank or PFMS"]:
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Beneficiary rejected by PFMS or Bank"]
         
         elif query_intent == "Payment credited to wrong bank account":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Payment credited to wrong bank account"]
+        
+        elif query_intent == "Payment status not known":
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Payment status not known"]
 
-        elif query_intent == "e-KYC correction":
+        elif query_intent in ["e-KYC correction", "change or update ekyc"]:
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["e-KYC correction"]
         
-        elif query_intent in ["Name correction", "Update name as per Aadhar"]:
-            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Update name as per Aadhar"]
+        elif query_intent in ["Name correction", "Update name as per aadhar", "Wrong name", "Incorrect name"]:
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Update name as per aadhar"]
 
         elif query_intent in ["Date of birth correction", "DOB correction"]:
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["DOB correction"]
@@ -294,8 +306,17 @@ class LANGCHAIN_UTILS:
         elif query_intent in ["Gender not correct", "Change gender", "Update gender", "Gender wrong"]:
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Gender not correct"]
 
-        elif query_intent in ["Mobile number correction", "Wrong mobile number", "Mobile number mistake"]:
+        elif query_intent in ["Mobile or contact number correction", "Change or update mobile number", "Change or update contact number", "Wrong mobile or contact number", "Mobile or contact number mistake"]:
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Mobile number correction"]
+
+        elif query_intent in ["Marked as ineligible"]:
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Marked as ineligible"]
+        
+        elif query_intent in ["Registration rejected"]:
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Registration rejected"]
+        
+        elif query_intent in ["Land verification pending"]:
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Land verification pending"]
         
         else:   # queries that need REASONING from the farmer profile
             # Beneficiary Eligible

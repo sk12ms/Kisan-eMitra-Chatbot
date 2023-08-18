@@ -284,6 +284,7 @@ def build_demo():
                 outputs=[query, chatbot] + btn_list,
                 cache_examples=False,
                 run_on_click=True,
+                examples_per_page=15,
             )
 
             # Text query submission

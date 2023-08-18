@@ -27,6 +27,10 @@ alpaca_data_cleaned_filepath = "data/alpaca_data_cleaned.json"
 
 ######## LLM Model #########
 llm_model_type = "gpt-3.5"
+LLM_GPT_MODEL_NAME = "gpt-3.5-turbo"
+LLM_RESPONSE_MAX_TOKENS = 512
+LLM_VOICE_MODEL_NAME = "whisper-1"
+LLM_QUERY_INTENT_DETECTION_MODEL_NAME = "facebook/bart-large-mnli"
 llm_original_model_name = "tiiuae/falcon-7b-instruct"
 llm_finetuned_model_name = "tiiuae/falcon-7b"
 llm_model_checkpoint = "/home/users/chintan/falcontune/falcontune/falcon_peft_checkpoints/checkpoint-250"
@@ -58,22 +62,22 @@ Dear Beneficiary, thank you for reaching out to us! In order to provide you with
 """
 
 
-LLM_GPT_MODEL_NAME = "gpt-3.5-turbo"
-LLM_RESPONSE_MAX_TOKENS = 512
-LLM_VOICE_MODEL_NAME = "whisper-1"
-LLM_QUERY_INTENT_DETECTION_MODEL_NAME = "facebook/bart-large-mnli"
-
 # Query intent types. We can have multiple class labels for a single query and handle it in the query intent detection.
 QUERY_TYPES = [
-    # Installment pending, not received,
+    # Installment pending, not received, payment issues
     "Installment not received",
+    # "Payment status not known",
+    "Payment credited to wrong bank account",
 
     # Update KYC (Farmer profile correction)
-    "Update name as per Aadhar",
+    "Update name as per aadhar",
     "Name correction",
+    "Wrong name",
+    "Incorrect name",
     "Date of birth correction",
     "DOB correction",
     "e-KYC correction",
+    "change or update ekyc",
 
     # Gender correction
     "Gender not correct",
@@ -83,47 +87,82 @@ QUERY_TYPES = [
 
     # Bank account number correction
     "Account number is not correct",
+    "Bank account details correction",
 
-    # Payment credited to wrong bank account
-    "Payment credited to wrong bank account",
+    # Bank account not linked with Aadhar
+    "Bank account not linked with aadhaar",
+    "Bank account not enabled for DBT",
+    "Beneficiary rejected by bank or PFMS",
+    "Beneficiary rejected by bank",
+    "Beneficiary rejected by PFMS",
 
     # Surrender
     "Surrender",
     "Don’t want benefit",
     "Give up benefit",
+    "Close account",
+    "Farmer dead, close account",
+    "Beneficiary become dead",
 
     # Mobile number correction
-    "Mobile number correction",
-    "Wrong mobile number",
-    "Mobile number mistake",
+    "Mobile or contact number correction",
+    "Wrong mobile or contact number",
+    "Change or update mobile number",
+    "Change or update contact number",
+    "Mobile or contact number mistake",
+
+    # Eligible / Ineligible
+    "Marked as ineligible",
+
+    # Land verification pending
+    "Land verification pending",
+
+    # Rejection
+    "Registration rejected",
 ]
 
 
 # Most frequently asked queries
 MOST_FREQUENT_QUERIES = [
-    # Installment not received
-    ["Installment is not received"],
+    # Installment not received, payment issues
+    ["Installment not received"],
+    # ["Payment status not known"],
     
     # Surrender
-    ["Surrender PM KISAN Benefit"],
+    ["Surrender PM Kisan benefit"],
+    ["Farmer is dead, close the account"],
 
     # Farmer name correction
-    ["Change name as per Aadhar card"],
+    ["Change name as per aadhar"],
     ["e-KYC correction"],
     ["Date of birth correction"],
 
     # Gender correction
     ["Gender incorrect"],
-    ["Update gender"],
+    ["Gender correction"],
 
     # Mobile number / KYC correction
     ["Mobile number correction"],
 
+    # Bank account not linked with Aadhar
+    ["Bank account not linked with aadhaar"],
+
     # Bank account correction
     ["Wrong bank account number"],
+    ["Bank account details correction"],
 
-    # Installment credited to wrong bank account
-    ["PM KISAN benefit going in wrong bank account"],
+    # Eligible / Ineligible
+    ["Wrongly marked as ineligible"],
+
+    # Rejection
+    ["Beneficiary rejected by bank or PFMS"],
+    ["Registration rejected"],
+
+    # Payment issues
+    ["PM Kisan benefit going in wrong bank account"],
+
+    # Land verification pending
+    ["Land verification pending"],
 ]
 
 
