@@ -202,6 +202,55 @@ def build_demo():
             # Register listeners
             btn_list = [upvote, downvote, harmful_unethical]
 
+            # Audio query submission
+            transcribed_query.change(
+                dom.submit_bot_query,
+                [transcribed_query, chatbot],
+                [transcribed_query, chatbot] + btn_list,
+            ).then(
+                dom.get_bot_response,
+                [chatbot, language],
+                [chatbot] + btn_list
+            ).then(
+                dom.text_to_speech,
+                [user_audio, chatbot, language],
+                [response_audio] + btn_list
+            )
+
+            # Clear history
+            # TODO: Need to clear Audio recordings in the Audio input format chat window
+            clear_history.click(
+                dom.clear_history,
+                [language],
+                [transcribed_query, chatbot] + btn_list
+            )
+
+            # Feedback submission
+            # Upvote the answer
+            upvote.click(
+                fn=dom.upvote_response,
+                outputs=[transcribed_query] + btn_list
+            )
+
+            # Downvote the answer
+            downvote.click(
+                fn=dom.downvote_response,
+                outputs=[transcribed_query] + btn_list
+            )
+
+            # Harmful or Unethical answer
+            harmful_unethical.click(
+                fn=dom.harmful_unethical_response,
+                outputs=[transcribed_query] + btn_list
+            )
+
+            # Automatically change the current session language upon change in the language selection
+            language.change(
+                dom.click_handler_for_language_selection,
+                [language],
+                [transcribed_query, chatbot] + btn_list
+            )
+
 
         # if query is in the TEXT format
         with gr.Column(visible=True) as colText:
@@ -229,70 +278,52 @@ def build_demo():
                 cache_examples=False,
                 run_on_click=True,
             )
+
+            # Text query submission
+            query.submit(
+                dom.submit_bot_query,
+                [query, chatbot],
+                [query, chatbot] + btn_list,
+            ).then(
+                dom.get_bot_response,
+                [chatbot, language],
+                [chatbot] + btn_list
+            )
+
+            # Clear history
+            clear_history.click(
+                dom.clear_history,
+                [language],
+                [query, chatbot] + btn_list
+            )
+
+            # Feedback submission
+            # Upvote the answer
+            upvote.click(
+                fn=dom.upvote_response,
+                outputs=[query] + btn_list
+            )
+
+            # Downvote the answer
+            downvote.click(
+                fn=dom.downvote_response,
+                outputs=[query] + btn_list
+            )
+
+            # Harmful or Unethical answer
+            harmful_unethical.click(
+                fn=dom.harmful_unethical_response,
+                outputs=[query] + btn_list
+            )
+
+            # Automatically change the current session language upon change in the language selection
+            language.change(
+                dom.click_handler_for_language_selection,
+                [language],
+                [query, chatbot] + btn_list
+            )
+
         
-        
-        # Audio query submission
-        transcribed_query.change(
-            dom.submit_bot_query,
-            [transcribed_query, chatbot],
-            [transcribed_query, chatbot] + btn_list,
-        ).then(
-            dom.get_bot_response,
-            [chatbot, language],
-            [chatbot] + btn_list
-        ).then(
-            dom.text_to_speech,
-            [user_audio, chatbot, language],
-            [response_audio] + btn_list
-        )
-        
-
-        # Text query submission
-        query.submit(
-            dom.submit_bot_query,
-            [query, chatbot],
-            [query, chatbot] + btn_list,
-        ).then(
-            dom.get_bot_response,
-            [chatbot, language],
-            [chatbot] + btn_list
-        )
-
-        
-        # Feedback submission
-        # Upvote the answer
-        upvote.click(
-            fn=dom.upvote_response,
-            outputs=[query] + btn_list
-        )
-
-        # Downvote the answer
-        downvote.click(
-            fn=dom.downvote_response,
-            outputs=[query] + btn_list
-        )
-
-        # Harmful or Unethical answer
-        harmful_unethical.click(
-            fn=dom.harmful_unethical_response,
-            outputs=[query] + btn_list
-        )
-
-        # Automatically change the current session language upon change in the language selection
-        language.change(
-            dom.click_handler_for_language_selection,
-            [language],
-            [query, chatbot] + btn_list
-        )
-
-        # Clear history
-        # TODO: Need to clear Audio recordings in the Audio input format chat window
-        clear_history.click(
-            dom.clear_history,
-            [language],
-            [query, chatbot] + btn_list
-        )
-
         # NOTE This is just a temp variable which is needed for demo.load call
         url_params = gr.JSON(visible=False)
         # Load gradio demo
