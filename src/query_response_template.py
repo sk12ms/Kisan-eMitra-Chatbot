@@ -1,7 +1,7 @@
 QUERY_RESPONSE_TEMPLATE = {
     ##### Ineligible
     "RJCT": {
-        "Ineligible": "Dear <<Beneficiary Name>>, you have been marked as ineligible on <<Ineligibility Date>> because <<Ineligibility Reason>>. If you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>>, or you can also visit the Officer at <<Office Address>>.",
+        "Ineligible": "Dear <<Beneficiary Name>>, you have been marked as ineligible on <<Ineligibility Date>> because <<Ineligibility Reason>>. If you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>>, or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
 
         # Institutional Land holder
         "Institutional Land holder": "Dear <<Beneficiary Name>>, you have not received your payment as you have been marked as an institutional land holder. As per the PM Kisan guidelines, institutional land holders are not eligible to avail the benefits of PM Kisan.",
@@ -67,12 +67,12 @@ QUERY_RESPONSE_TEMPLATE = {
         "Income Tax Payee": "Dear <<Beneficiary Name>>, your payment has been stopped as you have been identified as a taxpayer. According to the guidelines of the PM Kisan scheme, individuals who are income tax payees are ineligible to avail the benefits of the scheme.",
 
         # Inactive
-        "Marked inactive": "Dear <<Beneficiary Name>>, your are marked inactive due to <<Inactive Reason>>. If you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>.",
+        "Marked inactive": "Dear <<Beneficiary Name>>, your are marked inactive due to <<Inactive Reason>>. If you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
 
 
         ##### Payment
         # Payment pending
-        "Payment pending at <<district/state/block>> level": "Dear <<Beneficiary Name>>, your payment is pending at the <<district/state/block>> level. Your payment will be paid once your application is approved by the <<district/state/block>> officer. If you are not satisfied with the stop payment reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>.",
+        "Payment pending at <<district/state/block>> level": "Dear <<Beneficiary Name>>, your payment is pending at the <<district/state/block>> level. Your payment will be paid once your application is approved by the <<district/state/block>> officer. If you are not satisfied with the stop payment reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
 
         "Payment pending due to inactive status": "Dear <<Beneficiary Name>>, kindly check KYS (Know Your Status) module in Farmer’s Corner at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. Please ensure that your aadhaar number is linked with your Bank Account at your bank branch.",
 
@@ -81,7 +81,7 @@ QUERY_RESPONSE_TEMPLATE = {
         "Payment credited to wrong aadhar number": "Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. Currently Payment is credited to Aadhar seeded bank account. If amount is not credited in your account , please visit your bank and correct the Aadhar seeding",
 
         # Payment failure
-        "Payment failure": "Dear <<Beneficiary Name>>, your transaction has failed due to <<reason>>. Please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. for further information",
+        "Payment failure": "Dear <<Beneficiary Name>>, your transaction has failed due to <<reason>>. Please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
 
         # Insufficient funds
         "Insufficient funds": "Dear <<Beneficiary Name>>, your payment will be processed soon.",
@@ -96,13 +96,13 @@ QUERY_RESPONSE_TEMPLATE = {
         # Payment status
         "Payment status not known": "Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
 
-        "Didn't receive payment but status shows payment processed": "Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>.",
+        "Didn't receive payment but status shows payment processed": "Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
 
         "Next installment payment information": "Dear <<Beneficiary Name>>, to know the next installment payment information request you to kindly keep visiting the PM Kisan portal.",
 
         
         # Payment stopped
-        "Payment Stopped": "Dear <<Beneficiary Name>>, your payment has been stopped due to <<Stop Payment Reason>>. If you are not satisfied with the stop payment reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>.",
+        "Payment Stopped": "Dear <<Beneficiary Name>>, your payment has been stopped due to <<Stop Payment Reason>>. If you are not satisfied with the stop payment reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
 
         "Marked as stop payment": "Dear <<Beneficiary Name>>, your bank account linked with aadhaar is closed. You are required to seed your aadhaar with an active bank account and make sure your account is enabled for DBT to get regular benefit of PM Kisan scheme.",
 
@@ -166,7 +166,7 @@ QUERY_RESPONSE_TEMPLATE = {
 
         
         # Social category correction
-        "Social category correction": "Dear <<Beneficiary Name>>, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>.",
+        "Social category correction": "Dear <<Beneficiary Name>>, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
 
         # Beneficiary does not belong to panchayat
         "Does not belong to panchayat": "Dear <<Beneficiary Name>>, kindly provide account No. / registration number, state, district, subDistrict. and check with List/RFT/FTO link.",
@@ -174,15 +174,15 @@ QUERY_RESPONSE_TEMPLATE = {
 
         ##### Verification pending
         # Farmer profile verification pending
-        "Farmer profile verification pending": "Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. As per the status from our records, your verification is pending at <<State/District/Block>> level. please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>.",
+        "Farmer profile verification pending": "Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. As per the status from our records, your verification is pending at <<State/District/Block>> level. Please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
 
         
         # Land verification pending
-        "Land verification pending": "Dear <<Beneficiary Name>>, to be eligible under PM Kisan, we kindly request you to visit the officer at <<Office Address>> along with your land documents and update your land ownership details.",
+        "Land verification pending": "Dear <<Beneficiary Name>>, please submit your land documents and update your land ownership details by visiting the PM Kisan officer at <<Office Address>>. For further assistant, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
 
 
         #### Account revalidation
-        "Account revalidation": "Dear <<Beneficiary Name>>, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>.",
+        "Account revalidation": "Dear <<Beneficiary Name>>, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
 
 
         ##### PFMS
@@ -194,9 +194,9 @@ QUERY_RESPONSE_TEMPLATE = {
 
 
         ##### Bank account related query types
-        "Bank account details correction": "Dear <<Beneficiary Name>>, your payment would be credited to aadhar linked bank account. Please link your aadhaar number with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. You can check your status using Know Your Status (KYS) module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "Bank account details correction": "Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. Last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. You can check your status using Know Your Status (KYS) module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
 
-        "Payment credited to wrong bank account": "Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>.",
+        "Payment credited to wrong bank account": "Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
 
         "KYS does not show bank account details": "Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. Currently payment is credited to aadhar linked bank account. The 4 digit of the bank number will be visible in KYS after status is received from Bank.",
 
@@ -206,7 +206,7 @@ QUERY_RESPONSE_TEMPLATE = {
 
 
         ##### Wrongly marked status in DB
-        "Marked as ineligible": "Dear <<Beneficiary Name>>, you have been marked as ineligible because <<Ineligibility Reason>>. If you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>.",
+        "Marked as ineligible": "Dear <<Beneficiary Name>>, you have been marked as ineligible because <<Ineligibility Reason>>. If you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
 
         "Mistakenly marked as dead": "Dear <<Beneficiary Name>>, you have been marked as dead. To revoke a death case, you are requested to complete your e-KYC at https://exlink.pmkisan.gov.in/aadharekyc.aspx through biometric or face authentication to continue receiving the benefits in the scheme.",
 

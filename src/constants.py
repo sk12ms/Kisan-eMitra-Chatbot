@@ -111,14 +111,14 @@ QUERY_TYPES = [
     "Change or update contact number",
     "Mobile or contact number mistake",
 
-    # Eligible / Ineligible
-    "Marked as ineligible",
-
     # Land verification pending
     "Land verification pending",
 
     # Rejection
     "Registration rejected",
+
+    # Eligible / Ineligible
+    "Marked as ineligible",
 ]
 
 
@@ -128,17 +128,16 @@ MOST_FREQUENT_QUERIES = [
     ["Installment not received"],
     # ["Payment status not known"],
     
-    # Surrender
+    # Surrender, Beneficiary dead
     ["Surrender PM Kisan benefit"],
     ["Farmer is dead, close the account"],
 
     # Farmer name correction
-    ["Change name as per aadhar"],
+    ["Name correction as per aadhar"],
     ["e-KYC correction"],
     ["Date of birth correction"],
 
     # Gender correction
-    ["Gender incorrect"],
     ["Gender correction"],
 
     # Mobile number / KYC correction
@@ -148,21 +147,21 @@ MOST_FREQUENT_QUERIES = [
     ["Bank account not linked with aadhaar"],
 
     # Bank account correction
-    ["Wrong bank account number"],
+    ["Incorrect bank account number"],
     ["Bank account details correction"],
-
-    # Eligible / Ineligible
-    ["Wrongly marked as ineligible"],
-
-    # Rejection
-    ["Beneficiary rejected by bank or PFMS"],
-    ["Registration rejected"],
 
     # Payment issues
     ["PM Kisan benefit going in wrong bank account"],
 
+    # Eligible / Ineligible
+    ["Wrongly marked as ineligible"],
+
     # Land verification pending
     ["Land verification pending"],
+
+    # Rejection
+    ["Beneficiary rejected by bank or PFMS"],
+    ["My registration rejected"],
 ]
 
 
