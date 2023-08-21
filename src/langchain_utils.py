@@ -151,7 +151,7 @@ class LANGCHAIN_UTILS:
         if constants_utils.LLM_QUERY_INTENT_DETECTION_MODEL_NAME == "facebook/bart-large-mnli":
             # Detect query intent. Classifier always returns the lables in descending order of the relevancy score.
             query_intent = self.classifier(query, constants_utils.QUERY_TYPES)
-            logger.info(f"query_intent: {query_intent}")
+            logger.info(f"Query intent with all labels: {query_intent}")
             query_intent = query_intent["labels"][0]
         
         # With Closed-source Paid LLM

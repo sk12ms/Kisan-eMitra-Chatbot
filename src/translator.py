@@ -61,7 +61,7 @@ class TRANSLATOR:
 
     
     def _post_process_response_from_chatbot(self, response):
-        # response = "Dear Bauri Bandhu Bariki, you can surrender your PM Kisan benefit by visiting https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx."
+        # response = "Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit by visiting https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx. For information regarding the PM Kisan scheme and exclusion criteria, please visit https://pmkisan.gov.in/."
         if "<a href=" in response:
             pre_text = response.split("\"_blank\">")[0].split("<a href=")[0]
             # url = re.search("(?P<url>https?://[^\s]+)", response).group("url")    # can find only 1 (first occurance) URL from text
