@@ -68,6 +68,10 @@ QUERY_TYPES = [
     "Installment not received",
     # "Payment status not known",
     "Payment credited to wrong bank account",
+    "Bank account closed, blocked, or frozen",
+    "Bank account frozen",
+    "Bank account blocked",
+    "Bank account closed",
 
     # Update KYC (Farmer profile correction)
     "Update name as per aadhar",
@@ -80,6 +84,7 @@ QUERY_TYPES = [
     "change or update ekyc",
 
     # Gender correction
+    "Gender correction",
     "Gender not correct",
     "Gender wrong",
     "Change gender",
@@ -119,14 +124,19 @@ QUERY_TYPES = [
 
     # Eligible / Ineligible
     "Marked as ineligible",
+    # "Marked as dead",
+    # "Marked as deceased",
+    "Marked as inactive",
 ]
 
 
 # Most frequently asked queries
 MOST_FREQUENT_QUERIES = [
-    # Installment not received, payment issues
+    # Payment issues
     ["Installment not received"],
     # ["Payment status not known"],
+    ["PM Kisan benefit going in wrong bank account"],
+    ["Bank account closed, blocked, or frozen"],
     
     # Surrender, Beneficiary dead
     ["Surrender PM Kisan benefit"],
@@ -150,11 +160,10 @@ MOST_FREQUENT_QUERIES = [
     ["Incorrect bank account number"],
     ["Bank account details correction"],
 
-    # Payment issues
-    ["PM Kisan benefit going in wrong bank account"],
-
     # Eligible / Ineligible
     ["Wrongly marked as ineligible"],
+    # ["Beneficiary marked as dead"],
+    ["Marked as inactive"],
 
     # Land verification pending
     ["Land verification pending"],

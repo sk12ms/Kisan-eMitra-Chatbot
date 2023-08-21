@@ -60,21 +60,18 @@ QUERY_RESPONSE_TEMPLATE = {
 
 
         ##### Marked as
-        # Dead
-        "Marked as dead": "Dear <<Beneficiary Name>>, your payment has been suspended due to an unfortunate circumstance of a ""Death"" status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. If this status is incorrect, we kindly request you to undergo e-KYC through biometric or face authentication to continue receiving the benefits in the scheme.",
-
         # Income Tax payer
         "Income Tax Payee": "Dear <<Beneficiary Name>>, your payment has been stopped as you have been identified as a taxpayer. According to the guidelines of the PM Kisan scheme, individuals who are income tax payees are ineligible to avail the benefits of the scheme.",
 
         # Inactive
-        "Marked inactive": "Dear <<Beneficiary Name>>, your are marked inactive due to <<Inactive Reason>>. If you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
+        "Marked as inactive": "Dear <<Beneficiary Name>>, your are marked as inactive due to <<Inactive Reason>>. If you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
 
 
         ##### Payment
         # Payment pending
-        "Payment pending at <<district/state/block>> level": "Dear <<Beneficiary Name>>, your payment is pending at the <<district/state/block>> level. Your payment will be paid once your application is approved by the <<district/state/block>> officer. If you are not satisfied with the stop payment reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
+        "Payment pending at <<district/state/block>> level": "Dear <<Beneficiary Name>>, your payment is pending at the <<district/state/block>> level. Your payment will be paid once your application is approved by the <<district/state/block>> officer. If you are not satisfied, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
 
-        "Payment pending due to inactive status": "Dear <<Beneficiary Name>>, kindly check KYS (Know Your Status) module in Farmer’s Corner at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. Please ensure that your aadhaar number is linked with your Bank Account at your bank branch.",
+        "Payment pending due to inactive status": "Dear <<Beneficiary Name>>, kindly check KYS (Know Your Status) module in Farmer’s Corner at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
 
         
         # Payment issue and failure
@@ -86,11 +83,11 @@ QUERY_RESPONSE_TEMPLATE = {
         # Insufficient funds
         "Insufficient funds": "Dear <<Beneficiary Name>>, your payment will be processed soon.",
 
-        # Account Blocked or Frozen
-        "Account Blocked or Frozen": "Dear <<Beneficiary Name>>, as per our records, your bank account has been blocked by the Bank. Therefore, benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        # Bank account closed, blocked, or frozen
+        "Bank account closed, blocked, or frozen": "Dear <<Beneficiary Name>>, as per our records your bank account has been either closed, blocked, or frozen by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
 
         # Account closed
-        "Account closed": "Dear <<Beneficiary Name>>, as per our records, your bank account has been closed by Bank. Therefore, benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "Bank account closed": "Dear <<Beneficiary Name>>, as per our records your bank account has been closed by bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
 
         
         # Payment status
@@ -119,7 +116,7 @@ QUERY_RESPONSE_TEMPLATE = {
 
         
         # Incorrect aadhar details
-        "Incorrect aadhar details": "Dear <<Beneficiary Name>>, to receive the benefits under PM Kisan, you can correct your Aadhar number using the <<Aadhar number Correction Module Link>>. In case of any issue in the above link, you can visit the nearest bank branch and ensure that your aadhaar number is linked with your Bank Account. But if you are from Assam, Meghalaya, or Jammu & Kashmir, you are requested to correct your aadhaar number by using “Edit aadhaar” functionality on the PM Kisan portal and complete your e-KYC.",
+        "Incorrect aadhar details": "Dear <<Beneficiary Name>>, to receive the benefits under PM Kisan, you can correct your Aadhar number using the <<Aadhar number Correction Module Link>>. In case of any issue in the above link, you can visit the nearest bank branch and ensure that your aadhaar number is linked with your Bank Account. But if you are from Assam, Meghalaya, or Jammu & Kashmir, you are requested to correct your aadhaar number by using “Edit aadhaar” functionality on the PM Kisan portal and complete your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx.",
 
         
         # Bank account not linked with aadhaar
@@ -129,29 +126,29 @@ QUERY_RESPONSE_TEMPLATE = {
         # Account/UID not enabled for DBT, Aadhaar Number is not seeded in NPCI
         "Bank account not enabled for DBT": "Dear <<Beneficiary Name>>, please ensure that your aadhaar is seeded with your active bank account and is enabled for receiving DBT.",
 
-        "UID not enabled for DBT": "Dear <<Beneficiary Name>>, you have not received your payment as your aadhaar number is not enabled for DBT. To receive the benefit under PM KISAN scheme, you are requested to visit your bank and enable DBT for your bank account number which is seeded with your aadhaar number.",
+        "UID not enabled for DBT": "Dear <<Beneficiary Name>>, you have not received your payment as your aadhaar number is not enabled for DBT. To receive the benefit under PM Kisan scheme, you are requested to visit your bank and enable DBT for your bank account number which is seeded with your aadhaar number.",
 
         "Aadhaar number not seeded in NPCI": "Dear <<Beneficiary Name>>, as per our records, your bank account is not linked with your aadhaar number. Therefore, benefits have not been released. Please link your aadhaar with your bank account from your nearest bank branch and enable it for DBT.",
 
-        "UID disabled for DBT": "Dear <<Beneficiary Name>>, you have not received your payment as your aadhaar Number is not seeded with your bank account. To receive the benefit under PM KISAN scheme, you are requested to visit your bank and enable DBT for your bank account number which is seeded with your aadhaar number.",
+        "UID disabled for DBT": "Dear <<Beneficiary Name>>, you have not received your payment as your aadhaar Number is not seeded with your bank account. To receive the benefit under PM Kisan scheme, you are requested to visit your bank and enable DBT for your bank account number which is seeded with your aadhaar number.",
 
-        "UID cancelled by UIDAI": "Dear <<Beneficiary Name>>, you have not received your payment as your aadhaar Number has been cancelled by UIDAI. To receive the benefit under PM KISAN scheme, you are requested to visit your bank and link your bank account with your aadhaar number and enable DBT.",
+        "UID cancelled by UIDAI": "Dear <<Beneficiary Name>>, you have not received your payment as your aadhaar Number has been cancelled by UIDAI. To receive the benefit under PM Kisan scheme, you are requested to visit your bank and link your bank account with your aadhaar number and enable DBT.",
 
         
-        # Gender not correct (request raised by the beneficiary)
-        "Gender not correct": "Dear <<Beneficiary Name>>, you can update your gender by visiting https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        # Gender correction (request raised by the beneficiary)
+        "Gender correction": "Dear <<Beneficiary Name>>, you can update your gender by visiting https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
 
 
         # Invalid Gender found from DB
-        "Invalid gender": "Dear <<Beneficiary Name>>, you have not received your payment as your gender information is invalid in PM KISAN. You can rectify it by visiting https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM KISAN portal.",
+        "Invalid gender": "Dear <<Beneficiary Name>>, you have not received your payment as your gender information is invalid in PM Kisan. You can rectify it by visiting https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
 
         
-        # Update name as per aadhar
-        "Update name as per aadhar": "Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        # Name correction
+        "Name correction": "Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
 
         
         # Required name correction due to failure of demo authentication for your aadhaar
-        "Name Correction Required": "Dear <<Beneficiary Name>>, you have not received your payment as demo authentication for your aadhaar has failed. To avail the benefits under PM KISAN, you are requested to visit the https://pmkisan.gov.in/EditAadharName_Pub.aspx and correct your name.",
+        "Name correction required": "Dear <<Beneficiary Name>>, you have not received your payment as demo authentication for your aadhaar has failed. To avail the benefits under PM Kisan, you are requested to visit the https://pmkisan.gov.in/EditAadharName_Pub.aspx and correct your name.",
 
         
         # e-KYC correction
@@ -162,14 +159,14 @@ QUERY_RESPONSE_TEMPLATE = {
 
         
         # Address correction
-        "Address correction": "Dear <<Beneficiary Name>>, by visiting the nearest office, you can provide the updated and accurate location details, ensuring that your information aligns with your current address.",
+        "Address correction": "Dear <<Beneficiary Name>>, you can update your address details by visiting the nearest PM Kisan office.",
 
         
         # Social category correction
         "Social category correction": "Dear <<Beneficiary Name>>, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
 
         # Beneficiary does not belong to panchayat
-        "Does not belong to panchayat": "Dear <<Beneficiary Name>>, kindly provide account No. / registration number, state, district, subDistrict. and check with List/RFT/FTO link.",
+        "Does not belong to panchayat": "Dear <<Beneficiary Name>>, kindly provide account number / registration number, state, district, subDistrict. and check with List/RFT/FTO link.",
 
 
         ##### Verification pending
@@ -190,7 +187,7 @@ QUERY_RESPONSE_TEMPLATE = {
 
         "Beneficiary rejected by PFMS or Bank": "Dear <<Beneficiary Name>>, you have been rejected by PFMS or Bank because your aadhaar number is not enabled for DBT. To receive the benefit under PM Kisan scheme, you are requested to visit your bank and enable DBT for your bank account number which is seeded with your aadhaar number.",
 
-        "PFMS Registration": "Dear <<Beneficiary Name>>, your payment would be credited to Aadhar linked bank account. Please link your aadhaar no. with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated.",
+        "PFMS Registration": "Dear <<Beneficiary Name>>, your payment would be credited to aadhar linked bank account. Please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated.",
 
 
         ##### Bank account related query types
@@ -208,7 +205,8 @@ QUERY_RESPONSE_TEMPLATE = {
         ##### Wrongly marked status in DB
         "Marked as ineligible": "Dear <<Beneficiary Name>>, you have been marked as ineligible because <<Ineligibility Reason>>. If you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
 
-        "Mistakenly marked as dead": "Dear <<Beneficiary Name>>, you have been marked as dead. To revoke a death case, you are requested to complete your e-KYC at https://exlink.pmkisan.gov.in/aadharekyc.aspx through biometric or face authentication to continue receiving the benefits in the scheme.",
+        # Dead
+        "Marked as dead": "Dear <<Beneficiary Name>>, your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. If this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
 
 
         ##### Voluntary Surrender

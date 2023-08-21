@@ -157,7 +157,7 @@ class LANGCHAIN_UTILS:
         # With Closed-source Paid LLM
         elif constants_utils.LLM_QUERY_INTENT_DETECTION_MODEL_NAME == "gpt-3.5-turbo":
             conversations = [
-                {"role": "system", "content": "You are a helpful AI assistant. You are supposed to detect the type of the query. Categorise query into any one of these categories: ['Installment not received', 'Gender not correct', 'Account number is not correct', 'Farmer Profile correction', 'Surrender']. If the detected intent is not present in the list of categories, reply that I can't detect the intent."},
+                {"role": "system", "content": "You are a helpful AI assistant. You are supposed to detect the type of the query. Categorise query into any one of these categories: ['Installment not received', 'Gender correction', 'Account number is not correct', 'Farmer Profile correction', 'Surrender']. If the detected intent is not present in the list of categories, reply that I can't detect the intent."},
                 
                 # Installment not received type of queries
                 {"role": "user", "content": "My Installment is pending"},
@@ -172,7 +172,7 @@ class LANGCHAIN_UTILS:
                 
                 # Name correction as per Aadhar
                 {"role": "user", "content": "I want to update the name as per Aadhar"},
-                {"role": "assistant", "content": "Update name as per Aadhar"},
+                {"role": "assistant", "content": "Name correction"},
 
                 
                 # Farmer profile correction
@@ -183,24 +183,24 @@ class LANGCHAIN_UTILS:
                 {"role": "assistant", "content": "Farmer Profile correction"},
 
                 
-                # Gender not correct type of queries
+                # Gender correction type of queries
                 {"role": "user", "content": "Installment not received as Gender is incorrect"},
-                {"role": "assistant", "content": "Gender not correct"},
+                {"role": "assistant", "content": "Gender correction"},
 
                 {"role": "user", "content": "Wrongly Mentioned Gender as Male"},
-                {"role": "assistant", "content": "Gender not correct"},
+                {"role": "assistant", "content": "Gender correction"},
 
                 {"role": "user", "content": "Correct Gender is not showing"},
-                {"role": "assistant", "content": "Gender not correct"},
+                {"role": "assistant", "content": "Gender correction"},
 
                 {"role": "user", "content": "Change my Gender Male to Female"},
-                {"role": "assistant", "content": "Gender not correct"},
+                {"role": "assistant", "content": "Gender correction"},
 
                 {"role": "user", "content": "As per Aadhar My Gender is Female, Correct my gender"},
-                {"role": "assistant", "content": "Gender not correct"},
+                {"role": "assistant", "content": "Gender correction"},
 
                 {"role": "user", "content": "Mistakenly entered gender as Female"},
-                {"role": "assistant", "content": "Gender not correct"},
+                {"role": "assistant", "content": "Gender correction"},
                 
                 
                 # Account number is not correct type of queries
@@ -255,6 +255,7 @@ class LANGCHAIN_UTILS:
         response = response.replace("<<Office Address>>", farmer_profile["OfficerAddress"])
         response = response.replace("<<Ineligibility Date>>", farmer_profile["Date_Of_Ineligibility"])
         response = response.replace("<<Ineligibility Reason>>", farmer_profile.get("ineligibility_reason", "you don't own any land"))
+        response = response.replace("<<Date of Death>>", farmer_profile["Date_of_Death"])
         response = response.replace("<<Missing Mandatory Requirements>>", farmer_profile.get("missing_requirements_reason", "bank details are missing"))
         response = response.replace("<<Account Number>>", farmer_profile["Bank_Account_Number"])
         response = response.replace("<<Bank Name>>", farmer_profile["BankName"])
@@ -272,7 +273,7 @@ class LANGCHAIN_UTILS:
         # Get the beneficiary eligibility status
         beneficiary_status = farmer_profile["BeneficiaryStatus"]
 
-        # Some of the query response depends directly on the query intent like Surrender, Gender not correct, Aadhar details correction, Farmer Profile correction - for these kind of queries, we do NOT need the reasoning to be checked from DB
+        # Some of the query response depends directly on the query intent like Surrender, Gender correction, Aadhar details correction, Farmer Profile correction - for these kind of queries, we do NOT need the reasoning to be checked from DB
         if query_intent in ["Surrender", "Don’t want benefit", "Give up benefit", "Close account"]:
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Surrender"]
         
@@ -290,6 +291,9 @@ class LANGCHAIN_UTILS:
         
         elif query_intent == "Payment credited to wrong bank account":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Payment credited to wrong bank account"]
+
+        elif query_intent in ["Bank account closed, blocked, or frozen", "Bank account frozen", "Bank account blocked", "Bank account closed"]:
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Bank account closed, blocked, or frozen"]
         
         elif query_intent == "Payment status not known":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Payment status not known"]
@@ -298,19 +302,25 @@ class LANGCHAIN_UTILS:
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["e-KYC correction"]
         
         elif query_intent in ["Name correction", "Update name as per aadhar", "Wrong name", "Incorrect name"]:
-            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Update name as per aadhar"]
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Name correction"]
 
         elif query_intent in ["Date of birth correction", "DOB correction"]:
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["DOB correction"]
         
-        elif query_intent in ["Gender not correct", "Change gender", "Update gender", "Gender wrong"]:
-            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Gender not correct"]
+        elif query_intent in ["Gender correction", "Gender not correct", "Change gender", "Update gender", "Gender wrong"]:
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Gender correction"]
 
         elif query_intent in ["Mobile or contact number correction", "Change or update mobile number", "Change or update contact number", "Wrong mobile or contact number", "Mobile or contact number mistake"]:
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Mobile number correction"]
 
         elif query_intent in ["Marked as ineligible"]:
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Marked as ineligible"]
+        
+        elif query_intent in ["Marked as dead", "Marked as deceased"]:
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Marked as dead"]
+        
+        elif query_intent in ["Marked as inactive"]:
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Marked as inactive"]
         
         elif query_intent in ["Registration rejected"]:
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Registration rejected"]
@@ -329,13 +339,13 @@ class LANGCHAIN_UTILS:
                 elif farmer_profile["PaymentFailureReason"] == "INSUFFICIENT FUNDS":
                     response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Insufficient funds"]
 
-                # Account Blocked or Frozen
+                # Bank account closed, blocked, or frozen
                 elif farmer_profile["PaymentFailureReason"] == "A/c Blocked or Frozen":
-                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Account Blocked or Frozen"]
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Bank account closed, blocked, or frozen"]
 
-                # Account closed
+                # Bank account closed
                 elif farmer_profile["PaymentFailureReason"] == "Account Closed or Transferred":
-                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Account closed"]
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Bank account closed"]
                 
                 # Does not fulfil mandatory requirements
                 elif farmer_profile["is_missing_requirements"] == True:
@@ -348,7 +358,7 @@ class LANGCHAIN_UTILS:
 
                 # Name mismatch as per Aadhar and hence required Name correction
                 elif farmer_profile["Ekyc_DemoAuth_NameMismatch"] == 1:
-                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Name Correction Required"]
+                    response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Name correction required"]
                 
                 # Internal stopped by State Department
                 elif farmer_profile["internal_stop_dtm"] == 1:
@@ -447,7 +457,6 @@ class LANGCHAIN_UTILS:
                 # Marked as dead
                 elif farmer_profile["Death_flag"] == 1:
                     response = query_response_template.QUERY_RESPONSE_TEMPLATE[beneficiary_status]["Marked as dead"]
-                    response = response.replace("<<Date of Death>>", farmer_profile["Date_of_Death"])
 
                 # Income Tax Payee
                 elif farmer_profile["IncomeTax_Flag"] == 1:
