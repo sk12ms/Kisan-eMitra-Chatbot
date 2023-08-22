@@ -55,13 +55,15 @@ class DomState:
             language,
             self.farmer_sr_no
         )
+        history[-1][1] = response
+        return [history,] + [enable_btn,]*3
 
         history[-1][1] = ""
         # Stream response like ChatGPT
-        for char in response:
-            history[-1][1] += char
-            time.sleep(0.01)
-            yield [history] + [enable_btn,]*3
+        # for char in response:
+        #     history[-1][1] += char
+        #     time.sleep(0.01)
+        #     return [history] + [enable_btn,]*3
     
 
     def click_handler_for_most_frequent_query_selection(self, query, history, language):
@@ -72,13 +74,15 @@ class DomState:
             language,
             self.farmer_sr_no
         )
+        history[-1][1] = response
+        return ["", history] + [enable_btn,]*3
 
-        history[-1][1] = ""
-        # Stream response like ChatGPT
-        for char in response:
-            history[-1][1] += char
-            time.sleep(0.01)
-            yield [query, history] + [enable_btn,]*3
+        # history[-1][1] = ""
+        # # Stream response like ChatGPT
+        # for char in response:
+        #     history[-1][1] += char
+        #     time.sleep(0.01)
+        #     return [query, history] + [enable_btn,]*3
     
 
     def upvote_response(self):
@@ -149,8 +153,6 @@ class DomState:
 def build_demo():
     with gr.Blocks(title='PM Kisan', theme=gr.themes.Soft()) as demo:
         dom = DomState()
-
-        state = gr.State()
 
         # PM Kisan logo
         gr.Image(constants_utils.logo_filepath, shape=(5, 5))
@@ -223,7 +225,7 @@ def build_demo():
             ).then(
                 dom.text_to_speech,
                 [user_audio, chatbot, language],
-                [response_audio] + btn_list
+                [user_audio, response_audio] + btn_list
             )
 
             # Clear chatbot history and audio recordings
@@ -398,11 +400,12 @@ if __name__ == "__main__":
 
     # Launch the demo
     demo = build_demo()
-    demo.queue(
-        concurrency_count=args.concurrency_count, status_update_rate=10, api_open=False
-    ).launch(
-        server_name=args.host,
-        server_port=args.port,
-        share=args.share,
-        max_threads=10
-    )
+    # demo.queue(
+    #     concurrency_count=args.concurrency_count, status_update_rate=10, api_open=False
+    # ).launch(
+    #     server_name=args.host,
+    #     server_port=args.port,
+    #     share=args.share,
+    #     max_threads=10
+    # )
+    demo.launch(server_name=args.host, server_port=args.port, share=args.share)
