@@ -5,9 +5,6 @@ import random
 import src.pm_kisan as pm_kisan
 import src.constants as constants_utils
 
-import sys
-sys.path.append('/Users/chintandonda/Documents/wiai/agri/PM-Kisan/venv_pm_kisan/lib/python3.9/site-packages/ffmpeg')
-
 import logging
 logging.basicConfig(
     format="%(asctime)s %(levelname)s [%(name)s] %(message)s",
@@ -55,15 +52,13 @@ class DomState:
             language,
             self.farmer_sr_no
         )
-        history[-1][1] = response
-        return [history,] + [enable_btn,]*3
 
         history[-1][1] = ""
         # Stream response like ChatGPT
-        # for char in response:
-        #     history[-1][1] += char
-        #     time.sleep(0.01)
-        #     return [history] + [enable_btn,]*3
+        for char in response:
+            history[-1][1] += char
+            time.sleep(0.01)
+            yield [history] + [enable_btn,]*3
     
 
     def click_handler_for_most_frequent_query_selection(self, query, history, language):
@@ -74,15 +69,13 @@ class DomState:
             language,
             self.farmer_sr_no
         )
-        history[-1][1] = response
-        return ["", history] + [enable_btn,]*3
 
-        # history[-1][1] = ""
-        # # Stream response like ChatGPT
-        # for char in response:
-        #     history[-1][1] += char
-        #     time.sleep(0.01)
-        #     return [query, history] + [enable_btn,]*3
+        history[-1][1] = ""
+        # Stream response like ChatGPT
+        for char in response:
+            history[-1][1] += char
+            time.sleep(0.01)
+            yield [query, history] + [enable_btn,]*3
     
 
     def upvote_response(self):
@@ -400,12 +393,11 @@ if __name__ == "__main__":
 
     # Launch the demo
     demo = build_demo()
-    # demo.queue(
-    #     concurrency_count=args.concurrency_count, status_update_rate=10, api_open=False
-    # ).launch(
-    #     server_name=args.host,
-    #     server_port=args.port,
-    #     share=args.share,
-    #     max_threads=10
-    # )
-    demo.launch(server_name=args.host, server_port=args.port, share=args.share)
+    demo.queue(
+        concurrency_count=args.concurrency_count, status_update_rate=10, api_open=False
+    ).launch(
+        server_name=args.host,
+        server_port=args.port,
+        share=args.share,
+        max_threads=10
+    )
