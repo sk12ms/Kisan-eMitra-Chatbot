@@ -76,4 +76,5 @@ outcome data to improve their performance over time.
         - Error was reported [here](https://github.com/gradio-app/gradio/issues/5143)
     - This manual change can be removed once the issue is fixed in Gradio.
 - Set `OPENAI_API_KEY` using `export OPENAI_API_KEY=OPENAI_API_KEY`
+- set `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`. These keys are required to access Amazon `Polly` model which gets used for Text-to-Speech (TTS) conversion of the response in Voice Assisted chatbot.
 - `python app.py`

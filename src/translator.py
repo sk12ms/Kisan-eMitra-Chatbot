@@ -3,7 +3,6 @@ import re
 import src.constants as constants_utils
 from googletrans import Translator
 import openai
-from transformers import WhisperProcessor, WhisperForConditionalGeneration
 from pydub import AudioSegment
 import boto3
 polly = boto3.client('polly', region_name=constants_utils.REGION_NAME)
