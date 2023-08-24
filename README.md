@@ -75,4 +75,5 @@ outcome data to improve their performance over time.
         - Root cause for this issue was because of the `googletrans==3.1.0a0` library that we are using for Indic language translation. `googletrans` internally use `httpx`. And `httpx` has the default timeout of 5.0 seconds.
         - Error was reported [here](https://github.com/gradio-app/gradio/issues/5143)
     - This manual change can be removed once the issue is fixed in Gradio.
+- Set `OPENAI_API_KEY` using `export OPENAI_API_KEY=OPENAI_API_KEY`
 - `python app.py`
