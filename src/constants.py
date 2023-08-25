@@ -201,3 +201,34 @@ TEXT_TO_SPEECH_INDIC_LANGUAGES = {
 
 # AWS / S3 flags
 REGION_NAME = "ap-south-1"
+
+
+
+######## Error Codes constants ########
+ERROR_CODES = {
+    "SUCCESS": [200, "The action was successful."],
+    "INTERNAL_SERVER_ERROR": [
+        500,
+        "An unknown error occurred, please try again!",
+    ],
+    "BAD_REQUEST": [
+        400,
+        "The action seems to be invalid, please try again!",
+    ],
+    "SERVICE_UNAVAILABLE": [
+        503,
+        "Our system is facing an overload, please wait before trying again!",
+    ],
+    "EMPTY_QUERY_ERROR": [
+        606,
+        "Empty query. Please try again!",
+    ],
+    "CLEAR_HISTORY_ERROR": [
+        607,
+        "We encountered an error when clearing history, please try again!",
+    ],
+    "LANGUAGE_TRANSLATION_EMPTY_TEXT_ERROR": [
+        611,
+        "Empty text. Please provide the text that needs to be translated.",
+    ],
+}

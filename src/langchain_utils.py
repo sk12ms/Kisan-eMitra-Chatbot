@@ -472,26 +472,19 @@ class LANGCHAIN_UTILS:
     def submit_bot_query(
         self,
         query,
-        history,
-        # request: gr.Request
+        history
     ):
-        # logger.info(f"Querying from machine IP: {request.client.host}")
         logger.info(f"Query: {query}")
         history = history + [[query, ""]]
         return history
 
 
     def get_bot_response(self,
-        history,
         query,
-        farmer_profile,
-        # request: gr.Request
+        farmer_profile
     ):
         # logger.info(f"Generating response from machine IP: {request.client.host}")
         logger.info(f"Getting response from the chatbot...")
-
-        # Extract the current query from history
-        # query = history[-1][0]
         logger.info(f"Query: {query}")
         
         # Detect intent of the query
@@ -500,42 +493,10 @@ class LANGCHAIN_UTILS:
         # Get the Query response based on the Farmer profile metadata available from DB
         response = self.get_query_response(query, query_intent, farmer_profile)
 
-        # Use LLM to generate the response
-        # NOTE: We're NOT using LLM bcoz we need template based responses as suggested by EY team
-        if False:
-            if constants_utils.llm_model_type == "fine-tuned":
-                input_ids = self.tokenizer(query, return_tensors="pt").input_ids
-                result = self.llm.generate(
-                    input_ids=input_ids,
-                    max_new_tokens=constants_utils.max_new_tokens,
-                    temperature=constants_utils.temperature,
-                    top_p=constants_utils.top_p,
-                    do_sample=constants_utils.do_sample
-                )
-                result = self.tokenizer.batch_decode(result[:,input_ids.shape[1]+1:-2])
-                # result = self.tokenizer.batch_decode(result)
-                # import pdb; pdb.set_trace()
-                if isinstance(result, list):
-                    result = result[0]
-                if "### Output: " in result:
-                    result = result.split("### Output: ")[-1]
-                if "<|endoftext|>" in result:
-                    result = result.split("<|endoftext|>")[0]
-            
-            elif constants_utils.llm_model_type == "gpt-3.5":
-                response = openai.ChatCompletion.create(
-                    model=constants_utils.LLM_GPT_MODEL_NAME, messages=history
-                ).choices[0].message.content
-            
-            elif constants_utils.llm_model_type == "falcon-original":
-                content = self.get_context_from_db(query)
-                llm_chain = self.get_llm_chain()
-                response = llm_chain.run(query)
-        
         if "do not know" in response.lower() or "don't know" in response.lower():
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["Default response"]
         
         # Post process the answer
         response = self.post_process_response(response, farmer_profile)
 
-        return response, history
+        return response

@@ -22,6 +22,10 @@ class TRANSLATOR:
 
 
     def get_indic_google_translate(self, text, language="Hindi"):
+        if len(text.strip()) == 0:
+            logger.warning(f"Empty text!")
+            return constants_utils.ERROR_CODES["LANGUAGE_TRANSLATION_EMPTY_TEXT_ERROR"][1]
+        
         # Init the Google API translator
         translator = Translator()
         translations = translator.translate(

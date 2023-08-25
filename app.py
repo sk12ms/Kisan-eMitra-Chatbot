@@ -47,7 +47,7 @@ class DomState:
 
     
     def get_bot_response(self, history, language):
-        response, history = self.pm_kisan_obj.get_bot_response(
+        response = self.pm_kisan_obj.get_bot_response(
             history,
             language,
             self.farmer_sr_no
@@ -62,9 +62,9 @@ class DomState:
     
 
     def click_handler_for_most_frequent_query_selection(self, query, history, language):
-        query, history, _, _, _ = self.submit_bot_query(query, history)
+        _, history = self.pm_kisan_obj.submit_bot_query(query, history)
         
-        response, history = self.pm_kisan_obj.get_bot_response(
+        response = self.pm_kisan_obj.get_bot_response(
             history,
             language,
             self.farmer_sr_no
@@ -75,7 +75,7 @@ class DomState:
         for char in response:
             history[-1][1] += char
             time.sleep(0.01)
-            yield [query, history] + [enable_btn,]*3
+            yield [_, history] + [enable_btn,]*3
     
 
     def upvote_response(self):

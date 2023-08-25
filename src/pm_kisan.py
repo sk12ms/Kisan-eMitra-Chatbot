@@ -74,32 +74,35 @@ class PM_KISAN:
 
     # Interface to get the response from the chatbot
     def get_bot_response(self, history, language, farmer_sr_no):
-        # Get farmer profile
-        farmer_profile = self.get_farmer_profile(
-            farmer_sr_no=farmer_sr_no,
-            source="db",
-            format="dict"
-        )
-        logger.info(f"Total attributes in farmer_profile: {len(farmer_profile)}")
-
-        # Translate Indic language query input to English for LLM and down-the-line tasks processing
         query = history[-1][0]
         logger.info(f"Query: {query}")
         
-        # Translate non-English query to English to be processed by the LLM
-        if language != "English":
-            query = self.translator_utils_obj.get_indic_google_translate(text=query, language="English")
-            logger.info(f"Query coverted to English is: {query}")
-        
-        # Get chatbot response
-        response, history = self.langchain_utils_obj.get_bot_response(history, query, farmer_profile)
+        if len(query.strip()) == 0:
+            logger.warning(f"Empty query!")
+            response = constants_utils.ERROR_CODES["EMPTY_QUERY_ERROR"][1]
+        else:
+            # Get farmer profile
+            farmer_profile = self.get_farmer_profile(
+                farmer_sr_no=farmer_sr_no,
+                source="db",
+                format="dict"
+            )
+            logger.info(f"Total attributes in farmer_profile: {len(farmer_profile)}")
+            
+            # Translate non-English query to English to be processed by the LLM
+            if language != "English":
+                query = self.translator_utils_obj.get_indic_google_translate(text=query, language="English")
+                logger.info(f"Query coverted to English is: {query}")
+            
+            # Get chatbot response
+            response = self.langchain_utils_obj.get_bot_response(query, farmer_profile)
         
         # Translate English response to the Indic language
         if language != "English":
             response = self.translator_utils_obj.get_indic_google_translate(text=response, language=language)
         
         logger.info(f"Response: {response}")
-        return response, history
+        return response
 
 
     def get_asr_output(self, audio_file="x.mp3", language="English"):
