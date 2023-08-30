@@ -31,7 +31,8 @@ class DomState:
 
     
     def get_greeting_message(self):
-        return self.pm_kisan_obj.get_greeting_message()
+        greeting_message = self.pm_kisan_obj.get_greeting_message()
+        return [(None, greeting_message),]
 
 
     def clear_history(self, language):
@@ -131,7 +132,8 @@ class DomState:
     
     def text_to_speech(self, user_audio, history, language):
         try:
-            transcribed_audio = self.pm_kisan_obj.text_to_speech(user_audio, history, language) + [enable_btn,]*3
+            tts_reponse = self.pm_kisan_obj.text_to_speech(audio_file, history[-1][1], language)
+            transcribed_audio = [None, tts_reponse] + [enable_btn,]*3
         except AttributeError:
             raise gr.Error("Could not able to convert the response back into the audio format. Please try again later!")
         return transcribed_audio

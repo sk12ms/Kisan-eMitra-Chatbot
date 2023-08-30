@@ -45,7 +45,7 @@ class PM_KISAN:
 
     
     def get_greeting_message(self):
-        return [(None, constants_utils.GREETING_MESSAGE),]
+        return constants_utils.GREETING_MESSAGE
     
 
     # Interface to Upvote the answer
@@ -68,7 +68,8 @@ class PM_KISAN:
 
     # Interface to submit the query to chatbot
     def submit_bot_query(self, query, history):
-        history = self.langchain_utils_obj.submit_bot_query(query, history)
+        logger.info(f"Query: {query}")
+        history = history + [[query, ""]]
         return ["", history]
     
 
@@ -109,9 +110,9 @@ class PM_KISAN:
         return self.translator_utils_obj.get_asr_output(audio_file, language)
 
     
-    def text_to_speech(self, audio_file="x.mp3", history=[], language="English"):
+    def text_to_speech(self, audio_file="x.mp3", response="", language="English"):
         # 1st None in below return is to clear out the Recorded Audio from farmer
-        return [None, self.translator_utils_obj.text_to_speech(audio_file, history, language)]
+        return self.translator_utils_obj.text_to_speech(audio_file, response, language)
 
 
     # Interface to clear the chatbot history

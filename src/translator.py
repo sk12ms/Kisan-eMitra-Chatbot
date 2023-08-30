@@ -76,14 +76,13 @@ class TRANSLATOR:
             return response
     
 
-    def text_to_speech(self, audio_file, history, language='English', polly=polly):
+    def text_to_speech(self, audio_file, response, language='English', polly=polly):
         """
         Converts text to speech
         """
         logger.info(f"Converting Text-to-Speech into {language}...")
         logger.info(f"audio_file: {audio_file}")
 
-        response = history[-1][1]
         response = self._post_process_response_from_chatbot(response)
         logger.info(f"Response input to TTS model: {response}")
 

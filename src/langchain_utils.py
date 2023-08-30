@@ -469,16 +469,6 @@ class LANGCHAIN_UTILS:
         return response
     
 
-    def submit_bot_query(
-        self,
-        query,
-        history
-    ):
-        logger.info(f"Query: {query}")
-        history = history + [[query, ""]]
-        return history
-
-
     def get_bot_response(self,
         query,
         farmer_profile
