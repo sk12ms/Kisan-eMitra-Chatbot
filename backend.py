@@ -30,7 +30,7 @@ pm_kisan_obj = pm_kisan.PM_KISAN()
 def get_greeting_message():
     return pm_kisan_obj.get_greeting_message()
 
-@app.get("/get_most_frequent_queries"):
+@app.get("/get_most_frequent_queries")
 def get_most_frequent_queries():
     return constants_utils.MOST_FREQUENT_QUERIES
 
@@ -39,7 +39,7 @@ def clear_audios():
     return pm_kisan_obj.clear_audios()
 
 @app.get("/get_bot_response")
-def get_bot_response(query, language, farmer_sr_no=farmer_sr_no):
+def get_bot_response(query, language, farmer_sr_no: int=farmer_sr_no):
     return pm_kisan_obj.get_bot_response(
         [[query, ""]],
         language,

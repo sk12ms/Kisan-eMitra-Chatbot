@@ -124,6 +124,8 @@ class DomState:
     
     def get_asr_output(self, audio_file='x.mp3', language='English'):
         try:
+            if audio_file == None:
+                return ""
             return self.pm_kisan_obj.get_asr_output(audio_file, language)
         except AttributeError:
             raise gr.Error("Please provide a valid audio file. Please speak your query again.")
@@ -132,7 +134,7 @@ class DomState:
     
     def text_to_speech(self, user_audio, history, language):
         try:
-            tts_reponse = self.pm_kisan_obj.text_to_speech(audio_file, history[-1][1], language)
+            tts_reponse = self.pm_kisan_obj.text_to_speech(user_audio, history[-1][1], language)
             transcribed_audio = [None, tts_reponse] + [enable_btn,]*3
         except AttributeError:
             raise gr.Error("Could not able to convert the response back into the audio format. Please try again later!")
