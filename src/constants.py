@@ -179,6 +179,7 @@ MOST_FREQUENT_QUERIES = [
 DEFAULT_QUERY_INPUT_LANGUAGE = "English"
 # Supported Indian laguages for translating the English text to Indian language
 # NOTE: Add mappings here to add the support for any other Indic language
+# List of supported languages: https://py-googletrans.readthedocs.io/en/latest/#googletrans-languages
 INDIC_LANGUAGES = {
     "English": "en",
     "Hindi": "hi",
@@ -187,9 +188,11 @@ INDIC_LANGUAGES = {
     "Marathi": "mr",
     "Panjabi": "pa",
     "Bengali": "bn",
+    "Odia": "or",
     "Telugu": "te",
     "Tamil": "ta",
     "Malayalam": "ml",
+    "Nepali": "ne",
 }
 
 # Supported Indic languages for Text-to-Speech coversion
