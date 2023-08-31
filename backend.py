@@ -26,17 +26,17 @@ app.add_middleware(
 farmer_sr_no = 19877818
 pm_kisan_obj = pm_kisan.PM_KISAN()
 
+
 @app.get("/get_greeting_message")
 def get_greeting_message():
     return pm_kisan_obj.get_greeting_message()
 
+
 @app.get("/get_most_frequent_queries")
 def get_most_frequent_queries():
-    return constants_utils.MOST_FREQUENT_QUERIES
+    queries = constants_utils.MOST_FREQUENT_QUERIES
+    return [query[0] for query in queries]
 
-@app.get("/clear_audios")
-def clear_audios():
-    return pm_kisan_obj.clear_audios()
 
 @app.get("/get_bot_response")
 def get_bot_response(query, language, farmer_sr_no: int=farmer_sr_no):
@@ -46,17 +46,39 @@ def get_bot_response(query, language, farmer_sr_no: int=farmer_sr_no):
         farmer_sr_no
     )
 
+
 @app.get("/upvote_response")
 def upvote_response():
     return pm_kisan_obj.upvote_response()
+
 
 @app.get("/downvote_response")
 def downvote_response():
     return pm_kisan_obj.downvote_response()
 
+
 @app.get("/harmful_unethical_response")
 def harmful_unethical_response():
     return pm_kisan_obj.harmful_unethical_response()
+
+
+@app.get("/get_languages")
+def get_languages():
+    return list(constants_utils.INDIC_LANGUAGES.keys())
+
+
+@app.get("/get_translation")
+def get_translation(text: str, language: str):
+    return pm_kisan_obj.get_indic_google_translate(text, language)
+
+
+@app.get("/text_to_speech")
+def text_to_speech(user_audio, query, language):
+    try:
+        return pm_kisan_obj.text_to_speech(user_audio, query, language)
+    except (AttributeError, Exception):
+        return "We are not able to convert the response back into the audio format. Please try again later!"
+
 
 @app.get("/get_asr_output_local")
 def get_asr_output_local(audio_file: str="x.mp3", language: str="English"):
@@ -64,6 +86,7 @@ def get_asr_output_local(audio_file: str="x.mp3", language: str="English"):
         return pm_kisan_obj.get_asr_output(audio_file, language)
     except (AttributeError, Exception):
         return "Please provide a valid audio file. Please speak your query again."
+
 
 @app.post("/get_asr_output")
 def get_asr_output(audio_file: UploadFile, language: str="English"):
@@ -84,19 +107,3 @@ def get_asr_output(audio_file: UploadFile, language: str="English"):
         return pm_kisan_obj.get_asr_output(destination_path, language)
     except (AttributeError, Exception):
         return "Please provide a valid audio file. Please speak your query again."
-
-
-@app.get("/text_to_speech")
-def text_to_speech(user_audio, query, language):
-    try:
-        return pm_kisan_obj.text_to_speech(user_audio, query, language)
-    except (AttributeError, Exception):
-        return "Could not able to convert the response back into the audio format. Please try again later!"
-
-@app.get("/get_languages")
-def get_languages():
-    return list(constants_utils.INDIC_LANGUAGES.keys())
-
-@app.get("/get_translation")
-def get_translation(text: str, language: str):
-    return pm_kisan_obj.get_indic_google_translate(text, language)
