@@ -110,9 +110,9 @@ class PM_KISAN:
         return self.translator_utils_obj.get_asr_output(audio_file, language)
 
     
-    def text_to_speech(self, audio_file="x.mp3", response="", language="English"):
+    def text_to_speech(self, audio_file="x.mp3", response="", language="English", backend=False):
         # 1st None in below return is to clear out the Recorded Audio from farmer
-        return self.translator_utils_obj.text_to_speech(audio_file, response, language)
+        return self.translator_utils_obj.text_to_speech(audio_file, response, language, backend)
 
 
     # Interface to clear the chatbot history

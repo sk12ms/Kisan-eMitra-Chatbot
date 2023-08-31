@@ -1,5 +1,6 @@
 import os
 import re
+from pathlib import Path
 import src.constants as constants_utils
 from googletrans import Translator
 import openai
@@ -76,7 +77,7 @@ class TRANSLATOR:
             return response
     
 
-    def text_to_speech(self, audio_file, response, language='English', polly=polly):
+    def text_to_speech(self, audio_file, response, language='English', backend=False, polly=polly):
         """
         Converts text to speech
         """
@@ -97,7 +98,10 @@ class TRANSLATOR:
         response = polly.synthesize_speech(**synthesis_request)
         audio_stream = response['AudioStream']
 
-        filename = audio_file.split('/')[-2]
+        if backend:
+            filename = Path(audio_file).stem
+        else:
+            filename = audio_file.split('/')[-2]
         if not os.path.exists(constants_utils.audio_response_output_filepath):
             os.makedirs(constants_utils.audio_response_output_filepath)
         

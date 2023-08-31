@@ -39,7 +39,7 @@ def get_most_frequent_queries():
 
 
 @app.get("/get_bot_response")
-def get_bot_response(query, language, farmer_sr_no: int=farmer_sr_no):
+def get_bot_response(query, language="English", farmer_sr_no: int=farmer_sr_no):
     return pm_kisan_obj.get_bot_response(
         [[query, ""]],
         language,
@@ -68,20 +68,20 @@ def get_languages():
 
 
 @app.get("/get_translation")
-def get_translation(text: str, language: str):
+def get_translation(text: str, language: str="Hindi"):
     return pm_kisan_obj.get_indic_google_translate(text, language)
 
 
 @app.get("/text_to_speech")
-def text_to_speech(user_audio, query, language):
+def text_to_speech(user_audio, query, language="English"):
     try:
-        return pm_kisan_obj.text_to_speech(user_audio, query, language)
+        return pm_kisan_obj.text_to_speech(user_audio, query, language, backend=True)
     except (AttributeError, Exception):
         return "We are not able to convert the response back into the audio format. Please try again later!"
 
 
 @app.get("/get_asr_output_local")
-def get_asr_output_local(audio_file: str="x.mp3", language: str="English"):
+def get_asr_output_local(audio_file: str, language: str="English"):
     try:
         return pm_kisan_obj.get_asr_output(audio_file, language)
     except (AttributeError, Exception):
