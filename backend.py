@@ -3,7 +3,7 @@ import warnings
 
 import src.constants as constants_utils
 import src.pm_kisan as pm_kisan
-from fastapi import FastAPI
+from fastapi import FastAPI, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 
 os.environ["CURL_CA_BUNDLE"] = ""
@@ -58,18 +58,39 @@ def downvote_response():
 def harmful_unethical_response():
     return pm_kisan_obj.harmful_unethical_response()
 
-@app.get("/get_asr_output")
-def get_asr_output(audio_file: str="x.mp3", language: str="English"):
+@app.get("/get_asr_output_local")
+def get_asr_output_local(audio_file: str="x.mp3", language: str="English"):
     try:
         return pm_kisan_obj.get_asr_output(audio_file, language)
-    except AttributeError:
+    except (AttributeError, Exception):
         return "Please provide a valid audio file. Please speak your query again."
+
+@app.post("/get_asr_output")
+def get_asr_output(audio_file: UploadFile, language: str="English"):
+    try:
+        if not os.path.exists(constants_utils.TEXT_TO_SPEECH_AUDIO_PATH):
+            os.mkdir(constants_utils.TEXT_TO_SPEECH_AUDIO_PATH)
+
+        destination_path = os.path.join(constants_utils.TEXT_TO_SPEECH_AUDIO_PATH, audio_file.filename)
+        try:
+            contents = audio_file.file.read()
+            with open(destination_path, "wb") as f:
+                f.write(contents)
+        except Exception:
+            return f"There was an error uploading the file {file.filename}"
+        finally:
+            audio_file.file.close()
+
+        return pm_kisan_obj.get_asr_output(destination_path, language)
+    except (AttributeError, Exception):
+        return "Please provide a valid audio file. Please speak your query again."
+
 
 @app.get("/text_to_speech")
 def text_to_speech(user_audio, query, language):
     try:
         return pm_kisan_obj.text_to_speech(user_audio, query, language)
-    except AttributeError:
+    except (AttributeError, Exception):
         return "Could not able to convert the response back into the audio format. Please try again later!"
 
 @app.get("/get_languages")

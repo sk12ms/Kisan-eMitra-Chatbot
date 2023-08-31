@@ -197,6 +197,7 @@ TEXT_TO_SPEECH_INDIC_LANGUAGES = {
     "English": "en-IN",
     "Hindi": "hi-IN",
 }
+TEXT_TO_SPEECH_AUDIO_PATH = os.path.join(root_dir, "audio_input")
 
 
 # AWS / S3 flags
