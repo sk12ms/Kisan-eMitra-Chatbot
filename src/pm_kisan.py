@@ -78,7 +78,7 @@ class PM_KISAN:
         query = history[-1][0]
         logger.info(f"Query: {query}")
         
-        if len(query.strip()) == 0:
+        if not query or len(query.strip()) == 0:
             logger.warning(f"Empty query!")
             response = constants_utils.ERROR_CODES["EMPTY_QUERY_ERROR"][1]
         else:

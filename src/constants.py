@@ -18,25 +18,16 @@ golden_dataset_filename = "Golden_records_grievances_Updated_19th-June.xlsx"
 # Grievance report dataset
 grievance_report_filename = "05-31-2023-09:49:25::Grievance_Report.csv"
 
-# Alpaca Cleaned dataset file location - for fine-tuning LLM
-# NOTE: Alpaca cleaned data downloaded from: https://github.com/gururise/AlpacaDataCleaned/blob/main/alpaca_data_cleaned.json
-alpaca_data_cleaned_filepath = "data/alpaca_data_cleaned.json"
-
 
 ######## PM Kisan application level flags #########
 
 
 
 ######## LLM Model #########
-llm_model_type = "gpt-3.5"
 LLM_GPT_MODEL_NAME = "gpt-3.5-turbo"
 LLM_RESPONSE_MAX_TOKENS = 512
 LLM_VOICE_MODEL_NAME = "whisper-1"
 LLM_QUERY_INTENT_DETECTION_MODEL_NAME = "facebook/bart-large-mnli"
-llm_original_model_name = "tiiuae/falcon-7b-instruct"
-llm_finetuned_model_name = "tiiuae/falcon-7b"
-llm_model_checkpoint = "/home/users/chintan/falcontune/falcontune/falcon_peft_checkpoints/checkpoint-250"
-#llm_model_checkpoint = "/home/users/chintan/falcontune/falcontune/falcon_peft_checkpoints_2023-06-21-12-28-19/checkpoint-250"
 max_new_tokens = 250
 temperature = 0.5
 top_p = 0.9
@@ -62,6 +53,18 @@ If you are not satisfied, please contact on the PM Kisan Samman Nidhi helpline n
 GREETING_MESSAGE_AFTER_1st_QUERY = """
 Dear Beneficiary, thank you for reaching out to us! In order to provide you with the correct resolution, we kindly request you to provide your Aadhaar number, PM Kisan ID or Mobile number.
 """
+
+TEMPLATE = """
+    Assistant is a large language model.
+
+    Assistant is designed to be able to assist with a wide range of tasks, from answering simple questions to providing in-depth explanations and discussions on a wide range of topics. As a language model, Assistant is able to generate human-like text based on the input it receives, allowing it to engage in natural-sounding conversations and provide responses that are coherent and relevant to the topic at hand.
+
+    Assistant is constantly learning and improving, and its capabilities are constantly evolving. It is able to process and understand large amounts of text, and can use this knowledge to provide accurate and informative responses to a wide range of questions. Additionally, Assistant is able to generate its own text based on the input it receives, allowing it to engage in discussions and provide explanations and descriptions on a wide range of topics.
+
+    Overall, Assistant is a powerful tool that can help with a wide range of tasks and provide valuable insights and information on a wide range of topics. Whether you need help with a specific question or just want to have a conversation about a particular topic, Assistant is here to assist.
+
+    Question: {human_input}
+    Chatbot:"""
 
 
 # Query intent types. We can have multiple class labels for a single query and handle it in the query intent detection.
@@ -129,6 +132,25 @@ QUERY_TYPES = [
     # "Marked as dead",
     # "Marked as deceased",
     "Marked as inactive",
+]
+
+
+INVALID_QUERY_TYPES = [   
+    # Invalid/Junk queries
+    "aaa",
+    "abc",
+    "123",
+
+    # Greetings
+    "Hi",
+    "Hey",
+    "Namaste",
+    "Welcome",
+    "How are you",
+    "Good morning",
+    "Good night",
+    "Good Bye",
+    "What do you do",
 ]
 
 

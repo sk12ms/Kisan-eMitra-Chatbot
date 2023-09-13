@@ -1,5 +1,3 @@
-from langchain.chains.summarize import load_summarize_chain
-from langchain.docstore.document import Document
 from langchain import HuggingFacePipeline
 from transformers import AutoTokenizer, AutoModelForCausalLM, pipeline
 import torch
@@ -27,17 +25,6 @@ warnings.filterwarnings('ignore')
 
 class LANGCHAIN_UTILS:
     def __init__(self):
-        self.template = """Assistant is a large language model.
-
-            Assistant is designed to be able to assist with a wide range of tasks, from answering simple questions to providing in-depth explanations and discussions on a wide range of topics. As a language model, Assistant is able to generate human-like text based on the input it receives, allowing it to engage in natural-sounding conversations and provide responses that are coherent and relevant to the topic at hand.
-
-            Assistant is constantly learning and improving, and its capabilities are constantly evolving. It is able to process and understand large amounts of text, and can use this knowledge to provide accurate and informative responses to a wide range of questions. Additionally, Assistant is able to generate its own text based on the input it receives, allowing it to engage in discussions and provide explanations and descriptions on a wide range of topics.
-
-            Overall, Assistant is a powerful tool that can help with a wide range of tasks and provide valuable insights and information on a wide range of topics. Whether you need help with a specific question or just want to have a conversation about a particular topic, Assistant is here to assist.
-
-            Question: {human_input}
-            Chatbot:"""
-
         # Clear CUDA cache
         torch.cuda.empty_cache()
 
@@ -46,69 +33,6 @@ class LANGCHAIN_UTILS:
                 "zero-shot-classification",
                 model=constants_utils.LLM_QUERY_INTENT_DETECTION_MODEL_NAME,
             )
-
-        if constants_utils.llm_model_type == "fine-tuned":
-            # Load Finetuned LLM
-            self.load_finetuned_llm()
-        elif constants_utils.llm_model_type == "falcon-original":
-            # Load Original LLM
-            self.load_original_llm()
-
-
-    def load_finetuned_llm(self):
-        # Initialize Custom LLM
-        self.model_name = constants_utils.llm_finetuned_model_name
-        from transformers import BitsAndBytesConfig
-        from peft import (
-            prepare_model_for_kbit_training,
-            PeftModel
-        )
-
-        bnb_config = BitsAndBytesConfig(
-            load_in_4bit=True,
-            bnb_4bit_quant_type="nf4",
-            bnb_4bit_compute_dtype="bfloat16",
-            bnb_4bit_use_double_quant=False,
-        )
-
-        self.tokenizer = AutoTokenizer.from_pretrained(constants_utils.llm_finetuned_model_name)
-        model = AutoModelForCausalLM.from_pretrained(
-            constants_utils.llm_finetuned_model_name, quantization_config=bnb_config, device_map="auto", trust_remote_code=True
-        )
-        model = prepare_model_for_kbit_training(model, use_gradient_checkpointing=False)
-        
-        self.llm = PeftModel.from_pretrained(model, constants_utils.llm_model_checkpoint)
-
-
-    def load_original_llm(self):
-        # Initialize Custom LLM
-        self.model_name = constants_utils.llm_original_model_name
-        
-        self.tokenizer = AutoTokenizer.from_pretrained(self.model_name)
-        
-        self.model = AutoModelForCausalLM.from_pretrained(
-            self.model_name,
-            trust_remote_code=True,
-            torch_dtype=torch.bfloat16,
-            device_map="auto",
-        )
-
-        self.pipeline = pipeline(
-            "text-generation", # task
-            model=self.model,
-            tokenizer=self.tokenizer,
-            torch_dtype=torch.bfloat16,
-            trust_remote_code=True,
-            # load_in_4bit=True,
-            device_map="auto",
-            max_length=200,
-            do_sample=True,
-            top_k=10,
-            num_return_sequences=1,
-            eos_token_id=self.tokenizer.eos_token_id
-        )
-
-        self.llm = HuggingFacePipeline(pipeline=pipeline, model_kwargs={'temperature': 0})
 
 
     # Get the pre-context for the given beneficiary_id. Context comes from DB.
@@ -119,15 +43,10 @@ class LANGCHAIN_UTILS:
         pass
 
     
-    # Get the context for the query. Context can come from DB or KB.
-    def get_context_from_db(self, query):
-        return f"Human: {query}"
-
-    
     def get_llm_chain(self):
         prompt = PromptTemplate(
             input_variables=["human_input"],
-            template=self.template
+            template=constants_utils.TEMPLATE
         )
 
         memory = ConversationBufferWindowMemory(k=3, return_messages=True, memory_key="chat_history",ai_prefix = "Chatbot")
@@ -147,101 +66,14 @@ class LANGCHAIN_UTILS:
 
         query_intent = ""
 
-        # With Open-source LLM
-        if constants_utils.LLM_QUERY_INTENT_DETECTION_MODEL_NAME == "facebook/bart-large-mnli":
-            # Detect query intent. Classifier always returns the lables in descending order of the relevancy score.
-            query_intent = self.classifier(query, constants_utils.QUERY_TYPES)
-            logger.info(f"Query intent with all labels: {query_intent}")
-            query_intent = query_intent["labels"][0]
+        QUERY_TYPES = constants_utils.QUERY_TYPES[:]
+        QUERY_TYPES.extend(constants_utils.INVALID_QUERY_TYPES[:])
+        # Detect query intent. Classifier always returns the lables in descending order of the relevancy score.
+        query_intent = self.classifier(query, QUERY_TYPES)
         
-        # With Closed-source Paid LLM
-        elif constants_utils.LLM_QUERY_INTENT_DETECTION_MODEL_NAME == "gpt-3.5-turbo":
-            conversations = [
-                {"role": "system", "content": "You are a helpful AI assistant. You are supposed to detect the type of the query. Categorise query into any one of these categories: ['Installment not received', 'Gender correction', 'Account number is not correct', 'Farmer Profile correction', 'Surrender']. If the detected intent is not present in the list of categories, reply that I can't detect the intent."},
-                
-                # Installment not received type of queries
-                {"role": "user", "content": "My Installment is pending"},
-                {"role": "assistant", "content": "Installment not received"},
-                
-                {"role": "user", "content": "My bank account not receiving installment amount"},
-                {"role": "assistant", "content": "Installment not received"},
-
-                {"role": "user", "content": "I have not received my Installment"},
-                {"role": "assistant", "content": "Installment not received"},
-
-                
-                # Name correction as per Aadhar
-                {"role": "user", "content": "I want to update the name as per Aadhar"},
-                {"role": "assistant", "content": "Name correction"},
-
-                
-                # Farmer profile correction
-                {"role": "user", "content": "Correct my e-KYC account"},
-                {"role": "assistant", "content": "Farmer Profile correction"},
-
-                {"role": "user", "content": "I want to update my DOB in PM Kisan as per my DOB in Aadhaar"},
-                {"role": "assistant", "content": "Farmer Profile correction"},
-
-                
-                # Gender correction type of queries
-                {"role": "user", "content": "Installment not received as Gender is incorrect"},
-                {"role": "assistant", "content": "Gender correction"},
-
-                {"role": "user", "content": "Wrongly Mentioned Gender as Male"},
-                {"role": "assistant", "content": "Gender correction"},
-
-                {"role": "user", "content": "Correct Gender is not showing"},
-                {"role": "assistant", "content": "Gender correction"},
-
-                {"role": "user", "content": "Change my Gender Male to Female"},
-                {"role": "assistant", "content": "Gender correction"},
-
-                {"role": "user", "content": "As per Aadhar My Gender is Female, Correct my gender"},
-                {"role": "assistant", "content": "Gender correction"},
-
-                {"role": "user", "content": "Mistakenly entered gender as Female"},
-                {"role": "assistant", "content": "Gender correction"},
-                
-                
-                # Account number is not correct type of queries
-                {"role": "user", "content": "Account Number changed but still showing old account"},
-                {"role": "assistant", "content": "Account number is not correct"},
-
-                {"role": "user", "content": "My PM Kisan benefit is going in the wrong account"},
-                # {"role": "assistant", "content": "Account number is not correct"},
-                {"role": "assistant", "content": "Payment credited to wrong bank account"},
-
-                
-                # Surrender type of queries
-                {"role": "user", "content": "I am not a Farmer, I want to Surrender my PM Kisan Benefit"},
-                {"role": "assistant", "content": "Surrender"},
-                
-                {"role": "user", "content": "I don’t want the benefit of the PM Kisan Scheme"},
-                {"role": "assistant", "content": "Surrender"},
-
-                {"role": "user", "content": "I am not Eligible for PM Kisan Scheme, I want to Surrender my PM Kisan Benefit"},
-                {"role": "assistant", "content": "Surrender"},
-            ]
-
-            conversations.append({"role": "user", "content": query})
-
-            # record the time before the request is sent
-            start_time = time.time()
-            
-            # Call LLM API to detect the type/intent/category
-            # TODO: Need to deprecate using OpenAI's API and use the in-house fine-tune open-source LLM
-            query_intent = openai.ChatCompletion.create(
-                model=constants_utils.LLM_GPT_MODEL_NAME,
-                messages=conversations,
-                temperature=0,
-            ).choices[0].message.content
-
-            # calculate the time it took to receive the response
-            response_time = time.time() - start_time
-            logger.info(f"Response received {response_time:.2f} seconds after the request to API")
-
-            conversations.append({"role": "assistant", "content": query_intent})
-
+        logger.info(f"Query intent with all labels: {query_intent}")
+        query_intent = query_intent["labels"][0]
+        
         logger.info(f"Intent of the query: {query_intent}")
         return query_intent
     
@@ -274,7 +106,10 @@ class LANGCHAIN_UTILS:
         beneficiary_status = farmer_profile["BeneficiaryStatus"]
 
         # Some of the query response depends directly on the query intent like Surrender, Gender correction, Aadhar details correction, Farmer Profile correction - for these kind of queries, we do NOT need the reasoning to be checked from DB
-        if query_intent in ["Surrender", "Don’t want benefit", "Give up benefit", "Close account"]:
+        if query_intent in constants_utils.INVALID_QUERY_TYPES:
+            response = query_response_template.QUERY_RESPONSE_TEMPLATE["Invalid query response"]
+
+        elif query_intent in ["Surrender", "Don’t want benefit", "Give up benefit", "Close account"]:
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Surrender"]
         
         elif query_intent in ["Farmer dead, close account", "Beneficiary become dead"]:

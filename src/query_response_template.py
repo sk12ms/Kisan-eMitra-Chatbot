@@ -217,4 +217,8 @@ QUERY_RESPONSE_TEMPLATE = {
 
     # Default response if none of the above intents
     "Default response": "Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. For information regarding the PM Kisan scheme and exclusion criteria, please visit https://pmkisan.gov.in/. If you are not satisfied, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. If you are still not satisfied, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
+
+    
+    # Response for invalid queries like greeting messages, junk characters, etc.
+    "Invalid query response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below."
 }
