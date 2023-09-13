@@ -130,3 +130,17 @@ class PM_KISAN:
         return self.translator_utils_obj.get_indic_google_translate(
             eng_ans, language
         )
+    
+
+    def click_handler_for_language_selection(self, history, language):
+        logger.info(f"Selected language: {language}")
+        translated_history = []
+        for hist in history:
+            query = ""
+            response = ""
+            if hist[0]:
+                query = self.get_indic_google_translate(hist[0], language)
+            if hist[1]:
+                response = self.get_indic_google_translate(hist[1], language)
+            translated_history.append([query, response])
+        return translated_history

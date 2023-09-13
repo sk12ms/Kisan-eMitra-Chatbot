@@ -141,8 +141,8 @@ class DomState:
         return transcribed_audio
 
     
-    def click_handler_for_language_selection(self, language):
-        return self.clear_history(language)
+    def click_handler_for_language_selection(self, history, language):
+        return [self.pm_kisan_obj.click_handler_for_language_selection(history, language)] + [disable_btn,]*3
 
 
 
@@ -258,8 +258,8 @@ def build_demo():
             # Automatically change the current session language upon change in the language selection
             language.change(
                 dom.click_handler_for_language_selection,
-                [language],
-                [transcribed_query, chatbot] + btn_list
+                [chatbot, language],
+                [chatbot] + btn_list
             )
 
 
@@ -331,8 +331,8 @@ def build_demo():
             # Automatically change the current session language upon change in the language selection
             language.change(
                 dom.click_handler_for_language_selection,
-                [language],
-                [query, chatbot] + btn_list
+                [chatbot, language],
+                [chatbot] + btn_list
             )
 
 
