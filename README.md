@@ -94,4 +94,7 @@ outcome data to improve their performance over time.
                 'http://127.0.0.1:8080/get_bot_response?query=how%20to%20surrender%20pm%20kisan%20benefit%3F&language=English&farmer_sr_no=19877818' \
             -H 'accept: application/json'
         ```
-    - Sample request url: `http://127.0.0.1:8080/get_bot_response?query=how%20to%20surrender%20pm%20kisan%20benefit%3F&language=English&farmer_sr_no=19877818`
+    - Sample request url:
+        ```
+            http://127.0.0.1:8080/get_bot_response?query=how%20to%20surrender%20pm%20kisan%20benefit%3F&language=English&farmer_sr_no=19877818
+        ```
