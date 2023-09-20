@@ -10,8 +10,8 @@ os.environ["CURL_CA_BUNDLE"] = ""
 warnings.filterwarnings("ignore")
 
 origins = [
-    "http://localhost",
-    "http://localhost:8080",
+    "http://0.0.0.0",
+    "http://0.0.0.0:8080",
 ]
 
 app = FastAPI()
@@ -100,7 +100,7 @@ def get_asr_output(audio_file: UploadFile, language: str="English"):
             with open(destination_path, "wb") as f:
                 f.write(contents)
         except Exception:
-            return f"There was an error uploading the file {file.filename}"
+            return f"There was an error uploading the file {audio_file.filename}"
         finally:
             audio_file.file.close()
 
