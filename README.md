@@ -81,8 +81,8 @@ outcome data to improve their performance over time.
 
 
 # How to test FastAPI based backend
-- Run: `uvicorn backend:app --port 8080`
-- Open the web browser and hit this url: `http://127.0.0.1:8080/docs`
+- Run: `uvicorn backend:app --port 8080 --host 0.0.0.0`
+- Open the web browser and hit this url: `http://0.0.0.0:8080/docs`
 - You can test any API
     - For ex: to test the `get_bot_response` api
         - Click on `Try it out` button
@@ -91,10 +91,10 @@ outcome data to improve their performance over time.
     - Sample Curl request:
         ```
             curl -X 'GET' \
-                'http://127.0.0.1:8080/get_bot_response?query=how%20to%20surrender%20pm%20kisan%20benefit%3F&language=English&farmer_sr_no=19877818' \
+                'http://0.0.0.0:8080/get_bot_response?query=how%20to%20surrender%20pm%20kisan%20benefit%3F&language=English&farmer_sr_no=19877818' \
             -H 'accept: application/json'
         ```
     - Sample request url:
         ```
-            http://127.0.0.1:8080/get_bot_response?query=how%20to%20surrender%20pm%20kisan%20benefit%3F&language=English&farmer_sr_no=19877818
+            http://0.0.0.0:8080/get_bot_response?query=how%20to%20surrender%20pm%20kisan%20benefit%3F&language=English&farmer_sr_no=19877818
         ```
