@@ -9,10 +9,7 @@ from fastapi.middleware.cors import CORSMiddleware
 os.environ["CURL_CA_BUNDLE"] = ""
 warnings.filterwarnings("ignore")
 
-origins = [
-    "http://0.0.0.0",
-    "http://0.0.0.0:8080",
-]
+origins = ["*"]
 
 app = FastAPI()
 app.add_middleware(
