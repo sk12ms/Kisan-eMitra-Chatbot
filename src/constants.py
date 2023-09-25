@@ -33,6 +33,7 @@ temperature = 0.5
 top_p = 0.9
 do_sample = True
 LAST_N_HISTORY = 5      # Last N query-response to store in the history per session
+CHATBOT_STREAMING_SLEEP_TIME = 0.005
 
 # Greeting message on farmer login and launch of the chatbot
 GREETING_MESSAGE = """

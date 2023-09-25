@@ -52,7 +52,7 @@ class DomState:
         # Stream response like ChatGPT
         for char in response:
             history[-1][1] += char
-            time.sleep(0.01)
+            time.sleep(constants_utils.CHATBOT_STREAMING_SLEEP_TIME)
             yield [history] + [enable_btn,]*3
     
 
@@ -69,7 +69,7 @@ class DomState:
         # Stream response like ChatGPT
         for char in response:
             history[-1][1] += char
-            time.sleep(0.01)
+            time.sleep(constants_utils.CHATBOT_STREAMING_SLEEP_TIME)
             yield [_, history] + [enable_btn,]*3
     
 
