@@ -1,18 +1,11 @@
-import logging
-import random
 import warnings
 
 import src.constants as constants_utils
 import src.farmer_profile as farmer_profile_utils
 import src.langchain_utils as langchain_utils
 import src.translator as translator_utils
-
-logging.basicConfig(
-    format="%(asctime)s %(levelname)s [%(name)s] %(message)s",
-    level=logging.INFO,
-    datefmt="%Y-%m-%d %H:%M:%S",
-)
-logger = logging.getLogger(__name__)
+from src.logger_utils import logger
+logger = logger.getLogger(__name__)
 
 warnings.filterwarnings("ignore")
 

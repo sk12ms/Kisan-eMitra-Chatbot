@@ -4,14 +4,8 @@ import time
 import random
 import src.pm_kisan as pm_kisan
 import src.constants as constants_utils
-
-import logging
-logging.basicConfig(
-    format="%(asctime)s %(levelname)s [%(name)s] %(message)s",
-    level=logging.INFO,
-    datefmt="%Y-%m-%d %H:%M:%S"
-)
-logger = logging.getLogger(__name__)
+from src.logger_utils import logger
+logger = logger.getLogger(__name__)
 
 import warnings
 warnings.filterwarnings('ignore')

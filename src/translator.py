@@ -8,13 +8,8 @@ from pydub import AudioSegment
 import boto3
 polly = boto3.client('polly', region_name=constants_utils.REGION_NAME)
 
-import logging
-logging.basicConfig(
-    format="%(asctime)s %(levelname)s [%(name)s] %(message)s",
-    level=logging.INFO,
-    datefmt="%Y-%m-%d %H:%M:%S"
-)
-logger = logging.getLogger(__name__)
+from src.logger_utils import logger
+logger = logger.getLogger(__name__)
 
 
 class TRANSLATOR:

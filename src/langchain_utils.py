@@ -1,19 +1,10 @@
-from langchain import HuggingFacePipeline
-from transformers import AutoTokenizer, AutoModelForCausalLM, pipeline
+from transformers import pipeline
 import torch
 from langchain import PromptTemplate, LLMChain
 from langchain.memory import ConversationBufferWindowMemory
-import openai
 
-import  time
-import logging
-logging.basicConfig(
-    format="%(asctime)s %(levelname)s [%(name)s] %(message)s",
-    level=logging.INFO,
-    datefmt="%Y-%m-%d %H:%M:%S"
-)
-logger = logging.getLogger(__name__)
-
+from src.logger_utils import logger
+logger = logger.getLogger(__name__)
 import src.constants as constants_utils
 import src.query_response_template as query_response_template
 

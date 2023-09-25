@@ -2,13 +2,8 @@ import re
 from urllib.parse import urlparse
 import pandas as pd
 
-import logging
-logging.basicConfig(
-    format="%(asctime)s %(levelname)s [%(name)s] %(message)s",
-    level=logging.INFO,
-    datefmt="%Y-%m-%d %H:%M:%S",
-)
-logger = logging.getLogger(__name__)
+from src.logger_utils import logger
+logger = logger.getLogger(__name__)
 
 
 class UTILS:

@@ -1,19 +1,10 @@
-import glob
-import logging
 import os
 import pandas as pd
-import json
-import warnings
 
-import constants as constants_utils
-import utils as utils
-
-logging.basicConfig(
-    format="%(asctime)s %(levelname)s [%(name)s] %(message)s",
-    level=logging.INFO,
-    datefmt="%Y-%m-%d %H:%M:%S",
-)
-logger = logging.getLogger(__name__)
+import src.constants as constants_utils
+import src.utils as utils
+from src.logger_utils import logger
+logger = logger.getLogger(__name__)
 
 
 class DATA_LOADER:
