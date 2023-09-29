@@ -87,7 +87,7 @@ class LANGCHAIN_UTILS:
         return response
     
 
-    def get_query_response(self, query: str, query_intent: str, farmer_profile):
+    def get_query_response(self, query_intent: str, farmer_profile):
         logger.info(f"Generating query response using templates...")
         logger.info(f"Farmer profile: {farmer_profile}")
 
@@ -296,18 +296,15 @@ class LANGCHAIN_UTILS:
     
 
     def get_bot_response(self,
-        query,
+        query_intent,
         farmer_profile
     ):
         # logger.info(f"Generating response from machine IP: {request.client.host}")
         logger.info(f"Getting response from the chatbot...")
-        logger.info(f"Query: {query}")
-        
-        # Detect intent of the query
-        query_intent = self.detect_query_intent(query)
+        logger.info(f"Query Intent: {query_intent}")
 
         # Get the Query response based on the Farmer profile metadata available from DB
-        response = self.get_query_response(query, query_intent, farmer_profile)
+        response = self.get_query_response(query_intent, farmer_profile)
 
         if "do not know" in response.lower() or "don't know" in response.lower():
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["Default response"]

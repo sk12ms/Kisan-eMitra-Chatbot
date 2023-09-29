@@ -35,6 +35,11 @@ def get_most_frequent_queries():
     return [query[0] for query in queries]
 
 
+@app.get("/detect_query_intent")
+def detect_query_intent(query):
+    return pm_kisan_obj.detect_query_intent(query)
+
+
 @app.get("/get_bot_response")
 def get_bot_response(query, language="English", farmer_sr_no: int=farmer_sr_no):
     return pm_kisan_obj.get_bot_response(
