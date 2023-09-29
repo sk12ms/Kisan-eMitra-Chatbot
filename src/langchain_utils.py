@@ -1,7 +1,4 @@
 from transformers import pipeline
-import torch
-from langchain import PromptTemplate, LLMChain
-from langchain.memory import ConversationBufferWindowMemory
 
 from src.logger_utils import logger
 logger = logger.getLogger(__name__)
@@ -11,14 +8,9 @@ import src.query_response_template as query_response_template
 import warnings
 warnings.filterwarnings('ignore')
 
-# Voice assistant: https://python.langchain.com/en/latest/use_cases/chatbots/voice_assistant.html
-
 
 class LANGCHAIN_UTILS:
     def __init__(self):
-        # Clear CUDA cache
-        torch.cuda.empty_cache()
-
         if constants_utils.LLM_QUERY_INTENT_DETECTION_MODEL_NAME == "facebook/bart-large-mnli":
             self.classifier = pipeline(
                 "zero-shot-classification",
@@ -29,11 +21,8 @@ class LANGCHAIN_UTILS:
     def detect_query_intent(self, query):
         logger.info(f"Detecting intent/type/category of the query...")
 
-        query_intent = ""
-
-        QUERY_TYPES = list(constants_utils.QUERY_TYPES.keys())
         # Detect query intent. Classifier always returns the lables in descending order of the relevancy score.
-        query_intent = self.classifier(query, QUERY_TYPES)
+        query_intent = self.classifier(query, list(constants_utils.QUERY_TYPES.keys()))
         
         logger.info(f"Query intent with all labels: {query_intent}")
         query_intent = query_intent["labels"][0]
