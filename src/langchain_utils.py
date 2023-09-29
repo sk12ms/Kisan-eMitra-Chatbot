@@ -24,7 +24,7 @@ class LANGCHAIN_UTILS:
         # Detect query intent. Classifier always returns the lables in descending order of the relevancy score.
         query_intent = self.classifier(query, list(constants_utils.QUERY_TYPES.keys()))
         
-        logger.info(f"Query intent with all labels: {query_intent}")
+        logger.info(f"Query intent with all labels and their scores: {dict(zip(query_intent['labels'], query_intent['scores']))}")
         query_intent = query_intent["labels"][0]
 
         # Extract the final label
