@@ -96,7 +96,7 @@ class PM_KISAN:
             query_intent = self.detect_query_intent(query)
 
             # Get chatbot response
-            response = self.langchain_utils_obj.get_bot_response(query, query_intent, farmer_profile)
+            response = self.langchain_utils_obj.get_bot_response(query_intent, farmer_profile)
         
         # Translate English response to the Indic language
         if language != "English":

@@ -366,24 +366,10 @@ if __name__ == "__main__":
     )
 
     parser.add_argument(
-        "--controller-url",
-        type=str,
-        default="http://localhost:21001",
-        help="The address of the controller.",
-    )
-
-    parser.add_argument(
         "--concurrency-count",
         type=int,
         default=10,
         help="The concurrency count of the gradio queue.",
-    )
-
-    parser.add_argument(
-        "--gradio-auth-path",
-        type=str,
-        help='Set the gradio authentication file path. The file should contain one or more user:password pairs in this format: "u1:p1,u2:p2,u3:p3"',
-        default=None,
     )
 
     args = parser.parse_args()

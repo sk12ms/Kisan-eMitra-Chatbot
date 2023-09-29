@@ -69,90 +69,92 @@ TEMPLATE = """
 
 
 # Query intent types. We can have multiple class labels for a single query and handle it in the query intent detection.
-QUERY_TYPES = [
+QUERY_TYPES = {
     # Installment pending, not received, payment issues
-    "Installment not received",
-    # "Payment status not known",
-    "Payment credited to wrong bank account",
-    "Bank account closed, blocked, or frozen",
-    "Bank account frozen",
-    "Bank account blocked",
-    "Bank account closed",
+    "Installment not received": "Installment not received",
+    # "Payment status not known": "Payment status not known",
+    "Payment credited to wrong bank account": "Payment credited to wrong bank account",
+    "Bank account closed, blocked, or frozen": "Bank account closed, blocked, or frozen",
+    "Bank account frozen": "Bank account closed, blocked, or frozen",
+    "Bank account blocked": "Bank account closed, blocked, or frozen",
+    "Bank account closed": "Bank account closed, blocked, or frozen",
 
     # Update KYC (Farmer profile correction)
-    "Update name as per aadhar",
-    "Name correction",
-    "Wrong name",
-    "Incorrect name",
-    "Date of birth correction",
-    "DOB correction",
-    "e-KYC correction",
-    "change or update ekyc",
+    "Update name as per aadhar": "Name Correction Required",
+    "Name correction": "Name Correction Required",
+    "Wrong name": "Name Correction Required",
+    "Incorrect name": "Name Correction Required",
+
+    # DOB correction
+    "Date of birth correction": "DOB Correction Required",
+    "DOB correction": "DOB Correction Required",
+    
+    # e-KYC correction
+    "e-KYC correction": "e-KYC Correction Required",
+    "change or update ekyc": "e-KYC Correction Required",
 
     # Gender correction
-    "Gender correction",
-    "Gender not correct",
-    "Gender wrong",
-    "Change gender",
-    "Update gender",
-
-    # Bank account number correction
-    "Account number is not correct",
-    "Bank account details correction",
-
-    # Bank account not linked with Aadhar
-    "Bank account not linked with aadhaar",
-    "Bank account not enabled for DBT",
-    "Beneficiary rejected by bank or PFMS",
-    "Beneficiary rejected by bank",
-    "Beneficiary rejected by PFMS",
-
-    # Surrender
-    "Surrender",
-    "Don’t want benefit",
-    "Give up benefit",
-    "Close account",
-    "Farmer dead, close account",
-    "Beneficiary become dead",
+    "Gender correction": "Gender Correction Required",
+    "Gender not correct": "Gender Correction Required",
+    "Gender wrong": "Gender Correction Required",
+    "Change gender": "Gender Correction Required",
+    "Update gender": "Gender Correction Required",
 
     # Mobile number correction
-    "Mobile or contact number correction",
-    "Wrong mobile or contact number",
-    "Change or update mobile number",
-    "Change or update contact number",
-    "Mobile or contact number mistake",
+    "Mobile or contact number correction": "Mobile Correction Required",
+    "Wrong mobile or contact number": "Mobile Correction Required",
+    "Change or update mobile number": "Mobile Correction Required",
+    "Change or update contact number": "Mobile Correction Required",
+    "Mobile or contact number mistake": "Mobile Correction Required",
+
+    # Bank account number correction
+    "Account number is not correct": "Bank account Correction Required",
+    "Bank account details correction": "Bank account Correction Required",
+
+    # Bank account not linked with Aadhar
+    "Bank account not linked with aadhaar": "Bank account not linked with aadhaar",
+    "Bank account not enabled for DBT": "Bank account not enabled for DBT",
+    "Beneficiary rejected by bank or PFMS": "Beneficiary rejected by PFMS or Bank",
+    "Beneficiary rejected by bank": "Beneficiary rejected by PFMS or Bank",
+    "Beneficiary rejected by PFMS": "Beneficiary rejected by PFMS or Bank",
+
+    # Surrender
+    "Surrender": "Surrender",
+    "Don’t want benefit": "Surrender",
+    "Give up benefit": "Surrender",
+    "Close account": "Surrender",
+    "Farmer dead, close account": "Account Holder Expired",
+    "Beneficiary become dead": "Account Holder Expired",
 
     # Land verification pending
-    "Land verification pending",
+    "Land verification pending": "Land verification pending",
 
     # Rejection
-    "Registration rejected",
+    "Registration rejected": "Registration rejected",
 
     # Eligible / Ineligible
-    "Marked as ineligible",
-    # "Marked as dead",
-    # "Marked as deceased",
-    "Marked as inactive",
-]
-
-
-INVALID_QUERY_TYPES = [   
+    "Marked as ineligible": "Marked as ineligible",
+    # "Marked as dead": "Marked as dead",
+    # "Marked as deceased": "Marked as dead",
+    "Marked as inactive": "Marked as inactive",
+    
+    
     # Invalid/Junk queries
-    "aaa",
-    "abc",
-    "123",
+    "aaa": "Invalid",
+    "abc": "Invalid",
+    "123": "Invalid",
 
     # Greetings
-    "Hi",
-    "Hey",
-    "Namaste",
-    "Welcome",
-    "How are you",
-    "Good morning",
-    "Good night",
-    "Good Bye",
-    "What do you do",
-]
+    "Hi": "Greeting",
+    "Hey": "Greeting",
+    "Namaste": "Greeting",
+    "Welcome": "Greeting",
+    "How are you": "Greeting",
+    "Good morning": "Greeting",
+    "Good night": "Greeting",
+    "Good Bye": "Greeting",
+    "What do you do": "Greeting",
+}
 
 
 # Most frequently asked queries
