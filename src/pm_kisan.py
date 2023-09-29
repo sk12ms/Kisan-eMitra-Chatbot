@@ -66,6 +66,10 @@ class PM_KISAN:
         return ["", history]
     
 
+    def detect_query_intent(self, query):
+        return self.langchain_utils_obj.detect_query_intent(query)
+
+
     # Interface to get the response from the chatbot
     def get_bot_response(self, history, language, farmer_sr_no):
         query = history[-1][0]
@@ -88,8 +92,11 @@ class PM_KISAN:
                 query = self.translator_utils_obj.get_indic_google_translate(text=query, language="English")
                 logger.info(f"Query coverted to English is: {query}")
             
+            # Detect intent of the query
+            query_intent = self.detect_query_intent(query)
+
             # Get chatbot response
-            response = self.langchain_utils_obj.get_bot_response(query, farmer_profile)
+            response = self.langchain_utils_obj.get_bot_response(query, query_intent, farmer_profile)
         
         # Translate English response to the Indic language
         if language != "English":
