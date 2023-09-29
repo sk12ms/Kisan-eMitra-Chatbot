@@ -26,44 +26,20 @@ class LANGCHAIN_UTILS:
             )
 
 
-    # Get the pre-context for the given beneficiary_id. Context comes from DB.
-    def get_precontext_from_db(self, beneficiary_id):
-        # 1. Initialize DB instance - should be done only once at the application level
-        # 2. Query DB using beneficiary_id to get the metadata to build the context
-        # 3. Build the context
-        pass
-
-    
-    def get_llm_chain(self):
-        prompt = PromptTemplate(
-            input_variables=["human_input"],
-            template=constants_utils.TEMPLATE
-        )
-
-        memory = ConversationBufferWindowMemory(k=3, return_messages=True, memory_key="chat_history",ai_prefix = "Chatbot")
-
-        llm_chain = LLMChain(
-            llm=self.llm,
-            prompt=prompt,
-            memory=memory,
-            verbose=False
-        )
-
-        return llm_chain
-
-
     def detect_query_intent(self, query):
         logger.info(f"Detecting intent/type/category of the query...")
 
         query_intent = ""
 
-        QUERY_TYPES = constants_utils.QUERY_TYPES[:]
-        QUERY_TYPES.extend(constants_utils.INVALID_QUERY_TYPES[:])
+        QUERY_TYPES = list(constants_utils.QUERY_TYPES.keys())
         # Detect query intent. Classifier always returns the lables in descending order of the relevancy score.
         query_intent = self.classifier(query, QUERY_TYPES)
         
         logger.info(f"Query intent with all labels: {query_intent}")
         query_intent = query_intent["labels"][0]
+
+        # Extract the final label
+        query_intent = constants_utils.QUERY_TYPES[query_intent]
         
         logger.info(f"Intent of the query: {query_intent}")
         return query_intent
@@ -89,7 +65,6 @@ class LANGCHAIN_UTILS:
 
     def get_query_response(self, query_intent: str, farmer_profile):
         logger.info(f"Generating query response using templates...")
-        logger.info(f"Farmer profile: {farmer_profile}")
 
         response = "do not know"
 
@@ -97,52 +72,52 @@ class LANGCHAIN_UTILS:
         beneficiary_status = farmer_profile["BeneficiaryStatus"]
 
         # Some of the query response depends directly on the query intent like Surrender, Gender correction, Aadhar details correction, Farmer Profile correction - for these kind of queries, we do NOT need the reasoning to be checked from DB
-        if query_intent in constants_utils.INVALID_QUERY_TYPES:
+        if query_intent in ["Greeting", "Invalid"]:
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["Invalid query response"]
 
-        elif query_intent in ["Surrender", "Don’t want benefit", "Give up benefit", "Close account"]:
+        elif query_intent == "Surrender":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Surrender"]
         
-        elif query_intent in ["Farmer dead, close account", "Beneficiary become dead"]:
+        elif query_intent == "Account Holder Expired":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["RJCT"]["Dead"]
         
-        elif query_intent in ["Account number is not correct", "Bank account details correction"]:
+        elif query_intent == "Bank account Correction Required":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Bank account details correction"]
 
         elif query_intent in ["Bank account not linked with aadhaar", "Bank account not enabled for DBT"]:
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Bank account not linked with aadhaar"]
 
-        elif query_intent in ["Beneficiary rejected by PFMS", "Beneficiary rejected by bank", "Beneficiary rejected by bank or PFMS"]:
+        elif query_intent == "Beneficiary rejected by PFMS or Bank":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Beneficiary rejected by PFMS or Bank"]
         
         elif query_intent == "Payment credited to wrong bank account":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Payment credited to wrong bank account"]
 
-        elif query_intent in ["Bank account closed, blocked, or frozen", "Bank account frozen", "Bank account blocked", "Bank account closed"]:
+        elif query_intent == "Bank account closed, blocked, or frozen":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Bank account closed, blocked, or frozen"]
         
         elif query_intent == "Payment status not known":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Payment status not known"]
 
-        elif query_intent in ["e-KYC correction", "change or update ekyc"]:
+        elif query_intent == "e-KYC Correction Required":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["e-KYC correction"]
         
-        elif query_intent in ["Name correction", "Update name as per aadhar", "Wrong name", "Incorrect name"]:
+        elif query_intent == "Name Correction Required":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Name correction"]
 
-        elif query_intent in ["Date of birth correction", "DOB correction"]:
+        elif query_intent == "DOB Correction Required":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["DOB correction"]
         
-        elif query_intent in ["Gender correction", "Gender not correct", "Change gender", "Update gender", "Gender wrong"]:
+        elif query_intent == "Gender Correction Required":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Gender correction"]
 
-        elif query_intent in ["Mobile or contact number correction", "Change or update mobile number", "Change or update contact number", "Wrong mobile or contact number", "Mobile or contact number mistake"]:
+        elif query_intent == "Mobile Correction Required":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Mobile number correction"]
 
         elif query_intent in ["Marked as ineligible"]:
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Marked as ineligible"]
         
-        elif query_intent in ["Marked as dead", "Marked as deceased"]:
+        elif query_intent == "Marked as dead":
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["ACCP"]["Marked as dead"]
         
         elif query_intent in ["Marked as inactive"]:
