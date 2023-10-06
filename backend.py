@@ -3,14 +3,24 @@ import warnings
 
 import src.constants as constants_utils
 import src.pm_kisan as pm_kisan
-from fastapi import FastAPI, UploadFile
+from fastapi import FastAPI, UploadFile, Depends, HTTPException, Header, Security
+from fastapi.security import APIKeyHeader
 from fastapi.middleware.cors import CORSMiddleware
+from dotenv import load_dotenv
+
+# Load environment variables from .env file
+load_dotenv()
 
 os.environ["CURL_CA_BUNDLE"] = ""
 warnings.filterwarnings("ignore")
 
 origins = ["*"]
-
+api_keys = os.environ.get('API_KEYS')
+if api_keys:
+    api_key_list = api_keys.split(',')
+else:
+    print("API_KEYS environment variable not found.")
+api_key_header = APIKeyHeader(name="X-API-Key")
 app = FastAPI()
 app.add_middleware(
     CORSMiddleware,
@@ -22,7 +32,13 @@ app.add_middleware(
 
 farmer_sr_no = 19877818
 pm_kisan_obj = pm_kisan.PM_KISAN()
-
+def get_api_key(api_key_header: str = Security(api_key_header)) -> str:
+    if api_key_header in api_keys:
+        return api_key_header
+    raise HTTPException(
+        status_code=401,
+        detail="Invalid or missing API Key",
+    )
 
 @app.get("/get_greeting_message")
 def get_greeting_message():
@@ -36,7 +52,7 @@ def get_most_frequent_queries():
 
 
 @app.get("/detect_query_intent")
-def detect_query_intent(query):
+def detect_query_intent(query, api_key: str = Security(get_api_key)):
     return pm_kisan_obj.detect_query_intent(query)
 
 
