@@ -4,6 +4,7 @@ import src.constants as constants_utils
 import src.farmer_profile as farmer_profile_utils
 import src.langchain_utils as langchain_utils
 import src.translator as translator_utils
+import src.vector_store as vector_store_utils
 from src.logger_utils import logger
 logger = logger.getLogger(__name__)
 
@@ -18,9 +19,19 @@ class PM_KISAN:
         self.langchain_utils_obj = langchain_utils.LANGCHAIN_UTILS()
         # Instantiate translator_utils class object
         self.translator_utils_obj = translator_utils.TRANSLATOR()
+        # Instantiate vector_utils class object
+        self.vector_utils_obj = vector_store_utils.VECTOR_STORE_UTILS()
 
         # Load farmer profile from DB
         self.load_farmer_profile()
+
+    
+    # Initialize index (vector store)
+    def load_create_index(self):
+        try:
+            self.vector_utils_obj.load_create_index()
+        except Exception as e:
+            logger.exception(f"Encountered exception {e}")
 
     
     def get_farmer_profile(self, farmer_sr_no, source="db", format="dict"):

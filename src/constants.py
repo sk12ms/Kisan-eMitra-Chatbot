@@ -10,6 +10,14 @@ audio_response_output_filepath = os.path.join(root_dir, "audio_responses")
 if not os.path.exists(audio_response_output_filepath):
     os.makedirs(audio_response_output_filepath)
 logo_filepath = os.path.join(root_dir, "images", "PM_Kisan_Logo.png")
+DATA_PATH = "./data/"
+DATASET_FILENAME = "faqs.json"
+PAGE_CONTENT_COLUMN = "question"
+OUTPUT_PATH = "./vector_store/"
+if not os.path.exists(OUTPUT_PATH):
+    os.makedirs(OUTPUT_PATH)
+LOAD_FROM_EXISTING_INDEX_STORE = True
+
 
 # Golden dataset
 # golden_dataset_filename = "Golden_records_grievances_Updated.xlsx"
@@ -19,15 +27,23 @@ golden_dataset_filename = "Golden_records_grievances_Updated_19th-June.xlsx"
 grievance_report_filename = "05-31-2023-09:49:25::Grievance_Report.csv"
 
 
-######## PM Kisan application level flags #########
-
-
 
 ######## LLM Model #########
+OPENAI_API_KEY = ""
 LLM_VOICE_MODEL_NAME = "whisper-1"
 LLM_QUERY_INTENT_DETECTION_MODEL_NAME = "facebook/bart-large-mnli"
+
+# Vector store creation related constants
+SIMILARITY_TOP_K = 3
+EMBEDDING_MODEL = "thenlper/gte-large"      # can also use "openai", "intfloat/e5-large-v2"
+TEXT_SPLITTER_CHUNK_SIZE = 1000
+TEXT_SPLITTER_CHUNK_OVERLAP = 200
+TEXT_SPLITTER_SEPARATOR = "\n\n"
 CHATBOT_STREAMING_SLEEP_TIME = 0.005
 
+
+
+######## PM Kisan application level flags #########
 # Greeting message on farmer login and launch of the chatbot
 GREETING_MESSAGE = """
 Dear Beneficiary, Welcome to the PM Kisan Grievance resolution system!
