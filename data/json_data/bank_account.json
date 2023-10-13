@@ -182,14 +182,6 @@
     },
 
 
-
-
-
-
-
-
-
-
     {
         "question": "Account not enabled for DBT",
         "response": "Dear <<Beneficiary Name>>, please ensure that your aadhaar is seeded with your active bank account and is enabled for receiving DBT.",
@@ -230,5 +222,119 @@
         "question": "PM Kisan portal shows bank account not enabled for DBT. What to do?",
         "response": "Dear <<Beneficiary Name>>, please ensure that your aadhaar is seeded with your active bank account and is enabled for receiving DBT.",
         "query_intent": "Bank account not enabled for DBT"
+    },
+
+
+
+
+
+
+
+    {
+        "question": "Bank account closed",
+        "response": "Dear <<Beneficiary Name>>, as per our records your bank account has been closed by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "query_intent": "Bank account closed, blocked, or frozen"
+    },
+
+    {
+        "question": "Bank account blocked",
+        "response": "Dear <<Beneficiary Name>>, as per our records your bank account has been blocked by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "query_intent": "Bank account closed, blocked, or frozen"
+    },
+
+    {
+        "question": "Bank account frozen",
+        "response": "Dear <<Beneficiary Name>>, as per our records your bank account has been frozen by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "query_intent": "Bank account closed, blocked, or frozen"
+    },
+    
+    {
+        "question": "My bank account closed",
+        "response": "Dear <<Beneficiary Name>>, as per our records your bank account has been closed by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "query_intent": "Bank account closed, blocked, or frozen"
+    },
+
+    {
+        "question": "My bank account blocked",
+        "response": "Dear <<Beneficiary Name>>, as per our records your bank account has been blocked by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "query_intent": "Bank account closed, blocked, or frozen"
+    },
+
+    {
+        "question": "My bank account frozen",
+        "response": "Dear <<Beneficiary Name>>, as per our records your bank account has been frozen by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "query_intent": "Bank account closed, blocked, or frozen"
+    },
+
+    {
+        "question": "PM Kisan portal shows my bank account closed",
+        "response": "Dear <<Beneficiary Name>>, as per our records your bank account has been closed by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "query_intent": "Bank account closed, blocked, or frozen"
+    },
+
+    {
+        "question": "PM Kisan portal shows my bank account blocked",
+        "response": "Dear <<Beneficiary Name>>, as per our records your bank account has been blocked by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "query_intent": "Bank account closed, blocked, or frozen"
+    },
+
+    {
+        "question": "PM Kisan portal shows my bank account frozen",
+        "response": "Dear <<Beneficiary Name>>, as per our records your bank account has been frozen by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "query_intent": "Bank account closed, blocked, or frozen"
+    },
+
+    {
+        "question": "PM Kisan website shows my bank account closed",
+        "response": "Dear <<Beneficiary Name>>, as per our records your bank account has been closed by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "query_intent": "Bank account closed, blocked, or frozen"
+    },
+
+    {
+        "question": "PM Kisan website shows my bank account blocked",
+        "response": "Dear <<Beneficiary Name>>, as per our records your bank account has been blocked by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "query_intent": "Bank account closed, blocked, or frozen"
+    },
+
+    {
+        "question": "PM Kisan website shows my bank account frozen",
+        "response": "Dear <<Beneficiary Name>>, as per our records your bank account has been frozen by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "query_intent": "Bank account closed, blocked, or frozen"
+    },
+
+    {
+        "question": "PM Kisan website shows my bank account closed. Please help.",
+        "response": "Dear <<Beneficiary Name>>, as per our records your bank account has been closed by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "query_intent": "Bank account closed, blocked, or frozen"
+    },
+
+    {
+        "question": "PM Kisan website shows my bank account blocked. Please help.",
+        "response": "Dear <<Beneficiary Name>>, as per our records your bank account has been blocked by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "query_intent": "Bank account closed, blocked, or frozen"
+    },
+
+    {
+        "question": "PM Kisan website shows my bank account frozen. Please help.",
+        "response": "Dear <<Beneficiary Name>>, as per our records your bank account has been frozen by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "query_intent": "Bank account closed, blocked, or frozen"
+    },
+
+    {
+        "question": "PM Kisan website shows my bank account closed. What should I do?",
+        "response": "Dear <<Beneficiary Name>>, as per our records your bank account has been closed by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "query_intent": "Bank account closed, blocked, or frozen"
+    },
+
+    {
+        "question": "PM Kisan website shows my bank account blocked. What should I do?",
+        "response": "Dear <<Beneficiary Name>>, as per our records your bank account has been blocked by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "query_intent": "Bank account closed, blocked, or frozen"
+    },
+
+    {
+        "question": "PM Kisan website shows my bank account frozen. What should I do?",
+        "response": "Dear <<Beneficiary Name>>, as per our records your bank account has been frozen by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "query_intent": "Bank account closed, blocked, or frozen"
     }
 ]

@@ -1,0 +1,79 @@
+[
+    {
+        "question": "Hi",
+        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent": "Greeting"
+    },
+
+    {
+        "question": "Hey",
+        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent": "Greeting"
+    },
+
+    {
+        "question": "Namaste",
+        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent": "Greeting"
+    },
+
+    {
+        "question": "Welcome",
+        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent": "Greeting"
+    },
+
+    {
+        "question": "How are you?",
+        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent": "Greeting"
+    },
+
+    {
+        "question": "How do you do?",
+        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent": "Greeting"
+    },
+
+    {
+        "question": "Good morning",
+        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent": "Greeting"
+    },
+
+    {
+        "question": "Good night",
+        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent": "Greeting"
+    },
+
+    {
+        "question": "Good Bye",
+        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent": "Greeting"
+    },
+
+    {
+        "question": "What's up?",
+        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent": "Greeting"
+    },
+
+    {
+        "question": "See you",
+        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent": "Greeting"
+    },
+
+    {
+        "question": "See you later on",
+        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent": "Greeting"
+    },
+
+    {
+        "question": "Let's have a fun",
+        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent": "Greeting"
+    }
+]

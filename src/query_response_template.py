@@ -199,7 +199,7 @@ QUERY_RESPONSE_TEMPLATE = {
 
 
         ##### Registration
-        "Registration rejected": "Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx",
+        "Registration rejected": "Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
 
 
         ##### Wrongly marked status in DB
