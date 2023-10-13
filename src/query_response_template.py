@@ -75,7 +75,7 @@ QUERY_RESPONSE_TEMPLATE = {
 
         
         # Payment issue and failure
-        "Payment credited to wrong aadhar number": "Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. Currently Payment is credited to Aadhar seeded bank account. If amount is not credited in your account , please visit your bank and correct the Aadhar seeding",
+        "Payment credited to wrong aadhar number": "Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. Currently Payment is credited to Aadhar seeded bank account. If amount is not credited in your account , please visit your bank and correct the Aadhar seeding.",
 
         # Payment failure
         "Payment failure": "Dear <<Beneficiary Name>>, your transaction has failed due to <<reason>>. Please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",

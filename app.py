@@ -22,7 +22,8 @@ class DomState:
     ):
         self.farmer_sr_no = random.choice([19877818, 77536629, 27918510, 46572514, 29123085, 7939825, 26119179, 913112, 7533641, 19801917])
         self.pm_kisan_obj = pm_kisan.PM_KISAN()
-        self.pm_kisan_obj.load_create_index()
+        if constants_utils.RESPONSE_GENERATION_METHOD == "vector_store":
+            self.pm_kisan_obj.load_create_index()
 
     
     def get_greeting_message(self):
@@ -373,8 +374,16 @@ if __name__ == "__main__":
         help="The concurrency count of the gradio queue.",
     )
 
+    parser.add_argument(
+        "--load_from_existing_index_store",
+        action="store_false",
+        help="Wheater to load the existing index store or create from scratch? Default: Load from the existing index.\nNOTE: Loading from the existing index saves the cost of creating the embeddings if we are using OpenAI's embedding model. In case of open-source model, cost of embedding creation is free but it takes a long time if there are large number of documents/files to be indexed.",
+    )
+
     args = parser.parse_args()
     logger.info(f"args: {args}")
+
+    constants_utils.LOAD_FROM_EXISTING_INDEX_STORE = args.load_from_existing_index_store
 
     # Launch the demo
     demo = build_demo()

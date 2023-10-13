@@ -1,6 +1,7 @@
 import os
 import shutil
 import pandas as pd
+import glob
 import warnings
 
 import sys
@@ -47,23 +48,17 @@ class VECTOR_STORE_UTILS:
     
     def load_create_index(self):
         logger.info("Loading/Creating index")
-        
-        index = None
 
-        # Load master index if self.load_from_existing_index_store == True
+        # Load index if self.load_from_existing_index_store == True
         if self.load_from_existing_index_store:
-            index = self.load_index()
+            self.index = self.load_index()
 
-        # For any reason, if master index is not loaded then create the new index/vector store
-        if not index:
+        # For any reason, if index is not loaded then create the new index/vector store
+        if not self.index:
             logger.info(f"Creating a new Vector/Index store")
 
-            doc_filepath = os.path.join(constants_utils.DATA_PATH, constants_utils.DATASET_FILENAME)
-
             # Build the Vector/Index store
-            self.index = self.create_store_index(
-                doc_filepath=doc_filepath,
-            )
+            self.index = self.create_store_index()
 
             logger.info(
                 f"New Vector/Index store created successfully!"
@@ -117,29 +112,31 @@ class VECTOR_STORE_UTILS:
         logger.info(f"Index saved to: {constants_utils.OUTPUT_PATH} successfully!")
     
 
-    def load_documents(self, documents, doc_filepath=""):
+    def load_documents(self, documents):
         """
         Load data in Document format from either doc_filepath.
 
         Args:
             doc_filepath: can be a directory or a filepath
         """
-        logger.info(f"Loading data into Documents format")
+        logger.info(f"Loading data into LangChain Documents format")
 
-        # Load JSON into pandas df
-        df = pd.read_json(doc_filepath)
+        doc_filepath = constants_utils.DATA_PATH
+        file_list = glob.glob(os.path.join(doc_filepath, '*.json'))
 
-        loader = DataFrameLoader(df, page_content_column=constants_utils.PAGE_CONTENT_COLUMN)
-
-        # Load data from PDFs stored in local directory
-        documents.extend(loader.load())
+        for file in file_list:
+            logger.info(f"Loading data from {file}")
+            # Load JSON into pandas df
+            df = pd.read_json(file)
+            loader = DataFrameLoader(df, page_content_column=constants_utils.PAGE_CONTENT_COLUMN)
+            # Load data from PDFs stored in local directory
+            documents.extend(loader.load())
 
         logger.info(f"Data into Documents format loaded successfully!")
 
     
     def create_store_index(
-        self,
-        doc_filepath
+        self
     ):
         logger.info(f"Creating and storing index")
 
@@ -149,9 +146,7 @@ class VECTOR_STORE_UTILS:
 
         # Load data in Documents format that can be consumed for index creation
         documents = []
-        self.load_documents(
-            documents=documents, doc_filepath=doc_filepath
-        )
+        self.load_documents(documents=documents)
 
         # Create the index from documents for search/retrieval
         index = self.create_index(
@@ -162,15 +157,12 @@ class VECTOR_STORE_UTILS:
         self.store_index(index=index)
 
         logger.info(f"Index created and stored successfully!")
-        # Return the index of the given doc_type (this is an index for a single doc_type). Indices from multiple doc_types should be merged later on in the master index so that query could be made from a single index.
         return index
     
 
     def query(
         self,
         query,
-        index,
         similarity_top_k=constants_utils.SIMILARITY_TOP_K,
     ):
-        response = index.similarity_search(query, k=similarity_top_k)
-        return response
+        return self.index.similarity_search(query, k=similarity_top_k)

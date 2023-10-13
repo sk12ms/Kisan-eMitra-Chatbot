@@ -79,6 +79,15 @@ class PM_KISAN:
 
     def detect_query_intent(self, query):
         return self.langchain_utils_obj.detect_query_intent(query)
+    
+
+    def get_response_from_vector_store(self, query, farmer_profile):
+        similar_query = self.vector_utils_obj.query(query)
+        logger.info(f"Similar query retrieved from vector store: {similar_query}")
+        # Extract response
+        response = similar_query[0].metadata["response"]
+        # Post process the answer
+        return self.langchain_utils_obj.post_process_response(response, farmer_profile)
 
 
     # Interface to get the response from the chatbot
@@ -103,11 +112,16 @@ class PM_KISAN:
                 query = self.translator_utils_obj.get_indic_google_translate(text=query, language="English")
                 logger.info(f"Query coverted to English is: {query}")
             
-            # Detect intent of the query
-            query_intent = self.detect_query_intent(query)
+            if constants_utils.RESPONSE_GENERATION_METHOD == "intent_detection":
+                # Detect intent of the query
+                query_intent = self.detect_query_intent(query)
 
-            # Get chatbot response
-            response = self.langchain_utils_obj.get_bot_response(query_intent, farmer_profile)
+                # Get chatbot response
+                response = self.langchain_utils_obj.get_bot_response(query_intent, farmer_profile)
+
+            elif constants_utils.RESPONSE_GENERATION_METHOD == "vector_store":
+                # Find similar query
+                response = self.get_response_from_vector_store(query, farmer_profile)
         
         # Translate English response to the Indic language
         if language != "English":

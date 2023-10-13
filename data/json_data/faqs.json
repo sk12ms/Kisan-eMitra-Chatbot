@@ -19,19 +19,19 @@
 
     {
         "question": "Who are not eligible to get benefits under the Scheme?",
-        "response": "a.	All Institutional Land holders;\nb.	Farmer families in which one or more of its members belong to the following categories: -\n\ti.	Former and present holders of constitutional posts.\n\tii. Former and present Ministers/ State Ministers and former/present Members of Lok Sabha/ Rajya Sabha/ State Legislative Assemblies/ State Legislative Councils, former and present Mayors of Municipal Corporations, former and present Chairpersons of District Panchayats.\n\tiii. All serving or retired officers and employees of Central/ State Government Ministries /Offices/Departments and its field units Central or State PSEs and Attached offices /Autonomous Institutions under Government as well as regular employees of the Local Bodies (Excluding Multi-Tasking Staff / Class IV/Group D employees).\n\tiv. All superannuated/retired pensioners whose monthly pension is Rs.10,000/-or more (Excluding Multi-Tasking Staff / Class IV/Group D employees).\n\tv. All Persons who paid Income Tax in last assessment year.\n\tvi. Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices.",
+        "response": "Dear <<Beneficiary Name>>, the following category of farmers are not eligible to get the benefits of the PM-Kisan Scheme:\n\t(a) All lnstitutional Land holders \n\t(b) Farmer families in which one or more of its members belong to following categories:- \n\t\ti. Former and present holders of constitutional posts \n\t\tii. Former and present Ministers/ State Ministers and former/present Members of Lok sabha/ Rajya sabha/ state Legislative Assemblies/ State Legislative councils, former and present tt/ayors of Municipal corporations, former and present Chairpersons of District Panchayats. \n\t\tiii. All serving or retired officers and employees of Central/ State Government Ministries/ Offices/ Departments and its field units Central or State PSEs and Attached offices /Autonomous lnstitutions under Government as well as regular employees of the Local Bodies (Excluding Multi Tasking staff / Class lV/Group D employees) \n\t\tiv. All superannuated/retired pensioners whose monthly pension is Rs.10,000/- or more (Excluding Multi Tasking Staff / Class IV / Group D employees) \n\t\tv. All Persons who paid lncome Tax in last assessment year \n\t\tvi. Professionals like Doctors, Engineers' Lawyers, Chartered \n\t\tvii. Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices.",
         "query_intent": "generic_faq"
     },
     
     {
-        "question": "What are the Exclusion Criteria under the Scheme?",
-        "response": "a.	All Institutional Land holders;\nb.	Farmer families in which one or more of its members belong to the following categories: -\n\ti.	Former and present holders of constitutional posts.\n\tii. Former and present Ministers/ State Ministers and former/present Members of Lok Sabha/ Rajya Sabha/ State Legislative Assemblies/ State Legislative Councils, former and present Mayors of Municipal Corporations, former and present Chairpersons of District Panchayats.\n\tiii. All serving or retired officers and employees of Central/ State Government Ministries /Offices/Departments and its field units Central or State PSEs and Attached offices /Autonomous Institutions under Government as well as regular employees of the Local Bodies (Excluding Multi-Tasking Staff / Class IV/Group D employees).\n\tiv. All superannuated/retired pensioners whose monthly pension is Rs.10,000/-or more (Excluding Multi-Tasking Staff / Class IV/Group D employees).\n\tv. All Persons who paid Income Tax in last assessment year.\n\tvi. Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices.",
+        "question": "What are the exclusion criteria under the Scheme?",
+        "response": "Dear <<Beneficiary Name>>, the following are the exlusion criteria of the PM-Kisan Scheme:\n\ta.	All Institutional Land holders;\nb.	Farmer families in which one or more of its members belong to the following categories: -\n\ti.	Former and present holders of constitutional posts.\n\tii. Former and present Ministers/ State Ministers and former/present Members of Lok Sabha/ Rajya Sabha/ State Legislative Assemblies/ State Legislative Councils, former and present Mayors of Municipal Corporations, former and present Chairpersons of District Panchayats.\n\tiii. All serving or retired officers and employees of Central/ State Government Ministries /Offices/Departments and its field units Central or State PSEs and Attached offices /Autonomous Institutions under Government as well as regular employees of the Local Bodies (Excluding Multi-Tasking Staff / Class IV/Group D employees).\n\tiv. All superannuated/retired pensioners whose monthly pension is Rs.10,000/-or more (Excluding Multi-Tasking Staff / Class IV/Group D employees).\n\tv. All Persons who paid Income Tax in last assessment year.\n\tvi. Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices.",
         "query_intent": "generic_faq"
     },
 
     {
         "question": "Whether an employee of the Central / State Government / PSU / Autonomous Organization, etc. is eligible to get the benefit under the Scheme?",
-        "response": "No. Serving or retired officer and employee of Central/ State Government Ministries /Offices/Departments and its field units Central or State PSEs and Attached offices /Autonomous Institutions under Government as well as regular employees of the Local Bodies are not eligible to get benefit under the Scheme. However, serving or retired Multi-Tasking Staff / Class IV/Group D employee is eligible to get benefit under the Scheme provided their families are otherwise eligible and not covered under other exclusion criteria.",
+        "response": "No. Serving or retired officer and employee of Central / State Government Ministries / Offices / Departments and its field units Central or State PSEs and Attached offices /Autonomous Institutions under Government as well as regular employees of the Local Bodies are not eligible to get benefit under the Scheme. However, serving or retired Multi-Tasking Staff / Class IV / Group D employee is eligible to get benefit under the Scheme provided their families are otherwise eligible and not covered under other exclusion criteria.",
         "query_intent": "generic_faq"
     },
 
@@ -43,7 +43,7 @@
 
     {
         "question": "Whether the scheme benefits will be allowed in cases where the transfer of ownership of cultivable land takes place on account of succession due to death of the landowner?",
-        "response": "Yes. The Scheme benefits will be allowed in all such cases where the transfer of ownership of cultivable land has taken place on account of succession due to death of the landowner.",
+        "response": "Yes. The scheme benefits will be allowed in all such cases where the transfer of ownership of cultivable land has taken place on account of succession due to death of the landowner.",
         "query_intent": "generic_faq"
     },
 
@@ -420,55 +420,55 @@
 
     {
         "question": "I'm not able to self register for PMKISAN scheme as I'm unable to get the OTP on my mobile number. What should I do to get the benefit?",
-        "response": "Dear Beneficiary, please try to register in a good network. If you're still facing the issue or need any further help, we request you to reach out to the nearest CSC center and get their help in completing your registration.",
+        "response": "Dear <<Beneficiary Name>>, please try to register in a good network. If you're still facing the issue or need any further help, we request you to reach out to the nearest CSC center and get their help in completing your registration.",
         "query_intent": "self_registration_non_registered_generic_faq"
     },
 
     {
         "question": "I'm not able to self register for PMKISAN scheme as I'm unable to upload documents during the registration",
-        "response": "Dear Beneficiary, please try to register in a good network. If you're still facing the issue or need any further help, we request you to reach out to the nearest CSC center and get their help in completing your registration.",
+        "response": "Dear <<Beneficiary Name>>, please try to register in a good network. If you're still facing the issue or need any further help, we request you to reach out to the nearest CSC center and get their help in completing your registration.",
         "query_intent": "self_registration_non_registered_generic_faq"
     },
 
     {
         "question": "I'm not able to self register for PMKISAN scheme as I'm getting an error `Mobile number already exists`. What should I do to get the benefit?",
-        "response": "Dear Beneficiary, it seems your mobile number is already registered with PMKISAN. You can check your registration and other details using `KNOW YOUR STATUS` through the Farmers Corner in the PM-Kisan portal. If the registration details are wrong, then you are requested to visit your BAO or SDAO office and get the details corrected.",
+        "response": "Dear <<Beneficiary Name>>, it seems your mobile number is already registered with PMKISAN. You can check your registration and other details using `KNOW YOUR STATUS` through the Farmers Corner in the PM-Kisan portal. If the registration details are wrong, then you are requested to visit your BAO or SDAO office and get the details corrected.",
         "query_intent": "self_registration_non_registered_generic_faq"
     },
 
     {
         "question": "I'm not able to self register for PMKISAN scheme as I'm getting an error `Aadhar number already exists`. What should I do to get the benefit?",
-        "response": "Dear Beneficiary, it seems your aadhar number is already registered with PMKISAN. You can check your registration and other details using `KNOW YOUR STATUS` through the Farmers Corner in the PM-Kisan portal. If the registration details are wrong, then you are requested to visit your BAO or SDAO office and get the details corrected.",
+        "response": "Dear <<Beneficiary Name>>, it seems your aadhar number is already registered with PMKISAN. You can check your registration and other details using `KNOW YOUR STATUS` through the Farmers Corner in the PM-Kisan portal. If the registration details are wrong, then you are requested to visit your BAO or SDAO office and get the details corrected.",
         "query_intent": "self_registration_non_registered_generic_faq"
     },
 
     {
         "question": "I have registered on PM KISAN portal on <>. But my application status is showing as pending for approval at `Block/ Sub District/ District/ State level`",
-        "response": "Dear Beneficiary, it seems your registration verification is under process. We request you to wait for 2-3 days, if your application status is still pending, then you are requested to visit your BAO or SDAO office.",
+        "response": "Dear <<Beneficiary Name>>, it seems your registration verification is under process. We request you to wait for 2-3 days, if your application status is still pending, then you are requested to visit your BAO or SDAO office.",
         "query_intent": "self_registration_non_registered_generic_faq"
     },
 
     {
         "question": "My self registration application has been approved by Block / Sub District level and pending for approval at District level from long time.",
-        "response": "Dear Beneficiary, it seems your registration verification is under process. We request you to wait for 2-3 days, if your application status is still pending, then you are requested to visit your DAO office.",
+        "response": "Dear <<Beneficiary Name>>, it seems your registration verification is under process. We request you to wait for 2-3 days, if your application status is still pending, then you are requested to visit your DAO office.",
         "query_intent": "self_registration_non_registered_generic_faq"
     },
 
     {
         "question": "My self registration application has been approved by District level and pending for approval at State level from long time.",
-        "response": "Dear Beneficiary, it seems your registration verification is under process. We request you to wait for 2-3 days, if your application status is still pending, then you are requested to visit your SAO office.",
+        "response": "Dear <<Beneficiary Name>>, it seems your registration verification is under process. We request you to wait for 2-3 days, if your application status is still pending, then you are requested to visit your SAO office.",
         "query_intent": "self_registration_non_registered_generic_faq"
     },
 
     {
         "question": "My Self registration application got rejected. How I can get the benefit.",
-        "response": "Dear Beneficiary, it seems your registration application has been rejected after thorough verification. We request you to check the eligibility conditions and exclusion criteria to know more about the scheme. In case, if you are eligible for the scheme, then you are requested to visit your SAO office and raise a concern.",
+        "response": "Dear <<Beneficiary Name>>, it seems your registration application has been rejected after thorough verification. We request you to check the eligibility conditions and exclusion criteria to know more about the scheme. In case, if you are eligible for the scheme, then you are requested to visit your SAO office and raise a concern.",
         "query_intent": "self_registration_non_registered_generic_faq"
     },
 
     {
         "question": "My Self registration application got rejected due to unavailability of land details. How I can update my land details?",
-        "response": "Dear Beneficiary, you are requested to visit your BAO or SDAO office and update your land details.",
+        "response": "Dear <<Beneficiary Name>>, you are requested to visit your BAO or SDAO office and update your land details.",
         "query_intent": "self_registration_non_registered_generic_faq"
     },
 
@@ -480,103 +480,97 @@
 
     {
         "question": "How to register for PM KISAN scheme?",
-        "response": "Dear Beneficiary, you can do self registration through the Farmers Corner in the PM-Kisan portal. If you're facing any trouble or need any help, we request you to reach out to the nearest CSC center and get their help in completing your registration.",
+        "response": "Dear <<Beneficiary Name>>, you can do self registration through the Farmers Corner in the PM-Kisan portal. If you're facing any trouble or need any help, we request you to reach out to the nearest CSC center and get their help in completing your registration.",
         "query_intent": "self_registration_non_registered_generic_faq"
     },
 
     {
         "question": "What is the file size of documents to be uploaded?",
-        "response": "Dear Beneficiary, the documents file size should be less than 100 KB.",
+        "response": "Dear <<Beneficiary Name>>, the documents file size should be less than 100 KB.",
         "query_intent": "self_registration_non_registered_generic_faq"
     },
 
     {
         "question": "What are eligibility criteria for the PM KISAN scheme?",
-        "response": "Dear Beneficiary, all landholding farmers' families, which have cultivable landholding in their names are eligible to get benefit under the scheme.",
+        "response": "Dear <<Beneficiary Name>>, all landholding farmers' families, which have cultivable landholding in their names are eligible to get benefit under the scheme.",
         "query_intent": "self_registration_non_registered_generic_faq"
     },
 
     {
         "question": "Who are eligible to get benefits under the Scheme?",
-        "response": "Dear Beneficiary, all landholding farmers' families, which have cultivable landholding in their names are eligible to get benefit under the scheme.",
+        "response": "Dear <<Beneficiary Name>>, all landholding farmers' families, which have cultivable landholding in their names are eligible to get benefit under the scheme.",
         "query_intent": "self_registration_non_registered_generic_faq"
     },
 
     {
         "question": "What are the exclusion criteria?",
-        "response": "Dear Beneficiary, the following category of farmers are not eligible to get the benefits of the PM-Kisan Scheme:\n\t(a) All lnstitutional Land holders \n\t(b) Farmer families in which one or more of its members belong to following categories:- \n\t\ti. Former and present holders of constitutional posts \n\t\tii. Former and present Ministers/ State Ministers and former/present Members of Lok sabha/ Rajya sabha/ state Legislative Assemblies/ State Legislative councils, former and present tt/ayors of Municipal corporations, former and present Chairpersons of District Panchayats. \n\t\tiii. All serving or retired officers and employees of Central/ State Government Ministries/ Offices/ Departments and its field units Central or State PSEs and Attached offices /Autonomous lnstitutions under Government as well as regular employees of the Local Bodies (Excluding Multi Tasking staff / Class lV/Group D employees) \n\t\tiv. All superannuated/retired pensioners whose monthly pension is Rs.10,000/- or more (Excluding Multi Tasking Staff / Class IV / Group D employees) \n\t\tv. All Persons who paid lncome Tax in last assessment year \n\t\tvi. Professionals like Doctors, Engineers' Lawyers, Chartered \n\t\tvii. Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices.",
-        "query_intent": "self_registration_non_registered_generic_faq"
-    },
-
-    {
-        "question": "Who are not eligible to get benefits under the Scheme?",
-        "response": "Dear Beneficiary, the following category of farmers are not eligible to get the benefits of the PM-Kisan Scheme:\n\t(a) All lnstitutional Land holders \n\t(b) Farmer families in which one or more of its members belong to following categories:- \n\t\ti. Former and present holders of constitutional posts \n\t\tii. Former and present Ministers/ State Ministers and former/present Members of Lok sabha/ Rajya sabha/ state Legislative Assemblies/ State Legislative councils, former and present tt/ayors of Municipal corporations, former and present Chairpersons of District Panchayats. \n\t\tiii. All serving or retired officers and employees of Central/ State Government Ministries/ Offices/ Departments and its field units Central or State PSEs and Attached offices /Autonomous lnstitutions under Government as well as regular employees of the Local Bodies (Excluding Multi Tasking staff / Class lV/Group D employees) \n\t\tiv. All superannuated/retired pensioners whose monthly pension is Rs.10,000/- or more (Excluding Multi Tasking Staff / Class IV / Group D employees) \n\t\tv. All Persons who paid lncome Tax in last assessment year \n\t\tvi. Professionals like Doctors, Engineers' Lawyers, Chartered \n\t\tvii. Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices.",
+        "response": "Dear <<Beneficiary Name>>, the following category of farmers are not eligible to get the benefits of the PM-Kisan Scheme:\n\t(a) All lnstitutional Land holders \n\t(b) Farmer families in which one or more of its members belong to following categories:- \n\t\ti. Former and present holders of constitutional posts \n\t\tii. Former and present Ministers/ State Ministers and former/present Members of Lok sabha/ Rajya sabha/ state Legislative Assemblies/ State Legislative councils, former and present tt/ayors of Municipal corporations, former and present Chairpersons of District Panchayats. \n\t\tiii. All serving or retired officers and employees of Central/ State Government Ministries/ Offices/ Departments and its field units Central or State PSEs and Attached offices /Autonomous lnstitutions under Government as well as regular employees of the Local Bodies (Excluding Multi Tasking staff / Class lV/Group D employees) \n\t\tiv. All superannuated/retired pensioners whose monthly pension is Rs.10,000/- or more (Excluding Multi Tasking Staff / Class IV / Group D employees) \n\t\tv. All Persons who paid lncome Tax in last assessment year \n\t\tvi. Professionals like Doctors, Engineers' Lawyers, Chartered \n\t\tvii. Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices.",
         "query_intent": "self_registration_non_registered_generic_faq"
     },
 
     {
         "question": "Will any individual or farmer family owning more than 2 hectare of cultivable land get any benefit under the scheme?",
-        "response": "Dear Beneficiary, yes. The ambit of the scheme has been extended to cover all farmer families, irrespective of the size of their land holdings.",
+        "response": "Dear <<Beneficiary Name>>, yes. The ambit of the scheme has been extended to cover all farmer families, irrespective of the size of their land holdings.",
         "query_intent": "self_registration_non_registered_generic_faq"
     },
 
     {
         "question": "What will happen if the beneficiary gives incorrect declaration for the implementation of the Scheme?",
-        "response": "Dear Beneficiary, in case of incorrect declaration, the beneficiary shall be liable for recovery of transferred financial benefit and other penal actions as per law.",
+        "response": "Dear <<Beneficiary Name>>, in case of incorrect declaration, the beneficiary shall be liable for recovery of transferred financial benefit and other penal actions as per law.",
         "query_intent": "self_registration_non_registered_generic_faq"
     },
 
     {
         "question": "What is the cut-off date for determination of eligibility of beneficiaries under the scheme?",
-        "response": "Dear Beneficiary, the cut-off date for determination of eligibility of beneficiaries under the scheme is 01 .02.2019 and no changes thereafter shall be considered for eligibility of benefit under the scheme for next 5 years, except transfer of land on succession in case of death of landholder.",
+        "response": "Dear <<Beneficiary Name>>, the cut-off date for determination of eligibility of beneficiaries under the scheme is 01 .02.2019 and no changes thereafter shall be considered for eligibility of benefit under the scheme for next 5 years, except transfer of land on succession in case of death of landholder.",
         "query_intent": "self_registration_non_registered_generic_faq"
     },
 
     {
         "question": "Whether the scheme benefits will be allowed in cases where transfer of ownership of cultivable land takes place on account of succession due to death of the landowner?",
-        "response": "Dear Beneficiary, yes. The Scheme benefits will be allowed in all such cases where transfer of ownership of cultivable land has taken place on account of succession due to death of the landowner.",
+        "response": "Dear <<Beneficiary Name>>, yes. The Scheme benefits will be allowed in all such cases where transfer of ownership of cultivable land has taken place on account of succession due to death of the landowner.",
         "query_intent": "self_registration_non_registered_generic_faq"
     },
 
     {
         "question": "Is an income tax payee farmer or his / her spouse eligible to get benefit under the scheme?",
-        "response": "Dear Beneficiary, no. If any member of the family is income tax payee in last assessment year, then the family is not eligible for benefit under the scheme.",
+        "response": "Dear <<Beneficiary Name>>, no. If any member of the family is income tax payee in last assessment year, then the family is not eligible for benefit under the scheme.",
         "query_intent": "self_registration_non_registered_generic_faq"
     },
 
     {
         "question": "Is any person / farmer who is not having land holding in his / her own name, but is cultivating land owned by his / her father / forefathers is eligible to get benefit under the Scheme?",
-        "response": "Dear Beneficiary, no. The land must be in his / her own name. lf the land ownership has been transferred in his / her name on account of succession then he / she will be eligible.",
+        "response": "Dear <<Beneficiary Name>>, no. The land must be in his / her own name. lf the land ownership has been transferred in his / her name on account of succession then he / she will be eligible.",
         "query_intent": "self_registration_non_registered_generic_faq"
     },
 
     {
         "question": "Is any person / farmer who is cultivating a land but is not having the land holding in his / her own name, for example tenant farmers, is eligible to get benefit under the Scheme?",
-        "response": "Dear Beneficiary, no. Land holding is the sole criteria to avail the benefit under the Scheme.",
+        "response": "Dear <<Beneficiary Name>>, no. Land holding is the sole criteria to avail the benefit under the Scheme.",
         "query_intent": "self_registration_non_registered_generic_faq"
     },
 
     {
         "question": "How the beneficiaries under the scheme will be identified and shortlisted for payment of intended benefit?",
-        "response": "Dear Beneficiary, the responsibility of identifying the eligible farmers' families for benefit under the scheme is entirely of the State/UT Governments. The prevailing land-ownership system / record of land in different States/Union Territories will be used to identify the intended beneficiaries for transfer of scheme benefits.",
+        "response": "Dear <<Beneficiary Name>>, the responsibility of identifying the eligible farmers' families for benefit under the scheme is entirely of the State/UT Governments. The prevailing land-ownership system / record of land in different States/Union Territories will be used to identify the intended beneficiaries for transfer of scheme benefits.",
         "query_intent": "self_registration_non_registered_generic_faq"
     },
 
     {
         "question": "How to check if my name is included in the list of beneficiaries?",
-        "response": "Dear Beneficiary, you can check using `KNOW YOUR STATUS` through the Farmers Corner in the PM-Kisan portal. Also, the beneficiary lists would be displayed at Panchayats to ensure greater transparency and information. Further, States/UTs would notify the sanction of benefit to the beneficiary through system generated SMS.",
+        "response": "Dear <<Beneficiary Name>>, you can check using `KNOW YOUR STATUS` through the Farmers Corner in the PM-Kisan portal. Also, the beneficiary lists would be displayed at Panchayats to ensure greater transparency and information. Further, States/UTs would notify the sanction of benefit to the beneficiary through system generated SMS.",
         "query_intent": "self_registration_non_registered_generic_faq"
     },
 
     {
         "question": "Whether it is compulsory for beneficiaries to give their bank account details?",
-        "response": "Dear Beneficiary, yes, the beneficiaries are required to provide their bank account details along with their Aadhaar number so as to credit the financial benefit under the scheme directly into their bank accounts. No benefit can be given if bank account details have not been provided.",
+        "response": "Dear <<Beneficiary Name>>, yes, the beneficiaries are required to provide their bank account details along with their Aadhaar number so as to credit the financial benefit under the scheme directly into their bank accounts. No benefit can be given if bank account details have not been provided.",
         "query_intent": "self_registration_non_registered_generic_faq"
     },
 
     {
         "question": "Whether giving Aadhaar details is mandatory for availing benefit under the Scheme?",
-        "response": "Dear Beneficiary, yes, the beneficiaries are required to provide their their Aadhaar number so as to credit the financial benefit under the scheme directly into their bank accounts linked with Aadhar.",
+        "response": "Dear <<Beneficiary Name>>, yes, the beneficiaries are required to provide their their Aadhaar number so as to credit the financial benefit under the scheme directly into their bank accounts linked with Aadhar.",
         "query_intent": "self_registration_non_registered_generic_faq"
     }
 ]

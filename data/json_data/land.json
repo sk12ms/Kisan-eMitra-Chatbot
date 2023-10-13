@@ -1,0 +1,61 @@
+[
+    {
+        "question": "Land verification pending",
+        "response": "Dear <<Beneficiary Name>>, please submit your land documents and update your land ownership details by visiting the PM Kisan officer at <<Office Address>>. For further assistant, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
+        "query_intent": "Land verification pending"
+    },
+
+    {
+        "question": "My land verification pending",
+        "response": "Dear <<Beneficiary Name>>, please submit your land documents and update your land ownership details by visiting the PM Kisan officer at <<Office Address>>. For further assistant, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
+        "query_intent": "Land verification pending"
+    },
+
+    {
+        "question": "My land verification is pending",
+        "response": "Dear <<Beneficiary Name>>, please submit your land documents and update your land ownership details by visiting the PM Kisan officer at <<Office Address>>. For further assistant, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
+        "query_intent": "Land verification pending"
+    },
+
+    {
+        "question": "PM Kisan portal shows land verification pending",
+        "response": "Dear <<Beneficiary Name>>, please submit your land documents and update your land ownership details by visiting the PM Kisan officer at <<Office Address>>. For further assistant, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
+        "query_intent": "Land verification pending"
+    },
+
+    {
+        "question": "Portal shows land verification pending",
+        "response": "Dear <<Beneficiary Name>>, please submit your land documents and update your land ownership details by visiting the PM Kisan officer at <<Office Address>>. For further assistant, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
+        "query_intent": "Land verification pending"
+    },
+
+    {
+        "question": "Portal shows land verification pending. What to do?",
+        "response": "Dear <<Beneficiary Name>>, please submit your land documents and update your land ownership details by visiting the PM Kisan officer at <<Office Address>>. For further assistant, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
+        "query_intent": "Land verification pending"
+    },
+
+    {
+        "question": "Portal shows land verification pending. How can you help?",
+        "response": "Dear <<Beneficiary Name>>, please submit your land documents and update your land ownership details by visiting the PM Kisan officer at <<Office Address>>. For further assistant, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
+        "query_intent": "Land verification pending"
+    },
+
+    {
+        "question": "Portal shows land verification pending. Please help.",
+        "response": "Dear <<Beneficiary Name>>, please submit your land documents and update your land ownership details by visiting the PM Kisan officer at <<Office Address>>. For further assistant, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
+        "query_intent": "Land verification pending"
+    },
+
+    {
+        "question": "What to do in case if land verification pending?",
+        "response": "Dear <<Beneficiary Name>>, please submit your land documents and update your land ownership details by visiting the PM Kisan officer at <<Office Address>>. For further assistant, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
+        "query_intent": "Land verification pending"
+    },
+
+    {
+        "question": "What if my land verification pending?",
+        "response": "Dear <<Beneficiary Name>>, please submit your land documents and update your land ownership details by visiting the PM Kisan officer at <<Office Address>>. For further assistant, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
+        "query_intent": "Land verification pending"
+    }
+]
