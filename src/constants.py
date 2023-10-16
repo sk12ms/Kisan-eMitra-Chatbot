@@ -155,7 +155,7 @@ QUERY_TYPES = {
 MOST_FREQUENT_QUERIES = [
     # Payment issues
     ["Installment not received"],
-    # ["Payment status not known"],
+    ["Payment status not known"],
     ["PM Kisan benefit going in wrong bank account"],
     ["Bank account closed, blocked, or frozen"],
     
@@ -183,7 +183,7 @@ MOST_FREQUENT_QUERIES = [
 
     # Eligible / Ineligible
     ["Wrongly marked as ineligible"],
-    # ["Beneficiary marked as dead"],
+    ["Beneficiary marked as dead, deceased, or expired"],
     ["Marked as inactive"],
 
     # Land verification pending
@@ -191,7 +191,22 @@ MOST_FREQUENT_QUERIES = [
 
     # Rejection
     ["Beneficiary rejected by bank or PFMS"],
-    ["My registration rejected"],
+    ["Registration rejected"],
+
+
+    # FAQs
+    ["What is Pradhan Mantri Kisan Samman Nidhi (PM Kisan)?"],
+    ["What are the benefits of the scheme?"],
+    ["Who are not eligible to get benefits under the scheme?"],
+    ["How can I register for PM Kisan online?"],
+    ["Is there any fee for PM Kisan Registration?"],
+    ["How can I self-register through the PM Kisan mobile app?"],
+    ["What documents are required for self-registration in PM Kisan?"],
+    ["Why is e-KYC required in PM Kisan?"],
+    ["How to link aadhaar with a bank account?"],
+    ["How to check PM Kisan beneficiary status?"],
+    ["How to register for PM Kisan scheme?"],
+    ["What are eligibility criteria for the PM Kisan scheme?"],
 ]
 
 
