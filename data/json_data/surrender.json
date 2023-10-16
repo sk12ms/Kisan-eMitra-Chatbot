@@ -1,82 +1,82 @@
 [
     {
         "question":"Voluntary surrender",
-        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit by visiting https:\/\/pmkisan.gov.in\/pmkisanbenefitsurrender.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
         "query_intent":"Surrender"
     },
     {
         "question":"I want to surrender",
-        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit by visiting https:\/\/pmkisan.gov.in\/pmkisanbenefitsurrender.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
         "query_intent":"Surrender"
     },
     {
         "question":"How can I surrender my benefit?",
-        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit by visiting https:\/\/pmkisan.gov.in\/pmkisanbenefitsurrender.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
         "query_intent":"Surrender"
     },
     {
         "question":"How can I surrender?",
-        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit by visiting https:\/\/pmkisan.gov.in\/pmkisanbenefitsurrender.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
         "query_intent":"Surrender"
     },
     {
         "question":"I want to surrender my benefit",
-        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit by visiting https:\/\/pmkisan.gov.in\/pmkisanbenefitsurrender.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
         "query_intent":"Surrender"
     },
     {
         "question":"I want to surrender my PM Kisan benefit",
-        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit by visiting https:\/\/pmkisan.gov.in\/pmkisanbenefitsurrender.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
         "query_intent":"Surrender"
     },
     {
         "question":"I want to give up my PM Kisan benefit",
-        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit by visiting https:\/\/pmkisan.gov.in\/pmkisanbenefitsurrender.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
         "query_intent":"Surrender"
     },
     {
         "question":"How can I give up my PM Kisan benefit?",
-        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit by visiting https:\/\/pmkisan.gov.in\/pmkisanbenefitsurrender.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
         "query_intent":"Surrender"
     },
     {
         "question":"I don't want to receive my PM Kisan benefit",
-        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit by visiting https:\/\/pmkisan.gov.in\/pmkisanbenefitsurrender.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
         "query_intent":"Surrender"
     },
     {
         "question":"What if I don't want to receive my PM Kisan benefit?",
-        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit by visiting https:\/\/pmkisan.gov.in\/pmkisanbenefitsurrender.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
         "query_intent":"Surrender"
     },
     {
         "question":"I don't want to get my PM Kisan benefit",
-        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit by visiting https:\/\/pmkisan.gov.in\/pmkisanbenefitsurrender.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
         "query_intent":"Surrender"
     },
     {
         "question":"I don't want my PM Kisan benefit",
-        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit by visiting https:\/\/pmkisan.gov.in\/pmkisanbenefitsurrender.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
         "query_intent":"Surrender"
     },
     {
         "question":"I don't need my PM Kisan benefit",
-        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit by visiting https:\/\/pmkisan.gov.in\/pmkisanbenefitsurrender.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
         "query_intent":"Surrender"
     },
     {
         "question":"Farmer dead, close account",
-        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit by visiting https:\/\/pmkisan.gov.in\/pmkisanbenefitsurrender.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
         "query_intent":"Surrender, Account Holder Expired"
     },
     {
         "question":"Close account",
-        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit by visiting https:\/\/pmkisan.gov.in\/pmkisanbenefitsurrender.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
         "query_intent":"Surrender"
     },
     {
         "question":"Beneficiary became dead, close the account",
-        "response":"Dear <<Beneficiary Name>>, you are requested to kindly visit the officer at <<Office Address>> with death certificate of the deceased beneficiary and request the officer to close the account of the beneficiary. Alternatively, you can surrender your PM Kisan benefit by visiting https:\/\/pmkisan.gov.in\/pmkisanbenefitsurrender.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you are requested to kindly visit the officer at <<Office Address>> with death certificate of the deceased beneficiary and request the officer to close the account of the beneficiary. Alternatively, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
         "query_intent":"Surrender, Account Holder Expired"
     },
     {

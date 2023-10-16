@@ -1,32 +1,37 @@
 [
     {
-        "question":"What is Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)?",
-        "response":"The Government has launched a new Central Sector Scheme Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) to provide financial assistance to all landholding farmer families to supplement their financial needs for procuring various inputs related to agriculture and allied activities as well as domestic needs. Under the Scheme, the entire financial liability towards transfer of benefit to targeted beneficiaries will be borne by Government of India.",
+        "question":"What is Pradhan Mantri Kisan Samman Nidhi (PM Kisan)?",
+        "response":"The Government has launched a new Central Sector scheme Pradhan Mantri Kisan Samman Nidhi (PM Kisan) to provide financial assistance to all landholding farmer families to supplement their financial needs for procuring various inputs related to agriculture and allied activities as well as domestic needs. Under the scheme, the entire financial liability towards transfer of benefit to targeted beneficiaries will be borne by Government of India.",
         "query_intent":"generic_faq"
     },
     {
-        "question":"What are the benefits of the Scheme?",
-        "response":"Under the PM-KISAN Scheme, all landholding farmers' families shall be provided the financial benefit of Rs.6,000 per annum per family, payable in three equal instalments of Rs.2,000 each, every four months.",
+        "question":"What are the benefits of the scheme?",
+        "response":"Under the PM Kisan scheme, all landholding farmers' families shall be provided the financial benefit of Rs.6,000 per annum per family, payable in three equal installments of Rs.2,000 each, every four months.",
         "query_intent":"generic_faq"
     },
     {
         "question":"Are the scheme's benefits admissible to only Small & Marginal Farmers' (SMF) families?",
-        "response":"No. ln the beginning, when the PM-Kisan scheme was launched on 24th February 2019, its benefits were admissible only to Small & Marginal Farmers' (SMF) families with combined landholding up to 2 hectares. The scheme was later on revised w.e.f. 01006-2019 and extended to all farmer families irrespective of the size of their landholdings.",
+        "response":"No. ln the beginning, when the PM Kisan scheme was launched on 24th February 2019, its benefits were admissible only to Small & Marginal Farmers' (SMF) families with combined landholding up to 2 hectares. The scheme was later on revised w.e.f. 01006-2019 and extended to all farmer families irrespective of the size of their landholdings.",
         "query_intent":"generic_faq"
     },
     {
         "question":"Who are not eligible to get benefits under the scheme?",
-        "response":"Dear <<Beneficiary Name>>, the following category of farmers are not eligible to get the benefits of the PM-Kisan scheme:\n\t(a) All lnstitutional Land holders \n\t(b) Farmer families in which one or more of its members belong to following categories:- \n\t\ti. Former and present holders of constitutional posts \n\t\tii. Former and present Ministers\/ State Ministers and former\/present Members of Lok sabha\/ Rajya sabha\/ state Legislative Assemblies\/ State Legislative councils, former and present tt\/ayors of Municipal corporations, former and present Chairpersons of District Panchayats. \n\t\tiii. All serving or retired officers and employees of Central\/ State Government Ministries\/ Offices\/ Departments and its field units Central or State PSEs and Attached offices \/Autonomous lnstitutions under Government as well as regular employees of the Local Bodies (Excluding Multi Tasking staff \/ Class lV\/Group D employees) \n\t\tiv. All superannuated\/retired pensioners whose monthly pension is Rs.10,000\/- or more (Excluding Multi Tasking Staff \/ Class IV \/ Group D employees) \n\t\tv. All Persons who paid lncome Tax in last assessment year \n\t\tvi. Professionals like Doctors, Engineers' Lawyers, Chartered \n\t\tvii. Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices.",
+        "response":"Dear <<Beneficiary Name>>, the following category of farmers are not eligible to get the benefits of the PM Kisan scheme:\n\t(a) All institutional land holders \n\t(b) Farmer families in which one or more of its members belong to following categories:- \n\t\ti. Former and present holders of constitutional posts \n\t\tii. Former and present Ministers / State Ministers and Former/present Members of Lok Sabha/ Rajya Sabha/ State Legislative Assemblies / State Legislative councils, Former and present / Mayors of Municipal corporations, former and present Chairpersons of District Panchayats. \n\t\tiii. All serving or retired officers and employees of Central/State Government Ministries / Offices/ Departments and its field units Central or State PSEs and Attached offices / Autonomous institutions under Government as well as regular employees of the Local Bodies (Excluding Multi Tasking staff / Class IV / Group D employees) \n\t\tiv. All superannuated/retired pensioners whose monthly pension is Rs.10,000/- or more (Excluding Multi Tasking Staff / Class IV / Group D employees) \n\t\tv. All Persons who paid income tax in last assessment year \n\t\tvi. Professionals like Doctors, Engineers', Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices.",
         "query_intent":"generic_faq"
     },
     {
         "question":"What are the exclusion criteria under the scheme?",
-        "response":"Dear <<Beneficiary Name>>, the following are the exlusion criteria of the PM-Kisan scheme:\n\ta.\tAll Institutional Land holders;\nb.\tFarmer families in which one or more of its members belong to the following categories: -\n\ti.\tFormer and present holders of constitutional posts.\n\tii. Former and present Ministers\/ State Ministers and former\/present Members of Lok Sabha\/ Rajya Sabha\/ State Legislative Assemblies\/ State Legislative Councils, former and present Mayors of Municipal Corporations, former and present Chairpersons of District Panchayats.\n\tiii. All serving or retired officers and employees of Central\/ State Government Ministries \/Offices\/Departments and its field units Central or State PSEs and Attached offices \/Autonomous Institutions under Government as well as regular employees of the Local Bodies (Excluding Multi-Tasking Staff \/ Class IV\/Group D employees).\n\tiv. All superannuated\/retired pensioners whose monthly pension is Rs.10,000\/-or more (Excluding Multi-Tasking Staff \/ Class IV\/Group D employees).\n\tv. All Persons who paid Income Tax in last assessment year.\n\tvi. Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices.",
+        "response":"Dear <<Beneficiary Name>>, the following are the exlusion criteria of the PM Kisan scheme: \n\t1. All institutional land holders \n\t(b) Farmer families in which one or more of its members belong to following categories:- \n\t\ti. Former and present holders of constitutional posts \n\t\tii. Former and present Ministers / State Ministers and former /present Members of LokSabha / RajyaSabha / State Legislative Assemblies / State Legislative Councils, Former and present Mayors of Municipal Corporations, Former and present Chairpersons of District Panchayats \n\t\tiii. All serving or retired officers and employees of Central / State Government Ministries / Offices / Departments and its field units Central or State PSEs and Attached offices / Autonomous Institutions under Government as well as regular employees of the Local Bodies (Excluding Multi Tasking staff / Class IV / Group D employees) \n\t\tiv. All superannuated/retired pensioners whose monthly pension is Rs.10,000/- or more (Excluding Multi Tasking Staff / Class IV / Group D employees) of above category \n\t\tv. All Persons who paid Income Tax in last assessment year \n\t\tvi. Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices. \nYou can also visit `SCHEME EXCLUSION` on https://pmkisan.gov.in/ for more details.",
         "query_intent":"generic_faq"
     },
     {
-        "question":"Whether an employee of the Central \/ State Government \/ PSU \/ Autonomous Organization, etc. is eligible to get the benefit under the scheme?",
-        "response":"No. Serving or retired officer and employee of Central \/ State Government Ministries \/ Offices \/ Departments and its field units Central or State PSEs and Attached offices \/Autonomous Institutions under Government as well as regular employees of the Local Bodies are not eligible to get benefit under the Scheme. However, serving or retired Multi-Tasking Staff \/ Class IV \/ Group D employee is eligible to get benefit under the scheme provided their families are otherwise eligible and not covered under other exclusion criteria.",
+        "question":"What are the exclusion criteria?",
+        "response":"Dear <<Beneficiary Name>>, the following are the exlusion criteria of the PM Kisan scheme: \n\t1. All institutional land holders \n\t(b) Farmer families in which one or more of its members belong to following categories:- \n\t\ti. Former and present holders of constitutional posts \n\t\tii. Former and present Ministers / State Ministers and former /present Members of LokSabha / RajyaSabha / State Legislative Assemblies / State Legislative Councils, Former and present Mayors of Municipal Corporations, Former and present Chairpersons of District Panchayats \n\t\tiii. All serving or retired officers and employees of Central / State Government Ministries / Offices / Departments and its field units Central or State PSEs and Attached offices / Autonomous Institutions under Government as well as regular employees of the Local Bodies (Excluding Multi Tasking staff / Class IV / Group D employees) \n\t\tiv. All superannuated/retired pensioners whose monthly pension is Rs.10,000/- or more (Excluding Multi Tasking Staff / Class IV / Group D employees) of above category \n\t\tv. All Persons who paid Income Tax in last assessment year \n\t\tvi. Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices. \nYou can also visit `SCHEME EXCLUSION` on https://pmkisan.gov.in/ for more details.",
+        "query_intent":"generic_faq"
+    },
+    {
+        "question":"Whether an employee of the Central / State Government / PSU / Autonomous Organization, etc. are eligible to get the benefit under the scheme?",
+        "response":"No. Serving or retired officer and employee of Central / State Government Ministries / Offices / Departments and its field units Central or State PSEs and Attached offices / Autonomous Institutions under Government as well as regular employees of the local bodies are not eligible to get benefit under the scheme. However, serving or retired Multi-tasking Staff / Class IV / Group D employee is eligible to get benefit under the scheme provided their families are otherwise eligible and not covered under other exclusion criteria.",
         "query_intent":"generic_faq"
     },
     {
@@ -40,43 +45,43 @@
         "query_intent":"generic_faq"
     },
     {
-        "question":"Is an income tax payee farmer or his \/her spouse eligible to get benefit under the scheme?",
+        "question":"Is an income tax payee farmer or his/her spouse eligible to get benefit under the scheme?",
         "response":"No. if any member of the family is an income tax payee in the last assessment year, then the family is not eligible for benefit under the scheme.",
         "query_intent":"generic_faq"
     },
     {
-        "question":"Will be monetary benefit under the Scheme be directly credited into beneficiary accounts?",
-        "response":"The benefits will be directly credited into Aadhaar seeded bank accounts of beneficiaries.",
+        "question":"Will be monetary benefit under the scheme be directly credited into beneficiary accounts?",
+        "response":"The benefits will be directly credited into aadhaar seeded bank accounts of beneficiaries.",
         "query_intent":"generic_faq"
     },
     {
-        "question":"Is any person\/farmer who is not having land holding in his name eligible to get benefits under the scheme?",
+        "question":"Is any person/farmer who is not having land holding in his name eligible to get benefits under the scheme?",
         "response":"No. Land holding is the sole criterion to avail the financial benefits under the scheme.",
         "query_intent":"generic_faq"
     },
     {
-        "question":"Can farmers apply for PM-KISAN online?",
-        "response":"Yes, farmers can apply for PM-KISAN online through the official website of the scheme, Mobile app, or through the common service centers (CSCs) in their respective states.",
+        "question":"Can farmers apply for PM Kisan online?",
+        "response":"Yes, farmers can apply for PM Kisan online through the official website of the scheme, Mobile app, or through the common service centers (CSCs) in their respective states.",
         "query_intent":"registration_faq"
     },
     {
-        "question":"How can I register for PM-KISAN online?",
-        "response":"To register for PM-KISAN, farmers can visit the official PM-KISAN portal at https:\/\/pmkisan.gov.in\/ and follow the below steps:\n\tGo to the official PM-KISAN website at https:\/\/pmkisan.gov.in\/.\n\tClick on the New Farmer Registration option on the homepage.\n\tOn the next page, enter your Aadhaar number, Mobile Number, and Select State, click on Get OTP. If your Aadhaar details are correct and verified from UIDAI and e-KYC response received, you will be taken to the registration page with pre-filled information received from UIDAI as e-KYC response.\n\tFill in the required details, such as your category and, Land details, apart from pre-filled information.\n\tAfter filling in all the details, click on the Save button to complete the registration process.",
+        "question":"How can I register for PM Kisan online?",
+        "response":"To register for PM Kisan, farmers can visit the official PM Kisan portal at https://pmkisan.gov.in/ and follow the below steps:\n\tGo to the official PM Kisan website at https://pmkisan.gov.in/. \n\tClick on the `New Farmer Registration` option on the homepage. \n\tOn the next page, enter your aadhaar number, Mobile number, and select State, click on `Get OTP`. If your aadhaar details are correct and verified from UIDAI and e-KYC response received, you will be taken to the registration page with pre-filled information received from UIDAI as e-KYC response. \n\tFill in the required details, such as your category and, land details, apart from pre-filled information. \n\tAfter filling in all the details, click on the `Save` button to complete the registration process.",
         "query_intent":"registration_faq"
     },
     {
-        "question":"Is there any fee for PM-KISAN Registration?",
-        "response":"No, there is no fee for PM-KISAN Registration. It is a free-of-cost scheme aimed at providing financial assistance to the farmer families.",
+        "question":"Is there any fee for PM Kisan Registration?",
+        "response":"No, there is no fee for PM Kisan Registration. It is a free-of-cost scheme aimed at providing financial assistance to the farmer families.",
         "query_intent":"registration_faq"
     },
     {
-        "question":"What if I face any issues with PM-KISAN Registration?",
-        "response":"If you face any issues with PM-KISAN Registration, you can contact your nearest Common Service Center (CSC) or approach the PM-KISAN helpline number at 155261. 011-24300606. Beneficiary can access https:\/\/pmkisan.gov.in\/Contacts.aspx for further clarifications.",
+        "question":"What if I face any issues with PM Kisan Registration?",
+        "response":"If you face any issues with PM Kisan Registration, you can contact your nearest Common Service Center (CSC) or approach the PM Kisan helpline number at 155261. 011-24300606. Beneficiary can access https://pmkisan.gov.in/Contacts.aspx for further clarifications.",
         "query_intent":"registration_faq"
     },
     {
-        "question":"How can Farmer check his PM-KISAN registration number?",
-        "response":"Farmers can check their registration entering their mobile number in the PM-KISAN portal at this link - https:\/\/pmkisan.gov.in\/KnowYour_Registration.aspx",
+        "question":"How can Farmer check his PM Kisan registration number?",
+        "response":"Farmers can check their registration entering their mobile number in the PM Kisan portal at this link - https://pmkisan.gov.in/KnowYour_Registration.aspx.",
         "query_intent":"registration_faq"
     },
     {
@@ -86,252 +91,252 @@
     },
     {
         "question":"How will the beneficiaries under the scheme be identified and shortlisted for payment of the intended benefit?",
-        "response":"The responsibility of identifying the eligible farmers' families for benefit under the scheme is entirely of the State\/UT Governments. The prevailing land-ownership system\/record of land in different States\/Union Territories will be used to identify the intended beneficiaries for transfer of scheme benefits.",
+        "response":"The responsibility of identifying the eligible farmers' families for benefit under the scheme is entirely of the State/UT Governments. The prevailing land-ownership system/record of land in different States/Union Territories will be used to identify the intended beneficiaries for transfer of scheme benefits.",
         "query_intent":"registration_faq"
     },
     {
-        "question":"How can I self-register through the PM-Kisan mobile app?",
-        "response":"To self-register through the PM-Kisan mobile app, follow these steps:\n\tDownload and install the PM-Kisan mobile app from PlayStore.\n\tOpen the app and select the New Farmer Registration option.\n\tEnter your Aadhaar card details, Personal, and land details.\n\tSubmit the form, and your registration will be completed.",
+        "question":"How can I self-register through the PM Kisan mobile app?",
+        "response":"To self-register through the PM Kisan mobile app, follow these steps: \n\tDownload and install the PM Kisan mobile app from Google PlayStore from this link: https://play.google.com/store/apps/details?id=com.nic.project.pmkisan&pli=1. \n\tOpen the app and select the `New Farmer Registration` option. \n\tEnter your aadhaar card details, personal, and land details. \n\tSubmit the form, and your registration will be completed.",
         "query_intent":"registration_faq"
     },
     {
-        "question":"How can I download the PM-Kisan mobile app?",
-        "response":"Farmers can download the PM-Kisan mobile app from Google PlayStore. Search for PM-Kisan in the app store and install the app on your smartphone.",
+        "question":"How can I download the PM Kisan mobile app?",
+        "response":"Farmers can download the PM Kisan mobile app from Google PlayStore from this link: https://play.google.com/store/apps/details?id=com.nic.project.pmkisan&pli=1. Search for PM Kisan in the app store and install the app on your smartphone.",
         "query_intent":"registration_faq"
     },
     {
-        "question":"What documents are required for self-registration in PM-Kisan?",
-        "response":"The following documents are required for self-registration in PM-Kisan:\n\ti. Land documents (for proof of ownership).",
+        "question":"What documents are required for self-registration in PM Kisan?",
+        "response":"The following documents are required for self-registration in PM Kisan: \n\ti. Land documents (for proof of ownership).",
         "query_intent":"registration_faq"
     },
     {
         "question":"How long does it take for self-registration to be approved?",
-        "response":"After submitting the self-registration form can take up to 60 days for the verification process to be completed. Once the verification is done, your registration will be approved, and you will start receiving financial assistance from the Scheme.",
+        "response":"After submitting the self-registration form can take up to 60 days for the verification process to be completed. Once the verification is done, your registration will be approved, and you will start receiving financial assistance from the scheme.",
         "query_intent":"registration_faq"
     },
     {
-        "question":"Whether giving the Aadhaar details of the Farmer is mandatory?",
-        "response":"Yes, since this is a beneficiary-oriented scheme, in terms of extant guidelines, the Aadhaar number of the beneficiary has to be mandatorily provided.",
+        "question":"Whether giving the aadhaar details of the farmer is mandatory?",
+        "response":"Yes, since this is a beneficiary-oriented scheme, in terms of extant guidelines, the aadhaar number of the beneficiary has to be mandatorily provided.",
         "query_intent":"registration_faq"
     },
     {
-        "question":"Is any person \/ farmer who is cultivating a land but is not having the land holding in his \/ her own name, for example tenant farmers, is eligible to get benefit under the Scheme?",
-        "response":"No. Land holding is the sole criterion to avail the benefit under the Scheme.",
+        "question":"Is any person/farmer who is cultivating a land but is not having the land holding in his/her own name, for example tenant farmers, is eligible to get benefit under the scheme?",
+        "response":"No. Land holding is the sole criterion to avail the benefit under the scheme.",
         "query_intent":"registration_faq"
     },
     {
-        "question":"Is uploading the land records in the PM-KISAN portal is mandatory?",
+        "question":"Is uploading the land records in the PM Kisan portal is mandatory?",
         "response":"Yes, it is mandatory to upload land details.",
         "query_intent":"registration_faq"
     },
     {
-        "question":"What is land seeding in PM-KISAN?",
-        "response":"Land seeding is the process of linking the land details of the farmers against the PM KISAN registration number allocated and verifying the same as per the Record of Rights (ROR), on the PM-KISAN portal. This ensures that only farmers who own cultivable land are eligible to receive the benefits under the PM-KISAN scheme.",
+        "question":"What is land seeding in PM Kisan?",
+        "response":"Land seeding is the process of linking the land details of the farmers against the PM Kisan registration number allocated and verifying the same as per the Record of Rights (ROR), on the PM Kisan portal. This ensures that only farmers who own cultivable land are eligible to receive the benefits under the PM Kisan scheme.",
         "query_intent":"land_seeding_faq"
     },
     {
-        "question":"Why is Land details seeding mandatory in PM-KISAN to receive benefits?",
-        "response":"As per the scheme guidelines, the PM-KISAN scheme provides financial assistance to all landholding farmers. Therefore, the primary eligibility criteria is the availability of cultivable land in the name of the farmer as per the RoR of the state.\nLand details seeding is mandatory to ensure that the benefits of the scheme are given to the rightful landowner. It helps prevent fraud and ensures that the farmers who are actually cultivating the land get the benefits.",
+        "question":"Why is Land details seeding mandatory in PM Kisan to receive benefits?",
+        "response":"As per the scheme guidelines, the PM Kisan scheme provides financial assistance to all landholding farmers. Therefore, the primary eligibility criteria is the availability of cultivable land in the name of the farmer as per the RoR of the state. \nLand details seeding is mandatory to ensure that the benefits of the scheme are given to the rightful landowner. It helps prevent fraud and ensures that the farmers who are actually cultivating the land get the benefits.",
         "query_intent":"land_seeding_faq"
     },
     {
-        "question":"How can Land details seeding be done in PM-KISAN?",
-        "response":"Land details seeding can be done by visiting your nearest Agriculture\/Revenue Office. The farmer will need to provide details such as the survey number, plot number, land type, and other relevant information like PM-KISAN ID or Identity Proof.",
+        "question":"How can Land details seeding be done in PM Kisan?",
+        "response":"Land details seeding can be done by visiting your nearest Agriculture/Revenue office. The farmer will need to provide details such as the survey number, plot number, land type, and other relevant information like PM Kisan ID or identity proof.",
         "query_intent":"land_seeding_faq"
     },
     {
-        "question":"Suppose farmer has provided the wrong details while registering in PM-KISAN. How can the farmer correct the details by himself?",
-        "response":"Users can use the `Updation of Self -registered farmers` tab in Farmer corner. By visiting the link, user can enter his aadhaar number used while registering in PM-KISAN portal.",
+        "question":"Suppose farmer has provided the wrong details while registering in PM Kisan. How can the farmer correct the details by himself?",
+        "response":"Users can use the `Updation of Self Registered Farmers` (https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx) tab in `FARMERS CORNER`. By visiting the link, user can enter his aadhaar number used while registering in PM Kisan portal.",
         "query_intent":"land_seeding_faq"
     },
     {
         "question":"What is the process for rectifying incorrect land records?",
-        "response":"The process for rectifying incorrect land records involves visiting the concerned Agriculture\/ Revenue department office and submitting the necessary documents for rectification. In some cases, farmers may also need to get the documents verified by the local village panchayat or municipal office.",
+        "response":"The process for rectifying incorrect land records involves visiting the concerned Agriculture/Revenue department office and submitting the necessary documents for rectification. In some cases, farmers may also need to get the documents verified by the local village panchayat or municipal office.",
         "query_intent":"land_seeding_faq"
     },
     {
-        "question":"What is the validity period of land seeding in PM-KISAN?",
-        "response":"Once a farmer's land is seeded in PM-KISAN, it remains valid for the entire duration of the scheme till the famer does not sell the land. However, farmers need to ensure that their land records are updated regularly to avoid any discrepancies or issues with their payments.",
+        "question":"What is the validity period of land seeding in PM Kisan?",
+        "response":"Once a farmer's land is seeded in PM Kisan, it remains valid for the entire duration of the scheme till the famer does not sell the land. However, farmers need to ensure that their land records are updated regularly to avoid any discrepancies or issues with their payments.",
         "query_intent":"land_seeding_faq"
     },
     {
-        "question":"Whether giving Aadhaar details mandatory?",
-        "response":"Yes, since this is a beneficiary-oriented scheme, in terms of extant guidelines, the Aadhaar number of the beneficiary has to be mandatorily provided.",
+        "question":"Whether giving aadhaar details mandatory?",
+        "response":"Yes, since this is a beneficiary-oriented scheme, in terms of extant guidelines, the aadhaar number of the beneficiary has to be mandatorily provided.",
         "query_intent":"eKYC_faq"
     },
     {
-        "question":"What is e-KYC in PM-KISAN?",
-        "response":"e-KYC (Electronic Know Your Customer) is a process of online verification of the farmer's identity and other details using Aadhaar authentication. It is used for the registration of farmers under the PM-KISAN scheme.",
+        "question":"What is e-KYC in PM Kisan?",
+        "response":"e-KYC (Electronic Know Your Customer) is a process of online verification of the farmer's identity and other details using aadhaar authentication. It is used for the registration of farmers under the PM Kisan scheme.",
         "query_intent":"eKYC_faq"
     },
     {
-        "question":"Is e-KYC mandatory for PM-KISAN registration?",
-        "response":"Yes, e-KYC is mandatory for getting the benefits of PM-KISAN scheme.",
+        "question":"Is e-KYC mandatory for PM Kisan registration?",
+        "response":"Yes, e-KYC is mandatory for getting the benefits of PM Kisan scheme.",
         "query_intent":"eKYC_faq"
     },
     {
-        "question":"Why is e-KYC required in PM-KISAN?",
-        "response":"e-KYC is required in PM-KISAN to verify the identity of farmers and prevent fraud. It ensures that the benefits of the Scheme are only given to genuine farmers and not misused by anyone else.",
+        "question":"Why is e-KYC required in PM Kisan?",
+        "response":"e-KYC is required in PM Kisan to verify the identity of farmers and prevent fraud. It ensures that the benefits of the scheme are only given to genuine farmers and not misused by anyone else.",
         "query_intent":"eKYC_faq"
     },
     {
-        "question":"There is no physical document is required for e-KYC in PM-KISAN, the only thing is required farmer must have aadhaar number. How can a farmer do the e-KYC or get it done?",
-        "response":"A farmer can do the e-KYC online through the PM-KISAN portal. Alternatively, the Farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM-KISAN website or mobile app or designated PM-KISAN center. They will need to provide their aadhaar, and other relevant information to complete the e-KYC process.",
+        "question":"There is no physical document is required for e-KYC in PM Kisan, the only thing is required farmer must have aadhaar number. How can a farmer do the e-KYC or get it done?",
+        "response":"A farmer can do the e-KYC online through the PM Kisan portal. Alternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. They will need to provide their aadhaar, and other relevant information to complete the e-KYC process.",
         "query_intent":"eKYC_faq"
     },
     {
-        "question":"How to do e-KYC through PM-KISAN mobile app?",
-        "response":"User has to download PM KISAN mobile app from Google PlayStore. Then farmers need to login into the App by using either aadhaar number or PM KISAN registration number. Once farmers logged in the App then he\/ she shall be able to do e-KYC by clicking e-KYC button from the App.",
+        "question":"How to do e-KYC through PM Kisan mobile app?",
+        "response":"User has to download PM Kisan mobile app from Google PlayStore from this link: https://play.google.com/store/apps/details?id=com.nic.project.pmkisan&pli=1. Then farmers need to login into the App by using either aadhaar number or PM Kisan registration number. Once farmers logged in the App then he/she shall be able to do e-KYC by clicking `e-KYC` button from the App.",
         "query_intent":"eKYC_faq"
     },
     {
-        "question":"Is there any validity period for e-KYC in PM-KISAN?",
-        "response":"Yes, currently e-KYC in PM-KISAN will be valid for only one year. Once a farmer's e-KYC is completed, it remains valid for the entire duration one year and farmer needs to do e-KYC again after completion of one year. However, farmers need to ensure that their Aadhaar details are updated regularly to avoid any discrepancies or issues with their payments.",
+        "question":"Is there any validity period for e-KYC in PM Kisan?",
+        "response":"Yes, currently e-KYC in PM Kisan will be valid for only one year. Once a farmer's e-KYC is completed, it remains valid for the entire duration one year and farmer needs to do e-KYC again after completion of one year. However, farmers need to ensure that their aadhaar details are updated regularly to avoid any discrepancies or issues with their payments.",
         "query_intent":"eKYC_faq"
     },
     {
-        "question":"What are the different modes of e-KYC has been provided for the farmers on PM KISAN?",
-        "response":"Farmer can do their e-KYC by using OTP mode from PM KISAN portal or by using biometric authentication mode from CSCs\/ India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM KISAN mobile APP.",
+        "question":"What are the different modes of e-KYC has been provided for the farmers on PM Kisan?",
+        "response":"Farmer can do their e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
         "query_intent":"eKYC_faq"
     },
     {
-        "question":"What is a Bank account Aadhaar Seeding?",
-        "response":"Aadhaar Seeding is a process of linking a beneficiary's Aadhaar number (12-digit) with their bank account to ensure that the benefits are transferred directly into their own account through DBT.",
-        "query_intent":"bank_account_aadhar_seeding_faq"
+        "question":"What is a Bank account aadhaar seeding?",
+        "response":"Aadhaar seeding is a process of linking a beneficiary's aadhaar number (12-digit) with their bank account to ensure that the benefits are transferred directly into their own account through DBT.",
+        "query_intent":"bank_account_aadhaar_seeding_faq"
     },
     {
-        "question":"Is linking a bank account with Aadhaar number mandatory for getting PM-KISAN benefits?",
-        "response":"Yes, it is mandatory. PM-KISAN benefits are provided directly to farmers Aadhaar seeded bank account.",
-        "query_intent":"bank_account_aadhar_seeding_faq"
+        "question":"Is linking a bank account with aadhaar number mandatory for getting PM Kisan benefits?",
+        "response":"Yes, it is mandatory. PM Kisan benefits are provided directly to farmers aadhaar seeded bank account.",
+        "query_intent":"bank_account_aadhaar_seeding_faq"
     },
     {
-        "question":"Why link Aadhaar with a bank account?",
-        "response":"Linking Aadhaar with a bank account ensures that government subsidies\/benefits are directly transferred to the beneficiary's own bank account, eliminating any leakages or involvement of any middleman in the process.",
-        "query_intent":"bank_account_aadhar_seeding_faq"
+        "question":"Why link aadhaar with a bank account?",
+        "response":"Linking aadhaar with a bank account ensures that Government subsidies / benefits are directly transferred to the beneficiary's own bank account, eliminating any leakages or involvement of any middleman in the process.",
+        "query_intent":"bank_account_aadhaar_seeding_faq"
     },
     {
-        "question":"How to link Aadhaar with a bank account?",
-        "response":"There are 2 ways to seed Aadhar number with bank account.\n\tTo link Aadhaar with a bank account, visit the bank branch where your account is maintained and submit a filled-in form with your Aadhaar number and bank details. After one week, check your Aadhaar seeding status on the UIDAI website. URL: https:\/\/uidai.gov.in\/my-aadhaar\/avail-aadhaar-services.html.\n\tFarmer can open Aadhar linked account by visiting the nearest India Post Payments Bank (IPPB) branch",
-        "query_intent":"bank_account_aadhar_seeding_faq"
+        "question":"How to link aadhaar with a bank account?",
+        "response":"There are 2 ways to seed aadhaar number with bank account. \n\tTo link aadhaar with a bank account, visit the bank branch where your account is maintained and submit a filled-in form with your aadhaar number and bank details. After one week, check your aadhaar seeding status on the UIDAI website. URL: https://uidai.gov.in/my-aadhaar/avail-aadhaar-services.html. \n\tFarmer can open aadhaar linked account by visiting the nearest India Post Payments Bank (IPPB) branch",
+        "query_intent":"bank_account_aadhaar_seeding_faq"
     },
     {
-        "question":"What are the benefits of linking an Aadhaar with a bank account?",
-        "response":"The benefits of linking Aadhaar with a bank account include direct transfer of subsidies and benefits from the Government, elimination of duplicate or fake accounts, easy access to financial services, faster transaction processing, and enhanced security.",
-        "query_intent":"bank_account_aadhar_seeding_faq"
+        "question":"What are the benefits of linking an aadhaar with a bank account?",
+        "response":"The benefits of linking aadhaar with a bank account include direct transfer of subsidies and benefits from the Government, elimination of duplicate or fake accounts, easy access to financial services, faster transaction processing, and enhanced security.",
+        "query_intent":"bank_account_aadhaar_seeding_faq"
     },
     {
-        "question":"Is it safe to link Aadhaar with a bank account?",
-        "response":"Yes, it is safe to link Aadhaar with a bank account. The Government and banks have put in place robust security measures to protect your personal information.",
-        "query_intent":"bank_account_aadhar_seeding_faq"
+        "question":"Is it safe to link aadhaar with a bank account?",
+        "response":"Yes, it is safe to link aadhaar with a bank account. The Government and banks have put in place robust security measures to protect your personal information.",
+        "query_intent":"bank_account_aadhaar_seeding_faq"
     },
     {
-        "question":"How many days it will take to reflect in PM KISAN once the Aadhaar number seeded with active operational bank account?",
-        "response":"Once the beneficiary seeded their Aadhaar number with respective bank account it will take 7 working days to reflect in PM KISAN from the date when Aadhaar seeded with bank account.\nNote: Beneficiaries shall ensure that the Aadhaar seeded bank account shall be enabled for DBT for received benefits through DBT in the Aadhaar seeded bank account.",
-        "query_intent":"bank_account_aadhar_seeding_faq"
+        "question":"How many days it will take to reflect in PM Kisan once the aadhaar number seeded with active operational bank account?",
+        "response":"Once the beneficiary seeded their aadhaar number with respective bank account it will take 7 working days to reflect in PM Kisan from the date when aadhaar seeded with bank account. \nNote: Beneficiaries shall ensure that the aadhaar seeded bank account shall be enabled for DBT for received benefits through DBT in the aadhaar seeded bank account.",
+        "query_intent":"bank_account_aadhaar_seeding_faq"
     },
     {
-        "question":"How does a landholder farmers\u2019 family know that his\/her name is included in the list of beneficiaries?",
-        "response":"The beneficiary lists would be displayed at Panchayats to ensure greater transparency and information. Further, States\/UTs would notify the sanction of benefit to the beneficiary through system generated SMS. He\/she can also ascertain his status through farmers Corner in the PM-KISAN portal.",
+        "question":"How does a landholder farmers' family know that his/her name is included in the list of beneficiaries?",
+        "response":"The beneficiary lists would be displayed at Panchayats to ensure greater transparency and information. Further, States/UTs would notify the sanction of benefit to the beneficiary through system generated SMS. He/she can also ascertain his status through `FARMERS CORNER` in the PM Kisan portal.",
         "query_intent":"status_check_faq"
     },
     {
-        "question":"What is the remedy available for eligible beneficiary if his\/her name is not included in the list of beneficiaries?",
-        "response":"All such farmer families whose names are not included in the list of beneficiaries can approach the District Level Grievance Redressal Monitoring Committee in their Districts for inclusion of their names in the beneficiary list.",
+        "question":"What is the remedy available for eligible beneficiary if his/her name is not included in the list of beneficiaries?",
+        "response":"All such farmer families whose names are not included in the list of beneficiaries can approach the District Level Grievance Redressal Monitoring Committee in their districts for inclusion of their names in the beneficiary list.",
         "query_intent":"status_check_faq"
     },
     {
-        "question":"How to check the status of Self \u2013 Registered farmers in PM-KISAN Portal?",
-        "response":"The status of the Farmer registered in PM KISAN can be checked through link available in Farmer corner as \u201cStatus of Self-Registered Farmer\/Through CSC\u201d. A farmer can enter his\/her Aadhar number followed by Image Code to view the farmer status.",
+        "question":"How to check the status of Self Registered farmers in PM Kisan portal?",
+        "response":"The status of the farmer registered in PM Kisan can be checked through link available in `FARMERS CORNER` as `Status of Self-Registered Farmer/Through CSC`. A farmer can enter his/her aadhaar number followed by `Image Code` to view the farmer status.",
         "query_intent":"status_check_faq"
     },
     {
-        "question":"How can the Farmer view his instalment status paid to him?",
-        "response":"Farmer can click on the \u201cBeneficiary Status\u201d link available in Farmer Corner to view the instalment status paid by PM-KISAN.",
+        "question":"How can the farmer view his installment status paid to him?",
+        "response":"Farmer can click on the `Know Your Status` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx link available in `FARMERS CORNER` to view the installment status paid by PM Kisan.",
         "query_intent":"status_check_faq"
     },
     {
-        "question":"Can the User view the list of beneficiaries available in PM-KISAN?",
-        "response":"Yes, User can view the list of beneficiaries from the PM-KISAN portal by visiting the link \u201cBeneficiary List\u201d in Farmer Corner.",
+        "question":"Can the user view the list of beneficiaries available in PM Kisan?",
+        "response":"Yes, User can view the list of beneficiaries from the PM Kisan portal by visiting the link `Beneficiary List` (https://pmkisan.gov.in/Rpt_BeneficiaryStatus_pub.aspx) in `FARMERS CORNER`.",
         "query_intent":"status_check_faq"
     },
     {
         "question":"How to check PM Kisan beneficiary status?",
-        "response":"One can follow the below-mentioned simple steps to the beneficiary status under PM KISAN:\n\tTo be added under steps:\n\tGo to the official website of PM Kisan Yojana - www.pmkisan.gov.in\n\tClick on the 'Farmer Corner' section on the homepage.\n\tClick on the encircled 'Beneficiary Status' from the options provided.\n\tEnter either your mobile number or registration number in the given box.\n\tType in the captcha code displayed on the screen.\n\tClick on the 'Get Data' button.\n\tYour PM Kisan Yojana status will appear on the screen.\n\tIt is important to note that the exact process to check your PM Kisan Yojana status may vary slightly based on your state or region. You can also check your status by contacting your nearest agriculture department or calling the PM Kisan Yojana helpline number.",
+        "response":"One can follow the below mentioned simple steps to the beneficiary status under PM Kisan: \n\tTo be added under steps: \n\tGo to the official website of PM Kisan Samman Nidhi - https://pmkisan.gov.in \n\tClick on the `FARMERS CORNER` section on the homepage. \n\tClick on the encircled `Know Your Status` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx from the options provided. \n\tEnter either your mobile number or registration number in the given box. \n\tType in the captcha code displayed on the screen. \n\tClick on the `Get Data` button. \n\tYour PM Kisan Samman Nidhi status will appear on the screen. \n\tIt is important to note that the exact process to check your PM Kisan Samman Nidhi status may vary slightly based on your state or region. You can also check your status by contacting your nearest agriculture department or calling the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
         "query_intent":"status_check_faq"
     },
     {
-        "question":"How can farmers file grievances in PM-KISAN?",
-        "response":"Farmers can file grievances in PM-KISAN by visiting the official website of the scheme (https:\/\/pmkisan.gov.in\/) and selecting the `Farmers Corner` option. They can then click on the `Helpdesk- Query form` option and fill in the details of their grievance.",
+        "question":"How can farmers file grievances in PM Kisan?",
+        "response":"Farmers can file grievances in PM Kisan by visiting the official website of the scheme (https://pmkisan.gov.in/) and selecting the `FARMERS CORNER` option. They can then click on the `Helpdesk- Query Form` (https://pmkisan.gov.in/Grievance.aspx) option and fill in the details of their grievance.",
         "query_intent":"farmer_grievances_faq"
     },
     {
-        "question":"What kind of grievances can farmers file in PM-KISAN?",
-        "response":"Farmers can file grievances in PM-KISAN related to issues such as non-receipt of benefits, incorrect payment amounts, delays in payments, incorrect or incomplete land records, and other issues related to the implementation of the scheme.",
+        "question":"What kind of grievances can farmers file in PM Kisan?",
+        "response":"Farmers can file grievances in PM Kisan related to issues such as non-receipt of benefits, incorrect payment amounts, delays in payments, incorrect or incomplete land records, and other issues related to the implementation of the scheme.",
         "query_intent":"farmer_grievances_faq"
     },
     {
-        "question":"How are farmer grievances resolved in PM-KISAN?",
-        "response":"Farmer grievances in PM-KISAN are resolved by a dedicated team of officials who examine the grievance and take appropriate action to address the issue. The farmer is informed of the action taken, and the issue is resolved as quickly as possible.",
+        "question":"How are farmer grievances resolved in PM Kisan?",
+        "response":"Farmer grievances in PM Kisan are resolved by a dedicated team of officials who examine the grievance and take appropriate action to address the issue. The farmer is informed of the action taken, and the issue is resolved as quickly as possible.",
         "query_intent":"farmer_grievances_faq"
     },
     {
-        "question":"Is there a helpline number for farmer grievances in PM-KISAN?",
-        "response":"Yes, farmers can contact the PM-KISAN helpline number 155261\/ 011-24300606 for any grievances or issues related to the scheme. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "question":"Is there a helpline number for farmer grievances in PM Kisan?",
+        "response":"Yes, farmers can contact the PM Kisan helpline number 155261 / 011-24300606 for any grievances or issues related to the scheme. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"farmer_grievances_faq"
     },
     {
-        "question":"Can farmers track the status of their grievances in PM-KISAN?",
-        "response":"Yes, farmers can track the status of their grievances in PM-KISAN by visiting the official website at this link - https:\/\/pmkisan.gov.in\/Grievance.aspx",
+        "question":"Can farmers track the status of their grievances in PM Kisan?",
+        "response":"Yes, farmers can track the status of their grievances in PM Kisan by visiting the official website at this link - https://pmkisan.gov.in/Grievance.aspx.",
         "query_intent":"farmer_grievances_faq"
     },
     {
-        "question":"What can farmers do if they face problems while receiving benefits under PM-KISAN?",
-        "response":"Farmers can contact the helpdesk or district\/State nodal officer if they face problems while receiving benefits under PM-KISAN. They can also visit the nearest CSC or KVK to seek assistance. In case of a delay in payments, farmers can also check the status of their payments on the PM-KISAN portal.\nThe details of the officials are available on the PM-KISAN portal at think link - https:\/\/pmkisan.gov.in\/SearchSNODetails.aspx",
+        "question":"What can farmers do if they face problems while receiving benefits under PM Kisan?",
+        "response":"Farmers can contact the helpdesk or District/State Nodal Officer if they face problems while receiving benefits under PM Kisan. They can also visit the nearest CSC or KVK to seek assistance. In case of a delay in payments, farmers can also check the status of their payments on the PM Kisan portal. \nThe details of the officials are available on the PM Kisan portal at the link - https://pmkisan.gov.in/SearchSNODetails.aspx.",
         "query_intent":"farmer_grievances_faq"
     },
     {
-        "question":"Can farmers file complaints if they face issues while registering or receiving benefits under PM-KISAN?",
-        "response":"Yes, farmers can file complaints if they face issues while registering or receiving benefits under PM-KISAN. They can file a complaint through the official PM-KISAN portal or contact the helpdesk or district\/State nodal officer of the Scheme. They can also approach the District Agriculture Officer (DAO) or District Collector to seek assistance.",
+        "question":"Can farmers file complaints if they face issues while registering or receiving benefits under PM Kisan?",
+        "response":"Yes, farmers can file complaints if they face issues while registering or receiving benefits under PM Kisan. They can file a complaint through the official PM Kisan portal or contact the helpdesk or District/State Nodal Officer of the scheme. They can also approach the District Agriculture Officer (DAO) or District Collector (DC) to seek assistance.",
         "query_intent":"farmer_grievances_faq"
     },
     {
-        "question":"What is the benefit surrender process in PM-KISAN?",
-        "response":"The benefit surrender process in PM-KISAN is a process by which farmers who are not eligible or do not want to receive the financial benefits of the Scheme can voluntarily surrender their benefits.",
+        "question":"What is the benefit surrender process in PM Kisan?",
+        "response":"The benefit surrender process in PM Kisan is a process by which farmers who are not eligible or do not want to receive the financial benefits of the scheme can voluntarily surrender their benefits. \nYou can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
         "query_intent":"surrender_faq"
     },
     {
-        "question":"Why would a farmer want to surrender their entitlement to PM-KISAN benefits?",
-        "response":"A farmer may want to surrender their entitlement to PM-KISAN benefits if they no longer require the financial assistance, or if they feel that the benefits would be better utilized by other farmers who are in greater need.",
+        "question":"Why would a farmer want to surrender their entitlement to PM Kisan benefits?",
+        "response":"A farmer may want to surrender their entitlement to PM Kisan benefits if they no longer require the financial assistance, or if they feel that the benefits would be better utilized by other farmers who are in greater need. \nYou can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
         "query_intent":"surrender_faq"
     },
     {
-        "question":"Who can surrender their benefits in PM-KISAN?",
-        "response":"Any farmer who is not eligible or does not want to receive the financial benefits of PM-KISAN can surrender their benefits.",
+        "question":"Who can surrender their benefits in PM Kisan?",
+        "response":"Any farmer who is not eligible or does not want to receive the financial benefits of PM Kisan can surrender their benefits. \nYou can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
         "query_intent":"surrender_faq"
     },
     {
-        "question":"How can farmers surrender their entitlement to PM-KISAN benefits?",
-        "response":"Farmers can surrender their entitlement to PM-KISAN benefits by visiting the official website of the scheme (https:\/\/pmkisan.gov.in\/) and selecting the `Farmers Corner` option. They can then click on the `Surrender Benefit` option and provide the relevant details.",
+        "question":"How can farmers surrender their entitlement to PM Kisan benefits?",
+        "response":"Farmers can surrender their entitlement to PM Kisan benefits by visiting the official website of the scheme (https://pmkisan.gov.in/) and selecting the `FARMERS CORNER` option. They can then click on the `Voluntary Surrender of PM Kisan Benefits` (https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx) option and provide the relevant details.",
         "query_intent":"surrender_faq"
     },
     {
-        "question":"Can farmers re-join the PM-KISAN scheme after surrendering their benefits?",
-        "response":"Yes, farmers can re-join the PM-KISAN scheme after surrendering their benefits by visiting the official website of the scheme and re-registering themselves.",
+        "question":"Can farmers re-join the PM Kisan scheme after surrendering their benefits?",
+        "response":"Yes, farmers can re-join the PM Kisan scheme after surrendering their benefits by visiting the official website of the scheme and re-registering themselves.",
         "query_intent":"surrender_faq"
     },
     {
-        "question":"Does PM-KISAN have an official social media presence?",
-        "response":"Yes, PM-KISAN has official social media accounts:\n\thttps:\/\/www.facebook.com\/PMKISANofficial\/ \n\thttps:\/\/twitter.com\/pmkisanofficial \n\thttps:\/\/www.youtube.com\/@pm-kisan \n\thttps:\/\/www.linkedin.com\/company\/pmkisanofficial\/ (where updates and information about the scheme are regularly posted.)",
+        "question":"Does PM Kisan have an official social media presence?",
+        "response":"Yes, PM Kisan has official social media accounts: \n\thttps://www.facebook.com/PMKISANofficial/. \n\thttps://twitter.com/pmkisanofficial. \n\thttps://www.youtube.com/@pmkisan. \n\thttps://www.linkedin.com/company/pmkisanofficial/. Updates and information about the scheme are regularly posted on these media.",
         "query_intent":"media_outreach_faq"
     },
     {
-        "question":"Can farmers connect with PM-KISAN through social media?",
-        "response":"Yes, farmers can connect with PM-KISAN through social media by following their official Twitter and Facebook accounts, and by posting their queries or concerns in the comments section.",
+        "question":"Can farmers connect with PM Kisan through social media?",
+        "response":"Yes, farmers can connect with PM Kisan through social media by following their official Twitter and Facebook accounts, and by posting their queries or concerns in the comments section.",
         "query_intent":"media_outreach_faq"
     },
     {
-        "question":"Does PM-KISAN respond to queries or concerns raised on social media?",
-        "response":"Yes, PM-KISAN responds to queries or concerns raised on social media in a timely manner and provides the necessary assistance or information as required.",
+        "question":"Does PM Kisan respond to queries or concerns raised on social media?",
+        "response":"Yes, PM Kisan responds to queries or concerns raised on social media in a timely manner and provides the necessary assistance or information as required.",
         "query_intent":"media_outreach_faq"
     },
     {
@@ -346,21 +351,21 @@
     },
     {
         "question":"I'm not able to self register for PMKISAN scheme as I'm getting an error `Mobile number already exists`. What should I do to get the benefit?",
-        "response":"Dear <<Beneficiary Name>>, it seems your mobile number is already registered with PMKISAN. You can check your registration and other details using `KNOW YOUR STATUS` through the Farmers Corner in the PM-Kisan portal. If the registration details are wrong, then you are requested to visit your BAO or SDAO office and get the details corrected.",
+        "response":"Dear <<Beneficiary Name>>, it seems your mobile number is already registered with PMKISAN. You can check your registration and other details using `KNOW YOUR STATUS` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx through the `FARMERS CORNER` in the PM Kisan portal. If the registration details are wrong, then you are requested to visit your BAO or SDAO office and get the details corrected.",
         "query_intent":"self_registration_non_registered_generic_faq"
     },
     {
-        "question":"I'm not able to self register for PMKISAN scheme as I'm getting an error `Aadhar number already exists`. What should I do to get the benefit?",
-        "response":"Dear <<Beneficiary Name>>, it seems your aadhar number is already registered with PMKISAN. You can check your registration and other details using `KNOW YOUR STATUS` through the Farmers Corner in the PM-Kisan portal. If the registration details are wrong, then you are requested to visit your BAO or SDAO office and get the details corrected.",
+        "question":"I'm not able to self register for PMKISAN scheme as I'm getting an error `aadhaar number already exists`. What should I do to get the benefit?",
+        "response":"Dear <<Beneficiary Name>>, it seems your aadhaar number is already registered with PMKISAN. You can check your registration and other details using `KNOW YOUR STATUS` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx through the `FARMERS CORNER` in the PM Kisan portal. If the registration details are wrong, then you are requested to visit your BAO or SDAO office and get the details corrected.",
         "query_intent":"self_registration_non_registered_generic_faq"
     },
     {
-        "question":"I have registered on PM KISAN portal on <>. But my application status is showing as pending for approval at `Block\/ Sub District\/ District\/ State level`",
+        "question":"I have registered on PM Kisan portal on 11-11-2021. But my application status is showing as pending for approval at `Block / Sub District / District / State level`.",
         "response":"Dear <<Beneficiary Name>>, it seems your registration verification is under process. We request you to wait for 2-3 days, if your application status is still pending, then you are requested to visit your BAO or SDAO office.",
         "query_intent":"self_registration_non_registered_generic_faq"
     },
     {
-        "question":"My self registration application has been approved by Block \/ Sub District level and pending for approval at District level from long time.",
+        "question":"My self registration application has been approved by Block / Sub District level and pending for approval at District level from long time.",
         "response":"Dear <<Beneficiary Name>>, it seems your registration verification is under process. We request you to wait for 2-3 days, if your application status is still pending, then you are requested to visit your DAO office.",
         "query_intent":"self_registration_non_registered_generic_faq"
     },
@@ -371,7 +376,7 @@
     },
     {
         "question":"My Self registration application got rejected. How I can get the benefit.",
-        "response":"Dear <<Beneficiary Name>>, it seems your registration application has been rejected after thorough verification. We request you to check the eligibility conditions and exclusion criteria to know more about the scheme. In case, if you are eligible for the scheme, then you are requested to visit your SAO office and raise a concern.",
+        "response":"Dear <<Beneficiary Name>>, it seems your registration application has been rejected after thorough verification. We request you to check the eligibility conditions and `SCHEME EXCLUSION` on https://pmkisan.gov.in/ to know more about the scheme. In case, if you are eligible for the scheme, then you are requested to visit your SAO office and raise a concern.",
         "query_intent":"self_registration_non_registered_generic_faq"
     },
     {
@@ -381,12 +386,12 @@
     },
     {
         "question":"What are the mandatory requirements for self registration the farmer?",
-        "response":"The following informatron \/ documents are requlred to be furnished by the farmers for enrollment under PM-Kisan Scheme:\n\t(i) Name, Age, Gender and Category (SC\/ST)\n\t(ii) Aadhaar Number\n\t(iii) Bank Account seeded with Aadhar\n\t(iv) Mobile number linked with Aadhar",
+        "response":"The following informatron / documents are requlred to be furnished by the farmers for enrollment under PM Kisan scheme: \n\t(i) Name, Age, Gender and Category (SC/ST) \n\t(ii) Aadhaar Number \n\t(iii) Bank account seeded with aadhaar \n\t(iv) Mobile number linked with aadhaar",
         "query_intent":"self_registration_non_registered_generic_faq"
     },
     {
-        "question":"How to register for PM KISAN scheme?",
-        "response":"Dear <<Beneficiary Name>>, you can do self registration through the Farmers Corner in the PM-Kisan portal. If you're facing any trouble or need any help, we request you to reach out to the nearest CSC center and get their help in completing your registration.",
+        "question":"How to register for PM Kisan scheme?",
+        "response":"Dear <<Beneficiary Name>>, you can do self registration through the `FARMERS CORNER` in the PM Kisan portal. If you're facing any trouble or need any help, we request you to reach out to the nearest CSC center and get their help in completing your registration.",
         "query_intent":"self_registration_non_registered_generic_faq"
     },
     {
@@ -395,18 +400,13 @@
         "query_intent":"self_registration_non_registered_generic_faq"
     },
     {
-        "question":"What are eligibility criteria for the PM KISAN scheme?",
+        "question":"What are eligibility criteria for the PM Kisan scheme?",
         "response":"Dear <<Beneficiary Name>>, all landholding farmers' families, which have cultivable landholding in their names are eligible to get benefit under the scheme.",
         "query_intent":"self_registration_non_registered_generic_faq"
     },
     {
-        "question":"Who are eligible to get benefits under the Scheme?",
+        "question":"Who are eligible to get benefits under the scheme?",
         "response":"Dear <<Beneficiary Name>>, all landholding farmers' families, which have cultivable landholding in their names are eligible to get benefit under the scheme.",
-        "query_intent":"self_registration_non_registered_generic_faq"
-    },
-    {
-        "question":"What are the exclusion criteria?",
-        "response":"Dear <<Beneficiary Name>>, the following category of farmers are not eligible to get the benefits of the PM-Kisan Scheme:\n\t(a) All lnstitutional Land holders \n\t(b) Farmer families in which one or more of its members belong to following categories:- \n\t\ti. Former and present holders of constitutional posts \n\t\tii. Former and present Ministers\/ State Ministers and former\/present Members of Lok sabha\/ Rajya sabha\/ state Legislative Assemblies\/ State Legislative councils, former and present tt\/ayors of Municipal corporations, former and present Chairpersons of District Panchayats. \n\t\tiii. All serving or retired officers and employees of Central\/ State Government Ministries\/ Offices\/ Departments and its field units Central or State PSEs and Attached offices \/Autonomous lnstitutions under Government as well as regular employees of the Local Bodies (Excluding Multi Tasking staff \/ Class lV\/Group D employees) \n\t\tiv. All superannuated\/retired pensioners whose monthly pension is Rs.10,000\/- or more (Excluding Multi Tasking Staff \/ Class IV \/ Group D employees) \n\t\tv. All Persons who paid lncome Tax in last assessment year \n\t\tvi. Professionals like Doctors, Engineers' Lawyers, Chartered \n\t\tvii. Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices.",
         "query_intent":"self_registration_non_registered_generic_faq"
     },
     {
@@ -415,13 +415,13 @@
         "query_intent":"self_registration_non_registered_generic_faq"
     },
     {
-        "question":"What will happen if the beneficiary gives incorrect declaration for the implementation of the Scheme?",
+        "question":"What will happen if the beneficiary gives incorrect declaration for the implementation of the scheme?",
         "response":"Dear <<Beneficiary Name>>, in case of incorrect declaration, the beneficiary shall be liable for recovery of transferred financial benefit and other penal actions as per law.",
         "query_intent":"self_registration_non_registered_generic_faq"
     },
     {
         "question":"What is the cut-off date for determination of eligibility of beneficiaries under the scheme?",
-        "response":"Dear <<Beneficiary Name>>, the cut-off date for determination of eligibility of beneficiaries under the scheme is 01 .02.2019 and no changes thereafter shall be considered for eligibility of benefit under the scheme for next 5 years, except transfer of land on succession in case of death of landholder.",
+        "response":"Dear <<Beneficiary Name>>, the cut-off date for determination of eligibility of beneficiaries under the scheme is 01-02-2019 and no changes thereafter shall be considered for eligibility of benefit under the scheme for next 5 years, except transfer of land on succession in case of death of landholder.",
         "query_intent":"self_registration_non_registered_generic_faq"
     },
     {
@@ -430,38 +430,38 @@
         "query_intent":"self_registration_non_registered_generic_faq"
     },
     {
-        "question":"Is an income tax payee farmer or his \/ her spouse eligible to get benefit under the scheme?",
+        "question":"Is an income tax payee farmer or his/her spouse eligible to get benefit under the scheme?",
         "response":"Dear <<Beneficiary Name>>, no. If any member of the family is income tax payee in last assessment year, then the family is not eligible for benefit under the scheme.",
         "query_intent":"self_registration_non_registered_generic_faq"
     },
     {
-        "question":"Is any person \/ farmer who is not having land holding in his \/ her own name, but is cultivating land owned by his \/ her father \/ forefathers is eligible to get benefit under the Scheme?",
-        "response":"Dear <<Beneficiary Name>>, no. The land must be in his \/ her own name. lf the land ownership has been transferred in his \/ her name on account of succession then he \/ she will be eligible.",
+        "question":"Is any person / farmer who is not having land holding in his/her own name, but is cultivating land owned by his/her father / forefathers is eligible to get benefit under the scheme?",
+        "response":"Dear <<Beneficiary Name>>, no. The land must be in his/her own name. lf the land ownership has been transferred in his/her name on account of succession then he / she will be eligible.",
         "query_intent":"self_registration_non_registered_generic_faq"
     },
     {
-        "question":"Is any person \/ farmer who is cultivating a land but is not having the land holding in his \/ her own name, for example tenant farmers, is eligible to get benefit under the Scheme?",
-        "response":"Dear <<Beneficiary Name>>, no. Land holding is the sole criteria to avail the benefit under the Scheme.",
+        "question":"Is any person / farmer who is cultivating a land but is not having the land holding in his/her own name, for example tenant farmers, is eligible to get benefit under the scheme?",
+        "response":"Dear <<Beneficiary Name>>, no. Land holding is the sole criteria to avail the benefit under the scheme.",
         "query_intent":"self_registration_non_registered_generic_faq"
     },
     {
         "question":"How the beneficiaries under the scheme will be identified and shortlisted for payment of intended benefit?",
-        "response":"Dear <<Beneficiary Name>>, the responsibility of identifying the eligible farmers' families for benefit under the scheme is entirely of the State\/UT Governments. The prevailing land-ownership system \/ record of land in different States\/Union Territories will be used to identify the intended beneficiaries for transfer of scheme benefits.",
+        "response":"Dear <<Beneficiary Name>>, the responsibility of identifying the eligible farmers' families for benefit under the scheme is entirely of the State/UT Governments. The prevailing land-ownership system/record of land in different States/Union Territories will be used to identify the intended beneficiaries for transfer of scheme benefits.",
         "query_intent":"self_registration_non_registered_generic_faq"
     },
     {
         "question":"How to check if my name is included in the list of beneficiaries?",
-        "response":"Dear <<Beneficiary Name>>, you can check using `KNOW YOUR STATUS` through the Farmers Corner in the PM-Kisan portal. Also, the beneficiary lists would be displayed at Panchayats to ensure greater transparency and information. Further, States\/UTs would notify the sanction of benefit to the beneficiary through system generated SMS.",
+        "response":"Dear <<Beneficiary Name>>, you can check using `KNOW YOUR STATUS` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx through the `FARMERS CORNER` in the PM Kisan portal. Also, the beneficiary lists would be displayed at Panchayats to ensure greater transparency and information. Further, States/UTs would notify the sanction of benefit to the beneficiary through system generated SMS.",
         "query_intent":"self_registration_non_registered_generic_faq"
     },
     {
         "question":"Whether it is compulsory for beneficiaries to give their bank account details?",
-        "response":"Dear <<Beneficiary Name>>, yes, the beneficiaries are required to provide their bank account details along with their Aadhaar number so as to credit the financial benefit under the scheme directly into their bank accounts. No benefit can be given if bank account details have not been provided.",
+        "response":"Dear <<Beneficiary Name>>, yes, the beneficiaries are required to provide their bank account details along with their aadhaar number so as to credit the financial benefit under the scheme directly into their bank accounts. No benefit can be given if bank account details have not been provided.",
         "query_intent":"self_registration_non_registered_generic_faq"
     },
     {
-        "question":"Whether giving Aadhaar details is mandatory for availing benefit under the Scheme?",
-        "response":"Dear <<Beneficiary Name>>, yes, the beneficiaries are required to provide their their Aadhaar number so as to credit the financial benefit under the scheme directly into their bank accounts linked with Aadhar.",
+        "question":"Whether giving aadhaar details is mandatory for availing benefit under the scheme?",
+        "response":"Dear <<Beneficiary Name>>, yes. The beneficiaries are required to provide their their aadhaar number so as to credit the financial benefit under the scheme directly into their bank accounts linked with aadhaar.",
         "query_intent":"self_registration_non_registered_generic_faq"
     }
 ]

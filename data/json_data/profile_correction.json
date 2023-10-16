@@ -1,542 +1,542 @@
 [
     {
         "question":"Update name as per aadhar",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"I want to update name as per aadhar",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"How can I update name as per aadhar?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"Where can I update name as per aadhar?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"What to do if I want to update name as per aadhar?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"Name correction as per aadhar",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"Name updation as per aadhar",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"Name change as per aadhar",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"How can I correct my name as per aadhar?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"How can I correct my name?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"How can I update my name as per aadhar?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"How can I update my name?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"How can I edit my name?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"How can I change my name as per aadhar?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"How can I change my name?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"PM Kisan portal show wrong name. How can I change my name?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"Portal shows wrong name. How can I change my name?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"Portal shows wrong name. How can I update my name?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"Portal shows wrong name. How can I correct my name?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"Website shows wrong name. How can I correct my name?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"Website shows wrong name. How can I update my name?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"Website shows wrong name. How can I change my name?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"Website shows incorrect name. How can I correct my name?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"Website shows incorrect name. How can I update my name?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"Website shows incorrect name. How can I change my name?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"PM Kisan portal shows incorrect name. How can I correct my name?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"PM Kisan portal shows incorrect name. How can I update my name?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"PM Kisan portal shows incorrect name. How can I change my name?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"Portal shows incorrect name. How can I correct my name?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"Portal shows incorrect name. How can I update my name?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"Portal shows incorrect name. How can I change my name?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
     {
         "question":"Date of birth correction",
-        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"DOB Correction Required"
     },
     {
         "question":"DOB correction",
-        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"DOB Correction Required"
     },
     {
         "question":"I want to change my date of birth",
-        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"DOB Correction Required"
     },
     {
         "question":"I want to change my DOB",
-        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"DOB Correction Required"
     },
     {
         "question":"How can I change my DOB?",
-        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"DOB Correction Required"
     },
     {
         "question":"How can I change my date of birth?",
-        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"DOB Correction Required"
     },
     {
         "question":"Where can I change my DOB?",
-        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"DOB Correction Required"
     },
     {
         "question":"Where can I change my date of birth?",
-        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"DOB Correction Required"
     },
     {
-        "question":"PM Kisan portal shows wrong\/incorrect date of birth. Where can I change my DOB?",
-        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "question":"PM Kisan portal shows wrong/incorrect date of birth. Where can I change my DOB?",
+        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"DOB Correction Required"
     },
     {
-        "question":"PM Kisan portal shows wrong\/incorrect DOB. Where can I change it?",
-        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "question":"PM Kisan portal shows wrong/incorrect DOB. Where can I change it?",
+        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"DOB Correction Required"
     },
     {
-        "question":"PM Kisan portal shows wrong\/incorrect date of birth. Where can I change my date of birth?",
-        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "question":"PM Kisan portal shows wrong/incorrect date of birth. Where can I change my date of birth?",
+        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"DOB Correction Required"
     },
     {
         "question":"Can I change my DOB?",
-        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"DOB Correction Required"
     },
     {
         "question":"Can I change my date of birth?",
-        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Dear <<Beneficiary Name>>, you can update your date of birth in PM Kisan by visiting https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"DOB Correction Required"
     },
     {
         "question":"Gender correction",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"Gender not correct",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"Gender incorrect",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"Incorrect gender",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"Gender wrong",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"Wrong gender",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"I want to change my gender",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"I want to update my gender",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"How can I change my gender?",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"Where can I update my gender?",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
         "query_intent":"Gender Correction Required"
     },
     {
-        "question":"PM Kisan portal shows wrong\/incorrect gender. Where can I change my gender?",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "question":"PM Kisan portal shows wrong/incorrect gender. Where can I change my gender?",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
         "query_intent":"Gender Correction Required"
     },
     {
-        "question":"PM Kisan portal shows wrong\/incorrect gender. Where can I update my gender?",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "question":"PM Kisan portal shows wrong/incorrect gender. Where can I update my gender?",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
         "query_intent":"Gender Correction Required"
     },
     {
-        "question":"PM Kisan portal shows wrong\/incorrect gender. Where can I change it?",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "question":"PM Kisan portal shows wrong/incorrect gender. Where can I change it?",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
         "query_intent":"Gender Correction Required"
     },
     {
-        "question":"PM Kisan portal shows wrong\/incorrect gender. Where can I update it?",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "question":"PM Kisan portal shows wrong/incorrect gender. Where can I update it?",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"Can I change my gender?",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"Can I update my gender?",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https:\/\/pmkisan.gov.in\/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender by visiting https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"Mobile correction",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Mobile not correct",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Mobile incorrect",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Incorrect mobile number",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Mobile number wrong",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Wrong mobile number",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"I want to change my mobile number",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"I want to update my mobile number",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"How can I change my mobile number?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Where can I update my mobile number?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
-        "question":"PM Kisan portal shows wrong\/incorrect mobile number. Where can I change my mobile number?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "question":"PM Kisan portal shows wrong/incorrect mobile number. Where can I change my mobile number?",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
-        "question":"PM Kisan portal shows wrong\/incorrect mobile number. Where can I update my mobile number?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "question":"PM Kisan portal shows wrong/incorrect mobile number. Where can I update my mobile number?",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
-        "question":"PM Kisan portal shows wrong\/incorrect mobile number. Where can I change it?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "question":"PM Kisan portal shows wrong/incorrect mobile number. Where can I change it?",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
-        "question":"PM Kisan portal shows wrong\/incorrect mobile number. Where can I update it?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "question":"PM Kisan portal shows wrong/incorrect mobile number. Where can I update it?",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Can I change my mobile number?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Can I update my mobile number?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Contact number correction",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Contact number not correct",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Contact number incorrect",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Incorrect Contact number",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Contact number wrong",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Wrong contact number",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"I want to change my contact number",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"I want to update my contact number",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"How can I change my contact number?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Where can I update my contact number?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
-        "question":"PM Kisan portal shows wrong\/incorrect contact number. Where can I change my contact number?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "question":"PM Kisan portal shows wrong/incorrect contact number. Where can I change my contact number?",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
-        "question":"PM Kisan portal shows wrong\/incorrect contact number. Where can I update my contact number?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "question":"PM Kisan portal shows wrong/incorrect contact number. Where can I update my contact number?",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
-        "question":"PM Kisan portal shows wrong\/incorrect contact number. Where can I change it?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "question":"PM Kisan portal shows wrong/incorrect contact number. Where can I change it?",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
-        "question":"PM Kisan portal shows wrong\/incorrect contact number. Where can I update it?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "question":"PM Kisan portal shows wrong/incorrect contact number. Where can I update it?",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Can I change my contact number?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Can I update my contact number?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number by visiting the https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"e-KYC correction",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC by visiting https:\/\/exlink.pmkisan.gov.in\/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"e-KYC details not correct",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC by visiting https:\/\/exlink.pmkisan.gov.in\/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"e-KYC details incorrect",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC by visiting https:\/\/exlink.pmkisan.gov.in\/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"Incorrect e-KYC details",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC by visiting https:\/\/exlink.pmkisan.gov.in\/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"e-KYC details wrong",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC by visiting https:\/\/exlink.pmkisan.gov.in\/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"Wrong e-KYC details",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC by visiting https:\/\/exlink.pmkisan.gov.in\/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"I want to change my e-KYC details",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC by visiting https:\/\/exlink.pmkisan.gov.in\/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"I want to update my e-KYC details",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC by visiting https:\/\/exlink.pmkisan.gov.in\/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"How can I change my e-KYC details?",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC by visiting https:\/\/exlink.pmkisan.gov.in\/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"Where can I update my e-KYC details?",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC by visiting https:\/\/exlink.pmkisan.gov.in\/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
-        "question":"PM Kisan portal shows wrong\/incorrect e-KYC details. Where can I change my e-KYC details?",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC by visiting https:\/\/exlink.pmkisan.gov.in\/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "question":"PM Kisan portal shows wrong/incorrect e-KYC details. Where can I change my e-KYC details?",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
-        "question":"PM Kisan portal shows wrong\/incorrect e-KYC details. Where can I update my e-KYC details?",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC by visiting https:\/\/exlink.pmkisan.gov.in\/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "question":"PM Kisan portal shows wrong/incorrect e-KYC details. Where can I update my e-KYC details?",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
-        "question":"PM Kisan portal shows wrong\/incorrect e-KYC details. Where can I change it?",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC by visiting https:\/\/exlink.pmkisan.gov.in\/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "question":"PM Kisan portal shows wrong/incorrect e-KYC details. Where can I change it?",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
-        "question":"PM Kisan portal shows wrong\/incorrect e-KYC details. Where can I update it?",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC by visiting https:\/\/exlink.pmkisan.gov.in\/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "question":"PM Kisan portal shows wrong/incorrect e-KYC details. Where can I update it?",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"Can I change my e-KYC details?",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC by visiting https:\/\/exlink.pmkisan.gov.in\/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"Can I update my e-KYC details?",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC by visiting https:\/\/exlink.pmkisan.gov.in\/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     }
 ]
