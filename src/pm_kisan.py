@@ -25,6 +25,10 @@ class PM_KISAN:
         # Load farmer profile from DB
         self.load_farmer_profile()
 
+        # Load index from the vector store
+        if constants_utils.RESPONSE_GENERATION_METHOD == "vector_store":
+            self.load_create_index()
+
     
     # Initialize index (vector store)
     def load_create_index(self):

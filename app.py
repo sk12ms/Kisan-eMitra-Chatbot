@@ -22,8 +22,6 @@ class DomState:
     ):
         self.farmer_sr_no = random.choice([19877818, 77536629, 27918510, 46572514, 29123085, 7939825, 26119179, 913112, 7533641, 19801917])
         self.pm_kisan_obj = pm_kisan.PM_KISAN()
-        if constants_utils.RESPONSE_GENERATION_METHOD == "vector_store":
-            self.pm_kisan_obj.load_create_index()
 
     
     def get_greeting_message(self):
