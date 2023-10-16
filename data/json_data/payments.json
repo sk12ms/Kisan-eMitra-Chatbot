@@ -1,173 +1,142 @@
 [
     {
-        "question": "Installment not received",
-        "response": "Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
-        "query_intent": "payment_not_received"
+        "question":"Installment not received",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
     },
-
     {
-        "question": "Payment not received",
-        "response": "Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
-        "query_intent": "payment_not_received"
+        "question":"Payment not received",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
     },
-
     {
-        "question": "I've not received payment",
-        "response": "Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
-        "query_intent": "payment_not_received"
+        "question":"I've not received payment",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
     },
-
     {
-        "question": "When will I get my payment?",
-        "response": "Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
-        "query_intent": "payment_not_received"
+        "question":"When will I get my payment?",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
     },
-
     {
-        "question": "Didn't receive payment but status shows payment processed",
-        "response": "Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
-        "query_intent": "payment_not_received"
+        "question":"Didn't receive payment but status shows payment processed",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
     },
-
-
     {
-        "question": "Payment status not known",
-        "response": "Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
-        "query_intent": "payment_not_received"
+        "question":"Payment status not known",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx.",
+        "query_intent":"Installment not received"
     },
-
     {
-        "question": "Installment status not known",
-        "response": "Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
-        "query_intent": "payment_not_received"
+        "question":"Installment status not known",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx.",
+        "query_intent":"Installment not received"
     },
-
     {
-        "question": "Next installment payment information",
-        "response": "Dear <<Beneficiary Name>>, to know the next installment payment information request you to kindly keep visiting the PM Kisan portal.",
-        "query_intent": "payment_not_received"
+        "question":"Next installment payment information",
+        "response":"Dear <<Beneficiary Name>>, to know the next installment payment information request you to kindly keep visiting the PM Kisan portal.",
+        "query_intent":"Installment not received"
     },
-
-
     {
-        "question": "Payment Stopped",
-        "response": "Dear <<Beneficiary Name>>, your payment has been stopped due to <<Stop Payment Reason>>. If you are not satisfied with the stop payment reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
-        "query_intent": "payment_not_received"
+        "question":"Payment Stopped",
+        "response":"Dear <<Beneficiary Name>>, your payment has been stopped due to <<Stop Payment Reason>>. If you are not satisfied with the stop payment reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
     },
-
-
     {
-        "question": "Marked as stop payment",
-        "response": "Dear <<Beneficiary Name>>, your bank account linked with aadhaar is closed. You are required to seed your aadhaar with an active bank account and make sure your account is enabled for DBT to get regular benefit of PM Kisan scheme.",
-        "query_intent": "payment_not_received"
+        "question":"Marked as stop payment",
+        "response":"Dear <<Beneficiary Name>>, your bank account linked with aadhaar is closed. You are required to seed your aadhaar with an active bank account and make sure your account is enabled for DBT to get regular benefit of PM Kisan scheme.",
+        "query_intent":"Installment not received"
     },
-
     {
-        "question": "Internal stopped by State Department",
-        "response": "Dear <<Beneficiary Name>>, you have not received your payment as your payment has been stopped by the State Nodal Officer. To resolve your issues please contact the District/Block nodal officer.",
-        "query_intent": "payment_not_received"
+        "question":"Internal stopped by State Department",
+        "response":"Dear <<Beneficiary Name>>, you have not received your payment as your payment has been stopped by the State Nodal Officer. To resolve your issues please contact the District\/Block nodal officer.",
+        "query_intent":"Installment not received"
     },
-
     {
-        "question": "Payment pending at district/state/block level",
-        "response": "Dear <<Beneficiary Name>>, your payment is pending at the district/state/block level. Your payment will be paid once your application is approved by the district/state/block officer. If you are not satisfied, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
-        "query_intent": "payment_not_received"
+        "question":"Payment pending at district\/state\/block level",
+        "response":"Dear <<Beneficiary Name>>, your payment is pending at the district\/state\/block level. Your payment will be paid once your application is approved by the district\/state\/block officer. If you are not satisfied, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
     },
-
     {
-        "question": "Payment pending due to inactive status",
-        "response": "Dear <<Beneficiary Name>>, kindly check KYS (Know Your Status) module in Farmer’s Corner at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
-        "query_intent": "payment_not_received"
+        "question":"Payment pending due to inactive status",
+        "response":"Dear <<Beneficiary Name>>, kindly check KYS (Know Your Status) module in Farmer\u2019s Corner at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "query_intent":"Installment not received"
     },
-
     {
-        "question": "Payment credited to wrong aadhar number",
-        "response": "Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. Currently Payment is credited to Aadhar seeded bank account. If amount is not credited in your account , please visit your bank and correct the Aadhar seeding.",
-        "query_intent": "payment_not_received"
+        "question":"Payment credited to wrong aadhar number",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. Currently Payment is credited to Aadhar seeded bank account. If amount is not credited in your account , please visit your bank and correct the Aadhar seeding.",
+        "query_intent":"Installment not received"
     },
-
     {
-        "question": "Payment failure",
-        "response": "Dear <<Beneficiary Name>>, your transaction has failed due to <<reason>>. Please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
-        "query_intent": "payment_not_received"
+        "question":"Payment failure",
+        "response":"Dear <<Beneficiary Name>>, your transaction has failed due to <<reason>>. Please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
     },
-
     {
-        "question": "Insufficient funds",
-        "response": "Dear <<Beneficiary Name>>, your payment will be processed soon.",
-        "query_intent": "payment_not_received"
+        "question":"Insufficient funds",
+        "response":"Dear <<Beneficiary Name>>, your payment will be processed soon.",
+        "query_intent":"Installment not received"
     },
-
-
     {
-        "question": "Payment credited to wrong bank account",
-        "response": "Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
-        "query_intent": "payment_not_received"
+        "question":"Payment credited to wrong bank account",
+        "response":"Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
     },
-
     {
-        "question": "Installment credited to wrong bank account",
-        "response": "Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
-        "query_intent": "payment_not_received"
+        "question":"Installment credited to wrong bank account",
+        "response":"Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
     },
-
     {
-        "question": "Money credited to wrong bank account",
-        "response": "Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
-        "query_intent": "payment_not_received"
+        "question":"Money credited to wrong bank account",
+        "response":"Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
     },
-
     {
-        "question": "PM Kisan payment credited to wrong bank account",
-        "response": "Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
-        "query_intent": "payment_not_received"
+        "question":"PM Kisan payment credited to wrong bank account",
+        "response":"Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
     },
-
     {
-        "question": "PM Kisan installment credited to wrong bank account",
-        "response": "Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
-        "query_intent": "payment_not_received"
+        "question":"PM Kisan installment credited to wrong bank account",
+        "response":"Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
     },
-
     {
-        "question": "PM Kisan money credited to wrong bank account",
-        "response": "Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
-        "query_intent": "payment_not_received"
+        "question":"PM Kisan money credited to wrong bank account",
+        "response":"Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
     },
-
     {
-        "question": "Payment going to wrong bank account",
-        "response": "Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
-        "query_intent": "payment_not_received"
+        "question":"Payment going to wrong bank account",
+        "response":"Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
     },
-
     {
-        "question": "Installment going to wrong bank account",
-        "response": "Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
-        "query_intent": "payment_not_received"
+        "question":"Installment going to wrong bank account",
+        "response":"Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
     },
-
     {
-        "question": "Money going to wrong bank account",
-        "response": "Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
-        "query_intent": "payment_not_received"
+        "question":"Money going to wrong bank account",
+        "response":"Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
     },
-
     {
-        "question": "PM Kisan payment going to wrong bank account",
-        "response": "Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
-        "query_intent": "payment_not_received"
+        "question":"PM Kisan payment going to wrong bank account",
+        "response":"Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
     },
-
     {
-        "question": "PM Kisan installment going to wrong bank account",
-        "response": "Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
-        "query_intent": "payment_not_received"
+        "question":"PM Kisan installment going to wrong bank account",
+        "response":"Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
     },
-
     {
-        "question": "PM Kisan money going to wrong bank account",
-        "response": "Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.",
-        "query_intent": "payment_not_received"
-    },
+        "question":"PM Kisan money going to wrong bank account",
+        "response":"Dear <<Beneficiary Name>>, last installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If the bank account does not belong to you, please check if your aadhaar is seeded with your active bank account. For further assistance, you can contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    }
 ]

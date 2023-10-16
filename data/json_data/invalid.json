@@ -1,79 +1,67 @@
 [
     {
-        "question": "a",
-        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
-        "query_intent": "Invalid"
+        "question":"a",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
     },
-
     {
-        "question": "aa",
-        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
-        "query_intent": "Invalid"
+        "question":"aa",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
     },
-
     {
-        "question": "aaa",
-        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
-        "query_intent": "Invalid"
+        "question":"aaa",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
     },
-
     {
-        "question": "aaa123",
-        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
-        "query_intent": "Invalid"
+        "question":"aaa123",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
     },
-
     {
-        "question": "123",
-        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
-        "query_intent": "Invalid"
+        "question":"123",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
     },
-
     {
-        "question": "123456",
-        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
-        "query_intent": "Invalid"
+        "question":"123456",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
     },
-
     {
-        "question": "1231234",
-        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
-        "query_intent": "Invalid"
+        "question":"1231234",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
     },
-
     {
-        "question": "asdf",
-        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
-        "query_intent": "Invalid"
+        "question":"asdf",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
     },
-
     {
-        "question": "asdfljasdf",
-        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
-        "query_intent": "Invalid"
+        "question":"asdfljasdf",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
     },
-
     {
-        "question": "abc",
-        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
-        "query_intent": "Invalid"
+        "question":"abc",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
     },
-
     {
-        "question": "abcd",
-        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
-        "query_intent": "Invalid"
+        "question":"abcd",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
     },
-
     {
-        "question": "abcdefg",
-        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
-        "query_intent": "Invalid"
+        "question":"abcdefg",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
     },
-
     {
-        "question": "abcdashihiuhasfefg",
-        "response": "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
-        "query_intent": "Invalid"
+        "question":"abcdashihiuhasfefg",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
     }
 ]

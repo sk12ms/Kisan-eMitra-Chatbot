@@ -1,0 +1,887 @@
+[
+    {
+        "question":"I have not received the money for the previous month. Please check.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"My money is due",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"The payment hasn't been received due to 'Land use other than agriculture.' Only agricultural land owners can avail the benefits of PM KISAN.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Payment not released",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"My cattle need vaccination, but I haven't received the installment to cover the costs.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Installment not dispatched",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I have not received the installment for the last two months, I need it to take care of my cattle.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"The payment is stuck due to the system reflecting an `Invalid Gender Value` error on the PM KISAN portal.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Dear Beneficiary, the money is not credited yet. The State Nodal Officer has stopped the payment internally.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"My crops are ready for harvest but I need funds to hire laborers. I haven't received this month's installment.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"My installment has not arrived and I need to pay for my son's college fees.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I haven't received the installment, it's hard for me to maintain the fish in my aquaculture farm without it.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I have not received the installment for this month.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Installment not received even after application approval",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"My money is not coming, and the error message indicates 'Former Constitutional Post Holder.' I am ineligible for PM KISAN benefits due to this.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I am still waiting for the installment for this month. When will it be disbursed?",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Money not transferred",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I have not received the installment, I needed it to buy a new tarpaulin for drying the harvested grains.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"The payment hasn't been received yet. The Aadhar number is not seeded properly, and the status shows 'FTO not processed.'",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Why no money",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I haven't received the money. I had plans to use it for buying compost for my organic farm.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I see the untraceable mark in KYS.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"My crops were damaged due to heavy rains, I was hoping for the installment to cover some losses but it didn't come.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"The benefit hasn't reached my account yet, and the PM KISAN portal shows a 'Marked as dead' message, which isn't accurate.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I didn't receive the installment this month and I was planning to buy more chickens for my poultry farm.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Despite being enrolled in the scheme, I didn't receive the installment. I was hoping to use the money for my daughter's marriage.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"The installment for this month has not been received yet. Can you check the status?",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Installment not disbursed",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I received the installment for the previous month, but it was less than expected. Why?",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"My payment is overdue",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"My money hasn't been credited because my Aadhaar is not linked with the bank account. The status shows 'FTO not processed, Aadhar is not seeded.'",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Sir, I am yet to receive my payment. The error message displayed is 'Aadhaar Not Authenticated' in the FTO process.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I'm still waiting for my money",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"No money received this month.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"My paddy field needs weeding but the installment hasn't come in to hire laborers.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Payment not received in my account",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Not received money yet",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"My installment is missing in the bank",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Where is money",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Money for farmers not given",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I was planning to invest in a solar pump with the help of the installment, but it hasn't come this month.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Payment not received due to technical error",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Installment not received for consecutive months",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"The benefits haven't come through due to an 'Internal Stopped by State Department' error displayed on the KYS portal.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I've been tagged as 'Not a Landowner' in the KYS system, causing a delay in the receipt of my benefits.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Payment missing in my bank statement",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I received the installment for the previous month late. Is there any issue?",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Money not received as per scheme",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Where is my money",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Sir, my money is not coming. The payment mode has been made the basis. DBT I have linked still shows FTO not generated",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I haven't received the money this month. I was planning to use it to repair the farm shed.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"No payment received from PM Kisan Samman Nidhi",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Payment not processed",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I'm finding it hard to manage the fodder for my cattle as the installment hasn't come in.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"My payment is pending, and the issue seems to be 'UID is CANCELLED BY UIDAI,' which requires re-registration with a valid Aadhaar number.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"The sugarcane needs harvesting but the installment hasn't come, making it difficult to hire laborers.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"KYS not letting me go through",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"The installment for this month is missing. When will I receive it?",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Dear Beneficiary, the payment has not been processed as I am marked as an 'Employees of State\/Central\/ Local Bodies\/ PSU' by the State, making me ineligible for PM KISAN.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I've not received the DBT due to an 'UID NEVER ENABLE FOR DBT' error, even though my Aadhar is linked with my bank account.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Payment not reflecting in my account",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"The money hasn't been credited, and the problem seems to be 'Location Correction Required.' I must update my location details at the nearest office.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"No money in my account",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Money has not been received as I've been erroneously marked as an 'Institutional Land holder' in the KYS portal.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I've to pay for my children's school fees and was counting on the installment but it didn't come.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Installment for this month hasn't arrived.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I haven't received the installment, I needed it to purchase new seedlings for my vegetable farm.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I haven't got the money in my account",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I had to purchase seeds for the upcoming sowing season, but the installment did not arrive.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Installment not credited",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I've noticed an erroneous record in the KYS portal stating that my Aadhaar number is cancelled by UIDAI, which has led to non-receipt of my DBT benefits.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I've not received the installment. I needed the funds for the pruning of my apple orchard.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I haven't received the installment for the past three months. Is there any issue?",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"My money is not coming, and it's because I have been identified as a 'Registered Professional.' As per PM KISAN guidelines, professionals cannot avail benefits.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"My installment for this month hasn't arrived. I'm getting worried. Can you look into it?",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I've been waiting for this month's installment to repair my tractor, but I haven't received it yet.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I have not received the money for the current month. Can you check the status?",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Money not credited for this month",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I need to procure mushroom spawn for my mushroom farm but the installment hasn't come in.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I'm struggling to pay for the upkeep of my dairy farm as I haven't received this month's installment.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I haven't received the installment, I need to pay for the maintenance of my greenhouse.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I didn't receive the money this month. Please check what's wrong.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"The wheat needs irrigation but the installment for this month hasn't arrived, making it difficult for me.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I was counting on the installment to purchase new tools for the farm, but it hasn't come.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Money didn't receive",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I did not receive any money this month. I've been getting the installments regularly until now. Please look into it.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I've not received any money this month. I was relying on it to buy a new pump set for my fields.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"It's been two months now, I haven't received any installment which is impacting my farming activities.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"The installment for this month has not been received yet.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"The installment hasn't arrived, and I need to pay for the fodder for my buffalo.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Where is paisa?",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Dear Beneficiary, I haven't received the money yet. The error message states 'UID NEVER ENABLE FOR DBT' because the bank account is not linked with Aadhaar.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"The installment is not received. I needed the funds for buying new beekeeping equipment.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I haven't received this month's installment. Please investigate the matter.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I haven't received any installment for the past five months. Is there a problem?",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I have not received the installment for this month. I need it to pay the rent for the land.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I have been receiving money in my account for some months but this month no money came. Please look into this issue as soon as possible.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I have not received the money for the last four months. What should I do now?",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"The installment for the current month is delayed. When will it be credited?",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I've been wrongly identified as an 'Income Tax Payee' in the system, resulting in a delay in the receipt of my DBT benefits.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"My goats need to be vaccinated but the installment hasn't arrived.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"My PM KISAN benefit isn't reflecting in my bank account, and upon checking, I discovered a 'Name Correction Required' error on the portal.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I haven't received the installment, which is making it difficult to manage the operation of my rice mill.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I see an untraceable error in the KYS platform preventing the receipt of my monetary support.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I haven't received my payment due to an 'Invalid Gender Value' issue in PM KISAN. I need to correct my gender information in the portal.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Installment is not received.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Dear Beneficiary, the payment has not been processed due to 'Name Correction Required.' The Aadhaar name doesn't match the registered name in PM KISAN.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"KYS is telling me my id is not valid",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"This month's installment hasn't come, which I needed for purchasing the cattle feed.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"The DBT transfer isn't reflected in my account, and the system error reads, 'Former Constitutional Post Holder,' which isn't correct.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Payment delayed",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I didn't receive my installment this month. Please check this.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"The installment has not been received this month. I need it to repair my farm equipment.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I need to pay for the electricity for the pump but the installment hasn't arrived.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I have not received this month's installment and I have to prepare for the next cropping season.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I need to buy seeds for the Kharif crops but haven't received the installment.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I need to buy a new pair of bullocks for ploughing, but I haven't received the installment.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I was supposed to receive the installment to pay for the diesel for my tractor, but it hasn't come.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Dear Beneficiary, the payment has not been processed as I am marked as an 'Institutional Land holder' by the State, which makes me ineligible for PM KISAN.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Despite being a beneficiary of the PM KISAN scheme, the payment is on hold due to an incorrect 'Benefit Surrender' status.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"The money for this month's installment is still pending. When will it be disbursed?",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Didn't receive payment",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I haven't got my installment",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"My payment is missing",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"No installment received this month.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I've not received the installment and I've to pay for the irrigation facilities. Please check.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Sir, my payment has not been processed as I have been marked as 'Untraceable Beneficiary.' I need to complete e-KYC to rectify this status.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Payment not credited to my bank account",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I haven't received any payment from PM Kisan Samman Nidhi",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Money not transferred for this month",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I haven't received this month's money. I was counting on it to purchase fertilizers for my crops.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Payment not received on time",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Without the installment, I can't buy the necessary pesticides. Please expedite.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"There's an 'Invalid Gender Value' error in the KYS platform, and consequently, the money hasn't been transferred.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I need to start sowing for the Rabi crop but the installment has not come in.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Payment not credited",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Dear Beneficiary, my money hasn't been credited yet. The payment status shows 'FTO not generated' in the DBT system.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Didn't receive the money this month.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Sir, the money is not credited to my account. The error message indicates 'NPCI not Seeded,' as my Aadhaar is not linked with the bank account.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"This month's installment hasn't come yet. What's the issue?",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Where's the installment?",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Missing money in my bank account",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Where's my installment for this month?",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Despite being a valid beneficiary, I haven't received the money due to an 'Old district to new district transfer' error in the KYS system.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Haven't received payment",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I'm waiting for the installment to pay the wages of the laborers working in my field, but it hasn't arrived.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I haven't received the installment for the current month. Please look into it.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Dear Beneficiary, my money is not coming, and the problem is 'Head of the family already receives the benefit of the scheme,' making me ineligible.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Money not credited in the correct account",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I haven't received the installment. I need it to pay my laborers for the work done.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I didn't get money",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"My money is not coming, and the reason seems to be 'Income Tax Payee.' Being a taxpayer makes me ineligible for PM KISAN benefits.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Payment not received despite eligibility",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"My money is not coming, and the reason seems to be 'FTO not processed' due to the beneficiary being under re-validation with PFMS.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I haven't received my payment yet",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I haven't received the money for the last two months. What should I do?",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I received the installment for the previous month, but it was an incorrect amount. Why?",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I haven't received my payment because I am identified as an 'NRI' by the State, which makes me ineligible for PM KISAN benefits.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I haven't received my payment because my Aadhaar is not linked with the bank account. The status shows 'UID is Disable for DBT.'",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Installment amount not received",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I haven't received the money this month, which is making it difficult for me to pay for the crop insurance.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"The installment for this month hasn't come yet. I'm worried. Please help.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I need to purchase a new sprinkler system for my fields, but I didn't receive the installment this month.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"The payment hasn't been received, and the issue seems to be 'Land Ownership does not stand in his\/her name.' I must resolve this to avail the benefits.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Money not received for this month",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I haven't received this month's installment, it's difficult to manage my sericulture farm without the funds.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Despite being eligible, I have not received the installment. It's becoming difficult to manage the expenses of the farm.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"The payment hasn't been received due to 'Underage' status. I need to wait until I turn 18 to avail PM KISAN benefits.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Give me money",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"KYS is saying its untraceable",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"The money for the last month has not been credited to my account. Please resolve it.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"Pending payment for this month",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I have not received the installment this month, and I have to buy manure for my fields.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"The money for this month's installment has not been received. Please look into it.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"The installment for the current month has not been credited yet. Please resolve it.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I was counting on this month's installment to pay the water bill for irrigation, but it didn't arrive.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"The payment hasn't been received due to 'Beneficiary does not belong to our state.' My land details are registered under a different state, and I need to update them.",
+        "response":"Dear <<Beneficiary Name>>, you can check your status using Know Your Status (KYS) module at https:\/\/pmkisan.gov.in\/BeneficiaryStatus_New.aspx. If you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. For further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 \/ 011-24300606.",
+        "query_intent":"Installment not received"
+    }
+]

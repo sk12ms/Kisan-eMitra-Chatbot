@@ -127,7 +127,9 @@ class VECTOR_STORE_UTILS:
         for file in file_list:
             logger.info(f"Loading data from {file}")
             # Load JSON into pandas df
-            df = pd.read_json(file)
+            df = pd.read_json(file)     # pass lines=True if JSON file contains record per line
+            # Dump df to JSON file with indentation - not line per record
+            # df.to_json('surrender.json', orient='records', indent=4)
             loader = DataFrameLoader(df, page_content_column=constants_utils.PAGE_CONTENT_COLUMN)
             # Load data from PDFs stored in local directory
             documents.extend(loader.load())

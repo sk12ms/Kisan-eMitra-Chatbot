@@ -1,0 +1,1482 @@
+[
+    {
+        "question":"Hey, can you tell me about your work?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I need to rectify the gender mentioned in my profile. How can I proceed with that?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the formula for calculating the area of a circle?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the capital city of Canada?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hi, how's your day been so far?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"poiuytrewq",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"How many planets are there in our solar system?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who painted the \"Last Supper\"?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the largest organ in the human body?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"478787874",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hey, guys!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Greetings, can I assist you?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hello, buddy!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who is the author of \"To Kill a Mockingbird\"?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Name a famous poem by Robert Frost.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I had a failed transaction when trying to pay for the premium. Can you assist?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I am encountering difficulties with the bio-metric based e-KYC process. What should I do?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the square root of 64?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Failed to do e-KYC with biometric.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"There is a problem with my Aadhaar correction process. How can I resolve it?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"nbvcxzlkjh",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"1",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"How many continents are there in the world?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I'm facing issues while trying to correct my Aadhar details. Please guide me through this.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who invented the theory of evolution?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the purpose of suffering?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Good morning, what's on the agenda?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hi, do you need some help?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the chemical symbol for sodium?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Howdy, how can I be of service?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who is the main protagonist in J.R.R. Tolkien's \"The Hobbit\"?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"45093957",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the largest gland in the human body?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I was unable to complete the e-KYC using biometric details.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hallo!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the official language of China?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"How many time zones are there in the world?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hi there! How's your week going?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Which planet is known as the \"Red Planet\"?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Good afternoon!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I am unable to make a payment through the portal. It keeps showing an error. Please help.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"My transaction failed while receiving the money. When will it be retried?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hello, nice to meet you.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the capital city of Australia?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who is the current Chancellor of Germany?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the national bird of the United States?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I am unable to complete the bio-metric based e-KYC. Can you provide assistance?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the atomic number of helium?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What's up!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"e-KYC OTP not received.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the atomic number of oxygen?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hello, do you have any questions for me?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I have not received any communication regarding the approval of my online application. Please update me.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hey, what are you up to?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"4747FOUR34.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hi, mate!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Greetings, what's your current project?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"The online application I submitted is still pending for approval. Can you provide an update?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"qrtefghjkl",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hello there!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"edcrfvbgtj",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Can't get OTP for e-KYC.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hello, how are you feeling today?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"My transaction failed while trying to receive the installment. When will it be retried?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Name one of the New Seven Wonders of the World.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the national animal of Australia?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the chemical formula for carbon dioxide?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Can we ever truly know reality as it is?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Name one of the Seven Wonders of the Modern World.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Salve!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who discovered the theory of relativity?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"G'day!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Heyo!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hey, partner!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Is there a higher power or divine existence?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hey there, what's new?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hey, do you need any assistance?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hi, hope you're doing well.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"How many sides does a hexagon have?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"My transaction failed while receiving the installment. When will it be retried?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Good day, what can I do for you?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hey there, can I offer you some help?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hi, y'all!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"When did World War II end?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Shalom!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Good morning!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hello, team!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"How many teeth does an adult human typically have?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who is the current President of the United States?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"2323",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Ola!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who is the author of \"Moby-Dick\"?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"klopjtrwye",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who painted the \"Scream\"?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Good evening, how was your day?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"ljmfdsnbgc",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the largest planet in our solar system?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I need to correct the gender mentioned on the portal. How can I do that?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"The approval process for my online application seems to be stuck. Can you check and resolve it?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hello, how can I serve you today?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What's happening?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"How's it going!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Greetings!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I am not able to complete the e-KYC process using my biometric details. Please assist.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hi, what's the latest news with you?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who discovered gravity?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hey there, what's the plan for today?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hello, what's happening with you?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who is the current President of France?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"ljfidsegrt",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who painted \"The Starry Night\"?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"qazwsxplmj",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"There seems to be an error in my gender mentioned on the portal. How can I correct it?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"How many players are there on a soccer team?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hi, folks!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"asdhjewrklf",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Name a famous painting by Leonardo da Vinci.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"wsxedcrfvb",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"How's the weather where you are?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hello, how's the family?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I've been trying to update my gender on the portal but the changes aren't saving.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Howdy!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hi, squad!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Name a famous play by William Shakespeare.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the currency of Mexico?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the nature of consciousness?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Good day!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Are we alone in the universe?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hey there!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the value of Pi (\u03c0)?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who wrote the play \"Romeo and Juliet\"?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hello, everyone!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Konnichiwa!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I am encountering problems with the payment process. The transaction is not going through. Help!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"How are things with you?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Issue with gender update on the portal.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hello, comrade!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the capital city of Germany?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I'm not able to complete my e-KYC due to a problem with my biometric details.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"4646",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hey, gang!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hey, pal!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"The approval for my online application is delayed. Can you expedite the process?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the square root of 25?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who wrote the novel \"The Catcher in the Rye\"?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who invented the telephone?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Ahoy!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hello, tell me about your day.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the smallest continent in the world?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hi, friend!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the meaning of life?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"My online application has been pending for too long. What seems to be the problem?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the official language of Brazil?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"bmzxncpoiuy",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Which country is famous for the Great Wall?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Wassup!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"The approval for my online application is taking longer than expected. Can you expedite it?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"fhnzxvbcmq",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Yo!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the chemical formula for water?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who is the author of \"1984\"?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Howdy! What's going on?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hej!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hi! What's your occupation?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hi there, how's life treating you?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the currency of France?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"kjhfrtqwey",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hi there!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the currency of the United Kingdom?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who painted the ceiling of the Sistine Chapel?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Do we have free will or are our actions predetermined?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hi, all!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is love",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Good to see you, how have you been?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"My application has been pending approval for quite some time now. It's frustrating. Please expedite the process.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hiya!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the currency of India?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who invented the light bulb?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I'm not able to correct my Aadhar details on the portal.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"olkmiujnhy",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the largest internal organ in the human body?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Name one of the Great Lakes in North America.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I made a mistake while updating my Aadhaar details. How can I rectify it?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"xcvnmkjgfd",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hi, what brings you here?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Name one of the Five Great Lakes in North America.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"qwaszxplkm",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"234234",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I mistakenly provided incorrect details for Aadhaar correction. How can I correct it now?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Which country is famous for the Taj Mahal?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Ni hao!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hello, mates!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Greetings, what can I help you with?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Bonjour!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hola!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hi there! How can I help you?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"474734",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the tallest mountain in the world?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"343",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Aloha!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I am facing issues with other payment-related matters. Can you assist me with that?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who discovered penicillin?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Biometric e-KYC not working.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"How many bones are there in the human body?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Good evening!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the national animal of Canada?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"How many bones are there in the human skull?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What happens after death?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"How's it going?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"The gender mentioned in my application is incorrect. Please rectify it.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I am facing issues with the Aadhaar correction process. Can you guide me through it?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Pending application approval.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I am unable to proceed with the bio-metric based e-KYC. Please provide assistance.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I can't complete my e-KYC because I'm not receiving the OTP. Can you help?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Which country is known as the \"Land of the Rising Sun\"?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"OTP for e-KYC isn't arriving.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hey!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Which planet is known as the \"Giant of the Solar System\"?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"How many sides does a pentagon have?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"How many players are there in a baseball team?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who is the current Prime Minister of Canada?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I have been trying to correct my Aadhar details on the portal but it's not getting updated. This needs to be sorted out soon.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Salaam!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the chemical symbol for hydrogen?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Good morning! How did you sleep?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who is the current Prime Minister of the United Kingdom?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"sertyufghj",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"The status of my online application is still showing as pending. Can you provide an update?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hello! How's everything?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Good afternoon, how's your day going?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who painted the Mona Lisa?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"tywqpomnvx",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Which country is famous for the Pyramids of Giza?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who wrote the novel \"Pride and Prejudice\"?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Name one of the Seven Wonders of the Ancient World.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"12",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I am facing issues with the payment process. The transaction is not going through. Can you help?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"My online application is still pending for approval. When will it be processed?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Salutations!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who painted the \"Mona Lisa\"?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the square root of 144?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Greetings, what brings you here today?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the chemical symbol for iron?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I haven't received the OTP for the e-KYC process. What should be my next step?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Namaste!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the currency of Japan?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Which planet is known as the \"Blue Planet\"?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hey, fam!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Application is still pending approval.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hey, what's your role?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"The OTP for the e-KYC process is not being received on my mobile. What should I do?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the essence of identity?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who is the main antagonist in J.R.R. Tolkien's \"The Lord of the Rings\"?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"How many sides does an octagon have?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hi!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"My gender is listed as male on the portal but I am female. This is not correct and needs to be updated.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the chemical symbol for gold?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Can't complete OTP-based e-KYC.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hey, what's your current task?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hi! What's going on in your world?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hello!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"My application is still pending approval. This is very inconvenient.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Ciao!",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"The OTP for e-KYC is not coming. Please resolve this issue.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the official language of Japan?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hi there, how can I assist you today?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the acceleration due to gravity on Earth?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What's up?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Howdy, partner.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hi, what can I do for you?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"zxcvbnhjuw",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hi, what's your name?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the official language of Germany?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Name a famous novel by Charles Dickens.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Salutations! Do you need help?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the speed of light in a vacuum?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who is the main protagonist in J.K. Rowling's Harry Potter series?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the atomic number of carbon?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the capital city of South Africa?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hello! Can you tell me more?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I am not receiving the OTP for the e-KYC process. What should I do next?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I am unable to complete the OTP-based e-KYC process. Can you guide me through it?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"How many players are there on a basketball team?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"I am unable to proceed with the bio-metric based e-KYC. Please guide me through the process.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who was the first person to walk on the moon?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who wrote the poem \"The Waste Land\"?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Having trouble updating Aadhar details.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"My transaction failed while trying to receive the installment. When will it be processed again?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Hi! What's your job?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the largest continent in the world?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the largest ocean on Earth?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"rtyujhgbvc",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Problem with Aadhar correction.",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"Who is the current CEO of Apple Inc.?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the currency of Russia?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    },
+    {
+        "question":"What is the chemical formula for methane?",
+        "response":"Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries shown below.",
+        "query_intent":"Invalid"
+    }
+]

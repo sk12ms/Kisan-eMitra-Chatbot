@@ -1,97 +1,82 @@
 [
     {
-        "question": "Registration rejected",
-        "response": "Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent": "Registration rejected"
+        "question":"Registration rejected",
+        "response":"Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Registration rejected"
     },
-
     {
-        "question": "Registration rejected. What to do?",
-        "response": "Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent": "Registration rejected"
+        "question":"Registration rejected. What to do?",
+        "response":"Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Registration rejected"
     },
-
     {
-        "question": "Registration rejected. What should I do?",
-        "response": "Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent": "Registration rejected"
+        "question":"Registration rejected. What should I do?",
+        "response":"Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Registration rejected"
     },
-
     {
-        "question": "Why my Registration rejected?",
-        "response": "Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent": "Registration rejected"
+        "question":"Why my Registration rejected?",
+        "response":"Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Registration rejected"
     },
-
     {
-        "question": "Why my Registration has been rejected?",
-        "response": "Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent": "Registration rejected"
+        "question":"Why my Registration has been rejected?",
+        "response":"Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Registration rejected"
     },
-
     {
-        "question": "My registration rejected. What should I do?",
-        "response": "Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent": "Registration rejected"
+        "question":"My registration rejected. What should I do?",
+        "response":"Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Registration rejected"
     },
-
     {
-        "question": "My PM Kisan registration rejected. What should I do?",
-        "response": "Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent": "Registration rejected"
+        "question":"My PM Kisan registration rejected. What should I do?",
+        "response":"Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Registration rejected"
     },
-
     {
-        "question": "PM Kisan portal shows registration rejected.",
-        "response": "Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent": "Registration rejected"
+        "question":"PM Kisan portal shows registration rejected.",
+        "response":"Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Registration rejected"
     },
-
     {
-        "question": "PM Kisan portal shows registration rejected. What should I do?",
-        "response": "Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent": "Registration rejected"
+        "question":"PM Kisan portal shows registration rejected. What should I do?",
+        "response":"Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Registration rejected"
     },
-
     {
-        "question": "Portal shows registration rejected.",
-        "response": "Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent": "Registration rejected"
+        "question":"Portal shows registration rejected.",
+        "response":"Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Registration rejected"
     },
-
     {
-        "question": "Website shows registration rejected.",
-        "response": "Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent": "Registration rejected"
+        "question":"Website shows registration rejected.",
+        "response":"Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Registration rejected"
     },
-
     {
-        "question": "Portal shows registration rejected. What to do?",
-        "response": "Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent": "Registration rejected"
+        "question":"Portal shows registration rejected. What to do?",
+        "response":"Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Registration rejected"
     },
-
     {
-        "question": "Website shows registration rejected. What to do?",
-        "response": "Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent": "Registration rejected"
+        "question":"Website shows registration rejected. What to do?",
+        "response":"Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Registration rejected"
     },
-
     {
-        "question": "How can I re-register?",
-        "response": "Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent": "Registration rejected"
+        "question":"How can I re-register?",
+        "response":"Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Registration rejected"
     },
-
     {
-        "question": "How can I re-register on PM Kisan portal?",
-        "response": "Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent": "Registration rejected"
+        "question":"How can I re-register on PM Kisan portal?",
+        "response":"Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Registration rejected"
     },
-
     {
-        "question": "How can I re-register on PM Kisan website?",
-        "response": "Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent": "Registration rejected"
+        "question":"How can I re-register on PM Kisan website?",
+        "response":"Dear <<Beneficiary Name>>, kindly re-register through the Self-Register module at https:\/\/pmkisan.gov.in\/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Registration rejected"
     }
 ]

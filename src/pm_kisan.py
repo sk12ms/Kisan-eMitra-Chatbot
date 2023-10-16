@@ -77,11 +77,19 @@ class PM_KISAN:
         return ["", history]
     
 
-    def detect_query_intent(self, query):
-        return self.langchain_utils_obj.detect_query_intent(query)
+    def detect_query_intent(self, query, response_generation_method=constants_utils.RESPONSE_GENERATION_METHOD):
+        if response_generation_method == "intent_detection":
+            return self.langchain_utils_obj.detect_query_intent(query)
+        
+        elif response_generation_method == "vector_store":
+            query = self.vector_utils_obj.query(query)
+            query_intent = query[0].metadata["query_intent"]
+            logger.info(f"query_intent: {query_intent}")
+            return query_intent
     
 
     def get_response_from_vector_store(self, query, farmer_profile):
+        # Find similar queries from vector store for the user given query
         similar_query = self.vector_utils_obj.query(query)
         logger.info(f"Similar query retrieved from vector store: {similar_query}")
         # Extract response
@@ -115,7 +123,6 @@ class PM_KISAN:
             if constants_utils.RESPONSE_GENERATION_METHOD == "intent_detection":
                 # Detect intent of the query
                 query_intent = self.detect_query_intent(query)
-
                 # Get chatbot response
                 response = self.langchain_utils_obj.get_bot_response(query_intent, farmer_profile)
 
