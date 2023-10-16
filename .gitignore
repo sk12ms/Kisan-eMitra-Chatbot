@@ -3,3 +3,11 @@
 *.pyc
 src/__pycache__/
 venv_pm_kisan/
+audio_input/
+audio_responses/
+data/Dummy_data_details.xlsx
+data/db_schema/
+data/*.wav
+data/finetune/
+data/golden_dataset/
+vector_store/
