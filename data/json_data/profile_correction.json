@@ -461,82 +461,82 @@
     },
     {
         "question":"e-KYC correction",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"e-KYC details not correct",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"e-KYC details incorrect",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"Incorrect e-KYC details",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"e-KYC details wrong",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"Wrong e-KYC details",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"I want to change my e-KYC details",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"I want to update my e-KYC details",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"How can I change my e-KYC details?",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"Where can I update my e-KYC details?",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"PM Kisan portal shows wrong/incorrect e-KYC details. Where can I change my e-KYC details?",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"PM Kisan portal shows wrong/incorrect e-KYC details. Where can I update my e-KYC details?",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"PM Kisan portal shows wrong/incorrect e-KYC details. Where can I change it?",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"PM Kisan portal shows wrong/incorrect e-KYC details. Where can I update it?",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"Can I change my e-KYC details?",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"Can I update my e-KYC details?",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. Please ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     }
 ]
