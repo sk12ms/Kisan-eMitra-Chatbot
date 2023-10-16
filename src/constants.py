@@ -199,13 +199,12 @@ MOST_FREQUENT_QUERIES = [
     ["What are the benefits of the scheme?"],
     ["Who are not eligible to get benefits under the scheme?"],
     ["How can I register for PM Kisan online?"],
-    ["Is there any fee for PM Kisan Registration?"],
+    ["How to register for PM Kisan scheme?"],
     ["How can I self-register through the PM Kisan mobile app?"],
     ["What documents are required for self-registration in PM Kisan?"],
     ["Why is e-KYC required in PM Kisan?"],
     ["How to link aadhaar with a bank account?"],
     ["How to check PM Kisan beneficiary status?"],
-    ["How to register for PM Kisan scheme?"],
     ["What are eligibility criteria for the PM Kisan scheme?"],
 ]
 
