@@ -221,242 +221,242 @@
     },
     {
         "question":"Gender correction",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"Gender not correct",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"Gender incorrect",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"Incorrect gender",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"Gender wrong",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"Wrong gender",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"I want to change my gender",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"I want to update my gender",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"How can I change my gender?",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"Where can I update my gender?",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"PM Kisan portal shows wrong/incorrect gender. Where can I change my gender?",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"PM Kisan portal shows wrong/incorrect gender. Where can I update my gender?",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"PM Kisan portal shows wrong/incorrect gender. Where can I change it?",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"PM Kisan portal shows wrong/incorrect gender. Where can I update it?",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"Can I change my gender?",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"Can I update my gender?",
-        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx available on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Gender Correction Required"
     },
     {
         "question":"Mobile correction",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Mobile not correct",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Mobile incorrect",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Incorrect mobile number",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Mobile number wrong",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Wrong mobile number",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"I want to change my mobile number",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"I want to update my mobile number",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"How can I change my mobile number?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Where can I update my mobile number?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"PM Kisan portal shows wrong/incorrect mobile number. Where can I change my mobile number?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"PM Kisan portal shows wrong/incorrect mobile number. Where can I update my mobile number?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"PM Kisan portal shows wrong/incorrect mobile number. Where can I change it?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"PM Kisan portal shows wrong/incorrect mobile number. Where can I update it?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Can I change my mobile number?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Can I update my mobile number?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Contact number correction",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Contact number not correct",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Contact number incorrect",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Incorrect Contact number",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Contact number wrong",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Wrong contact number",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"I want to change my contact number",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"I want to update my contact number",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"How can I change my contact number?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Where can I update my contact number?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"PM Kisan portal shows wrong/incorrect contact number. Where can I change my contact number?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"PM Kisan portal shows wrong/incorrect contact number. Where can I update my contact number?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"PM Kisan portal shows wrong/incorrect contact number. Where can I change it?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"PM Kisan portal shows wrong/incorrect contact number. Where can I update it?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Can I change my contact number?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Can I update my contact number?",
-        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx on the PM Kisan portal.",
+        "response":"Dear <<Beneficiary Name>>, you can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
