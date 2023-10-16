@@ -106,7 +106,12 @@
     },
     {
         "question":"What documents are required for self-registration in PM Kisan?",
-        "response":"The following documents are required to be furnished by the farmers for enrollment under PM Kisan scheme: \n\ti. Name, Age, Gender and Category (SC/ST) \n\tii. Aadhaar Number \n\tiii. Bank account seeded with aadhaar \n\tiv. Mobile number linked with aadhaar \n\tv. All land related documents for proof of ownership",
+        "response":"The following information and documents are required to be furnished by the farmers for enrollment under PM Kisan scheme: \n\ti. Name, Age, Gender and Category (SC/ST) \n\tii. Aadhaar Number \n\tiii. Bank account seeded with aadhaar \n\tiv. Mobile number linked with aadhaar \n\tv. All land related documents for proof of ownership",
+        "query_intent":"registration_faq"
+    },
+    {
+        "question":"What are the mandatory requirements for self registration the farmer?",
+        "response":"The following information and documents are required to be furnished by the farmers for enrollment under PM Kisan scheme: \n\ti. Name, Age, Gender and Category (SC/ST) \n\tii. Aadhaar Number \n\tiii. Bank account seeded with aadhaar \n\tiv. Mobile number linked with aadhaar \n\tv. All land related documents for proof of ownership",
         "query_intent":"registration_faq"
     },
     {
@@ -382,11 +387,6 @@
     {
         "question":"My Self registration application got rejected due to unavailability of land details. How I can update my land details?",
         "response":"Dear <<Beneficiary Name>>, you are requested to visit your BAO or SDAO office and update your land details.",
-        "query_intent":"self_registration_non_registered_generic_faq"
-    },
-    {
-        "question":"What are the mandatory requirements for self registration the farmer?",
-        "response":"The following informatron / documents are required to be furnished by the farmers for enrollment under PM Kisan scheme: \n\ti. Name, Age, Gender and Category (SC/ST) \n\tii. Aadhaar Number \n\tiii. Bank account seeded with aadhaar \n\tiv. Mobile number linked with aadhaar",
         "query_intent":"self_registration_non_registered_generic_faq"
     },
     {
