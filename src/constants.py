@@ -37,7 +37,7 @@ LLM_QUERY_INTENT_DETECTION_MODEL_NAME = "facebook/bart-large-mnli"
 
 # Vector store creation related constants
 SIMILARITY_TOP_K = 1
-EMBEDDING_MODEL = "thenlper/gte-large"      # can also use "openai", "intfloat/e5-large-v2"
+EMBEDDING_MODEL = "thenlper/gte-large"      # can also use "openai", "intfloat/e5-large-v2"     # For the latest model, check: https://huggingface.co/spaces/mteb/leaderboard
 TEXT_SPLITTER_CHUNK_SIZE = 1000
 TEXT_SPLITTER_CHUNK_OVERLAP = 200
 TEXT_SPLITTER_SEPARATOR = "\n\n"
