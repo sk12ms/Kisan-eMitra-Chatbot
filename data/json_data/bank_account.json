@@ -20,7 +20,37 @@
         "query_intent":"Bank account Correction Required"
     },
     {
+        "question":"Invalid bank account details",
+        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "query_intent":"Bank account Correction Required"
+    },
+    {
         "question":"Bank account details wrong",
+        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "query_intent":"Bank account Correction Required"
+    },
+    {
+        "question":"Bank details incorrect",
+        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "query_intent":"Bank account Correction Required"
+    },
+    {
+        "question":"Incorrect bank details",
+        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "query_intent":"Bank account Correction Required"
+    },
+    {
+        "question":"Bank details invalid",
+        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "query_intent":"Bank account Correction Required"
+    },
+    {
+        "question":"Invalid bank details",
+        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "query_intent":"Bank account Correction Required"
+    },
+    {
+        "question":"Bank details wrong",
         "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
         "query_intent":"Bank account Correction Required"
     },

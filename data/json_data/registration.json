@@ -35,6 +35,16 @@
         "query_intent":"Registration rejected"
     },
     {
+        "question":"My PM Kisan benefit registration rejected. What should I do?",
+        "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Registration rejected"
+    },
+    {
+        "question":"My PM Kisan benefit registration rejected",
+        "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Registration rejected"
+    },
+    {
         "question":"PM Kisan portal shows registration rejected.",
         "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Registration rejected"
@@ -66,6 +76,16 @@
     },
     {
         "question":"How can I re-register?",
+        "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Registration rejected"
+    },
+    {
+        "question":"How to re-register?",
+        "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Registration rejected"
+    },
+    {
+        "question":"How to self re-register?",
         "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Registration rejected"
     },

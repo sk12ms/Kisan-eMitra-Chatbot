@@ -10,6 +10,26 @@
         "query_intent":"Beneficiary rejected by PFMS or Bank"
     },
     {
+        "question":"Why beneficiary rejected by bank?",
+        "response":"Dear <<Beneficiary Name>>, you have been rejected by bank because your aadhaar number is not enabled for DBT. To receive the benefit under PM Kisan scheme, you are requested to visit your bank and enable DBT for your bank account number which is seeded with your aadhaar number.",
+        "query_intent":"Beneficiary rejected by PFMS or Bank"
+    },
+    {
+        "question":"Why beneficiary rejected by PFMS?",
+        "response":"Dear <<Beneficiary Name>>, you have been rejected by PFMS because your aadhaar number is not enabled for DBT. To receive the benefit under PM Kisan scheme, you are requested to visit your bank and enable DBT for your bank account number which is seeded with your aadhaar number.",
+        "query_intent":"Beneficiary rejected by PFMS or Bank"
+    },
+    {
+        "question":"What if the beneficiary rejected by bank?",
+        "response":"Dear <<Beneficiary Name>>, you have been rejected by bank because your aadhaar number is not enabled for DBT. To receive the benefit under PM Kisan scheme, you are requested to visit your bank and enable DBT for your bank account number which is seeded with your aadhaar number.",
+        "query_intent":"Beneficiary rejected by PFMS or Bank"
+    },
+    {
+        "question":"What if the beneficiary rejected by PFMS?",
+        "response":"Dear <<Beneficiary Name>>, you have been rejected by PFMS because your aadhaar number is not enabled for DBT. To receive the benefit under PM Kisan scheme, you are requested to visit your bank and enable DBT for your bank account number which is seeded with your aadhaar number.",
+        "query_intent":"Beneficiary rejected by PFMS or Bank"
+    },
+    {
         "question":"PM Kisan portal shows beneficiary rejected by PFMS",
         "response":"Dear <<Beneficiary Name>>, you have been rejected by PFMS because your aadhaar number is not enabled for DBT. To receive the benefit under PM Kisan scheme, you are requested to visit your bank and enable DBT for your bank account number which is seeded with your aadhaar number.",
         "query_intent":"Beneficiary rejected by PFMS or Bank"

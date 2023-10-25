@@ -5,6 +5,11 @@
         "query_intent":"Name Correction Required"
     },
     {
+        "question":"Update details as per aadhar",
+        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent":"Name Correction Required"
+    },
+    {
         "question":"I want to update name as per aadhar",
         "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
@@ -506,6 +511,16 @@
     },
     {
         "question":"Where can I update my e-KYC details?",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "query_intent":"e-KYC Correction Required"
+    },
+    {
+        "question":"Where to update e-KYC details?",
+        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "query_intent":"e-KYC Correction Required"
+    },
+    {
+        "question":"Where and how to update e-KYC details?",
         "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
         "query_intent":"e-KYC Correction Required"
     },
