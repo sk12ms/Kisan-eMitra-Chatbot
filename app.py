@@ -56,7 +56,7 @@ class DomState:
             yield [history] + [enable_btn,]*3
     
 
-    def click_handler_for_most_frequent_query_selection(self, query, history, language):
+    def click_handler_for_most_frequent_query_faqs(self, query, history, language):
         _, history = self.pm_kisan_obj.submit_bot_query(query, history)
         
         response = self.pm_kisan_obj.get_bot_response(
@@ -155,7 +155,7 @@ def build_demo():
             # Select the language
             language = gr.Dropdown(
                 list(constants_utils.INDIC_LANGUAGES.keys()),
-                label="Select Language",
+                label="Select language",
                 value=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE,
             )
 
@@ -164,14 +164,14 @@ def build_demo():
                     "Text",
                     "Audio",
                 ],
-                label="Select Input Format",
+                label="Select input format",
                 value="Text"
             )
         
         chatbot = gr.Chatbot(
             value=dom.get_greeting_message,
             elem_id="chatbot",
-            label="Chatbot Window"
+            label="Chatbot window"
         ).style(height=400)
 
 
@@ -180,7 +180,7 @@ def build_demo():
             user_audio = gr.Audio(source="microphone", type="filepath", label="Speak Your Query")
             
             transcribed_query = gr.Textbox(
-                label="Transcribed Query",
+                label="Transcribed query",
                 placeholder="Transcribed query would appear here",
                 interactive=False,
                 visible=False
@@ -193,12 +193,12 @@ def build_demo():
                 outputs=transcribed_query
             )
 
-            response_audio = gr.Audio(autoplay=True, label="Response Audio")
+            response_audio = gr.Audio(autoplay=True, label="Response audio")
 
             with gr.Row() as button_row:
-                clear_history = gr.Button(value="🗑️  Clear history", interactive=True)
-                upvote = gr.Button(value="👍  Upvote", interactive=False)
-                downvote = gr.Button(value="👎  Downvote", interactive=False)
+                clear_history = gr.Button(value="🗑️ Clear history", interactive=True)
+                upvote = gr.Button(value="👍 Upvote", interactive=False)
+                downvote = gr.Button(value="👎 Downvote", interactive=False)
                 harmful_unethical = gr.Button(value="⛔️ Harmful or Unethical", interactive=False)
 
             # Register listeners
@@ -277,7 +277,19 @@ def build_demo():
             gr.Examples(
                 label="Most frequently asked queries",
                 examples=constants_utils.MOST_FREQUENT_QUERIES,
-                fn=dom.click_handler_for_most_frequent_query_selection,
+                fn=dom.click_handler_for_most_frequent_query_faqs,
+                inputs=[query, chatbot, language],
+                outputs=[query, chatbot] + btn_list,
+                cache_examples=False,
+                run_on_click=True,
+                examples_per_page=20,
+            )
+
+            # Show FAQs
+            gr.Examples(
+                label="Scheme information, guidelines, & commonly asked questions",
+                examples=constants_utils.FAQs,
+                fn=dom.click_handler_for_most_frequent_query_faqs,
                 inputs=[query, chatbot, language],
                 outputs=[query, chatbot] + btn_list,
                 cache_examples=False,

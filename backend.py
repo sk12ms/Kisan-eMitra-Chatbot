@@ -52,6 +52,12 @@ def get_most_frequent_queries():
     return [query[0] for query in queries]
 
 
+@app.get("/get_faqs")
+def get_faqs():
+    faqs = constants_utils.FAQs
+    return [faq[0] for faq in faqs]
+
+
 @app.get("/detect_query_intent")
 def detect_query_intent(query, response_generation_method=constants_utils.RESPONSE_GENERATION_METHOD, api_key: str = Security(get_api_key)):
     return pm_kisan_obj.detect_query_intent(query, response_generation_method)

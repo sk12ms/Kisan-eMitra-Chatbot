@@ -11,7 +11,6 @@ if not os.path.exists(audio_response_output_filepath):
     os.makedirs(audio_response_output_filepath)
 logo_filepath = os.path.join(root_dir, "images", "PM_Kisan_Logo.png")
 DATA_PATH = "./data/json_data/"
-DATASET_FILENAME = "faqs.json"
 PAGE_CONTENT_COLUMN = "question"
 OUTPUT_PATH = "./vector_store/"
 if not os.path.exists(OUTPUT_PATH):
@@ -192,8 +191,11 @@ MOST_FREQUENT_QUERIES = [
     # Rejection
     ["Beneficiary rejected by bank or PFMS"],
     ["Registration rejected"],
+]
 
 
+# Frequently Asked Questions about the PM Kisan scheme (General info & guidelines)
+FAQs = [
     # FAQs
     ["What is Pradhan Mantri Kisan Samman Nidhi (PM Kisan)?"],
     ["What are the benefits of the scheme?"],
