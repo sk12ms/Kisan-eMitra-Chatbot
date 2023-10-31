@@ -107,7 +107,7 @@ class PM_KISAN:
         else:
             # import pdb; pdb.set_trace()
             # Default response
-            response = "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below."
+            response = "Dear <<Beneficiary Name>>, I could not able to understand your query. Please provide me more details about your query. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below."
         
         # Post process the answer
         return self.langchain_utils_obj.post_process_response(response, farmer_profile)

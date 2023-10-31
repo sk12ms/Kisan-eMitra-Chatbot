@@ -1,0 +1,122 @@
+[
+    {
+        "question":"That's not correct answer",
+        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That's not relevant answer",
+        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That's not the reliable answer",
+        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That's not the correct answer what I expected",
+        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That's not the relevant answer what I expected",
+        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That's wrong answer",
+        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That's irrelevant answer",
+        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That's unreliable answer",
+        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That's not the correct answer what I wanted",
+        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That's incorrect answer",
+        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"I'm not happy with the answer",
+        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"I don't like the answer",
+        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Answer is not correct",
+        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Answer is incorrect",
+        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Answer is wrong",
+        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Answer is irrelevant",
+        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Answer is not reliable",
+        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Incorrect answer",
+        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Wrong answer",
+        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Irrelevant answer",
+        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"I contacted the PM Kisan officer, but I did not receive a satisfactory reply",
+        "response":"I apologize on the officer behalf. You can ask me your query with more details. \nAlternatively, you can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"How can I help you?",
+        "response":"You can help me by providing more details about your query so that I can understand it better and provide you the quick solution.",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"I had a failed transaction when trying to pay for the premium. Can you assist?",
+        "response":"Hi <<Beneficiary Name>>, which transaction are you asking about? Please provide me more details. I'm tuned to answer any query about the PM Kisan benefit and your account.",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Hello, do you have any questions for me?",
+        "response":"Hello <<Beneficiary Name>>, I don't have any questions for you. But if have any question related to PM Kisan benefit or your account, please ask me with some details. I'd be happy to assist you.",
+        "query_intent":"convo_progress"
+    }
+]

@@ -98,5 +98,35 @@
         "question":"How can I re-register on PM Kisan website?",
         "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Registration rejected"
+    },
+    {
+        "question":"I have not received any communication regarding the approval of my online application. Please update me.",
+        "response":"Dear <<Beneficiary Name>>, thanks for applying. \nPlease wait for some time to receive any update from the PM Kisan portal. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
+        "query_intent":"Registration"
+    },
+    {
+        "question":"The online application I submitted is still pending for approval. Can you provide an update?",
+        "response":"Dear <<Beneficiary Name>>, thanks for applying. \nPlease wait for some time to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
+        "query_intent":"Registration"
+    },
+    {
+        "question":"The approval process for my online application seems to be stuck. Can you check and resolve it?",
+        "response":"Dear <<Beneficiary Name>>, I can understand your problem. \nPlease wait for some time to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
+        "query_intent":"Registration"
+    },
+    {
+        "question":"The approval for my online application is delayed. Can you expedite the process?",
+        "response":"Dear <<Beneficiary Name>>, I can understand your problem. \nPlease wait for some time to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
+        "query_intent":"Registration"
+    },
+    {
+        "question":"The approval for my online application is taking longer than expected. Can you expedite it?",
+        "response":"Dear <<Beneficiary Name>>, I can understand your problem. \nPlease wait for some time to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
+        "query_intent":"Registration"
+    },
+    {
+        "question":"My application has been pending approval for quite some time now. It's frustrating. Please expedite the process.",
+        "response":"Dear <<Beneficiary Name>>, I can understand your problem. \nPlease wait for some time to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
+        "query_intent":"Registration"
     }
 ]
