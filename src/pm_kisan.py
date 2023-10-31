@@ -86,8 +86,8 @@ class PM_KISAN:
             return self.langchain_utils_obj.detect_query_intent(query)
         
         elif response_generation_method == "vector_store":
-            query = self.vector_utils_obj.query(query)
-            query_intent = query[0].metadata["query_intent"]
+            similar_query = self.vector_utils_obj.query(query)
+            query_intent = similar_query[0][0].metadata["query_intent"]
             logger.info(f"query_intent: {query_intent}")
             return query_intent
     
@@ -96,8 +96,19 @@ class PM_KISAN:
         # Find similar queries from vector store for the user given query
         similar_query = self.vector_utils_obj.query(query)
         logger.info(f"Similar query retrieved from vector store: {similar_query}")
-        # Extract response
-        response = similar_query[0].metadata["response"]
+        
+        # Check similarity score threshold
+        similarity_score = similar_query[0][1]
+        if similarity_score >= constants_utils.SIMILARITY_SCORE_THRESHOLD:
+            # Extract response
+            response = similar_query[0][0].metadata["response"]
+        
+        # Handle query to ask follow up questions
+        else:
+            # import pdb; pdb.set_trace()
+            # Default response
+            response = "Dear <<Beneficiary Name>>, please ask the question related to your PM Kisan account. You can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below."
+        
         # Post process the answer
         return self.langchain_utils_obj.post_process_response(response, farmer_profile)
 
@@ -124,15 +135,15 @@ class PM_KISAN:
                 query = self.translator_utils_obj.get_indic_google_translate(text=query, language="English")
                 logger.info(f"Query coverted to English is: {query}")
             
-            if constants_utils.RESPONSE_GENERATION_METHOD == "intent_detection":
+            if constants_utils.RESPONSE_GENERATION_METHOD == "vector_store":
+                # Find similar query
+                response = self.get_response_from_vector_store(query, farmer_profile)
+
+            elif constants_utils.RESPONSE_GENERATION_METHOD == "intent_detection":
                 # Detect intent of the query
                 query_intent = self.detect_query_intent(query)
                 # Get chatbot response
                 response = self.langchain_utils_obj.get_bot_response(query_intent, farmer_profile)
-
-            elif constants_utils.RESPONSE_GENERATION_METHOD == "vector_store":
-                # Find similar query
-                response = self.get_response_from_vector_store(query, farmer_profile)
         
         # Translate English response to the Indic language
         if language != "English":

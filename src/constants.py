@@ -36,6 +36,7 @@ LLM_QUERY_INTENT_DETECTION_MODEL_NAME = "facebook/bart-large-mnli"
 
 # Vector store creation related constants
 SIMILARITY_TOP_K = 1
+SIMILARITY_SCORE_THRESHOLD = 0.9
 EMBEDDING_MODEL = "thenlper/gte-large"      # can also use "openai", "intfloat/e5-large-v2"     # For the latest model, check: https://huggingface.co/spaces/mteb/leaderboard
 TEXT_SPLITTER_CHUNK_SIZE = 1000
 TEXT_SPLITTER_CHUNK_OVERLAP = 200
@@ -49,15 +50,15 @@ CHATBOT_STREAMING_SLEEP_TIME = 0.005
 GREETING_MESSAGE = """
 Dear Beneficiary, Welcome to the PM Kisan Grievance resolution system!
 
-Pradhan Mantri Kisan Samman Nidhi(PM KISAN) is a scheme launched by the government of India in the year 2019 to provide eligible farmers with Rs. 6000 as benefit by the central government of India. The payment is done on quarterly basis with Rs. 2000 being deposited as direct benefit deposit mode to farmers bank account.
+Pradhan Mantri Kisan Samman Nidhi (PM Kisan) is a scheme launched by the Government of India in the year 2019 to provide eligible farmers with Rs. 6000 as benefit by the central Government of India. The payment is done on quarterly basis with Rs. 2000 being deposited as direct benefit deposit mode to farmers bank account.
 
-If you have a grievance related to the PM Kisan scheme, you can raise it by following these steps:
-1. Visit the official website of the PM KISAN SAMMAN NIDHI https://pmkisan.gov.in/.
+If you have a grievance related to the PM Kisan scheme, you can raise it by following the below steps:
+1. Visit the official website of the PM Kisan Samman Nidhi at https://pmkisan.gov.in/.
 2. Login to the portal with your credentials.
 3. Enter your name, email ID, phone number, and select the category of your grievance (Payment issues, Profile correction, Surrender the benefit, etc.).
 4. Describe your grievance in detail, attach any supporting documents if required, and submit your grievance.
 
-If you are not satisfied, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606.
+If you are not satisfied, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.
 """
 
 
@@ -199,15 +200,24 @@ FAQs = [
     # FAQs
     ["What is Pradhan Mantri Kisan Samman Nidhi (PM Kisan)?"],
     ["What are the benefits of the scheme?"],
+    ["What are eligibility criteria for the PM Kisan scheme?"],
+    ["What are the exclusion criteria?"],
     ["Who are not eligible to get benefits under the scheme?"],
+    ["How can farmers file grievances in PM Kisan?"],
     ["How can I register for PM Kisan online?"],
-    ["How to register for PM Kisan scheme?"],
     ["How can I self-register through the PM Kisan mobile app?"],
     ["What documents are required for self-registration in PM Kisan?"],
+    ["How long does it take for self-registration to be approved?"],
     ["Why is e-KYC required in PM Kisan?"],
+    ["How to do e-KYC through PM Kisan mobile app?"],
     ["How to link aadhaar with a bank account?"],
+    ["What is a bank account aadhaar seeding?"],
     ["How to check PM Kisan beneficiary status?"],
-    ["What are eligibility criteria for the PM Kisan scheme?"],
+    ["How to check if my name is included in the list of beneficiaries?"],
+    ["What is land seeding in PM Kisan?"],
+    ["How can land details seeding be done in PM Kisan?"],
+    ["Can farmers re-join the PM Kisan scheme after surrendering their benefits?"],
+    ["Can farmers connect with PM Kisan through social media?"],
 ]
 
 

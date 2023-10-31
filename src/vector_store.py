@@ -167,4 +167,4 @@ class VECTOR_STORE_UTILS:
         query,
         similarity_top_k=constants_utils.SIMILARITY_TOP_K,
     ):
-        return self.index.similarity_search(query, k=similarity_top_k)
+        return self.index.similarity_search_with_relevance_scores(query, k=similarity_top_k)

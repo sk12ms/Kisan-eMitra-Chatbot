@@ -205,7 +205,7 @@
         "query_intent":"eKYC_faq"
     },
     {
-        "question":"What is a Bank account aadhaar seeding?",
+        "question":"What is a bank account aadhaar seeding?",
         "response":"Aadhaar seeding is a process of linking a beneficiary's aadhaar number (12-digit) with their bank account to ensure that the benefits are transferred directly into their own account through DBT.",
         "query_intent":"bank_account_aadhaar_seeding_faq"
     },
@@ -345,23 +345,23 @@
         "query_intent":"media_outreach_faq"
     },
     {
-        "question":"I'm not able to self register for PMKISAN scheme as I'm unable to get the OTP on my mobile number. What should I do to get the benefit?",
+        "question":"I'm not able to self register for PM Kisan scheme as I'm unable to get the OTP on my mobile number. What should I do to get the benefit?",
         "response":"Dear <<Beneficiary Name>>, please try to register in a good network. If you're still facing the issue or need any further help, we request you to reach out to the nearest CSC center and get their help in completing your registration.",
         "query_intent":"self_registration_non_registered_generic_faq"
     },
     {
-        "question":"I'm not able to self register for PMKISAN scheme as I'm unable to upload documents during the registration",
+        "question":"I'm not able to self register for PM Kisan scheme as I'm unable to upload documents during the registration",
         "response":"Dear <<Beneficiary Name>>, please try to register in a good network. If you're still facing the issue or need any further help, we request you to reach out to the nearest CSC center and get their help in completing your registration.",
         "query_intent":"self_registration_non_registered_generic_faq"
     },
     {
-        "question":"I'm not able to self register for PMKISAN scheme as I'm getting an error `Mobile number already exists`. What should I do to get the benefit?",
-        "response":"Dear <<Beneficiary Name>>, it seems your mobile number is already registered with PMKISAN. You can check your registration and other details using `KNOW YOUR STATUS` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx through the `FARMERS CORNER` in the PM Kisan portal. \nIf the registration details are wrong, then you are requested to visit your BAO or SDAO office and get the details corrected.",
+        "question":"I'm not able to self register for PM Kisan scheme as I'm getting an error `Mobile number already exists`. What should I do to get the benefit?",
+        "response":"Dear <<Beneficiary Name>>, it seems your mobile number is already registered with PM Kisan. You can check your registration and other details using `KNOW YOUR STATUS` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx through the `FARMERS CORNER` in the PM Kisan portal. \nIf the registration details are wrong, then you are requested to visit your BAO or SDAO office and get the details corrected.",
         "query_intent":"self_registration_non_registered_generic_faq"
     },
     {
-        "question":"I'm not able to self register for PMKISAN scheme as I'm getting an error `aadhaar number already exists`. What should I do to get the benefit?",
-        "response":"Dear <<Beneficiary Name>>, it seems your aadhaar number is already registered with PMKISAN. You can check your registration and other details using `KNOW YOUR STATUS` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx through the `FARMERS CORNER` in the PM Kisan portal. \nIf the registration details are wrong, then you are requested to visit your BAO or SDAO office and get the details corrected.",
+        "question":"I'm not able to self register for PM Kisan scheme as I'm getting an error `aadhaar number already exists`. What should I do to get the benefit?",
+        "response":"Dear <<Beneficiary Name>>, it seems your aadhaar number is already registered with PM Kisan. You can check your registration and other details using `KNOW YOUR STATUS` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx through the `FARMERS CORNER` in the PM Kisan portal. \nIf the registration details are wrong, then you are requested to visit your BAO or SDAO office and get the details corrected.",
         "query_intent":"self_registration_non_registered_generic_faq"
     },
     {

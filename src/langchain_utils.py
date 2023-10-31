@@ -11,7 +11,7 @@ warnings.filterwarnings('ignore')
 
 class LANGCHAIN_UTILS:
     def __init__(self):
-        if constants_utils.LLM_QUERY_INTENT_DETECTION_MODEL_NAME == "facebook/bart-large-mnli":
+        if constants_utils.RESPONSE_GENERATION_METHOD == "intent_detection" and constants_utils.LLM_QUERY_INTENT_DETECTION_MODEL_NAME == "facebook/bart-large-mnli":
             self.classifier = pipeline(
                 "zero-shot-classification",
                 model=constants_utils.LLM_QUERY_INTENT_DETECTION_MODEL_NAME,
