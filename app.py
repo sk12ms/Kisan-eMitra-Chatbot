@@ -49,6 +49,7 @@ class DomState:
         )
 
         history[-1][1] = ""
+        time.sleep(constants_utils.CHATBOT_ARTIFICIAL_SLEEP_TIME)
         # Stream response like ChatGPT
         for char in response:
             history[-1][1] += char
@@ -66,6 +67,7 @@ class DomState:
         )
 
         history[-1][1] = ""
+        time.sleep(constants_utils.CHATBOT_ARTIFICIAL_SLEEP_TIME)
         # Stream response like ChatGPT
         for char in response:
             history[-1][1] += char
