@@ -1,5 +1,6 @@
 import warnings
-
+import time
+import random
 import src.constants as constants_utils
 import src.farmer_profile as farmer_profile_utils
 import src.langchain_utils as langchain_utils
@@ -136,6 +137,8 @@ class PM_KISAN:
                 logger.info(f"Query coverted to English is: {query}")
             
             if constants_utils.RESPONSE_GENERATION_METHOD == "vector_store":
+                # NOTE: Adding artificial time sleep bcoz the vector store method is super-fast in generating the response. This would give feel that the AI model is working super-fast. Which may not seems intuitive.
+                time.sleep(random.uniform(1.5, 2))
                 # Find similar query
                 response = self.get_response_from_vector_store(query, farmer_profile)
 
