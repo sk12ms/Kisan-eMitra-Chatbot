@@ -1,5 +1,50 @@
 [
     {
+        "question":"I have been trying to correct my Aadhar details on the portal but it's not getting updated. This needs to be sorted out soon.",
+        "response":"Dear <<Beneficiary Name>>, sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Aadhar Details Correction Required"
+    },
+    {
+        "question":"Problem with Aadhar correction.",
+        "response":"Dear <<Beneficiary Name>>, sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Aadhar Details Correction Required"
+    },
+    {
+        "question":"Having trouble updating Aadhar details.",
+        "response":"Dear <<Beneficiary Name>>, sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Aadhar Details Correction Required"
+    },
+    {
+        "question":"There is a problem with my aadhaar correction process. How can I resolve it?",
+        "response":"Dear <<Beneficiary Name>>, sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Aadhar Details Correction Required"
+    },
+    {
+        "question":"I'm facing issues while trying to correct my aadhar details. Please guide me through this.",
+        "response":"Dear <<Beneficiary Name>>, sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Aadhar Details Correction Required"
+    },
+    {
+        "question":"I'm not able to correct my aadhar details on the portal.",
+        "response":"Dear <<Beneficiary Name>>, sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Aadhar Details Correction Required"
+    },
+    {
+        "question":"I made a mistake while updating my Aadhaar details. How can I rectify it?",
+        "response":"Dear <<Beneficiary Name>>, sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Aadhar Details Correction Required"
+    },
+    {
+        "question":"I mistakenly provided incorrect details for aadhaar correction. How can I correct it now?",
+        "response":"Dear <<Beneficiary Name>>, sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Aadhar Details Correction Required"
+    },
+    {
+        "question":"I am facing issues with the Aadhaar correction process. Can you guide me through it?",
+        "response":"Dear <<Beneficiary Name>>, sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Aadhar Details Correction Required"
+    },
+    {
         "question":"Update name as per aadhar",
         "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
@@ -156,31 +201,6 @@
     },
     {
         "question":"Portal shows incorrect name. How can I change my name?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"Name Correction Required"
-    },
-    {
-        "question":"There is a problem with my aadhaar correction process. How can I resolve it?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"Name Correction Required"
-    },
-    {
-        "question":"I'm facing issues while trying to correct my aadhar details. Please guide me through this.",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"Name Correction Required"
-    },
-    {
-        "question":"I'm not able to correct my aadhar details on the portal.",
-        "response":"Dear <<Beneficiary Name>>, sorry for the inconvenience caused. \nYou can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"Name Correction Required"
-    },
-    {
-        "question":"I made a mistake while updating my Aadhaar details. How can I rectify it?",
-        "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"Name Correction Required"
-    },
-    {
-        "question":"I mistakenly provided incorrect details for aadhaar correction. How can I correct it now?",
         "response":"Dear <<Beneficiary Name>>, you can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"Name Correction Required"
     },
@@ -352,6 +372,16 @@
     {
         "question":"Issue with gender update on the portal.",
         "response":"Dear <<Beneficiary Name>>, there may be an issue on the portal. Please try again after some time through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Gender Correction Required"
+    },
+    {
+        "question":"The gender mentioned in my application is incorrect. Please rectify it.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Gender Correction Required"
+    },
+    {
+        "question":"My gender is listed as male on the portal but I am female. This is not correct and needs to be updated.",
+        "response":"Dear <<Beneficiary Name>>, you can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Gender Correction Required"
     },
     {
@@ -606,37 +636,92 @@
     },
     {
         "question":"I am encountering difficulties with the biometric based e-KYC process. What should I do?",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "response":"Dear <<Beneficiary Name>>, please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"Failed to do e-KYC with biometric.",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "response":"Dear <<Beneficiary Name>>, please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"I am unable to complete the biometric based e-KYC. Can you provide assistance?",
-        "response":"Dear <<Beneficiary Name>>, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "response":"Dear <<Beneficiary Name>>, please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"e-KYC OTP not received.",
-        "response":"Dear <<Beneficiary Name>>, please wait for some time. If you still don't receive the OTP, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "response":"Dear <<Beneficiary Name>>, please wait for sometime. If you still don't receive the OTP, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"Can't get OTP for e-KYC.",
-        "response":"Dear <<Beneficiary Name>>, please wait for some time. If you still don't receive the OTP, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "response":"Dear <<Beneficiary Name>>, please wait for sometime. If you still don't receive the OTP, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"I am not able to complete the e-KYC process using my biometric details. Please assist.",
-        "response":"Dear <<Beneficiary Name>>, kindly retry and update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "response":"Dear <<Beneficiary Name>>, please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"I'm not able to complete my e-KYC due to a problem with my biometric details.",
-        "response":"Dear <<Beneficiary Name>>, kindly retry after some time and update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "response":"Dear <<Beneficiary Name>>, please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent":"e-KYC Correction Required"
+    },
+    {
+        "question":"Biometric e-KYC not working.",
+        "response":"Dear <<Beneficiary Name>>, please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent":"e-KYC Correction Required"
+    },
+    {
+        "question":"I am unable to proceed with the bio-metric based e-KYC. Please provide assistance.",
+        "response":"Dear <<Beneficiary Name>>, please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent":"e-KYC Correction Required"
+    },
+    {
+        "question":"I can't complete my e-KYC because I'm not receiving the OTP. Can you help?",
+        "response":"Dear <<Beneficiary Name>>, kindly retry after sometime and update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent":"e-KYC Correction Required"
+    },
+    {
+        "question":"OTP for e-KYC isn't arriving.",
+        "response":"Dear <<Beneficiary Name>>, please wait for sometime. If you still don't receive the OTP, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent":"e-KYC Correction Required"
+    },
+    {
+        "question":"I haven't received the OTP for the e-KYC process. What should be my next step?",
+        "response":"Dear <<Beneficiary Name>>, please wait for sometime. If you still don't receive the OTP, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent":"e-KYC Correction Required"
+    },
+    {
+        "question":"The OTP for the e-KYC process is not being received on my mobile. What should I do?",
+        "response":"Dear <<Beneficiary Name>>, please wait for sometime. If you still don't receive the OTP, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent":"e-KYC Correction Required"
+    },
+    {
+        "question":"Can't complete OTP-based e-KYC.",
+        "response":"Dear <<Beneficiary Name>>, please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent":"e-KYC Correction Required"
+    },
+    {
+        "question":"The OTP for e-KYC is not coming. Please resolve this issue.",
+        "response":"Dear <<Beneficiary Name>>, please wait for sometime. If you still don't receive the OTP, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent":"e-KYC Correction Required"
+    },
+    {
+        "question":"I am not receiving the OTP for the e-KYC process. What should I do next?",
+        "response":"Dear <<Beneficiary Name>>, please wait for sometime. If you still don't receive the OTP, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent":"e-KYC Correction Required"
+    },
+    {
+        "question":"I am unable to complete the OTP-based e-KYC process. Can you guide me through it?",
+        "response":"Dear <<Beneficiary Name>>, please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent":"e-KYC Correction Required"
+    },
+    {
+        "question":"I am unable to proceed with the bio-metric based e-KYC. Please guide me through the process.",
+        "response":"Dear <<Beneficiary Name>>, please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
         "query_intent":"e-KYC Correction Required"
     }
 ]

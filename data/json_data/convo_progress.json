@@ -116,7 +116,7 @@
     },
     {
         "question":"Hello, do you have any questions for me?",
-        "response":"Hello <<Beneficiary Name>>, I don't have any questions for you. But if have any question related to PM Kisan benefit or your account, please ask me with some details. I'd be happy to assist you.",
+        "response":"Hello <<Beneficiary Name>>, I don't have any questions for you. But if have any question related to PM Kisan benefit or your account, please ask me with some details. \nI'd be happy to assist you!",
         "query_intent":"convo_progress"
     }
 ]

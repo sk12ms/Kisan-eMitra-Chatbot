@@ -641,7 +641,7 @@
     },
     {
         "question":"What's happening?",
-        "response":"Hello <<Beneficiary Name>>, \nWelcome to PM Kisan chatbot. How may I help you? \nYou can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Hello <<Beneficiary Name>>, Welcome to PM Kisan chatbot. How may I help you? \nYou can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
         "query_intent":"convo_starter"
     },
     {
@@ -737,6 +737,66 @@
     {
         "question":"Greetings, what can I help you with?",
         "response":"Hi <<Beneficiary Name>>, Welcome to PM Kisan chatbot. How may I help you? \nYou can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "query_intent":"convo_starter"
+    },
+    {
+        "question":"How's it going?",
+        "response":"Hi <<Beneficiary Name>>, it's going good. How about yours? \nWelcome to PM Kisan chatbot. How may I help you? \nYou can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "query_intent":"convo_starter"
+    },
+    {
+        "question":"Salaam!",
+        "response":"Salaam <<Beneficiary Name>>, Welcome to PM Kisan chatbot. How may I help you? \nYou can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "query_intent":"convo_starter"
+    },
+    {
+        "question":"Hello! How's everything?",
+        "response":"Hi <<Beneficiary Name>>, everything is good. How about yours? \nWelcome to PM Kisan chatbot. How may I help you? \nYou can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "query_intent":"convo_starter"
+    },
+    {
+        "question":"Good afternoon, how's your day going?",
+        "response":"Good afternoon <<Beneficiary Name>>, it's going good. How about yours? \nWelcome to PM Kisan chatbot. How may I help you? \nYou can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "query_intent":"convo_starter"
+    },
+    {
+        "question":"Salutations!",
+        "response":"Hey <<Beneficiary Name>>, Welcome to PM Kisan chatbot. How may I help you? \nYou can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "query_intent":"convo_starter"
+    },
+    {
+        "question":"Greetings, what brings you here today?",
+        "response":"Hey <<Beneficiary Name>>, greetings for the day. How are you? \nWelcome to PM Kisan chatbot. How may I help you? \nYou can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "query_intent":"convo_starter"
+    },
+    {
+        "question":"Hi! What's going on in your world?",
+        "response":"Hi <<Beneficiary Name>>, all going good at my end. How are about yours? \nWelcome to PM Kisan chatbot. How may I help you? \nYou can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "query_intent":"convo_starter"
+    },
+    {
+        "question":"Hi there, how can I assist you today?",
+        "response":"Hi <<Beneficiary Name>>, Welcome to PM Kisan chatbot. How may I help you? \nYou can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "query_intent":"convo_starter"
+    },
+    {
+        "question":"What's up?",
+        "response":"Hi <<Beneficiary Name>>, all good. How about you? \nWelcome to PM Kisan chatbot. How may I help you? \nYou can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "query_intent":"convo_starter"
+    },
+    {
+        "question":"Hi, what can I do for you?",
+        "response":"Hi <<Beneficiary Name>>, Welcome to PM Kisan chatbot. How may I help you? \nYou can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "query_intent":"convo_starter"
+    },
+    {
+        "question":"Hi, what's your name?",
+        "response":"Hi <<Beneficiary Name>>, my name is PM Kisan. I'm an AI-assistant to give resolution on the PM Kisan benefit and account related queries. \nPlease ask the question related to your PM Kisan account. You can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "query_intent":"convo_starter"
+    },
+    {
+        "question":"Hello! Can you tell me more?",
+        "response":"Hello <<Beneficiary Name>>, Welcome to PM Kisan chatbot. How may I help you? \nYou can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
         "query_intent":"convo_starter"
     }
 ]

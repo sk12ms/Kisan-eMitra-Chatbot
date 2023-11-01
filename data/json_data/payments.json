@@ -168,5 +168,20 @@
         "question":"My online application has been pending for too long. What seems to be the problem?",
         "response":"Dear <<Beneficiary Name>>, sorry for the inconvenience you are facing due to the pending payment. Your payment would be done in a few days. If you still don't receive the payment, kindly check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. \nIf you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Installment not received"
+    },
+    {
+        "question":"I am facing issues with other payment-related matters. Can you assist me with that?",
+        "response":"Dear <<Beneficiary Name>>, sorry for the inconvenience you are facing for the payment. Your payment would be done in a few days. If you still don't receive the payment, kindly check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. \nIf you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"I am facing issues with the payment process. The transaction is not going through. Can you help?",
+        "response":"Dear <<Beneficiary Name>>, sorry for the inconvenience you are facing in the payment to be processed. Your payment would be done in a few days. If you still don't receive the payment, kindly check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. \nIf you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "query_intent":"Installment not received"
+    },
+    {
+        "question":"My transaction failed while trying to receive the installment. When will it be processed again?",
+        "response":"Dear <<Beneficiary Name>>, regret to know that your transaction has failed. We will retry your payment in a few days. If you still don't receive the payment, kindly check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. \nIf you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "query_intent":"Installment not received"
     }
 ]
