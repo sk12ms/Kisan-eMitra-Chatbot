@@ -118,5 +118,100 @@
         "question":"Hello, do you have any questions for me?",
         "response":"Hello <<Beneficiary Name>>, I don't have any questions for you. But if have any question related to PM Kisan benefit or your account, please ask me with some details. \nI'd be happy to assist you!",
         "query_intent":"convo_progress"
+    },
+    {
+        "question":"That's correct answer",
+        "response":"Thanks for your feedback. How may I help you further?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That's relevant answer",
+        "response":"Thanks for your feedback. How may I help you further?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That's the reliable answer",
+        "response":"Thanks for your feedback. How may I help you further?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That's the correct answer what I expected",
+        "response":"Thanks for your feedback. How may I help you further?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That's the relevant answer what I expected",
+        "response":"Thanks for your feedback. How may I help you further?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That's right answer",
+        "response":"Thanks for your feedback. How may I help you further?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That's relevant answer",
+        "response":"Thanks for your feedback. How may I help you further?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That's reliable answer",
+        "response":"Thanks for your feedback. How may I help you further?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That's the correct answer what I wanted",
+        "response":"Thanks for your feedback. How may I help you further?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"I'm happy with the answer",
+        "response":"Thanks for your feedback. How may I help you further?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"I like the answer",
+        "response":"Thanks for your feedback. How may I help you further?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Answer is correct",
+        "response":"Thanks for your feedback. How may I help you further?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Answer is correct",
+        "response":"Thanks for your feedback. How may I help you further?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Answer is right",
+        "response":"Thanks for your feedback. How may I help you further?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Answer is relevant",
+        "response":"Thanks for your feedback. How may I help you further?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Answer is reliable",
+        "response":"Thanks for your feedback. How may I help you further?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Correct answer",
+        "response":"Thanks for your feedback. How may I help you further?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Right answer",
+        "response":"Thanks for your feedback. How may I help you further?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Relevant answer",
+        "response":"Thanks for your feedback. How may I help you further?",
+        "query_intent":"convo_progress"
     }
 ]
