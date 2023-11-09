@@ -213,5 +213,15 @@
         "question":"Relevant answer",
         "response":"Thanks for your feedback. How may I help you further?",
         "query_intent":"convo_progress"
+    },
+    {
+        "question":"Ok",
+        "response":"Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Ok, that's it",
+        "response":"Is there anything else I may help you?",
+        "query_intent":"convo_progress"
     }
 ]
