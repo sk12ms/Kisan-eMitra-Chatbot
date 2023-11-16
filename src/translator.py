@@ -1,5 +1,6 @@
 import os
 import re
+import requests
 from pathlib import Path
 import src.constants as constants_utils
 from googletrans import Translator
@@ -17,18 +18,39 @@ class TRANSLATOR:
         pass
 
 
-    def get_indic_google_translate(self, text, language="Hindi"):
+    def get_indic_google_translate(self, text, source_language=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE, target_language="Hindi"):
         text = text.strip()
 
         if len(text) == 0:
             logger.warning(f"Empty text!")
             return constants_utils.ERROR_CODES["LANGUAGE_TRANSLATION_EMPTY_TEXT_ERROR"][1]
         
+        logger.info(f"Text to translate: {text}")
         translated_text = text
 
         if constants_utils.DEFAULT_LANGUAGE_TRANSLATION_LIBRARY == "IndicTrans2":
+            # Prepare the input data
+            data = {
+                "data": [
+                    text,
+                    # Source language
+                    constants_utils.INDIC_LANGUAGES.get(
+                        source_language, constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE).get(
+                            constants_utils.DEFAULT_LANGUAGE_TRANSLATION_LIBRARY, "eng_Latn"),
+                    # Target language
+                    constants_utils.INDIC_LANGUAGES.get(
+                        target_language, source_language).get(
+                            constants_utils.DEFAULT_LANGUAGE_TRANSLATION_LIBRARY, "eng_Latn")
+                ]
+            }
             # Call IndicTrans2 (Bhashini) API hosted on TF
-            translated_text = text
+            response = requests.post(constants_utils.INDICTRANS2_API_ENDPOINT, json=data)
+            if response.status_code == 200:
+                logger.info(f"Success: {response.json()}")
+            else:
+                logger.error(f"Error: {response.status_code}: {response.text}")
+
+            translated_text = response.json()["data"][0]
 
         elif constants_utils.DEFAULT_LANGUAGE_TRANSLATION_LIBRARY == "GoogleTrans":
             # Init the Google API translator
@@ -36,12 +58,12 @@ class TRANSLATOR:
             translations = translator.translate(
                 text,
                 dest=constants_utils.INDIC_LANGUAGES.get(
-                    language, constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE).get(
+                    target_language, source_language).get(
                         constants_utils.DEFAULT_LANGUAGE_TRANSLATION_LIBRARY, "en")
             )
             translated_text = str(translations.text)
         
-        logger.info(f"Translated text in {language} is: {translated_text}")
+        logger.info(f"Translated text in {target_language} is: {translated_text}")
         return translated_text
 
 

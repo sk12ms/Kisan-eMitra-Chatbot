@@ -223,6 +223,7 @@ FAQs = [
 
 # Language Translation constants
 DEFAULT_LANGUAGE_TRANSLATION_LIBRARY = "IndicTrans2"    # ["IndicTrans2", "GoogleTrans"]
+INDICTRANS2_API_ENDPOINT = "https://indictrans2-test.apps.llm.wadhwaniai.org/api/run"
 DEFAULT_QUERY_INPUT_LANGUAGE = "English"
 # Supported Indian laguages for translating the English text to Indian language
 # NOTE: Add mappings here to add the support for any other Indic language

@@ -33,6 +33,9 @@ class PM_KISAN:
     
     # Initialize index (vector store)
     def load_create_index(self):
+        """
+            Loads the existing vector store or create the new vector store if indices are not present
+        """
         try:
             self.vector_utils_obj.load_create_index()
         except Exception as e:
@@ -40,6 +43,9 @@ class PM_KISAN:
 
     
     def get_farmer_profile(self, farmer_sr_no, source="db", format="dict"):
+        """
+            Get the farmer's profile of the given farmer_sr_no
+        """
         if source == "db":
             return self.farmer_profile_obj.get_farmer_profile_from_db(farmer_sr_no=farmer_sr_no, format=format)
         elif source == "dummy":
@@ -77,12 +83,18 @@ class PM_KISAN:
 
     # Interface to submit the query to chatbot
     def submit_bot_query(self, query, history):
+        """
+            Submit user query to the chatbot and maintain the history
+        """
         logger.info(f"Query: {query}")
         history = history + [[query, ""]]
         return ["", history]
     
 
     def detect_query_intent(self, query, response_generation_method=constants_utils.RESPONSE_GENERATION_METHOD):
+        """
+            Detect intent of the query
+        """
         if response_generation_method == "intent_detection":
             return self.langchain_utils_obj.detect_query_intent(query)
         
@@ -94,6 +106,9 @@ class PM_KISAN:
     
 
     def get_response_from_vector_store(self, query, farmer_profile):
+        """
+            Get response from the vector store based on the similarity search
+        """
         # Find similar queries from vector store for the user given query
         similar_query = self.vector_utils_obj.query(query)
         logger.info(f"Similar query retrieved from vector store: {similar_query}")
@@ -116,6 +131,9 @@ class PM_KISAN:
 
     # Interface to get the response from the chatbot
     def get_bot_response(self, history, language, farmer_sr_no):
+        """
+            Get response from the chatbot for the user asked query in the selected language
+        """
         query = history[-1][0]
         logger.info(f"Query: {query}")
         
@@ -133,7 +151,7 @@ class PM_KISAN:
             
             # Translate non-English query to English to be processed by the LLM
             if language != "English":
-                query = self.get_indic_google_translate(text=query, language="English")
+                query = self.get_indic_google_translate(text=query, source_language=language, target_language="English")
                 logger.info(f"Query translated to English is: {query}")
             
             if constants_utils.RESPONSE_GENERATION_METHOD == "vector_store":
@@ -150,25 +168,37 @@ class PM_KISAN:
         
         # Translate English response to the Indic language
         if language != "English":
-            response = self.get_indic_google_translate(text=response, language=language)
+            response = self.get_indic_google_translate(text=response, source_language="English", target_language=language)
         
         logger.info(f"Response: {response}")
         return response
 
 
     def get_asr_output(self, audio_file="x.mp3", language="English"):
+        """
+            Convert audio recorded user query transcribed into the text format
+        """
         return self.translator_utils_obj.get_asr_output(audio_file, language)
 
     
     def text_to_speech(self, audio_file="x.mp3", response="", language="English", backend=False):
+        """
+            Convert final text response into the speech format in the user selected language
+        """
         # 1st None in below return is to clear out the Recorded Audio from farmer
         return self.translator_utils_obj.text_to_speech(audio_file, response, language, backend)
 
 
     # Interface to clear the chatbot history
     def clear_history(self, language):
+        """
+            Clear current session chat history and display the greeting message in the user selected language
+        """
         greeting_message = self.get_indic_google_translate(
-            text=constants_utils.GREETING_MESSAGE, language=language)
+            text=constants_utils.GREETING_MESSAGE,
+            source_language=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE,
+            target_language=language
+        )
         return ["", [("", greeting_message),]]
     
 
@@ -177,21 +207,27 @@ class PM_KISAN:
     
 
     # Interface to get the Indic language translation of the given input query
-    def get_indic_google_translate(self, text, language="Hindi"):
+    def get_indic_google_translate(self, text, source_language=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE, target_language="Hindi"):
+        """
+            Translates the text from source_language into the target_language
+        """
         return self.translator_utils_obj.get_indic_google_translate(
-            text, language
+            text, source_language, target_language
         )
     
 
     def click_handler_for_language_selection(self, history, language):
+        """
+            Translate current session chat history into the user selected language
+        """
         logger.info(f"Selected language: {language}")
         translated_history = []
         for hist in history:
             query = ""
             response = ""
             if hist[0]:
-                query = self.get_indic_google_translate(hist[0], language)
+                query = self.get_indic_google_translate(hist[0], source_language=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE, target_language=language)
             if hist[1]:
-                response = self.get_indic_google_translate(hist[1], language)
+                response = self.get_indic_google_translate(hist[1], source_language=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE, target_language=language)
             translated_history.append([query, response])
         return translated_history
