@@ -18,16 +18,31 @@ class TRANSLATOR:
 
 
     def get_indic_google_translate(self, text, language="Hindi"):
-        if len(text.strip()) == 0:
+        text = text.strip()
+
+        if len(text) == 0:
             logger.warning(f"Empty text!")
             return constants_utils.ERROR_CODES["LANGUAGE_TRANSLATION_EMPTY_TEXT_ERROR"][1]
         
-        # Init the Google API translator
-        translator = Translator()
-        translations = translator.translate(
-            text, dest=constants_utils.INDIC_LANGUAGES.get(language, "en")
-        )
-        return str(translations.text)
+        translated_text = text
+
+        if constants_utils.DEFAULT_LANGUAGE_TRANSLATION_LIBRARY == "IndicTrans2":
+            # Call IndicTrans2 (Bhashini) API hosted on TF
+            translated_text = text
+
+        elif constants_utils.DEFAULT_LANGUAGE_TRANSLATION_LIBRARY == "GoogleTrans":
+            # Init the Google API translator
+            translator = Translator()
+            translations = translator.translate(
+                text,
+                dest=constants_utils.INDIC_LANGUAGES.get(
+                    language, constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE).get(
+                        constants_utils.DEFAULT_LANGUAGE_TRANSLATION_LIBRARY, "en")
+            )
+            translated_text = str(translations.text)
+        
+        logger.info(f"Translated text in {language} is: {translated_text}")
+        return translated_text
 
 
     def get_asr_output(self, audio_file, language):

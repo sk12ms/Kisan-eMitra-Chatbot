@@ -133,12 +133,12 @@ class PM_KISAN:
             
             # Translate non-English query to English to be processed by the LLM
             if language != "English":
-                query = self.translator_utils_obj.get_indic_google_translate(text=query, language="English")
-                logger.info(f"Query coverted to English is: {query}")
+                query = self.get_indic_google_translate(text=query, language="English")
+                logger.info(f"Query translated to English is: {query}")
             
             if constants_utils.RESPONSE_GENERATION_METHOD == "vector_store":
                 # NOTE: Adding artificial time sleep bcoz the vector store method is super-fast in generating the response. This would give feel that the AI model is working super-fast. Which may not seems intuitive.
-                time.sleep(random.uniform(1.5, 2))
+                time.sleep(random.uniform(0.5, 2))
                 # Find similar query
                 response = self.get_response_from_vector_store(query, farmer_profile)
 
@@ -150,7 +150,7 @@ class PM_KISAN:
         
         # Translate English response to the Indic language
         if language != "English":
-            response = self.translator_utils_obj.get_indic_google_translate(text=response, language=language)
+            response = self.get_indic_google_translate(text=response, language=language)
         
         logger.info(f"Response: {response}")
         return response
@@ -167,7 +167,8 @@ class PM_KISAN:
 
     # Interface to clear the chatbot history
     def clear_history(self, language):
-        greeting_message = self.translator_utils_obj.get_indic_google_translate(constants_utils.GREETING_MESSAGE, language)
+        greeting_message = self.get_indic_google_translate(
+            text=constants_utils.GREETING_MESSAGE, language=language)
         return ["", [("", greeting_message),]]
     
 
@@ -176,9 +177,9 @@ class PM_KISAN:
     
 
     # Interface to get the Indic language translation of the given input query
-    def get_indic_google_translate(self, eng_ans, language="Hindi"):
+    def get_indic_google_translate(self, text, language="Hindi"):
         return self.translator_utils_obj.get_indic_google_translate(
-            eng_ans, language
+            text, language
         )
     
 

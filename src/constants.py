@@ -221,24 +221,40 @@ FAQs = [
 ]
 
 
+# Language Translation constants
+DEFAULT_LANGUAGE_TRANSLATION_LIBRARY = "IndicTrans2"    # ["IndicTrans2", "GoogleTrans"]
 DEFAULT_QUERY_INPUT_LANGUAGE = "English"
 # Supported Indian laguages for translating the English text to Indian language
 # NOTE: Add mappings here to add the support for any other Indic language
 # List of supported languages: https://py-googletrans.readthedocs.io/en/latest/#googletrans-languages
+# NOTE: "not supported by GoogleTrans" commented languages are not supported by GoogleTrans open-source library that we're using. Language codes used against GoogleTrans key is dummy.
 INDIC_LANGUAGES = {
-    "English": "en",
-    "Hindi": "hi",
-    "Gujarati": "gu",
-    "Kannada": "kn",
-    "Marathi": "mr",
-    "Panjabi": "pa",
-    "Bengali": "bn",
-    "Odia": "or",
-    "Telugu": "te",
-    "Tamil": "ta",
-    "Malayalam": "ml",
-    "Nepali": "ne",
+    "English": {"IndicTrans2": "eng_Latn", "GoogleTrans": "en"},
+    "Hindi": {"IndicTrans2": "hin_Deva", "GoogleTrans": "hi"},
+    "Gujarati": {"IndicTrans2": "guj_Gujr", "GoogleTrans": "gu"},
+    "Kannada": {"IndicTrans2": "kan_Knda", "GoogleTrans": "kn"},
+    "Marathi": {"IndicTrans2": "mar_Deva", "GoogleTrans": "mr"},
+    "Panjabi": {"IndicTrans2": "pan_Guru", "GoogleTrans": "pa"},
+    "Bengali": {"IndicTrans2": "ben_Beng", "GoogleTrans": "bn"},
+    "Odia": {"IndicTrans2": "ory_Orya", "GoogleTrans": "or"},
+    "Telugu": {"IndicTrans2": "tel_Telu", "GoogleTrans": "te"},
+    "Tamil": {"IndicTrans2": "tam_Taml", "GoogleTrans": "ta"},
+    "Malayalam": {"IndicTrans2": "mal_Mlym", "GoogleTrans": "ml"},
+    "Nepali": {"IndicTrans2": "npi_Deva", "GoogleTrans": "ne"},
+    "Assamese": {"IndicTrans2": "asm_Beng", "GoogleTrans": "as"},   # not supported by GoogleTrans
+    "Dogri": {"IndicTrans2": "doi_Deva", "GoogleTrans": "dg"},   # not supported by GoogleTrans
+    "Konkani": {"IndicTrans2": "gom_Deva", "GoogleTrans": "kk"},   # not supported by GoogleTrans
+    "Kashmiri (Arabic)": {"IndicTrans2": "kas_Arab", "GoogleTrans": "ka"},   # not supported by GoogleTrans
+    "Kashmiri (Devanagari)": {"IndicTrans2": "kas_Deva", "GoogleTrans": "kd"},   # not supported by GoogleTrans
+    "Maithili": {"IndicTrans2": "mai_Deva", "GoogleTrans": "mt"},   # not supported by GoogleTrans
+    "Manipuri (Bengali)": {"IndicTrans2": "mni_Beng", "GoogleTrans": "mb"},   # not supported by GoogleTrans
+    "Manipuri (Meitei)": {"IndicTrans2": "mni_Mtei", "GoogleTrans": "mm"},   # not supported by GoogleTrans
+    "Sanskrit": {"IndicTrans2": "san_Deva", "GoogleTrans": "sk"},   # not supported by GoogleTrans
+    "Sindhi (Arabic)": {"IndicTrans2": "snd_Arab", "GoogleTrans": "sa"},   # not supported by GoogleTrans
+    "Sindhi (Devanagari)": {"IndicTrans2": "snd_Deva", "GoogleTrans": "sd"},   # not supported by GoogleTrans
 }
+
+
 
 # Supported Indic languages for Text-to-Speech coversion
 TEXT_TO_SPEECH_INDIC_LANGUAGES = {
