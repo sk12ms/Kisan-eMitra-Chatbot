@@ -1,6 +1,8 @@
 import re
 from urllib.parse import urlparse
 import pandas as pd
+import time
+from functools import wraps
 
 from src.logger_utils import logger
 logger = logger.getLogger(__name__)
@@ -103,5 +105,27 @@ class UTILS:
                 if url_type == "online_pdf" and not url.endswith(".pdf"):
                     continue
                 valid_urls.append(url)
-        logging.info(f"Valid URLs are: {valid_urls}")
+        logger.info(f"Valid URLs are: {valid_urls}")
         return valid_urls
+    
+
+
+def timing(func):
+    """
+        This decorator prints the execution time for the decorated function.
+        Usage:
+            @timing
+            def function(self):
+                .....
+                .....
+    """
+
+    @wraps(func)
+    def wrapper(*args, **kwargs):
+        start = time.time()
+        result = func(*args, **kwargs)
+        end = time.time()
+        logger.info("{} took: {} seconds".format(func.__name__, round(end - start, 2)))
+        return result
+
+    return wrapper

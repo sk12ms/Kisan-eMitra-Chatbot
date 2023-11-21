@@ -37,8 +37,8 @@ class DomState:
         return self.pm_kisan_obj.clear_audios()
 
 
-    def submit_bot_query(self, query, history):
-        return self.pm_kisan_obj.submit_bot_query(query, history) + [disable_btn,]*3
+    def submit_bot_query(self, query, history, language):
+        return self.pm_kisan_obj.submit_bot_query(query, history, language) + [disable_btn,]*3
 
     
     def get_bot_response(self, history, language):
@@ -57,7 +57,7 @@ class DomState:
     
 
     def click_handler_for_most_frequent_query_faqs(self, query, history, language):
-        _, history = self.pm_kisan_obj.submit_bot_query(query, history)
+        _, history = self.pm_kisan_obj.submit_bot_query(query, history, language)
         
         response = self.pm_kisan_obj.get_bot_response(
             history,
@@ -207,7 +207,7 @@ def build_demo():
             # Audio query submission
             transcribed_query.change(
                 dom.submit_bot_query,
-                [transcribed_query, chatbot],
+                [transcribed_query, chatbot, language],
                 [transcribed_query, chatbot] + btn_list,
             ).then(
                 dom.get_bot_response,
@@ -300,7 +300,7 @@ def build_demo():
             # Text query submission
             query.submit(
                 dom.submit_bot_query,
-                [query, chatbot],
+                [query, chatbot, language],
                 [query, chatbot] + btn_list,
             ).then(
                 dom.get_bot_response,

@@ -82,11 +82,15 @@ class PM_KISAN:
 
 
     # Interface to submit the query to chatbot
-    def submit_bot_query(self, query, history):
+    def submit_bot_query(self, query, history, language):
         """
             Submit user query to the chatbot and maintain the history
         """
         logger.info(f"Query: {query}")
+        # Translate non-English query to English to be processed by the LLM
+        if language != "English":
+            query = self.get_indic_google_translate(text=query, source_language=language, target_language=language)
+            logger.info(f"Query translated to {language} is: {query}")
         history = history + [[query, ""]]
         return ["", history]
     

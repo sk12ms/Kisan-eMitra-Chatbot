@@ -3,6 +3,7 @@ import re
 import requests
 from pathlib import Path
 import src.constants as constants_utils
+from src.utils import timing
 from googletrans import Translator
 import openai
 from pydub import AudioSegment
@@ -18,6 +19,7 @@ class TRANSLATOR:
         pass
 
 
+    @timing
     def get_indic_google_translate(self, text, source_language=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE, target_language="Hindi"):
         text = text.strip()
 
