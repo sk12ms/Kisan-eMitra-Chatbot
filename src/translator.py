@@ -1,5 +1,4 @@
 import os
-import re
 import requests
 from pathlib import Path
 import src.constants as constants_utils
@@ -49,10 +48,9 @@ class TRANSLATOR:
             response = requests.post(constants_utils.INDICTRANS2_API_ENDPOINT, json=data)
             if response.status_code == 200:
                 logger.info(f"Success: {response.json()}")
+                translated_text = response.json()["data"][0]
             else:
                 logger.error(f"Error: {response.status_code}: {response.text}")
-
-            translated_text = response.json()["data"][0]
 
         elif constants_utils.DEFAULT_LANGUAGE_TRANSLATION_LIBRARY == "GoogleTrans":
             # Init the Google API translator
