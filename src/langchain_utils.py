@@ -34,24 +34,6 @@ class LANGCHAIN_UTILS:
         return query_intent
     
 
-    def post_process_response(self, response, farmer_profile):
-        logger.info(f"Post-processing the response...")
-        # Replace template tags with the actual farmer details extracted from DB
-        response = response.replace("<<Beneficiary Name>>", farmer_profile["Farmer_Name"])
-        response = response.replace("<<Name of Officer>>", farmer_profile["OfficerName"])
-        response = response.replace("<<Phone Number>>", str(farmer_profile["OfficerMobileNumber"]))
-        response = response.replace("<<Office Address>>", farmer_profile["OfficerAddress"])
-        response = response.replace("<<Ineligibility Date>>", farmer_profile["Date_Of_Ineligibility"])
-        response = response.replace("<<Ineligibility Reason>>", farmer_profile.get("ineligibility_reason", "you don't own any land"))
-        response = response.replace("<<Date of Death>>", farmer_profile["Date_of_Death"])
-        response = response.replace("<<Missing Mandatory Requirements>>", farmer_profile.get("missing_requirements_reason", "bank details are missing"))
-        response = response.replace("<<Account Number>>", farmer_profile["Bank_Account_Number"])
-        response = response.replace("<<Bank Name>>", farmer_profile["BankName"])
-        response = response.replace("<<Last Installment Credit Date>>", farmer_profile["Bank_CreditDate"])
-        response = response.strip()
-        return response
-    
-
     def get_query_response(self, query_intent: str, farmer_profile):
         logger.info(f"Generating query response using templates...")
 
@@ -259,21 +241,15 @@ class LANGCHAIN_UTILS:
         return response
     
 
-    def get_bot_response(self,
-        query_intent,
-        farmer_profile
-    ):
+    def get_bot_response(self, query_intent, farmer_profile):
         # logger.info(f"Generating response from machine IP: {request.client.host}")
         logger.info(f"Getting response from the chatbot...")
-        logger.info(f"Query Intent: {query_intent}")
+        logger.info(f"Query intent: {query_intent}")
 
         # Get the Query response based on the Farmer profile metadata available from DB
         response = self.get_query_response(query_intent, farmer_profile)
 
         if "do not know" in response.lower() or "don't know" in response.lower():
             response = query_response_template.QUERY_RESPONSE_TEMPLATE["Default response"]
-        
-        # Post process the answer
-        response = self.post_process_response(response, farmer_profile)
 
         return response

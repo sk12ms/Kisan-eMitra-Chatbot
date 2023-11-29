@@ -48,7 +48,7 @@ CHATBOT_STREAMING_SLEEP_TIME = 0.01
 ######## PM Kisan application level flags #########
 # Greeting message on farmer login and launch of the chatbot
 GREETING_MESSAGE = """
-Dear Beneficiary, Welcome to the PM Kisan Grievance resolution system!
+Dear <<Beneficiary Name>>, Welcome to the PM Kisan Grievance resolution system!
 
 Pradhan Mantri Kisan Samman Nidhi (PM Kisan) is a scheme launched by the Government of India in the year 2019 to provide eligible farmers with Rs. 6000 as benefit by the central Government of India. The payment is done on quarterly basis with Rs. 2000 being deposited as direct benefit deposit mode to farmers bank account.
 
@@ -60,6 +60,8 @@ If you have a grievance related to the PM Kisan scheme, you can raise it by foll
 
 If you are not satisfied, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.
 """
+
+DEFAULT_RESPONSE = "Dear <<Beneficiary Name>>, I could not able to understand your query. Please provide me more details about your query. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below."
 
 
 # Query intent types. We can have multiple class labels for a single query and handle it in the query intent detection.
@@ -237,7 +239,7 @@ FAQs = [
 
 # Language Translation constants
 DEFAULT_LANGUAGE_TRANSLATION_LIBRARY = "GoogleTrans"    # ["IndicTrans2", "GoogleTrans"]
-INDICTRANS2_API_ENDPOINT = "https://indictrans2-test.apps.llm.wadhwaniai.org/api/run"
+INDICTRANS2_API_ENDPOINT = "https://indictrans2-test.apps.llm.wadhwaniai.org/api/predict"
 DEFAULT_QUERY_INPUT_LANGUAGE = "English"
 # Supported Indian laguages for translating the English text to Indian language
 # NOTE: Add mappings here to add the support for any other Indic language

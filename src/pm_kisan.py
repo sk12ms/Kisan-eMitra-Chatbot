@@ -13,7 +13,7 @@ warnings.filterwarnings("ignore")
 
 
 class PM_KISAN:
-    def __init__(self):
+    def __init__(self, farmer_sr_no):
         # Instantiate FARMER_PROFILE class object
         self.farmer_profile_obj = farmer_profile_utils.FARMER_PROFILE()
         # Instantiate langchain_utils class object
@@ -23,8 +23,11 @@ class PM_KISAN:
         # Instantiate vector_utils class object
         self.vector_utils_obj = vector_store_utils.VECTOR_STORE_UTILS()
 
+        self.farmer_sr_no = farmer_sr_no
         # Load farmer profile from DB
         self.load_farmer_profile()
+        # Get farmer profile of the given farmer_sr_no
+        self.get_farmer_profile(source="db", format="dict")
 
         # Load index from the vector store
         if constants_utils.RESPONSE_GENERATION_METHOD == "vector_store":
@@ -42,17 +45,21 @@ class PM_KISAN:
             logger.exception(f"Encountered exception {e}")
 
     
-    def get_farmer_profile(self, farmer_sr_no, source="db", format="dict"):
+    def get_farmer_profile(self, source="db", format="dict"):
         """
-            Get the farmer's profile of the given farmer_sr_no
+            Get the farmer's profile
         """
         if source == "db":
-            return self.farmer_profile_obj.get_farmer_profile_from_db(farmer_sr_no=farmer_sr_no, format=format)
+            self.farmer_profile = self.farmer_profile_obj.get_farmer_profile_from_db(
+                farmer_sr_no=self.farmer_sr_no, format=format)
         elif source == "dummy":
-            return self.farmer_profile_obj.get_dummy_farmer_profile(format=format, farmer_sr_no=farmer_sr_no)
+            self.farmer_profile = self.farmer_profile_obj.get_dummy_farmer_profile(
+                format=format, farmer_sr_no=self.farmer_sr_no)
         else:
             # By default return as the FARMER_PROFILE object
-            return self.farmer_profile_obj
+            self.farmer_profile = self.farmer_profile_obj.__dict__
+        
+        logger.info(f"Total attributes in farmer_profile: {len(self.farmer_profile)}")
         
     
     def load_farmer_profile(self):
@@ -60,7 +67,35 @@ class PM_KISAN:
 
     
     def get_greeting_message(self):
-        return constants_utils.GREETING_MESSAGE
+        return self.post_process_response(response=constants_utils.GREETING_MESSAGE)
+    
+
+    def get_most_frequent_queries(self, language="English"):
+        """
+            Get the most frequently asked queries in the given language
+        """
+        queries = constants_utils.MOST_FREQUENT_QUERIES
+        return [
+            self.get_indic_google_translate(
+                text=query[0],
+                source_language=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE, target_language=language
+            ) if language != "English" else query[0]
+            for query in queries
+        ]
+    
+
+    def get_faqs(self, language="English"):
+        """
+            Get the frequently asked queries in the given language
+        """
+        faqs = constants_utils.FAQs
+        return [
+            self.get_indic_google_translate(
+                text=faq[0],
+                source_language=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE, target_language=language
+            ) if language != "English" else faq[0]
+            for faq in faqs
+        ]
     
 
     # Interface to Upvote the answer
@@ -93,23 +128,41 @@ class PM_KISAN:
             logger.info(f"Query translated to {language} is: {query}")
         history = history + [[query, ""]]
         return ["", history]
+
+
+    def post_process_response(self, response):
+        logger.info(f"Post-processing the response...")
+        # Replace template tags with the actual farmer details extracted from DB
+        response = response.replace("<<Beneficiary Name>>", self.farmer_profile["Farmer_Name"])
+        response = response.replace("<<Name of Officer>>", self.farmer_profile["OfficerName"])
+        response = response.replace("<<Phone Number>>", str(self.farmer_profile["OfficerMobileNumber"]))
+        response = response.replace("<<Office Address>>", self.farmer_profile["OfficerAddress"])
+        response = response.replace("<<Ineligibility Date>>", self.farmer_profile["Date_Of_Ineligibility"])
+        response = response.replace("<<Ineligibility Reason>>", self.farmer_profile.get("ineligibility_reason", "you don't own any land"))
+        response = response.replace("<<Date of Death>>", self.farmer_profile["Date_of_Death"])
+        response = response.replace("<<Missing Mandatory Requirements>>", self.farmer_profile.get("missing_requirements_reason", "bank details are missing"))
+        response = response.replace("<<Account Number>>", self.farmer_profile["Bank_Account_Number"])
+        response = response.replace("<<Bank Name>>", self.farmer_profile["BankName"])
+        response = response.replace("<<Last Installment Credit Date>>", self.farmer_profile["Bank_CreditDate"])
+        response = response.strip()
+        return response
     
 
     def detect_query_intent(self, query, response_generation_method=constants_utils.RESPONSE_GENERATION_METHOD):
         """
             Detect intent of the query
         """
-        if response_generation_method == "intent_detection":
-            return self.langchain_utils_obj.detect_query_intent(query)
-        
-        elif response_generation_method == "vector_store":
+        if response_generation_method == "vector_store":
             similar_query = self.vector_utils_obj.query(query)
             query_intent = similar_query[0][0].metadata["query_intent"]
             logger.info(f"query_intent: {query_intent}")
             return query_intent
-    
+        
+        elif response_generation_method == "intent_detection":
+            return self.langchain_utils_obj.detect_query_intent(query)
 
-    def get_response_from_vector_store(self, query, farmer_profile):
+
+    def get_response_from_vector_store(self, query):
         """
             Get response from the vector store based on the similarity search
         """
@@ -122,19 +175,22 @@ class PM_KISAN:
         if similarity_score >= constants_utils.SIMILARITY_SCORE_THRESHOLD:
             # Extract response
             response = similar_query[0][0].metadata["response"]
+            # Extract query intent
+            query_intent = similar_query[0][0].metadata["query_intent"]
+            # Append greeting prefix
+            if query_intent not in ["convo_starter"]:
+                response = f"Dear <<Beneficiary Name>>, {response}"
         
         # Handle query to ask follow up questions
         else:
-            # import pdb; pdb.set_trace()
             # Default response
-            response = "Dear <<Beneficiary Name>>, I could not able to understand your query. Please provide me more details about your query. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below."
+            response = constants_utils.DEFAULT_RESPONSE
         
-        # Post process the answer
-        return self.langchain_utils_obj.post_process_response(response, farmer_profile)
+        return response
 
 
     # Interface to get the response from the chatbot
-    def get_bot_response(self, history, language, farmer_sr_no):
+    def get_bot_response(self, history, language):
         """
             Get response from the chatbot for the user asked query in the selected language
         """
@@ -145,14 +201,6 @@ class PM_KISAN:
             logger.warning(f"Empty query!")
             response = constants_utils.ERROR_CODES["EMPTY_QUERY_ERROR"][1]
         else:
-            # Get farmer profile
-            farmer_profile = self.get_farmer_profile(
-                farmer_sr_no=farmer_sr_no,
-                source="db",
-                format="dict"
-            )
-            logger.info(f"Total attributes in farmer_profile: {len(farmer_profile)}")
-            
             # Translate non-English query to English to be processed by the LLM
             if language != "English":
                 query = self.get_indic_google_translate(text=query, source_language=language, target_language="English")
@@ -160,15 +208,18 @@ class PM_KISAN:
             
             if constants_utils.RESPONSE_GENERATION_METHOD == "vector_store":
                 # NOTE: Adding artificial time sleep bcoz the vector store method is super-fast in generating the response. This would give feel that the AI model is working super-fast. Which may not seems intuitive.
-                time.sleep(random.uniform(0.5, 2))
+                time.sleep(random.uniform(0.2, 1))
                 # Find similar query
-                response = self.get_response_from_vector_store(query, farmer_profile)
+                response = self.get_response_from_vector_store(query)
 
             elif constants_utils.RESPONSE_GENERATION_METHOD == "intent_detection":
                 # Detect intent of the query
                 query_intent = self.detect_query_intent(query)
                 # Get chatbot response
-                response = self.langchain_utils_obj.get_bot_response(query_intent, farmer_profile)
+                response = self.langchain_utils_obj.get_bot_response(query_intent, self.farmer_profile)
+            
+            # Post process the answer
+            response = self.post_process_response(response)
         
         # Translate English response to the Indic language
         if language != "English":
@@ -203,6 +254,8 @@ class PM_KISAN:
             source_language=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE,
             target_language=language
         )
+        # Post process the answer
+        # return self.langchain_utils_obj.post_process_response(response, farmer_profile)
         return ["", [("", greeting_message),]]
     
 

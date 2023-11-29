@@ -1,157 +1,157 @@
 [
     {
         "question":"Registration rejected",
-        "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Registration rejected"
     },
     {
         "question":"Registration rejected. What to do?",
-        "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Registration rejected"
     },
     {
         "question":"Registration rejected. What should I do?",
-        "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Registration rejected"
     },
     {
         "question":"Why my Registration rejected?",
-        "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Registration rejected"
     },
     {
         "question":"Why my Registration has been rejected?",
-        "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Registration rejected"
     },
     {
         "question":"My registration rejected. What should I do?",
-        "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Registration rejected"
     },
     {
         "question":"My PM Kisan registration rejected. What should I do?",
-        "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Registration rejected"
     },
     {
         "question":"My PM Kisan benefit registration rejected. What should I do?",
-        "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Registration rejected"
     },
     {
         "question":"My PM Kisan benefit registration rejected",
-        "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Registration rejected"
     },
     {
         "question":"PM Kisan portal shows registration rejected.",
-        "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Registration rejected"
     },
     {
         "question":"PM Kisan portal shows registration rejected. What should I do?",
-        "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Registration rejected"
     },
     {
         "question":"Portal shows registration rejected.",
-        "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Registration rejected"
     },
     {
         "question":"Website shows registration rejected.",
-        "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Registration rejected"
     },
     {
         "question":"Portal shows registration rejected. What to do?",
-        "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Registration rejected"
     },
     {
         "question":"Website shows registration rejected. What to do?",
-        "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Registration rejected"
     },
     {
         "question":"How can I re-register?",
-        "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Registration rejected"
     },
     {
         "question":"How to re-register?",
-        "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Registration rejected"
     },
     {
         "question":"How to self re-register?",
-        "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Registration rejected"
     },
     {
         "question":"How can I re-register on PM Kisan portal?",
-        "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Registration rejected"
     },
     {
         "question":"How can I re-register on PM Kisan website?",
-        "response":"Dear <<Beneficiary Name>>, kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Registration rejected"
     },
     {
         "question":"I have not received any communication regarding the approval of my online application. Please update me.",
-        "response":"Dear <<Beneficiary Name>>, thanks for applying. \nPlease wait for a few days to receive any update from the PM Kisan portal. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
+        "response":"Thanks for applying. \nPlease wait for a few days to receive any update from the PM Kisan portal. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
         "query_intent":"Registration"
     },
     {
         "question":"The online application I submitted is still pending for approval. Can you provide an update?",
-        "response":"Dear <<Beneficiary Name>>, thanks for applying. \nPlease wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
+        "response":"Thanks for applying. \nPlease wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
         "query_intent":"Registration"
     },
     {
         "question":"The approval process for my online application seems to be stuck. Can you check and resolve it?",
-        "response":"Dear <<Beneficiary Name>>, I can understand your problem. \nPlease wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
+        "response":"I can understand your problem. \nPlease wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
         "query_intent":"Registration"
     },
     {
         "question":"The approval for my online application is delayed. Can you expedite the process?",
-        "response":"Dear <<Beneficiary Name>>, I can understand your problem. \nPlease wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
+        "response":"I can understand your problem. \nPlease wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
         "query_intent":"Registration"
     },
     {
         "question":"The approval for my online application is taking longer than expected. Can you expedite it?",
-        "response":"Dear <<Beneficiary Name>>, I can understand your problem. \nPlease wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
+        "response":"I can understand your problem. \nPlease wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
         "query_intent":"Registration"
     },
     {
         "question":"My application has been pending approval for quite some time now. It's frustrating. Please expedite the process.",
-        "response":"Dear <<Beneficiary Name>>, I can understand your problem. \nPlease wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
+        "response":"I can understand your problem. \nPlease wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
         "query_intent":"Registration"
     },
     {
         "question":"Pending application approval.",
-        "response":"Dear <<Beneficiary Name>>, please wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
+        "response":"Please wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
         "query_intent":"Registration"
     },
     {
         "question":"The status of my online application is still showing as pending. Can you provide an update?",
-        "response":"Dear <<Beneficiary Name>>, please wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
+        "response":"Please wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
         "query_intent":"Registration"
     },
     {
         "question":"My online application is still pending for approval. When will it be processed?",
-        "response":"Dear <<Beneficiary Name>>, please wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
+        "response":"Please wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
         "query_intent":"Registration"
     },
     {
         "question":"Application is still pending approval.",
-        "response":"Dear <<Beneficiary Name>>, please wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
+        "response":"Please wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
         "query_intent":"Registration"
     },
     {
         "question":"My application is still pending approval. This is very inconvenient.",
-        "response":"Dear <<Beneficiary Name>>, please wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
+        "response":"Please wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
         "query_intent":"Registration"
     }
 ]

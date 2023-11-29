@@ -42,7 +42,8 @@ class TRANSLATOR:
                     constants_utils.INDIC_LANGUAGES.get(
                         target_language, source_language).get(
                             constants_utils.DEFAULT_LANGUAGE_TRANSLATION_LIBRARY, "eng_Latn")
-                ]
+                ],
+                "fn_index": 0
             }
             # Call IndicTrans2 (Bhashini) API hosted on TF
             response = requests.post(constants_utils.INDICTRANS2_API_ENDPOINT, json=data)

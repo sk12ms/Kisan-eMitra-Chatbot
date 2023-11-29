@@ -20,8 +20,8 @@ class DomState:
     def __init__(
         self
     ):
-        self.farmer_sr_no = random.choice([19877818, 77536629, 27918510, 46572514, 29123085, 7939825, 26119179, 913112, 7533641, 19801917])
-        self.pm_kisan_obj = pm_kisan.PM_KISAN()
+        farmer_sr_no = random.choice([19877818, 77536629, 27918510, 46572514, 29123085, 7939825, 26119179, 913112, 7533641, 19801917])
+        self.pm_kisan_obj = pm_kisan.PM_KISAN(farmer_sr_no)
 
     
     def get_greeting_message(self):
@@ -42,11 +42,7 @@ class DomState:
 
     
     def get_bot_response(self, history, language):
-        response = self.pm_kisan_obj.get_bot_response(
-            history,
-            language,
-            self.farmer_sr_no
-        )
+        response = self.pm_kisan_obj.get_bot_response(history, language)
 
         history[-1][1] = ""
         # Stream response like ChatGPT
@@ -59,11 +55,7 @@ class DomState:
     def click_handler_for_most_frequent_query_faqs(self, query, history, language):
         _, history = self.pm_kisan_obj.submit_bot_query(query, history, language)
         
-        response = self.pm_kisan_obj.get_bot_response(
-            history,
-            language,
-            self.farmer_sr_no
-        )
+        response = self.pm_kisan_obj.get_bot_response(history, language)
 
         history[-1][1] = ""
         # Stream response like ChatGPT

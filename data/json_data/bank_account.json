@@ -1,307 +1,307 @@
 [
     {
         "question":"Account number is not correct",
-        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "response":"Payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
         "query_intent":"Bank account Correction Required"
     },
     {
         "question":"Bank account number is not correct",
-        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "response":"Payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
         "query_intent":"Bank account Correction Required"
     },
     {
         "question":"Bank account details incorrect",
-        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "response":"Payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
         "query_intent":"Bank account Correction Required"
     },
     {
         "question":"Incorrect bank account details",
-        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "response":"Payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
         "query_intent":"Bank account Correction Required"
     },
     {
         "question":"Invalid bank account details",
-        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "response":"Payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
         "query_intent":"Bank account Correction Required"
     },
     {
         "question":"Bank account details wrong",
-        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "response":"Payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
         "query_intent":"Bank account Correction Required"
     },
     {
         "question":"Bank details incorrect",
-        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "response":"Payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
         "query_intent":"Bank account Correction Required"
     },
     {
         "question":"Incorrect bank details",
-        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "response":"Payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
         "query_intent":"Bank account Correction Required"
     },
     {
         "question":"Bank details invalid",
-        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "response":"Payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
         "query_intent":"Bank account Correction Required"
     },
     {
         "question":"Invalid bank details",
-        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "response":"Payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
         "query_intent":"Bank account Correction Required"
     },
     {
         "question":"Bank details wrong",
-        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "response":"Payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
         "query_intent":"Bank account Correction Required"
     },
     {
         "question":"Wrong Bank account details",
-        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "response":"Payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
         "query_intent":"Bank account Correction Required"
     },
     {
         "question":"I want to change my bank account details",
-        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "response":"Payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
         "query_intent":"Bank account Correction Required"
     },
     {
         "question":"I want to update my bank account details",
-        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "response":"Payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
         "query_intent":"Bank account Correction Required"
     },
     {
         "question":"How can I change my bank account details?",
-        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "response":"Payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
         "query_intent":"Bank account Correction Required"
     },
     {
         "question":"Where can I update my bank account details?",
-        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "response":"Payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
         "query_intent":"Bank account Correction Required"
     },
     {
         "question":"PM Kisan portal shows wrong/incorrect bank account details. Where can I change my bank account details?",
-        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "response":"Payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
         "query_intent":"Bank account Correction Required"
     },
     {
         "question":"PM Kisan portal shows wrong/incorrect bank account details. Where can I update my bank account details?",
-        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "response":"Payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
         "query_intent":"Bank account Correction Required"
     },
     {
         "question":"PM Kisan portal shows wrong/incorrect bank account details. Where can I change it?",
-        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "response":"Payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
         "query_intent":"Bank account Correction Required"
     },
     {
         "question":"PM Kisan portal shows wrong/incorrect bank account details. Where can I update it?",
-        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "response":"Payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
         "query_intent":"Bank account Correction Required"
     },
     {
         "question":"Can I change my bank account details?",
-        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "response":"Payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
         "query_intent":"Bank account Correction Required"
     },
     {
         "question":"Can I update my bank account details?",
-        "response":"Dear <<Beneficiary Name>>, payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
+        "response":"Payments are credited to aadhar linked bank account. \nLast installment of your PM Kisan benefit was credited to the bank account number <<Account Number>> of <<Bank Name>> bank on <<Last Installment Credit Date>>. If this bank details are wrong, please link your aadhaar with your active bank account and enable the account for DBT payment. If you have already done that, request you to wait for 7 days for the status to get updated. \n\nYou can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx.",
         "query_intent":"Bank account Correction Required"
     },
     {
         "question":"Account not linked with aadhaar",
-        "response":"Dear <<Beneficiary Name>>, please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
+        "response":"Please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
         "query_intent":"Bank account not linked with aadhaar"
     },
     {
         "question":"Bank account not linked with aadhaar",
-        "response":"Dear <<Beneficiary Name>>, please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
+        "response":"Please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
         "query_intent":"Bank account not linked with aadhaar"
     },
     {
         "question":"Bank account not linked with aadhaar. What should I do?",
-        "response":"Dear <<Beneficiary Name>>, please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
+        "response":"Please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
         "query_intent":"Bank account not linked with aadhaar"
     },
     {
         "question":"My bank account not linked with aadhaar. What to do?",
-        "response":"Dear <<Beneficiary Name>>, please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
+        "response":"Please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
         "query_intent":"Bank account not linked with aadhaar"
     },
     {
         "question":"My bank account not linked with aadhaar. Please help.",
-        "response":"Dear <<Beneficiary Name>>, please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
+        "response":"Please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
         "query_intent":"Bank account not linked with aadhaar"
     },
     {
         "question":"PM Kisan portal shows bank account not linked with aadhaar. Please help.",
-        "response":"Dear <<Beneficiary Name>>, please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
+        "response":"Please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
         "query_intent":"Bank account not linked with aadhaar"
     },
     {
         "question":"PM Kisan portal shows bank account not linked with aadhaar. What to do?",
-        "response":"Dear <<Beneficiary Name>>, please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
+        "response":"Please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
         "query_intent":"Bank account not linked with aadhaar"
     },
     {
         "question":"Account not seeded with aadhaar",
-        "response":"Dear <<Beneficiary Name>>, please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
+        "response":"Please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
         "query_intent":"Bank account not linked with aadhaar"
     },
     {
         "question":"Bank account not seeded with aadhaar",
-        "response":"Dear <<Beneficiary Name>>, please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
+        "response":"Please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
         "query_intent":"Bank account not linked with aadhaar"
     },
     {
         "question":"Bank account not seeded with aadhaar. What should I do?",
-        "response":"Dear <<Beneficiary Name>>, please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
+        "response":"Please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
         "query_intent":"Bank account not linked with aadhaar"
     },
     {
         "question":"My bank account not seeded with aadhaar. What to do?",
-        "response":"Dear <<Beneficiary Name>>, please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
+        "response":"Please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
         "query_intent":"Bank account not linked with aadhaar"
     },
     {
         "question":"My bank account not seeded with aadhaar. Please help.",
-        "response":"Dear <<Beneficiary Name>>, please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
+        "response":"Please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
         "query_intent":"Bank account not linked with aadhaar"
     },
     {
         "question":"PM Kisan portal shows bank account not seeded with aadhaar. Please help.",
-        "response":"Dear <<Beneficiary Name>>, please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
+        "response":"Please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
         "query_intent":"Bank account not linked with aadhaar"
     },
     {
         "question":"PM Kisan portal shows bank account not seeded with aadhaar. What to do?",
-        "response":"Dear <<Beneficiary Name>>, please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
+        "response":"Please ensure that your aadhaar is seeded with your active bank account. If not, kindly visit the nearest branch of your bank and link the aadhaar. Please also ensure that it is enabled for receiving DBT.",
         "query_intent":"Bank account not linked with aadhaar"
     },
     {
         "question":"Account not enabled for DBT",
-        "response":"Dear <<Beneficiary Name>>, please ensure that your aadhaar is seeded with your active bank account and is enabled for receiving DBT.",
+        "response":"Please ensure that your aadhaar is seeded with your active bank account and is enabled for receiving DBT.",
         "query_intent":"Bank account not enabled for DBT"
     },
     {
         "question":"Bank account not enabled for DBT",
-        "response":"Dear <<Beneficiary Name>>, please ensure that your aadhaar is seeded with your active bank account and is enabled for receiving DBT.",
+        "response":"Please ensure that your aadhaar is seeded with your active bank account and is enabled for receiving DBT.",
         "query_intent":"Bank account not enabled for DBT"
     },
     {
         "question":"Bank account not enabled for DBT. What should I do?",
-        "response":"Dear <<Beneficiary Name>>, please ensure that your aadhaar is seeded with your active bank account and is enabled for receiving DBT.",
+        "response":"Please ensure that your aadhaar is seeded with your active bank account and is enabled for receiving DBT.",
         "query_intent":"Bank account not enabled for DBT"
     },
     {
         "question":"My bank account not enabled for DBT. What to do?",
-        "response":"Dear <<Beneficiary Name>>, please ensure that your aadhaar is seeded with your active bank account and is enabled for receiving DBT.",
+        "response":"Please ensure that your aadhaar is seeded with your active bank account and is enabled for receiving DBT.",
         "query_intent":"Bank account not enabled for DBT"
     },
     {
         "question":"My bank account not enabled for DBT. Please help.",
-        "response":"Dear <<Beneficiary Name>>, please ensure that your aadhaar is seeded with your active bank account and is enabled for receiving DBT.",
+        "response":"Please ensure that your aadhaar is seeded with your active bank account and is enabled for receiving DBT.",
         "query_intent":"Bank account not enabled for DBT"
     },
     {
         "question":"PM Kisan portal shows bank account not enabled for DBT. Please help.",
-        "response":"Dear <<Beneficiary Name>>, please ensure that your aadhaar is seeded with your active bank account and is enabled for receiving DBT.",
+        "response":"Please ensure that your aadhaar is seeded with your active bank account and is enabled for receiving DBT.",
         "query_intent":"Bank account not enabled for DBT"
     },
     {
         "question":"PM Kisan portal shows bank account not enabled for DBT. What to do?",
-        "response":"Dear <<Beneficiary Name>>, please ensure that your aadhaar is seeded with your active bank account and is enabled for receiving DBT.",
+        "response":"Please ensure that your aadhaar is seeded with your active bank account and is enabled for receiving DBT.",
         "query_intent":"Bank account not enabled for DBT"
     },
     {
         "question":"Bank account closed",
-        "response":"Dear <<Beneficiary Name>>, as per our records your bank account has been closed by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "response":"As per our records your bank account has been closed by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
         "query_intent":"Bank account closed, blocked, or frozen"
     },
     {
         "question":"Bank account blocked",
-        "response":"Dear <<Beneficiary Name>>, as per our records your bank account has been blocked by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "response":"As per our records your bank account has been blocked by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
         "query_intent":"Bank account closed, blocked, or frozen"
     },
     {
         "question":"Bank account frozen",
-        "response":"Dear <<Beneficiary Name>>, as per our records your bank account has been frozen by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "response":"As per our records your bank account has been frozen by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
         "query_intent":"Bank account closed, blocked, or frozen"
     },
     {
         "question":"My bank account closed",
-        "response":"Dear <<Beneficiary Name>>, as per our records your bank account has been closed by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "response":"As per our records your bank account has been closed by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
         "query_intent":"Bank account closed, blocked, or frozen"
     },
     {
         "question":"My bank account blocked",
-        "response":"Dear <<Beneficiary Name>>, as per our records your bank account has been blocked by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "response":"As per our records your bank account has been blocked by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
         "query_intent":"Bank account closed, blocked, or frozen"
     },
     {
         "question":"My bank account frozen",
-        "response":"Dear <<Beneficiary Name>>, as per our records your bank account has been frozen by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "response":"As per our records your bank account has been frozen by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
         "query_intent":"Bank account closed, blocked, or frozen"
     },
     {
         "question":"PM Kisan portal shows my bank account closed",
-        "response":"Dear <<Beneficiary Name>>, as per our records your bank account has been closed by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "response":"As per our records your bank account has been closed by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
         "query_intent":"Bank account closed, blocked, or frozen"
     },
     {
         "question":"PM Kisan portal shows my bank account blocked",
-        "response":"Dear <<Beneficiary Name>>, as per our records your bank account has been blocked by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "response":"As per our records your bank account has been blocked by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
         "query_intent":"Bank account closed, blocked, or frozen"
     },
     {
         "question":"PM Kisan portal shows my bank account frozen",
-        "response":"Dear <<Beneficiary Name>>, as per our records your bank account has been frozen by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "response":"As per our records your bank account has been frozen by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
         "query_intent":"Bank account closed, blocked, or frozen"
     },
     {
         "question":"PM Kisan website shows my bank account closed",
-        "response":"Dear <<Beneficiary Name>>, as per our records your bank account has been closed by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "response":"As per our records your bank account has been closed by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
         "query_intent":"Bank account closed, blocked, or frozen"
     },
     {
         "question":"PM Kisan website shows my bank account blocked",
-        "response":"Dear <<Beneficiary Name>>, as per our records your bank account has been blocked by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "response":"As per our records your bank account has been blocked by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
         "query_intent":"Bank account closed, blocked, or frozen"
     },
     {
         "question":"PM Kisan website shows my bank account frozen",
-        "response":"Dear <<Beneficiary Name>>, as per our records your bank account has been frozen by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "response":"As per our records your bank account has been frozen by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
         "query_intent":"Bank account closed, blocked, or frozen"
     },
     {
         "question":"PM Kisan website shows my bank account closed. Please help.",
-        "response":"Dear <<Beneficiary Name>>, as per our records your bank account has been closed by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "response":"As per our records your bank account has been closed by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
         "query_intent":"Bank account closed, blocked, or frozen"
     },
     {
         "question":"PM Kisan website shows my bank account blocked. Please help.",
-        "response":"Dear <<Beneficiary Name>>, as per our records your bank account has been blocked by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "response":"As per our records your bank account has been blocked by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
         "query_intent":"Bank account closed, blocked, or frozen"
     },
     {
         "question":"PM Kisan website shows my bank account frozen. Please help.",
-        "response":"Dear <<Beneficiary Name>>, as per our records your bank account has been frozen by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "response":"As per our records your bank account has been frozen by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
         "query_intent":"Bank account closed, blocked, or frozen"
     },
     {
         "question":"PM Kisan website shows my bank account closed. What should I do?",
-        "response":"Dear <<Beneficiary Name>>, as per our records your bank account has been closed by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "response":"As per our records your bank account has been closed by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
         "query_intent":"Bank account closed, blocked, or frozen"
     },
     {
         "question":"PM Kisan website shows my bank account blocked. What should I do?",
-        "response":"Dear <<Beneficiary Name>>, as per our records your bank account has been blocked by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "response":"As per our records your bank account has been blocked by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
         "query_intent":"Bank account closed, blocked, or frozen"
     },
     {
         "question":"PM Kisan website shows my bank account frozen. What should I do?",
-        "response":"Dear <<Beneficiary Name>>, as per our records your bank account has been frozen by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
+        "response":"As per our records your bank account has been frozen by the bank. Hence, the benefits could not be released. Please link your aadhaar with your active bank account from your nearest bank branch and enable it for DBT.",
         "query_intent":"Bank account closed, blocked, or frozen"
     }
 ]
