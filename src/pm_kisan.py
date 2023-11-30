@@ -76,10 +76,10 @@ class PM_KISAN:
         """
         queries = constants_utils.MOST_FREQUENT_QUERIES
         return [
-            self.get_indic_google_translate(
+            [self.get_indic_google_translate(
                 text=query[0],
                 source_language=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE, target_language=language
-            ) if language != "English" else query[0]
+            )] if language != "English" else [query[0]]
             for query in queries
         ]
     
@@ -90,10 +90,10 @@ class PM_KISAN:
         """
         faqs = constants_utils.FAQs
         return [
-            self.get_indic_google_translate(
+            [self.get_indic_google_translate(
                 text=faq[0],
                 source_language=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE, target_language=language
-            ) if language != "English" else faq[0]
+            )] if language != "English" else [faq[0]]
             for faq in faqs
         ]
     
@@ -132,6 +132,7 @@ class PM_KISAN:
 
     def post_process_response(self, response):
         logger.info(f"Post-processing the response...")
+        
         # Replace template tags with the actual farmer details extracted from DB
         response = response.replace("<<Beneficiary Name>>", self.farmer_profile["Farmer_Name"])
         response = response.replace("<<Name of Officer>>", self.farmer_profile["OfficerName"])
@@ -144,6 +145,7 @@ class PM_KISAN:
         response = response.replace("<<Account Number>>", self.farmer_profile["Bank_Account_Number"])
         response = response.replace("<<Bank Name>>", self.farmer_profile["BankName"])
         response = response.replace("<<Last Installment Credit Date>>", self.farmer_profile["Bank_CreditDate"])
+        
         response = response.strip()
         return response
     
@@ -249,8 +251,9 @@ class PM_KISAN:
         """
             Clear current session chat history and display the greeting message in the user selected language
         """
+        greeting_message = self.post_process_response(response=constants_utils.GREETING_MESSAGE)
         greeting_message = self.get_indic_google_translate(
-            text=constants_utils.GREETING_MESSAGE,
+            text=greeting_message,
             source_language=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE,
             target_language=language
         )

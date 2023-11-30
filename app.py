@@ -52,8 +52,8 @@ class DomState:
             yield [history] + [enable_btn,]*3
     
 
-    def click_handler_for_most_frequent_query_faqs(self, query, history, language):
-        _, history = self.pm_kisan_obj.submit_bot_query(query, history, language)
+    def click_handler_for_most_frequently_query_faqs(self, mfaqs_faqs, id, history, language):
+        _, history = self.pm_kisan_obj.submit_bot_query(mfaqs_faqs[id][0], history, language)
         
         response = self.pm_kisan_obj.get_bot_response(history, language)
 
@@ -127,13 +127,17 @@ class DomState:
         return transcribed_audio
 
     
-    def click_handler_for_language_selection(self, history, language, mfaqs):
-        # Translate mfaqs into the selected language
-        mfaqs = self.pm_kisan_obj.get_most_frequent_queries(language=language)
+    def click_handler_for_language_selection(self, history, language):
         return [
-            self.pm_kisan_obj.click_handler_for_language_selection(history, language),
-            gr.Examples.update(examples=mfaqs)
+            self.pm_kisan_obj.click_handler_for_language_selection(history, language)
         ] + [disable_btn,]*3
+
+
+    def click_handler_for_most_frequently_query_faqs_on_language_selection(self, language):
+        # Get mfaqs into the selected language
+        mfaqs = self.pm_kisan_obj.get_most_frequent_queries(language=language)
+        faqs = self.pm_kisan_obj.get_faqs(language=language)
+        return [gr.Dataset.update(samples=mfaqs), gr.Dataset.update(samples=faqs)]
 
 
 
@@ -278,27 +282,35 @@ def build_demo():
             btn_list = [upvote, downvote, harmful_unethical]
 
             # Show most frequently asked queries by the farmers
-            mfaqs = gr.Examples(
+            mfaqs = gr.Dataset(
                 label="Most frequently asked queries by farmers",
-                examples=constants_utils.MOST_FREQUENT_QUERIES,
-                fn=dom.click_handler_for_most_frequent_query_faqs,
-                inputs=[query, chatbot, language],
-                outputs=[query, chatbot] + btn_list,
-                cache_examples=False,
-                run_on_click=True,
-                examples_per_page=20,
+                samples=constants_utils.MOST_FREQUENT_QUERIES,
+                components=[query],
+                type="index",
+                samples_per_page=20
             )
 
-            # Show FAQs (about the PM Kisan scheme, registration, guidelines, etc.)
-            faqs = gr.Examples(
+            # Event listner on click
+            mfaqs.click(
+                fn=dom.click_handler_for_most_frequently_query_faqs,
+                inputs=[constants_utils.MOST_FREQUENT_QUERIES, mfaqs, chatbot, language],
+                outputs=[query, chatbot] + btn_list
+            )
+
+            # Show general FAQs about the PM Kisan scheme, benefits, registration, and guidelines
+            faqs = gr.Dataset(
                 label="General FAQs about the PM Kisan scheme, benefits, registration, and guidelines",
-                examples=constants_utils.FAQs,
-                fn=dom.click_handler_for_most_frequent_query_faqs,
-                inputs=[query, chatbot, language],
-                outputs=[query, chatbot] + btn_list,
-                cache_examples=False,
-                run_on_click=True,
-                examples_per_page=20,
+                samples=constants_utils.FAQs,
+                components=[query],
+                type="index",
+                samples_per_page=20
+            )
+
+            # Event listner on click
+            faqs.click(
+                fn=dom.click_handler_for_most_frequently_query_faqs,
+                inputs=[constants_utils.FAQs, faqs, chatbot, language],
+                outputs=[query, chatbot] + btn_list
             )
 
             # Text query submission
@@ -342,7 +354,11 @@ def build_demo():
             language.change(
                 dom.click_handler_for_language_selection,
                 [chatbot, language],
-                [chatbot, mfaqs] + btn_list
+                [chatbot] + btn_list
+            ).then(
+                dom.click_handler_for_most_frequently_query_faqs_on_language_selection,
+                inputs=language,
+                outputs=[mfaqs, faqs]
             )
 
 
