@@ -52,8 +52,12 @@ class DomState:
             yield [history] + [enable_btn,]*3
     
 
-    def click_handler_for_most_frequently_query_faqs(self, mfaqs_faqs, id, history, language):
-        _, history = self.pm_kisan_obj.submit_bot_query(mfaqs_faqs[id][0], history, language)
+    def click_handler_for_most_frequently_query_faqs(self, faq_type, id, history, language):
+        _, history = self.pm_kisan_obj.submit_bot_query(
+            constants_utils.MOST_FREQUENT_QUERIES[id][0] if faq_type=="mfaqs" else constants_utils.FAQs[id][0],
+            history,
+            language
+        )
         
         response = self.pm_kisan_obj.get_bot_response(history, language)
 
@@ -290,10 +294,15 @@ def build_demo():
                 samples_per_page=20
             )
 
+            # Invisible textbox to pass the type of faqs to click_handler_for_most_frequently_query_faqs
+            mfaqs_type = gr.Textbox(
+                value="mfaqs",
+                visible=False
+            )
             # Event listner on click
             mfaqs.click(
                 fn=dom.click_handler_for_most_frequently_query_faqs,
-                inputs=[constants_utils.MOST_FREQUENT_QUERIES, mfaqs, chatbot, language],
+                inputs=[mfaqs_type, mfaqs, chatbot, language],
                 outputs=[query, chatbot] + btn_list
             )
 
@@ -306,10 +315,15 @@ def build_demo():
                 samples_per_page=20
             )
 
+            # Invisible textbox to pass the type of faqs to click_handler_for_most_frequently_query_faqs
+            faqs_type = gr.Textbox(
+                value="faqs",
+                visible=False
+            )
             # Event listner on click
             faqs.click(
                 fn=dom.click_handler_for_most_frequently_query_faqs,
-                inputs=[constants_utils.FAQs, faqs, chatbot, language],
+                inputs=[faqs_type, faqs, chatbot, language],
                 outputs=[query, chatbot] + btn_list
             )
 
