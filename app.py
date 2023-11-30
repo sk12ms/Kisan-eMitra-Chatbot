@@ -127,12 +127,19 @@ class DomState:
         return transcribed_audio
 
     
-    def click_handler_for_language_selection(self, history, language):
-        return [self.pm_kisan_obj.click_handler_for_language_selection(history, language)] + [disable_btn,]*3
+    def click_handler_for_language_selection(self, history, language, mfaqs):
+        # Translate mfaqs into the selected language
+        mfaqs = self.pm_kisan_obj.get_most_frequent_queries(language=language)
+        return [
+            self.pm_kisan_obj.click_handler_for_language_selection(history, language),
+            gr.Examples.update(examples=mfaqs)
+        ] + [disable_btn,]*3
 
 
 
 
+##########################################################################################
+######### Gradi Demo UI #########
 def build_demo():
     with gr.Blocks(title='PM Kisan', theme=gr.themes.Soft()) as demo:
         dom = DomState()
@@ -143,6 +150,7 @@ def build_demo():
         #############################################################################
         # Chatbot
         #############################################################################
+        # Select the language & Input format (Text, Audio)
         with gr.Row():
             # Select the language
             language = gr.Dropdown(
@@ -151,6 +159,7 @@ def build_demo():
                 value=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE,
             )
 
+            # Select the input format (Text, Audio)
             input_format = gr.Radio(
                 [
                     "Text",
@@ -160,6 +169,7 @@ def build_demo():
                 value="Text"
             )
         
+        # Chatbot window
         chatbot = gr.Chatbot(
             value=dom.get_greeting_message,
             elem_id="chatbot",
@@ -251,11 +261,13 @@ def build_demo():
 
         # if query is in the TEXT format
         with gr.Column(visible=True) as colText:
+            # Query
             query = gr.Textbox(
                 label="Query",
                 placeholder="Type your query here and press enter",
             ).style(container=False)
 
+            # Clear history & feedback buttons
             with gr.Row() as button_row:
                 clear_history = gr.Button(value="🗑️  Clear history", interactive=True)
                 upvote = gr.Button(value="👍  Upvote", interactive=False)
@@ -265,9 +277,9 @@ def build_demo():
             # Register listeners
             btn_list = [upvote, downvote, harmful_unethical]
 
-            # Show most frequently asked queries
-            gr.Examples(
-                label="Most frequently asked queries",
+            # Show most frequently asked queries by the farmers
+            mfaqs = gr.Examples(
+                label="Most frequently asked queries by farmers",
                 examples=constants_utils.MOST_FREQUENT_QUERIES,
                 fn=dom.click_handler_for_most_frequent_query_faqs,
                 inputs=[query, chatbot, language],
@@ -277,9 +289,9 @@ def build_demo():
                 examples_per_page=20,
             )
 
-            # Show FAQs
-            gr.Examples(
-                label="Scheme information, guidelines, & commonly asked questions",
+            # Show FAQs (about the PM Kisan scheme, registration, guidelines, etc.)
+            faqs = gr.Examples(
+                label="General FAQs about the PM Kisan scheme, benefits, registration, and guidelines",
                 examples=constants_utils.FAQs,
                 fn=dom.click_handler_for_most_frequent_query_faqs,
                 inputs=[query, chatbot, language],
@@ -330,7 +342,7 @@ def build_demo():
             language.change(
                 dom.click_handler_for_language_selection,
                 [chatbot, language],
-                [chatbot] + btn_list
+                [chatbot, mfaqs] + btn_list
             )
 
 
