@@ -32,9 +32,29 @@ class PM_KISAN:
         # Load index from the vector store
         if constants_utils.RESPONSE_GENERATION_METHOD == "vector_store":
             self.load_create_index()
+        
+        # Create the dictionary for caching the INDIC language translation for most frequent queries and FAQs
+        self.translate_most_frequent_queries_faqs_to_indic_language()
+        
+    
+    def translate_most_frequent_queries_faqs_to_indic_language(self):
+        self.mfaqs_indic = {
+            constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE: constants_utils.MOST_FREQUENT_QUERIES[:]
+        }
+        self.faqs_indic = {
+            constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE: constants_utils.FAQs[:]
+        }
+
+        # Translate the most frequent queries and FAQs at the loading of the app (do this only once as most frequent queries and FAQs doesn't change at the runtime.)
+        for language in list(constants_utils.INDIC_LANGUAGES.keys()):
+            if language == constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE:
+                continue
+            # Get most frequent queries into the selected language
+            self.mfaqs_indic[language] = self.get_most_frequent_queries(language=language)
+            # Get FAQs into the selected language
+            self.faqs_indic[language] = self.get_faqs(language=language)
 
     
-    # Initialize index (vector store)
     def load_create_index(self):
         """
             Loads the existing vector store or create the new vector store if indices are not present
@@ -98,25 +118,21 @@ class PM_KISAN:
         ]
     
 
-    # Interface to Upvote the answer
     def upvote_response(self):
         logger.info(f"Upvote answer")
         return [""]
     
 
-    # Interface to Downvote the answer
     def downvote_response(self):
         logger.info(f"Downvote answer")
         return [""]
     
 
-    # Interface to submit Harmful and Unethical answer
     def harmful_unethical_response(self):
         logger.info(f"Harmful or Unethical answer")
         return [""]
 
 
-    # Interface to submit the query to chatbot
     def submit_bot_query(self, query, history, language):
         """
             Submit user query to the chatbot and maintain the history
@@ -191,7 +207,6 @@ class PM_KISAN:
         return response
 
 
-    # Interface to get the response from the chatbot
     def get_bot_response(self, history, language):
         """
             Get response from the chatbot for the user asked query in the selected language
@@ -246,7 +261,6 @@ class PM_KISAN:
         return self.translator_utils_obj.text_to_speech(audio_file, response, language, backend)
 
 
-    # Interface to clear the chatbot history
     def clear_history(self, language):
         """
             Clear current session chat history and display the greeting message in the user selected language
@@ -266,7 +280,6 @@ class PM_KISAN:
         return [None]*2
     
 
-    # Interface to get the Indic language translation of the given input query
     def get_indic_google_translate(self, text, source_language=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE, target_language="Hindi"):
         """
             Translates the text from source_language into the target_language
