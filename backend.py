@@ -67,7 +67,7 @@ def detect_query_intent(query, response_generation_method=constants_utils.RESPON
 
 
 @app.get("/get_bot_response")
-def get_bot_response(query, language="English", farmer_sr_no: int=farmer_sr_no):
+def get_bot_response(query, language="English", farmer_sr_no: int=farmer_sr_no, api_key: str = Security(get_api_key)):
     # Get farmer profile of the given farmer_sr_no
     pm_kisan_obj.farmer_sr_no = farmer_sr_no
     pm_kisan_obj.get_farmer_profile(source="db", format="dict")
