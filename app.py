@@ -52,7 +52,7 @@ class DomState:
 
     def click_handler_for_most_frequently_query_faqs(self, faq_type, id, history, language):
         _, history = self.pm_kisan_obj.submit_bot_query(
-            self.pm_kisan_obj.mfaqs_indic[language][id][0] if faq_type=="mfaqs" else self.pm_kisan_obj.faqs_indic[language][id][0],
+            constants_utils.MOST_FREQUENT_QUERIES[id][0] if faq_type=="mfaqs" else constants_utils.FAQs[id][0],
             history,
             language
         )
@@ -137,8 +137,8 @@ class DomState:
 
     def click_handler_for_most_frequently_queries_faqs_on_language_selection(self, language):
         # Get mfaqs into the selected language
-        mfaqs = self.pm_kisan_obj.mfaqs_indic[language]
-        faqs = self.pm_kisan_obj.faqs_indic[language]
+        mfaqs = constants_utils.MOST_FREQUENT_QUERIES
+        faqs = constants_utils.FAQs
         return [gr.Dataset.update(samples=mfaqs), gr.Dataset.update(samples=faqs)]
 
 

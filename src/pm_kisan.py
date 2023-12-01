@@ -34,7 +34,7 @@ class PM_KISAN:
             self.load_create_index()
         
         # Create the dictionary for caching the INDIC language translation for most frequent queries and FAQs
-        self.translate_most_frequent_queries_faqs_to_indic_language()
+        # self.translate_most_frequent_queries_faqs_to_indic_language()
         
     
     def translate_most_frequent_queries_faqs_to_indic_language(self):
@@ -96,10 +96,10 @@ class PM_KISAN:
         """
         queries = constants_utils.MOST_FREQUENT_QUERIES
         return [
-            [self.get_indic_google_translate(
+            self.get_indic_google_translate(
                 text=query[0],
                 source_language=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE, target_language=language
-            )] if language != "English" else [query[0]]
+            ) if language != "English" else query[0]
             for query in queries
         ]
     
@@ -110,10 +110,10 @@ class PM_KISAN:
         """
         faqs = constants_utils.FAQs
         return [
-            [self.get_indic_google_translate(
+            self.get_indic_google_translate(
                 text=faq[0],
                 source_language=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE, target_language=language
-            )] if language != "English" else [faq[0]]
+            ) if language != "English" else faq[0]
             for faq in faqs
         ]
     
