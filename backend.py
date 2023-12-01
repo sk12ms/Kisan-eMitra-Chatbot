@@ -80,19 +80,16 @@ def get_bot_response(query, language="English", farmer_sr_no: int=farmer_sr_no):
 
 @app.get("/upvote_response")
 def upvote_response():
-    pm_kisan_obj = pm_kisan.PM_KISAN(farmer_sr_no=farmer_sr_no)
     return pm_kisan_obj.upvote_response()
 
 
 @app.get("/downvote_response")
 def downvote_response():
-    pm_kisan_obj = pm_kisan.PM_KISAN(farmer_sr_no=farmer_sr_no)
     return pm_kisan_obj.downvote_response()
 
 
 @app.get("/harmful_unethical_response")
 def harmful_unethical_response():
-    pm_kisan_obj = pm_kisan.PM_KISAN(farmer_sr_no=farmer_sr_no)
     return pm_kisan_obj.harmful_unethical_response()
 
 
@@ -103,14 +100,12 @@ def get_languages():
 
 @app.get("/get_translation")
 def get_translation(text: str, language: str="Hindi"):
-    pm_kisan_obj = pm_kisan.PM_KISAN(farmer_sr_no=farmer_sr_no)
     return pm_kisan_obj.get_indic_google_translate(text, language)
 
 
 @app.get("/text_to_speech")
 def text_to_speech(user_audio, query, language="English"):
     try:
-        pm_kisan_obj = pm_kisan.PM_KISAN(farmer_sr_no=farmer_sr_no)
         return pm_kisan_obj.text_to_speech(user_audio, query, language, backend=True)
     except (AttributeError, Exception):
         return "We are not able to convert the response back into the audio format. Please try again later!"
@@ -119,7 +114,6 @@ def text_to_speech(user_audio, query, language="English"):
 @app.get("/get_asr_output_local")
 def get_asr_output_local(audio_file: str, language: str="English"):
     try:
-        pm_kisan_obj = pm_kisan.PM_KISAN(farmer_sr_no=farmer_sr_no)
         return pm_kisan_obj.get_asr_output(audio_file, language)
     except (AttributeError, Exception):
         return "Please provide a valid audio file. Please speak your query again."
@@ -128,8 +122,6 @@ def get_asr_output_local(audio_file: str, language: str="English"):
 @app.post("/get_asr_output")
 def get_asr_output(audio_file: UploadFile, language: str="English"):
     try:
-        pm_kisan_obj = pm_kisan.PM_KISAN(farmer_sr_no=farmer_sr_no)
-
         if not os.path.exists(constants_utils.TEXT_TO_SPEECH_AUDIO_PATH):
             os.mkdir(constants_utils.TEXT_TO_SPEECH_AUDIO_PATH)
 
