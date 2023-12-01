@@ -23,6 +23,24 @@ class DomState:
         farmer_sr_no = random.choice([19877818, 77536629, 27918510, 46572514, 29123085, 7939825, 26119179, 913112, 7533641, 19801917])
         self.pm_kisan_obj = pm_kisan.PM_KISAN(farmer_sr_no)
 
+        # Create the dictionary for caching the INDIC language translation for most frequent queries and FAQs
+        self.mfaqs_indic = {
+            constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE :constants_utils.MOST_FREQUENT_QUERIES[:]
+        }
+        self.faqs_indic = {
+            constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE :constants_utils.FAQs[:]
+        }
+
+        # Translate the most frequent queries and FAQs at the loading of the app (do this only once as most frequent queries and FAQs doesn't change at the runtime.)
+        for language in list(constants_utils.INDIC_LANGUAGES.keys()):
+            if language == constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE:
+                continue
+            # Get most frequent queries into the selected language
+            self.mfaqs_indic[language] = self.pm_kisan_obj.get_most_frequent_queries(language=language)
+            # Get FAQs into the selected language
+            self.faqs_indic[language] = self.pm_kisan_obj.get_faqs(language=language)
+
+
     
     def get_greeting_message(self):
         greeting_message = self.pm_kisan_obj.get_greeting_message()
@@ -54,7 +72,7 @@ class DomState:
 
     def click_handler_for_most_frequently_query_faqs(self, faq_type, id, history, language):
         _, history = self.pm_kisan_obj.submit_bot_query(
-            constants_utils.MOST_FREQUENT_QUERIES[id][0] if faq_type=="mfaqs" else constants_utils.FAQs[id][0],
+            self.mfaqs_indic[language][id][0] if faq_type=="mfaqs" else self.faqs_indic[language][id][0],
             history,
             language
         )
@@ -137,10 +155,10 @@ class DomState:
         ] + [disable_btn,]*3
 
 
-    def click_handler_for_most_frequently_query_faqs_on_language_selection(self, language):
+    def click_handler_for_most_frequently_queries_faqs_on_language_selection(self, language):
         # Get mfaqs into the selected language
-        mfaqs = self.pm_kisan_obj.get_most_frequent_queries(language=language)
-        faqs = self.pm_kisan_obj.get_faqs(language=language)
+        mfaqs = self.mfaqs_indic[language]
+        faqs = self.faqs_indic[language]
         return [gr.Dataset.update(samples=mfaqs), gr.Dataset.update(samples=faqs)]
 
 
@@ -370,7 +388,7 @@ def build_demo():
                 [chatbot, language],
                 [chatbot] + btn_list
             ).then(
-                dom.click_handler_for_most_frequently_query_faqs_on_language_selection,
+                dom.click_handler_for_most_frequently_queries_faqs_on_language_selection,
                 inputs=language,
                 outputs=[mfaqs, faqs]
             )

@@ -29,40 +29,45 @@ class TRANSLATOR:
         logger.info(f"Text to translate: {text}")
         translated_text = text
 
-        if constants_utils.DEFAULT_LANGUAGE_TRANSLATION_LIBRARY == "IndicTrans2":
-            # Prepare the input data
-            data = {
-                "data": [
-                    text,
-                    # Source language
-                    constants_utils.INDIC_LANGUAGES.get(
-                        source_language, constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE).get(
-                            constants_utils.DEFAULT_LANGUAGE_TRANSLATION_LIBRARY, "eng_Latn"),
-                    # Target language
-                    constants_utils.INDIC_LANGUAGES.get(
-                        target_language, source_language).get(
-                            constants_utils.DEFAULT_LANGUAGE_TRANSLATION_LIBRARY, "eng_Latn")
-                ],
-                "fn_index": 0
-            }
-            # Call IndicTrans2 (Bhashini) API hosted on TF
-            response = requests.post(constants_utils.INDICTRANS2_API_ENDPOINT, json=data)
-            if response.status_code == 200:
-                logger.info(f"Success: {response.json()}")
-                translated_text = response.json()["data"][0]
-            else:
-                logger.error(f"Error: {response.status_code}: {response.text}")
+        try:
+            if constants_utils.DEFAULT_LANGUAGE_TRANSLATION_LIBRARY == "IndicTrans2":
+                # Prepare the input data
+                data = {
+                    "data": [
+                        text,
+                        # Source language
+                        constants_utils.INDIC_LANGUAGES.get(
+                            source_language, constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE).get(
+                                constants_utils.DEFAULT_LANGUAGE_TRANSLATION_LIBRARY, "eng_Latn"),
+                        # Target language
+                        constants_utils.INDIC_LANGUAGES.get(
+                            target_language, source_language).get(
+                                constants_utils.DEFAULT_LANGUAGE_TRANSLATION_LIBRARY, "eng_Latn")
+                    ],
+                    "fn_index": 0
+                }
+                # Call IndicTrans2 (Bhashini) API hosted on TF
+                response = requests.post(constants_utils.INDICTRANS2_API_ENDPOINT, json=data)
+                if response.status_code == 200:
+                    logger.info(f"Success: {response.json()}")
+                    translated_text = response.json()["data"][0]
+                else:
+                    logger.error(f"Error: {response.status_code}: {response.text}")
 
-        elif constants_utils.DEFAULT_LANGUAGE_TRANSLATION_LIBRARY == "GoogleTrans":
-            # Init the Google API translator
-            translator = Translator()
-            translations = translator.translate(
-                text,
-                dest=constants_utils.INDIC_LANGUAGES.get(
-                    target_language, source_language).get(
-                        constants_utils.DEFAULT_LANGUAGE_TRANSLATION_LIBRARY, "en")
-            )
-            translated_text = str(translations.text)
+            elif constants_utils.DEFAULT_LANGUAGE_TRANSLATION_LIBRARY == "GoogleTrans":
+                # Init the Google API translator
+                translator = Translator()
+                translations = translator.translate(
+                    text,
+                    dest=constants_utils.INDIC_LANGUAGES.get(
+                        target_language, source_language).get(
+                            constants_utils.DEFAULT_LANGUAGE_TRANSLATION_LIBRARY, "en")
+                )
+                translated_text = str(translations.text)
+        except Exception as e:
+            logger.error(f"Error in translating text from {source_language} to {target_language}: {e}")
+            logger.warning(f"Returning text as-it-is in its original form.")
+            pass
         
         logger.info(f"Translated text in {target_language} is: {translated_text}")
         return translated_text
