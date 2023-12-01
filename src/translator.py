@@ -26,6 +26,7 @@ class TRANSLATOR:
             logger.warning(f"Empty text!")
             return constants_utils.ERROR_CODES["LANGUAGE_TRANSLATION_EMPTY_TEXT_ERROR"][1]
         
+        logger.info(f"Source language: {source_language}, Target language: {target_language}")
         logger.info(f"Text to translate: {text}")
         translated_text = text
 
