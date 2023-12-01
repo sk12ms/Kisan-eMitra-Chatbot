@@ -246,30 +246,30 @@ DEFAULT_QUERY_INPUT_LANGUAGE = "English"
 # List of supported languages: https://py-googletrans.readthedocs.io/en/latest/#googletrans-languages; https://cloud.google.com/translate/docs/languages
 # NOTE: "not supported by GoogleTrans" commented languages are not supported by GoogleTrans open-source library that we're using. Language codes used against GoogleTrans key is dummy.
 GOOGLETRANS_SUPPORTED_INDIC_LANGUAGES = [
-    "English", "Hindi", "Sanskrit", "Gujarati", "Kannada", "Marathi", "Panjabi", "Bengali", "Odia (Oriya)", "Bhojpuri", "Telugu", "Tamil", "Malayalam", "Assamese", "Dogri", "Konkani", "Manipuri (Meitei)", "Mizo", "Sindhi (Devanagari)", "Maithili", "Nepali",
+    "English", "Hindi", "Gujarati", "Kannada", "Marathi", "Panjabi", "Bengali", "Odia (Oriya)", "Telugu", "Tamil", "Malayalam", "Sindhi (Devanagari)", "Nepali",
 ]
 INDIC_LANGUAGES = {
     "English": {"IndicTrans2": "eng_Latn", "GoogleTrans": "en"},
     "Hindi": {"IndicTrans2": "hin_Deva", "GoogleTrans": "hi"},
-    "Sanskrit": {"IndicTrans2": "san_Deva", "GoogleTrans": "sa"},
     "Gujarati": {"IndicTrans2": "guj_Gujr", "GoogleTrans": "gu"},
     "Kannada": {"IndicTrans2": "kan_Knda", "GoogleTrans": "kn"},
     "Marathi": {"IndicTrans2": "mar_Deva", "GoogleTrans": "mr"},
     "Panjabi": {"IndicTrans2": "pan_Guru", "GoogleTrans": "pa"},
     "Bengali": {"IndicTrans2": "ben_Beng", "GoogleTrans": "bn"},
     "Odia (Oriya)": {"IndicTrans2": "ory_Orya", "GoogleTrans": "or"},
-    "Bhojpuri": {"IndicTrans2": "bhoj_Bhoj", "GoogleTrans": "bho"},   # not supported by IndicTrans2
     "Telugu": {"IndicTrans2": "tel_Telu", "GoogleTrans": "te"},
     "Tamil": {"IndicTrans2": "tam_Taml", "GoogleTrans": "ta"},
     "Malayalam": {"IndicTrans2": "mal_Mlym", "GoogleTrans": "ml"},
-    "Assamese": {"IndicTrans2": "asm_Beng", "GoogleTrans": "as"},
-    "Dogri": {"IndicTrans2": "doi_Deva", "GoogleTrans": "doi"},
-    "Konkani": {"IndicTrans2": "gom_Deva", "GoogleTrans": "gom"},
-    "Manipuri (Meitei)": {"IndicTrans2": "mni_Mtei", "GoogleTrans": "mni-Mtei"},
-    "Mizo": {"IndicTrans2": "miz_Mizo", "GoogleTrans": "lus"},   # not supported by IndicTrans2
     "Sindhi (Devanagari)": {"IndicTrans2": "snd_Deva", "GoogleTrans": "sd"},
-    "Maithili": {"IndicTrans2": "mai_Deva", "GoogleTrans": "mai"},
     "Nepali": {"IndicTrans2": "npi_Deva", "GoogleTrans": "ne"},
+    "Sanskrit": {"IndicTrans2": "san_Deva", "GoogleTrans": "sa"},   # not supported by GoogleTrans but supported by Google Translate API
+    "Bhojpuri": {"IndicTrans2": "bhoj_Bhoj", "GoogleTrans": "bho"},   # not supported by GoogleTrans but supported by Google Translate API & IndicTrans2
+    "Assamese": {"IndicTrans2": "asm_Beng", "GoogleTrans": "as"},   # not supported by GoogleTrans but supported by Google Translate API
+    "Dogri": {"IndicTrans2": "doi_Deva", "GoogleTrans": "doi"},   # not supported by GoogleTrans but supported by Google Translate API
+    "Konkani": {"IndicTrans2": "gom_Deva", "GoogleTrans": "gom"},   # not supported by GoogleTrans but supported by Google Translate API
+    "Manipuri (Meitei)": {"IndicTrans2": "mni_Mtei", "GoogleTrans": "mni-Mtei"},   # not supported by GoogleTrans but supported by Google Translate API
+    "Mizo": {"IndicTrans2": "miz_Mizo", "GoogleTrans": "lus"},   # not supported by GoogleTrans but supported by Google Translate API & IndicTrans2
+    "Maithili": {"IndicTrans2": "mai_Deva", "GoogleTrans": "mai"},   # not supported by GoogleTrans but supported by Google Translate API
     "Kashmiri (Arabic)": {"IndicTrans2": "kas_Arab", "GoogleTrans": "ar"},   # not supported by GoogleTrans
     "Kashmiri (Devanagari)": {"IndicTrans2": "kas_Deva", "GoogleTrans": "kd"},   # not supported by GoogleTrans
     "Manipuri (Bengali)": {"IndicTrans2": "mni_Beng", "GoogleTrans": "mb"},   # not supported by GoogleTrans
