@@ -100,7 +100,7 @@ def get_languages():
 
 @app.get("/get_translation")
 def get_translation(text: str, language: str="Hindi"):
-    return pm_kisan_obj.get_indic_google_translate(text, language)
+    return pm_kisan_obj.get_indic_google_translate(text=text, target_language=language)
 
 
 @app.get("/text_to_speech")
