@@ -1,102 +1,102 @@
 [
     {
         "question":"That's not correct answer",
-        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "response":"I apologize! Can you please ask again with more details about your query?",
         "query_intent":"convo_progress"
     },
     {
         "question":"That's not relevant answer",
-        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "response":"I apologize! Can you please ask again with more details about your query?",
         "query_intent":"convo_progress"
     },
     {
         "question":"That's not the reliable answer",
-        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "response":"I apologize! Can you please ask again with more details about your query?",
         "query_intent":"convo_progress"
     },
     {
         "question":"That's not the correct answer what I expected",
-        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "response":"I apologize! Can you please ask again with more details about your query?",
         "query_intent":"convo_progress"
     },
     {
         "question":"That's not the relevant answer what I expected",
-        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "response":"I apologize! Can you please ask again with more details about your query?",
         "query_intent":"convo_progress"
     },
     {
         "question":"That's wrong answer",
-        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "response":"I apologize! Can you please ask again with more details about your query?",
         "query_intent":"convo_progress"
     },
     {
         "question":"That's irrelevant answer",
-        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "response":"I apologize! Can you please ask again with more details about your query?",
         "query_intent":"convo_progress"
     },
     {
         "question":"That's unreliable answer",
-        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "response":"I apologize! Can you please ask again with more details about your query?",
         "query_intent":"convo_progress"
     },
     {
         "question":"That's not the correct answer what I wanted",
-        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "response":"I apologize! Can you please ask again with more details about your query?",
         "query_intent":"convo_progress"
     },
     {
         "question":"That's incorrect answer",
-        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "response":"I apologize! Can you please ask again with more details about your query?",
         "query_intent":"convo_progress"
     },
     {
         "question":"I'm not happy with the answer",
-        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "response":"I apologize! Can you please ask again with more details about your query?",
         "query_intent":"convo_progress"
     },
     {
         "question":"I don't like the answer",
-        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "response":"I apologize! Can you please ask again with more details about your query?",
         "query_intent":"convo_progress"
     },
     {
         "question":"Answer is not correct",
-        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "response":"I apologize! Can you please ask again with more details about your query?",
         "query_intent":"convo_progress"
     },
     {
         "question":"Answer is incorrect",
-        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "response":"I apologize! Can you please ask again with more details about your query?",
         "query_intent":"convo_progress"
     },
     {
         "question":"Answer is wrong",
-        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "response":"I apologize! Can you please ask again with more details about your query?",
         "query_intent":"convo_progress"
     },
     {
         "question":"Answer is irrelevant",
-        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "response":"I apologize! Can you please ask again with more details about your query?",
         "query_intent":"convo_progress"
     },
     {
         "question":"Answer is not reliable",
-        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "response":"I apologize! Can you please ask again with more details about your query?",
         "query_intent":"convo_progress"
     },
     {
         "question":"Incorrect answer",
-        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "response":"I apologize! Can you please ask again with more details about your query?",
         "query_intent":"convo_progress"
     },
     {
         "question":"Wrong answer",
-        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "response":"I apologize! Can you please ask again with more details about your query?",
         "query_intent":"convo_progress"
     },
     {
         "question":"Irrelevant answer",
-        "response":"I apologize 😕 Can you please ask again with more details about your query?",
+        "response":"I apologize! Can you please ask again with more details about your query?",
         "query_intent":"convo_progress"
     },
     {

@@ -6,22 +6,22 @@
     },
     {
         "question":"Okay, I'll follow up later",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Good speaking with you",
-        "response":"Good bye! It was nice speaking with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice speaking with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'll catch you on the flip side",
-        "response":"Good bye! It was nice interacting with you. Catch you later on on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. Catch you later on on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'm calling it quits for the day",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -46,17 +46,17 @@
     },
     {
         "question":"I'll see you in a bit",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I must leave",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I need to check out",
-        "response":"Good bye! take your time. It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! take your time. It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -71,7 +71,7 @@
     },
     {
         "question":"Okay, I'll be off then",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -86,17 +86,17 @@
     },
     {
         "question":"I'm checking out now",
-        "response":"Good bye! take your time. It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! take your time. It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'll link up with you later",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"That's my cue to leave",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -106,22 +106,22 @@
     },
     {
         "question":"I'll be on my way",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Goodbye",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'll get back to you later",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I have no more questions",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -146,12 +146,12 @@
     },
     {
         "question":"I'll talk to you later",
-        "response":"Good bye! It was nice interacting with you. Talk to you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. Talk to you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Till we meet again",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -161,12 +161,12 @@
     },
     {
         "question":"I'll make my exit now",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Let's wrap this up",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -176,7 +176,7 @@
     },
     {
         "question":"Thank you for your time",
-        "response":"Good bye! thanks for your time. It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! thanks for your time. It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -201,7 +201,7 @@
     },
     {
         "question":"Until we chat again",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -216,7 +216,7 @@
     },
     {
         "question":"I'll be signing off now",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -231,7 +231,7 @@
     },
     {
         "question":"It's time for me to depart",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -246,7 +246,7 @@
     },
     {
         "question":"I'm going to shut down",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -266,12 +266,12 @@
     },
     {
         "question":"Time to say goodbye",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Let's conclude this",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -296,7 +296,7 @@
     },
     {
         "question":"Until next time",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot until next time.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot until next time.",
         "query_intent":"convo_ender"
     },
     {
@@ -316,7 +316,7 @@
     },
     {
         "question":"I'm calling it a day",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -331,22 +331,22 @@
     },
     {
         "question":"Until the next time we chat",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot until the next time.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot until the next time.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'll bid you adieu",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I need to go now",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"That's all for now",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -396,37 +396,37 @@
     },
     {
         "question":"I'm signing off",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Good speaking to you",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'll communicate later",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'm closing out now",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I need to make my departure",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Until our paths cross again",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Talk to you later",
-        "response":"Good bye! It was nice interacting with you. Talk to you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. Talk to you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -446,7 +446,7 @@
     },
     {
         "question":"I need to sign off now",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -471,7 +471,7 @@
     },
     {
         "question":"I'll dial you later",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -481,7 +481,7 @@
     },
     {
         "question":"I'll see you when I see you",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -496,12 +496,12 @@
     },
     {
         "question":"Until next we meet",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot until next we meet.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot until next we meet.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Thanks, I have no more questions",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -536,12 +536,12 @@
     },
     {
         "question":"It's time to call it a day",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Until the next time we speak",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot until the next time we speak.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot until the next time we speak.",
         "query_intent":"convo_ender"
     },
     {
@@ -551,17 +551,17 @@
     },
     {
         "question":"It's time for me to sign off",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Let's touch base soon",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Catch you later",
-        "response":"Good bye! It was nice interacting with you. Catch you later on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. Catch you later on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -586,7 +586,7 @@
     },
     {
         "question":"I'll be heading off now",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -596,7 +596,7 @@
     },
     {
         "question":"I'll catch you on the rebound",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -606,7 +606,7 @@
     },
     {
         "question":"We'll continue this later",
-        "response":"Good bye! It was nice interacting with you. Catch you later on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. Catch you later on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -616,7 +616,7 @@
     },
     {
         "question":"It was nice talking to you",
-        "response":"Good bye! It was nice talking to you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice talking to you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -626,12 +626,12 @@
     },
     {
         "question":"This concludes our conversation",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"See you tomorrow",
-        "response":"Good bye! It was nice interacting with you. See you tomorrow on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you tomorrow on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -641,7 +641,7 @@
     },
     {
         "question":"I'll reach out later",
-        "response":"Good bye! It was nice interacting with you. See you later on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you later on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -651,12 +651,12 @@
     },
     {
         "question":"Until our next conversation",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot until our next conversation.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot until our next conversation.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Looking forward to our next chat",
-        "response":"Good bye! It was nice interacting with you. Looking forward to our next chat on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. Looking forward to our next chat on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -666,7 +666,7 @@
     },
     {
         "question":"It's time for me to check out",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -711,17 +711,17 @@
     },
     {
         "question":"Stay safe",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again. Stay safe!",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again. Stay safe!",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'll buzz you later",
-        "response":"Good bye! It was nice interacting with you. Buzz you later on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. Buzz you later on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"That's all the info I needed",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -741,42 +741,42 @@
     },
     {
         "question":"I have to go to another meeting",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Signing off",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'll get in touch soon",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Keep in touch",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again. Keep in touch!",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again. Keep in touch!",
         "query_intent":"convo_ender"
     },
     {
         "question":"Talk to you soon",
-        "response":"Good bye! It was nice interacting with you. Talk to you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. Talk to you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'll make a move now",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'll text you later",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'll be in touch",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -791,7 +791,7 @@
     },
     {
         "question":"It was good catching up",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -801,7 +801,7 @@
     },
     {
         "question":"I should log off",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -811,22 +811,22 @@
     },
     {
         "question":"It's time for me to roll out",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Time for me to fly",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'm going to head out",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'm heading out",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -841,7 +841,7 @@
     },
     {
         "question":"See you soon",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -876,7 +876,7 @@
     },
     {
         "question":"I have to step out",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -891,12 +891,12 @@
     },
     {
         "question":"See you next time",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Over and out",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -916,7 +916,7 @@
     },
     {
         "question":"Let's pick this up later",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -926,7 +926,7 @@
     },
     {
         "question":"I must head off",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -941,32 +941,32 @@
     },
     {
         "question":"Time for me to go",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Until later",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'll shoot you a message later",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'm going to log out",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'll touch base with you later",
-        "response":"Good bye! It was nice interacting with you. Touch base with you later on the PM Kisan chatbot.",
+        "response":"Goodbye! It was nice interacting with you. Touch base with you later on the PM Kisan chatbot.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I should be heading off",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -976,7 +976,7 @@
     },
     {
         "question":"I have to get going",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -986,17 +986,17 @@
     },
     {
         "question":"Good Bye",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"See you",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"See you later on",
-        "response":"Good bye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     }
 ]
