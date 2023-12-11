@@ -1,47 +1,27 @@
 [
     {
-        "question":"Take it easy",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
         "question":"Okay, I'll follow up later",
-        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"it was nice interacting with you. I'll follow up later the PM Kisan chatbot.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Good speaking with you",
-        "response":"Goodbye! It was nice speaking with you. See you soon on the PM Kisan chatbot again.",
+        "response":"it was nice speaking with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'll catch you on the flip side",
-        "response":"Goodbye! It was nice interacting with you. Catch you later on on the PM Kisan chatbot again.",
+        "response":"it was nice interacting with you. I'll catch you later on the PM Kisan chatbot.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'm calling it quits for the day",
-        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"That's perfect",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"That makes sense",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"Got it, thank you",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"it was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'll drop a line later",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"it was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -60,28 +40,13 @@
         "query_intent":"convo_ender"
     },
     {
-        "question":"Perfect, thank you",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"Alright, thanks",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
         "question":"Okay, I'll be off then",
         "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'll be pulling out now",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"Sounds good",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -97,11 +62,6 @@
     {
         "question":"That's my cue to leave",
         "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"I'll keep that in mind",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
         "query_intent":"convo_ender"
     },
     {
@@ -126,107 +86,67 @@
     },
     {
         "question":"I have to exit stage left",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'm off now",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'm set, thanks",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I should be on my way",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'll talk to you later",
-        "response":"Goodbye! It was nice interacting with you. Talk to you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. Talk to you later on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Till we meet again",
-        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot till we meet again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I have to make tracks",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'll make my exit now",
-        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"it was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Let's wrap this up",
-        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"it was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'll be on the move",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"it was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Thank you for your time",
-        "response":"Goodbye! thanks for your time. It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"I got the answers I needed",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"Thanks, that was useful",
-        "response":"I'm happy to know that it was useful to you.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"Appreciate it",
-        "response":"Thanks for the appreciation.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"I appreciate it",
-        "response":"Thanks for the appreciation.",
+        "response":"Goodbye! thank you for your time. It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Until we chat again",
-        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"Okay, I've got it",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"That's it for now",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot until we chat again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'll be signing off now",
         "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"Okay, thanks",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"Okay",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
         "query_intent":"convo_ender"
     },
     {
@@ -236,12 +156,12 @@
     },
     {
         "question":"I have to run",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"it was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'm going to scoot",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"it was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -251,17 +171,12 @@
     },
     {
         "question":"I have to shove off",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"it was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Okay, that will be all",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"Got it",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"it was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -271,22 +186,22 @@
     },
     {
         "question":"Let's conclude this",
-        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"sure! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'll skedaddle now",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I have to book",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'll be hitting the trail",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -296,22 +211,22 @@
     },
     {
         "question":"Until next time",
-        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot until next time.",
+        "response":"It was nice interacting with you. See you soon on the PM Kisan chatbot until next time.",
         "query_intent":"convo_ender"
     },
     {
         "question":"It's time to put this to bed",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"That's all for today",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"That's all I needed",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -321,12 +236,7 @@
     },
     {
         "question":"I have to split",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"Works for me",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -351,47 +261,7 @@
     },
     {
         "question":"I have to hit the hay",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"Alright, I got it",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"Understood",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"Thanks, that did the trick",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"Okay, I understand",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"Great, that's all I needed to know",
-        "response":"That's great. Anything else can I help?",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"That's all I needed to know",
-        "response":"That's great. Anything else can I help?",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"I'm off to other things",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"That helps, thank you",
-        "response":"That's great. Anything else can I help?",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -401,7 +271,7 @@
     },
     {
         "question":"Good speaking to you",
-        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice speaking to you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -421,27 +291,27 @@
     },
     {
         "question":"Until our paths cross again",
-        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot until our paths cross again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Talk to you later",
-        "response":"Goodbye! It was nice interacting with you. Talk to you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. Talk to you later on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"It's time for me to bounce",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"It's time for me to bolt",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Farewell",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -451,22 +321,12 @@
     },
     {
         "question":"Have a great day",
-        "response":"Have a great day <<Beneficiary Name>>! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Have a great day! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'm going to hit the sack",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"Alright, I got the information I needed",
-        "response":"That's great. Anything else can I help?",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"That answers my question, thanks",
-        "response":"That's great. Anything else can I help?",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -475,23 +335,8 @@
         "query_intent":"convo_ender"
     },
     {
-        "question":"Okay, I got all the information I need",
-        "response":"That's great. Anything else can I help?",
-        "query_intent":"convo_ender"
-    },
-    {
         "question":"I'll see you when I see you",
         "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"That covers everything",
-        "response":"That's great. Anything else can I help?",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"Great, thanks",
-        "response":"That's great. Anything else can I help?",
         "query_intent":"convo_ender"
     },
     {
@@ -505,33 +350,13 @@
         "query_intent":"convo_ender"
     },
     {
-        "question":"Thanks, you've been a great help",
-        "response":"That's great. Anything else can I help?",
-        "query_intent":"convo_ender"
-    },
-    {
         "question":"I have to peel off",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"That makes sense, thanks",
-        "response":"That's great. Anything else can I help?",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I must take my leave",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"Thanks, that's all the information I needed",
-        "response":"That's great. Anything else can I help?",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"I've got the information I need, thank you",
-        "response":"That's great. Anything else can I help?",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -545,18 +370,13 @@
         "query_intent":"convo_ender"
     },
     {
-        "question":"That answers my question",
-        "response":"That's great. Anything else can I help?",
-        "query_intent":"convo_ender"
-    },
-    {
         "question":"It's time for me to sign off",
         "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Let's touch base soon",
-        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. Let's touch base soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -571,17 +391,7 @@
     },
     {
         "question":"I need to hit the bricks",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"It's been real",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"It's been a pleasure",
-        "response":"That's great. Anything else can I help?",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -591,7 +401,7 @@
     },
     {
         "question":"I'm hitting the road",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -601,17 +411,12 @@
     },
     {
         "question":"Time for me to hit the road",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"We'll continue this later",
-        "response":"Goodbye! It was nice interacting with you. Catch you later on the PM Kisan chatbot again.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"Appreciate your help",
-        "response":"That's great. Anything else can I help?",
+        "response":"Goodbye! It was nice interacting with you. Let's continue later on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -621,7 +426,7 @@
     },
     {
         "question":"I should get going",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice talking to you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -636,17 +441,12 @@
     },
     {
         "question":"Take care",
-        "response":"Take care <<Beneficiary Name>>! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Take care! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'll reach out later",
         "response":"Goodbye! It was nice interacting with you. See you later on the PM Kisan chatbot again.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"Thank you, I got it",
-        "response":"That's great. Anything else can I help?",
         "query_intent":"convo_ender"
     },
     {
@@ -661,7 +461,7 @@
     },
     {
         "question":"I'll drop you a line later",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you later on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -671,42 +471,17 @@
     },
     {
         "question":"Alright, I'm all set now",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"I'm good now, thanks",
-        "response":"That's great. Anything else can I help?",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"That clears it up, thanks",
-        "response":"That's great. Anything else can I help?",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Good chatting with you",
-        "response":"Good chatting with you <<Beneficiary Name>>! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"I appreciate the information",
-        "response":"That's great. Anything else can I help?",
+        "response":"It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Thanks for your time",
         "response":"Thanks! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"I'll take note of that",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"Let's put a pin in this",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
         "query_intent":"convo_ender"
     },
     {
@@ -725,18 +500,13 @@
         "query_intent":"convo_ender"
     },
     {
-        "question":"Thanks for the info",
-        "response":"That's great. Anything else can I help?",
-        "query_intent":"convo_ender"
-    },
-    {
         "question":"Okay, that's all I wanted to know",
-        "response":"That's great. Anything else can I help?",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again",
         "query_intent":"convo_ender"
     },
     {
         "question":"Be seeing you",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -780,23 +550,8 @@
         "query_intent":"convo_ender"
     },
     {
-        "question":"I have all the information I need",
-        "response":"That's great. Anything else can I help?",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"Thanks",
-        "response":"Thanks! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
-        "query_intent":"convo_ender"
-    },
-    {
         "question":"It was good catching up",
         "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"I've got what I needed, thanks",
-        "response":"That's great. Anything else can I help?",
         "query_intent":"convo_ender"
     },
     {
@@ -806,7 +561,7 @@
     },
     {
         "question":"I need to vamoose",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -830,48 +585,28 @@
         "query_intent":"convo_ender"
     },
     {
-        "question":"I'm clear now",
-        "response":"That's great. Anything else can I help?",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"That's all folks",
-        "response":"That's great. Anything else can I help?",
-        "query_intent":"convo_ender"
-    },
-    {
         "question":"See you soon",
         "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I need to bug out",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'm bowing out",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I have to turn in",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"That was helpful, thanks",
-        "response":"That's great. Anything else can I help?",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"Thanks for the information",
-        "response":"That's great. Anything else can I help?",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"Peace out",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -881,12 +616,7 @@
     },
     {
         "question":"Time for me to scram",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"Thanks for the help",
-        "response":"That's great. Anything else can I help?",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -901,17 +631,12 @@
     },
     {
         "question":"I'm gonna split",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
         "question":"I'm off the clock",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_ender"
-    },
-    {
-        "question":"Okay, I understand now",
-        "response":"That's great. Anything else can I help?",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -920,23 +645,13 @@
         "query_intent":"convo_ender"
     },
     {
-        "question":"This works",
-        "response":"That's great. Anything else can I help?",
-        "query_intent":"convo_ender"
-    },
-    {
         "question":"I must head off",
         "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
-        "question":"Thanks for the assistance",
-        "response":"That's great. Anything else can I help?",
-        "query_intent":"convo_ender"
-    },
-    {
         "question":"I'm wrapping this up",
-        "response":"Please ask the question related to your PM Kisan account. You can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     },
     {
@@ -970,11 +685,6 @@
         "query_intent":"convo_ender"
     },
     {
-        "question":"Thanks, you've answered all my questions",
-        "response":"That's great. Anything else can I help?",
-        "query_intent":"convo_ender"
-    },
-    {
         "question":"I have to get going",
         "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
@@ -996,7 +706,7 @@
     },
     {
         "question":"See you later on",
-        "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
+        "response":"Goodbye! It was nice interacting with you. See you later on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"
     }
 ]

@@ -223,5 +223,295 @@
         "question":"Ok, that's it",
         "response":"Is there anything else I may help you?",
         "query_intent":"convo_progress"
+    },
+    {
+        "question":"That's perfect",
+        "response":"Thanks for your feedback. How may I help you further?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That makes sense",
+        "response":"Thanks for your feedback. How may I help you further?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Got it, thank you",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Perfect, thank you",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Alright, thanks",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Sounds good",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"I'll keep that in mind",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Take it easy",
+        "response":"Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"I got the answers I needed",
+        "response":"I'm glad to know this! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Thanks, that was useful",
+        "response":"I'm happy to know that it was useful to you. Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Appreciate it",
+        "response":"Thanks for the appreciation. Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"I appreciate it",
+        "response":"Thanks for the appreciation. Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Okay, I've got it",
+        "response":"Thanks! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That's it for now",
+        "response":"Thanks! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Okay, thanks",
+        "response":"Thanks! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Okay",
+        "response":"Okay! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Got it",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Works for me",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Alright, I got it",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Understood",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Thanks, that did the trick",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Okay, I understand",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Great, that's all I needed to know",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That's all I needed to know",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"I'm off to other things",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That helps, thank you",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Alright, I got the information I needed",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That answers my question, thanks",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Okay, I got all the information I need",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That covers everything",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Great, thanks",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Thanks, you've been a great help",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That makes sense, thanks",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Thanks, that's all the information I needed",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"I've got the information I need, thank you",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That answers my question",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"It's been real",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"It's been a pleasure",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Appreciate your help",
+        "response":"Thanks for the appreciation. Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Thank you, I got it",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"I'm good now, thanks",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That clears it up, thanks",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"I appreciate the information",
+        "response":"Thanks for the appreciation. Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"I'll take note of that",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Let's put a pin in this",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Thanks for the info",
+        "response":"thanks! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"I have all the information I need",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Thanks",
+        "response":"thanks! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"I've got what I needed, thanks",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"I'm clear now",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That's all folks",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"That was helpful, thanks",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Thanks for the information",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Thanks for the help",
+        "response":"thanks! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Okay, I understand now",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"This works",
+        "response":"that's great! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Thanks for the assistance",
+        "response":"thanks! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
+    },
+    {
+        "question":"Thanks, you've answered all my questions",
+        "response":"thanks! Is there anything else I may help you?",
+        "query_intent":"convo_progress"
     }
 ]
