@@ -101,7 +101,7 @@
     },
     {
         "question":"I contacted the PM Kisan officer, but I did not receive a satisfactory reply",
-        "response":"I apologize on the officer behalf. You can ask me your query with more details. \nAlternatively, you can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "response":"I apologize on the officer's behalf. You can ask me your query with more details. \nAlternatively, you can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
         "query_intent":"convo_progress"
     },
     {
@@ -111,12 +111,12 @@
     },
     {
         "question":"I had a failed transaction when trying to pay for the premium. Can you assist?",
-        "response":"Hi <<Beneficiary Name>>, which transaction are you asking about? Please provide me more details. I'm tuned to answer any query about the PM Kisan benefit and your account.",
+        "response":"which transaction are you asking about? Please provide me more details. I'm tuned to answer any query about the PM Kisan benefit and your account.",
         "query_intent":"convo_progress"
     },
     {
         "question":"Hello, do you have any questions for me?",
-        "response":"Hello <<Beneficiary Name>>, I don't have any questions for you. But if have any question related to PM Kisan benefit or your account, please ask me with some details. \nI'd be happy to assist you!",
+        "response":"I don't have any questions for you. But if have any question related to PM Kisan benefit or your account, please ask me with some details. \nI'd be happy to assist you!",
         "query_intent":"convo_progress"
     },
     {
