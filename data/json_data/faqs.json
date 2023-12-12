@@ -351,7 +351,7 @@
     },
     {
         "question":"How to do e-KYC through PM Kisan mobile app?",
-        "response":"Farmers has to download PM Kisan mobile app from Google PlayStore from this link: https://play.google.com/store/apps/details?id=com.nic.project.pmkisan&pli=1. \nAlternately, they can also click on the `Download PM Kisan Mobile App` module under the `FARMERS CORNER`. \nThen farmers need to login into the App by using either aadhaar number or PM Kisan registration number. \nOnce farmers logged in the App then he/she shall be able to do e-KYC by clicking `e-KYC` button from the App.",
+        "response":"Farmers has to download PM Kisan mobile app from Google PlayStore from this link: https://play.google.com/store/apps/details?id=com.nic.project.pmkisan&pli=1. \n\nAlternately, they can also click on the `Download PM Kisan Mobile App` module under the `FARMERS CORNER`. \nThen farmers need to login into the App by using either aadhaar number or PM Kisan registration number. \nOnce farmers logged in the App then he/she shall be able to do e-KYC by clicking `e-KYC` button from the App.",
         "query_intent":"eKYC_faq"
     },
     {
