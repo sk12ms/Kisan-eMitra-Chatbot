@@ -1,5 +1,30 @@
 [
     {
+        "question":"What is PM Kisan?",
+        "response":"The government has launched a new Central Sector scheme Pradhan Mantri Kisan Samman Nidhi (PM Kisan) to provide financial assistance to all landholding farmer families to supplement their financial needs for procuring various inputs related to agriculture and allied activities as well as domestic needs. Under the scheme, the entire financial liability towards transfer of benefit to targeted beneficiaries will be borne by government of India. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent":"generic_faq"
+    },
+    {
+        "question":"What is PM Kisan scheme?",
+        "response":"The government has launched a new Central Sector scheme Pradhan Mantri Kisan Samman Nidhi (PM Kisan) to provide financial assistance to all landholding farmer families to supplement their financial needs for procuring various inputs related to agriculture and allied activities as well as domestic needs. Under the scheme, the entire financial liability towards transfer of benefit to targeted beneficiaries will be borne by government of India. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent":"generic_faq"
+    },
+    {
+        "question":"What is PM Kisan benefit?",
+        "response":"The government has launched a new Central Sector scheme Pradhan Mantri Kisan Samman Nidhi (PM Kisan) to provide financial assistance to all landholding farmer families to supplement their financial needs for procuring various inputs related to agriculture and allied activities as well as domestic needs. Under the scheme, the entire financial liability towards transfer of benefit to targeted beneficiaries will be borne by government of India. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent":"generic_faq"
+    },
+    {
+        "question":"Why PM Kisan?",
+        "response":"The government has launched a new Central Sector scheme Pradhan Mantri Kisan Samman Nidhi (PM Kisan) to provide financial assistance to all landholding farmer families to supplement their financial needs for procuring various inputs related to agriculture and allied activities as well as domestic needs. Under the scheme, the entire financial liability towards transfer of benefit to targeted beneficiaries will be borne by government of India. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent":"generic_faq"
+    },
+    {
+        "question":"What is Pradhan Mantri Kisan Samman Nidhi?",
+        "response":"The government has launched a new Central Sector scheme Pradhan Mantri Kisan Samman Nidhi (PM Kisan) to provide financial assistance to all landholding farmer families to supplement their financial needs for procuring various inputs related to agriculture and allied activities as well as domestic needs. Under the scheme, the entire financial liability towards transfer of benefit to targeted beneficiaries will be borne by government of India. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent":"generic_faq"
+    },
+    {
         "question":"What is Pradhan Mantri Kisan Samman Nidhi (PM Kisan)?",
         "response":"The government has launched a new Central Sector scheme Pradhan Mantri Kisan Samman Nidhi (PM Kisan) to provide financial assistance to all landholding farmer families to supplement their financial needs for procuring various inputs related to agriculture and allied activities as well as domestic needs. Under the scheme, the entire financial liability towards transfer of benefit to targeted beneficiaries will be borne by government of India. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
         "query_intent":"generic_faq"
@@ -21,7 +46,27 @@
     },
     {
         "question":"Who are eligible to get benefits under the scheme?",
-        "response":"All landholding farmers' families which have cultivable landholding in their names are eligible to get benefit under the scheme. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "response":"All landholding farmers' families, which have cultivable landholding in their names are eligible to get benefit under the scheme *with few exclusion criteria*. \n\nTo check the scheme exclusion criteria, please click on this link: https://pmkisan.gov.in/ and refer to `SCHEME EXCLUSION` section. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent":"generic_faq"
+    },
+    {
+        "question":"Who are eligible under the scheme?",
+        "response":"All landholding farmers' families, which have cultivable landholding in their names are eligible to get benefit under the scheme *with few exclusion criteria*. \n\nTo check the scheme exclusion criteria, please click on this link: https://pmkisan.gov.in/ and refer to `SCHEME EXCLUSION` section. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent":"generic_faq"
+    },
+    {
+        "question":"Who are eligible for this scheme?",
+        "response":"All landholding farmers' families, which have cultivable landholding in their names are eligible to get benefit under the scheme *with few exclusion criteria*. \n\nTo check the scheme exclusion criteria, please click on this link: https://pmkisan.gov.in/ and refer to `SCHEME EXCLUSION` section. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent":"generic_faq"
+    },
+    {
+        "question":"Who are eligible under PM Kisan scheme?",
+        "response":"All landholding farmers' families, which have cultivable landholding in their names are eligible to get benefit under the scheme *with few exclusion criteria*. \n\nTo check the scheme exclusion criteria, please click on this link: https://pmkisan.gov.in/ and refer to `SCHEME EXCLUSION` section. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent":"generic_faq"
+    },
+    {
+        "question":"Who are eligible under Pradhan Mantri Kisan Samman Nidhi?",
+        "response":"All landholding farmers' families, which have cultivable landholding in their names are eligible to get benefit under the scheme *with few exclusion criteria*. \n\nTo check the scheme exclusion criteria, please click on this link: https://pmkisan.gov.in/ and refer to `SCHEME EXCLUSION` section. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
         "query_intent":"generic_faq"
     },
     {
@@ -36,22 +81,37 @@
     },
     {
         "question":"Who are not eligible to get benefits under the scheme?",
-        "response":"Following category of farmers are not eligible to get the benefits of the PM Kisan scheme:\n\t1. All institutional land holders \n\t2. Farmer families in which one or more of its members belong to following categories:- \n\t\t2.1. Former and present holders of constitutional posts \n\t\t2.2. Former and present Ministers / State Ministers and Former/present Members of Lok Sabha/ Rajya Sabha/ State Legislative Assemblies / State Legislative councils, Former and present / Mayors of Municipal corporations, former and present Chairpersons of District Panchayats. \n\t\t2.3. All serving or retired officers and employees of Central/State government Ministries / Offices/ Departments and its field units Central or State PSEs and Attached offices / Autonomous institutions under government as well as regular employees of the Local Bodies (Excluding Multi Tasking staff / Class IV / Group D employees) \n\t\t2.4. All superannuated/retired pensioners whose monthly pension is Rs.10,000/- or more (Excluding Multi Tasking Staff / Class IV / Group D employees) \n\t\t2.5. All Persons who paid income tax in last assessment year \n\t\t2.6. Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices. \n\nYou can also visit `SCHEME EXCLUSION` on https://pmkisan.gov.in/ for more details. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1-2)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "response":"Following are the exlusion criteria of the PM Kisan scheme: \n    1. All institutional land holders \n    2. Farmer families in which one or more of its members belong to the following categories: \n    2.1. Former and present holders of constitutional posts \n    2.2. Former and present Ministers / State Ministers and former/present Members of Lok Sabha / Rajya Sabha / State Legislative Assemblies / State Legislative Councils, former and present Mayors of Municipal Corporations, former and present Chairpersons of District Panchayats \n    2.3. All serving or retired officers and employees of Central / State Government Ministries / Offices / Departments and its field units Central or State PSEs and Attached offices / Autonomous Institutions under Government as well as regular employees of the Local Bodies (Excluding Multi-Tasking Staff / Class IV / Group D employees) \n    2.4. All superannuated/retired pensioners whose monthly pension is Rs.10,000/- or more (Excluding Multi-Tasking Staff / Class IV / Group D employees) \n    2.5. All Persons who paid Income Tax in last assessment year \n    2.6. Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices. \n\nYou can also visit `SCHEME EXCLUSION` on https://pmkisan.gov.in/ for more details. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1-2)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent":"generic_faq"
+    },
+    {
+        "question":"Who are not eligible under the PM Kisan scheme?",
+        "response":"Following are the exlusion criteria of the PM Kisan scheme: \n    1. All institutional land holders \n    2. Farmer families in which one or more of its members belong to the following categories: \n    2.1. Former and present holders of constitutional posts \n    2.2. Former and present Ministers / State Ministers and former/present Members of Lok Sabha / Rajya Sabha / State Legislative Assemblies / State Legislative Councils, former and present Mayors of Municipal Corporations, former and present Chairpersons of District Panchayats \n    2.3. All serving or retired officers and employees of Central / State Government Ministries / Offices / Departments and its field units Central or State PSEs and Attached offices / Autonomous Institutions under Government as well as regular employees of the Local Bodies (Excluding Multi-Tasking Staff / Class IV / Group D employees) \n    2.4. All superannuated/retired pensioners whose monthly pension is Rs.10,000/- or more (Excluding Multi-Tasking Staff / Class IV / Group D employees) \n    2.5. All Persons who paid Income Tax in last assessment year \n    2.6. Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices. \n\nYou can also visit `SCHEME EXCLUSION` on https://pmkisan.gov.in/ for more details. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1-2)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
         "query_intent":"generic_faq"
     },
     {
         "question":"What are the exclusion criteria under the scheme?",
-        "response":"Following are the exlusion criteria of the PM Kisan scheme: \n\t1. All institutional land holders \n\t2. Farmer families in which one or more of its members belong to following categories:- \n\t\t2.1. Former and present holders of constitutional posts \n\t\t2.2. Former and present Ministers / State Ministers and former /present Members of Lok Sabha / Rajya Sabha / State Legislative Assemblies / State Legislative Councils, Former and present Mayors of Municipal Corporations, Former and present Chairpersons of District Panchayats \n\t\t2.3. All serving or retired officers and employees of Central / State Government Ministries / Offices / Departments and its field units Central or State PSEs and Attached offices / Autonomous Institutions under government as well as regular employees of the Local Bodies (Excluding Multi Tasking staff / Class IV / Group D employees) \n\t\t2.4. All superannuated/retired pensioners whose monthly pension is Rs.10,000/- or more (Excluding Multi Tasking Staff / Class IV / Group D employees) of above category \n\t\t2.5. All Persons who paid Income Tax in last assessment year \n\t\t2.6. Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices. \n\nYou can also visit `SCHEME EXCLUSION` on https://pmkisan.gov.in/ for more details. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1-2)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "response":"Following are the exlusion criteria of the PM Kisan scheme: \n    1. All institutional land holders \n    2. Farmer families in which one or more of its members belong to the following categories: \n    2.1. Former and present holders of constitutional posts \n    2.2. Former and present Ministers / State Ministers and former/present Members of Lok Sabha / Rajya Sabha / State Legislative Assemblies / State Legislative Councils, former and present Mayors of Municipal Corporations, former and present Chairpersons of District Panchayats \n    2.3. All serving or retired officers and employees of Central / State Government Ministries / Offices / Departments and its field units Central or State PSEs and Attached offices / Autonomous Institutions under Government as well as regular employees of the Local Bodies (Excluding Multi-Tasking Staff / Class IV / Group D employees) \n    2.4. All superannuated/retired pensioners whose monthly pension is Rs.10,000/- or more (Excluding Multi-Tasking Staff / Class IV / Group D employees) \n    2.5. All Persons who paid Income Tax in last assessment year \n    2.6. Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices. \n\nYou can also visit `SCHEME EXCLUSION` on https://pmkisan.gov.in/ for more details. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1-2)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
         "query_intent":"generic_faq"
     },
     {
         "question":"What are the exclusion criteria?",
-        "response":"Following are the exlusion criteria of the PM Kisan scheme: \n\t1. All institutional land holders \n\t2. Farmer families in which one or more of its members belong to following categories:- \n\t\t2.1. Former and present holders of constitutional posts \n\t\t2.2. Former and present Ministers / State Ministers and former /present Members of Lok Sabha / Rajya Sabha / State Legislative Assemblies / State Legislative Councils, Former and present Mayors of Municipal Corporations, Former and present Chairpersons of District Panchayats \n\t\t2.3. All serving or retired officers and employees of Central / State Government Ministries / Offices / Departments and its field units Central or State PSEs and Attached offices / Autonomous Institutions under government as well as regular employees of the Local Bodies (Excluding Multi Tasking staff / Class IV / Group D employees) \n\t\t2.4. All superannuated/retired pensioners whose monthly pension is Rs.10,000/- or more (Excluding Multi Tasking Staff / Class IV / Group D employees) of above category \n\t\t2.5. All Persons who paid Income Tax in last assessment year \n\t\t2.6. Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices. \n\nYou can also visit `SCHEME EXCLUSION` on https://pmkisan.gov.in/ for more details. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1-2)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "response":"Following are the exlusion criteria of the PM Kisan scheme: \n    1. All institutional land holders \n    2. Farmer families in which one or more of its members belong to the following categories: \n    2.1. Former and present holders of constitutional posts \n    2.2. Former and present Ministers / State Ministers and former/present Members of Lok Sabha / Rajya Sabha / State Legislative Assemblies / State Legislative Councils, former and present Mayors of Municipal Corporations, former and present Chairpersons of District Panchayats \n    2.3. All serving or retired officers and employees of Central / State Government Ministries / Offices / Departments and its field units Central or State PSEs and Attached offices / Autonomous Institutions under Government as well as regular employees of the Local Bodies (Excluding Multi-Tasking Staff / Class IV / Group D employees) \n    2.4. All superannuated/retired pensioners whose monthly pension is Rs.10,000/- or more (Excluding Multi-Tasking Staff / Class IV / Group D employees) \n    2.5. All Persons who paid Income Tax in last assessment year \n    2.6. Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices. \n\nYou can also visit `SCHEME EXCLUSION` on https://pmkisan.gov.in/ for more details. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1-2)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
         "query_intent":"generic_faq"
     },
     {
         "question":"Whether an employee of the Central / State Government / PSU / Autonomous Organization, etc. are eligible to get the benefit under the scheme?",
-        "response":"No. Serving or retired officer and employee of Central / State Government Ministries / Offices / Departments and its field units Central or State PSEs and Attached offices / Autonomous Institutions under government as well as regular employees of the local bodies are not eligible to get benefit under the scheme. \nHowever, serving or retired Multi-tasking Staff / Class IV / Group D employee is eligible to get benefit under the scheme provided their families are otherwise eligible and not covered under other exclusion criteria. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 2-3)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "response":"No. Serving or retired officer and employee of Central / State Government Ministries / Offices / Departments and its field units Central or State PSEs and Attached offices / Autonomous Institutions under Government as well as regular employees of the Local Bodies are not eligible to get benefit under the Scheme. \n\nHowever, serving or retired Multi-Tasking Staff / Class IV / Group D employee is eligible to get benefit under the scheme provided their families are otherwise eligible and not covered under other exclusion criteria. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 2-3)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent":"generic_faq"
+    },
+    {
+        "question":"I am a government servant, can I register under PM Kisan scheme?",
+        "response":"No. Serving or retired officer and employee of Central / State Government Ministries / Offices / Departments and its field units Central or State PSEs and Attached offices / Autonomous Institutions under Government as well as regular employees of the Local Bodies are not eligible to get benefit under the Scheme. \n\nHowever, serving or retired Multi-Tasking Staff / Class IV / Group D employee is eligible to get benefit under the scheme provided their families are otherwise eligible and not covered under other exclusion criteria. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 2-3)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent":"generic_faq"
+    },
+    {
+        "question":"I am a government servant, am I eligible for PM Kisan scheme?",
+        "response":"No. Serving or retired officer and employee of Central / State Government Ministries / Offices / Departments and its field units Central or State PSEs and Attached offices / Autonomous Institutions under Government as well as regular employees of the Local Bodies are not eligible to get benefit under the Scheme. \n\nHowever, serving or retired Multi-Tasking Staff / Class IV / Group D employee is eligible to get benefit under the scheme provided their families are otherwise eligible and not covered under other exclusion criteria. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 2-3)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
         "query_intent":"generic_faq"
     },
     {
@@ -85,11 +145,6 @@
         "query_intent":"generic_faq"
     },
     {
-        "question":"Is an income tax payee farmer or his / her spouse eligible to get benefit under the scheme?",
-        "response":"No. If any member of the family is an income tax payee in the last assessment year, then the family is not eligible for benefit under the scheme. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 3-4)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"generic_faq"
-    },
-    {
         "question":"What is the definition of 'family' under the scheme?",
         "response":"A landholder farmer's family is defined as a family comprising of husband, wife and minor children who own cultivable land as per the land records of the concerned State/UT. The existing land-ownership system will be used for identification of beneficiaries for calculation of benefit. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 4)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
         "query_intent":"generic_faq"
@@ -116,7 +171,7 @@
     },
     {
         "question":"What is the mandatory information required to be submitted on PM Kisan portal for the transfer of benefits?",
-        "response":"The following information and documents are required to be furnished by the farmers for enrollment under PM Kisan scheme: \n\t1. Name, Age, Gender and Category (SC/ST). \n\t2. Aadhaar Number [except in case of farmers in the States of Assam, Meghalaya, and J&K (now UTs of J&K and Laddakh), where aadhaar number has not been issued to most of the citizens, and therefore these states have been exempted from the requirement till 31st March, 2020. In these States/UTs, aadhaar number shall be collected for those beneficiaries where it is available and for others alternate prescribed documents can be collected for identity verification purposes by the States/UT governments, like Aadhaar Enrollment Number and / or any other prescribed documents for purposes of the identification such as Driving Licence, Voters' ID Card, NREGA Job Card, or any other identification documents issued by Central/State/UT governments or their authoritres, etc.). \n\t3. Bank account number and IFSC Code. \n\t4. Mobile number - though it is not mandatory but it is advised that when available it may be provided so that the information related to transfer of benefit can be communicated. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 4-5)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "response":"The following information and documents are required to be furnished by the farmers for enrollment under PM Kisan scheme: \n    1. Name, Age, Gender and Category (SC/ST). \n    2. Aadhaar Number [except in case of farmers in the States of Assam, Meghalaya, and J&K (now UTs of J&K and Laddakh), where aadhaar number has not been issued to most of the citizens, and therefore these states have been exempted from the requirement till 31st March, 2020. In these States/UTs, aadhaar number shall be collected for those beneficiaries where it is available and for others alternate prescribed documents can be collected for identity verification purposes by the States/UT governments, like Aadhaar Enrollment Number and / or any other prescribed documents for purposes of the identification such as Driving Licence, Voters' ID Card, NREGA Job Card, or any other identification documents issued by Central/State/UT governments or their authoritres, etc.). \n    3. Bank account number and IFSC Code. \n    4. Mobile number - though it is not mandatory but it is advised that when available it may be provided so that the information related to transfer of benefit can be communicated. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 4-5)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
         "query_intent":"generic_faq"
     },
     {
@@ -161,7 +216,7 @@
     },
     {
         "question":"What is the procedure of release of installments to the beneficiaries?",
-        "response":"Below is the procedure to release the installments to the beneficiaries: \n\n\t1. An exclusive web-portal, namely, https://pmkisan.gov.in has been created for uploading of beneficiaries' data by the State/UT governments. \n\t2. The eligible farmers may apply with the village Patwaris, revenue officials or other designated officers / agencies and submit their required details to them. \n\t3. Nodal Officers appointed by State/UT governments at Block / Taluk / District level process the data and transfer them to State Nodal Officers (SNOs). \n\t4. State Nodal Officers (SNOs) finally authenticate the data and upload them in batches from time-to-time on the portal. \n\t5. The data of beneficiaries uploaded by the State Nodal Officers (SNOs) passes through a multi-level verification by the National Informatics Centre (NIC), the Public Finance Management System (PFMS) and the banks. \n\t6. Based on the verified / validated data the SNOs sign the Request For Transfer (RFT) of fund containing the total number of beneficiaries contained in a particular batch and total amount of fund to be transferred for that batch, and upload it on the portal. \n\t7. Based on the RFT, the PFMS issues a Fund Transfer Order (FTO). \n\t8. Based on the FTO, the Department of Agriculture, Cooperation & Farmers Welfare issues the sanction order for the amount mentioned in the FTO. \n\t9. The amount is transferred to the bank accounts of the beneficiaries, held in destination banks, through the accredited bank of Department and the sponsoring bank of the State/UT governments, using the PFMS portal. The destination bank can be a Schedule Bank, Post Office, Rural Bank, Cooperative Bank, or any other Financial Institution. The entire banking transaction is managed and monitored by the National Payment Corporation of India (NPCI). \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 7-8)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "response":"Below is the procedure to release the installments to the beneficiaries: \n\n    1. An exclusive web-portal, namely, https://pmkisan.gov.in has been created for uploading of beneficiaries' data by the State/UT governments. \n    2. The eligible farmers may apply with the village Patwaris, revenue officials or other designated officers / agencies and submit their required details to them. \n    3. Nodal Officers appointed by State/UT governments at Block / Taluk / District level process the data and transfer them to State Nodal Officers (SNOs). \n    4. State Nodal Officers (SNOs) finally authenticate the data and upload them in batches from time-to-time on the portal. \n    5. The data of beneficiaries uploaded by the State Nodal Officers (SNOs) passes through a multi-level verification by the National Informatics Centre (NIC), the Public Finance Management System (PFMS) and the banks. \n    6. Based on the verified / validated data the SNOs sign the Request For Transfer (RFT) of fund containing the total number of beneficiaries contained in a particular batch and total amount of fund to be transferred for that batch, and upload it on the portal. \n    7. Based on the RFT, the PFMS issues a Fund Transfer Order (FTO). \n    8. Based on the FTO, the Department of Agriculture, Cooperation & Farmers Welfare issues the sanction order for the amount mentioned in the FTO. \n    9. The amount is transferred to the bank accounts of the beneficiaries, held in destination banks, through the accredited bank of Department and the sponsoring bank of the State/UT governments, using the PFMS portal. The destination bank can be a Schedule Bank, Post Office, Rural Bank, Cooperative Bank, or any other Financial Institution. The entire banking transaction is managed and monitored by the National Payment Corporation of India (NPCI). \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 7-8)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
         "query_intent":"generic_faq"
     },
     {
@@ -176,7 +231,7 @@
     },
     {
         "question":"How can I register for PM Kisan online?",
-        "response":"To register for PM Kisan benefit follow the below steps: \n\t1. Go to the official PM Kisan website at https://pmkisan.gov.in/ \n\t2. Click on the `New Farmer Registration` option on the homepage \n\t3. On the next page, enter your aadhaar number, Mobile number, and select State, click on `Get OTP` \n\t4. If your aadhaar details are correct and verified from UIDAI and e-KYC response received, you will be taken to the registration page with pre-filled information received from UIDAI as e-KYC response. \n\nFill in the required details, such as your category and, land details, apart from pre-filled information. \nAfter filling in all the details, click on the `Save` button to complete the registration process.",
+        "response":"To register for PM Kisan benefit follow the below steps: \n    1. Go to the official PM Kisan website at https://pmkisan.gov.in/ \n    2. Click on the `New Farmer Registration` option on the homepage \n    3. On the next page, enter your aadhaar number, Mobile number, and select State, click on `Get OTP` \n    4. If your aadhaar details are correct and verified from UIDAI and e-KYC response received, you will be taken to the registration page with pre-filled information received from UIDAI as e-KYC response. \n\nFill in the required details, such as your category and, land details, apart from pre-filled information. \nAfter filling in all the details, click on the `Save` button to complete the registration process.",
         "query_intent":"registration_faq"
     },
     {
@@ -206,7 +261,7 @@
     },
     {
         "question":"How can I self-register through the PM Kisan mobile app?",
-        "response":"To self-register through the PM Kisan mobile app, follow these steps: \n\t1. Download and install the PM Kisan mobile app from Google Play Store from this link: https://play.google.com/store/apps/details?id=com.nic.project.pmkisan&pli=1. \n\tYou can also click on the `Download PM Kisan Mobile App` button on the PM Kisan homepage https://pmkisan.gov.in/. \n\t2. Open the app and select the `New Farmer Registration` option. \n\t3. Enter your aadhaar card details, personal, and land details. \n\t4. Submit the form, and your registration will be completed.",
+        "response":"To self-register through the PM Kisan mobile app, follow these steps: \n    1. Download and install the PM Kisan mobile app from Google Play Store from this link: https://play.google.com/store/apps/details?id=com.nic.project.pmkisan&pli=1. \n    You can also click on the `Download PM Kisan Mobile App` button on the PM Kisan homepage https://pmkisan.gov.in/. \n    2. Open the app and select the `New Farmer Registration` option. \n    3. Enter your aadhaar card details, personal, and land details. \n    4. Submit the form, and your registration will be completed.",
         "query_intent":"registration_faq"
     },
     {
@@ -216,12 +271,12 @@
     },
     {
         "question":"What documents are required for self-registration in PM Kisan?",
-        "response":"The following information and documents are required to be furnished by the farmers for enrollment under PM Kisan scheme: \n\t1. Name, Age, Gender and Category (SC/ST) \n\t2. Aadhaar Number \n\t3. Bank account seeded with aadhaar \n\t4. Mobile number linked with aadhaar \n\t5. All land related documents for proof of ownership",
+        "response":"The following information and documents are required to be furnished by the farmers for enrollment under PM Kisan scheme: \n    1. Name, Age, Gender and Category (SC/ST) \n    2. Aadhaar Number \n    3. Bank account seeded with aadhaar \n    4. Mobile number linked with aadhaar \n    5. All land related documents for proof of ownership",
         "query_intent":"registration_faq"
     },
     {
         "question":"What are the mandatory requirements for self registration the farmer?",
-        "response":"The following information and documents are required to be furnished by the farmers for enrollment under PM Kisan scheme: \n\t1. Name, Age, Gender and Category (SC/ST) \n\t2. Aadhaar Number \n\t3. Bank account seeded with aadhaar \n\t4. Mobile number linked with aadhaar \n\t5. All land related documents for proof of ownership",
+        "response":"The following information and documents are required to be furnished by the farmers for enrollment under PM Kisan scheme: \n    1. Name, Age, Gender and Category (SC/ST) \n    2. Aadhaar Number \n    3. Bank account seeded with aadhaar \n    4. Mobile number linked with aadhaar \n    5. All land related documents for proof of ownership",
         "query_intent":"registration_faq"
     },
     {
@@ -291,7 +346,7 @@
     },
     {
         "question":"There is no physical document is required for e-KYC in PM Kisan, the only thing is required farmer must have aadhaar number. How can a farmer do the e-KYC or get it done?",
-        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. \nPlease note that they will need to provide their aadhaar, and other relevant information to complete the e-KYC process.",
+        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
         "query_intent":"eKYC_faq"
     },
     {
@@ -326,7 +381,7 @@
     },
     {
         "question":"How to link aadhaar with a bank account?",
-        "response":"There are 2 ways to seed aadhaar number with bank account. \n\t1. Visit the bank branch where your account is maintained and submit a filled-in form with your aadhaar number and bank details. \n\tAfter one week, check your aadhaar seeding status on the UIDAI website at: https://uidai.gov.in/my-aadhaar/avail-aadhaar-services.html. \n\t2. Alternately, farmer can open aadhaar linked account by visiting the nearest India Post Payments Bank (IPPB) branch.",
+        "response":"There are 2 ways to seed aadhaar number with bank account. \n    1. Visit the bank branch where your account is maintained and submit a filled-in form with your aadhaar number and bank details. After one week, check your aadhaar seeding status on the UIDAI website at: https://uidai.gov.in/my-aadhaar/avail-aadhaar-services.html. \n    2. Alternately, farmer can open aadhaar linked account by visiting the nearest India Post Payments Bank (IPPB) branch.",
         "query_intent":"bank_account_aadhaar_seeding_faq"
     },
     {
@@ -371,7 +426,7 @@
     },
     {
         "question":"How to check PM Kisan beneficiary status?",
-        "response":"Follow the below mentioned steps to check the PM Kisan beneficiary status: \n\t1. Go to the `Know Your Status` module in the PM Kisan portal by clicking on the link https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. \n\t2. Enter either your mobile number or registration number in the given box. \n\t3. Type in the captcha code displayed on the screen. \n\t4. Click on the `Get Data` button. \n\nYour PM Kisan Samman Nidhi status will appear on the screen. \nIt is important to note that the exact process to check your PM Kisan Samman Nidhi status may vary slightly based on your state or region. \n\nYou can also check your status by contacting your nearest agriculture department or calling the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"Follow the below mentioned steps to check the PM Kisan beneficiary status: \n    1. Go to the `Know Your Status` module in the PM Kisan portal by clicking on the link https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. \n    2. Enter either your mobile number or registration number in the given box. \n    3. Type in the captcha code displayed on the screen. \n    4. Click on the `Get Data` button. \n\nYour PM Kisan Samman Nidhi status will appear on the screen. \nIt is important to note that the exact process to check your PM Kisan Samman Nidhi status may vary slightly based on your state or region. \n\nYou can also check your status by contacting your nearest agriculture department or calling the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"status_check_faq"
     },
     {
@@ -436,7 +491,7 @@
     },
     {
         "question":"Does PM Kisan have an official social media presence?",
-        "response":"Yes, PM Kisan has official social media accounts: \n\thttps://www.facebook.com/PMKISANofficial/. \n\thttps://twitter.com/pmkisanofficial. \n\thttps://www.youtube.com/@pmkisan. \n\thttps://www.linkedin.com/company/pmkisanofficial/. \n\nUpdates and information about the scheme are regularly posted on these media.",
+        "response":"Yes, PM Kisan has official social media accounts: \n    https://www.facebook.com/PMKISANofficial/. \n    https://twitter.com/pmkisanofficial. \n    https://www.youtube.com/@pmkisan. \n    https://www.linkedin.com/company/pmkisanofficial/. \n\nUpdates and information about the scheme are regularly posted on these media.",
         "query_intent":"media_outreach_faq"
     },
     {
@@ -510,9 +565,19 @@
         "query_intent":"self_registration_non_registered_generic_faq"
     },
     {
-        "question":"Is an income tax payee farmer or his/her spouse eligible to get benefit under the scheme?",
-        "response":"No. If any member of the family is income tax payee in last assessment year, then the family is not eligible for benefit under the scheme.",
-        "query_intent":"self_registration_non_registered_generic_faq"
+        "question":"Is an income tax payee farmer or his / her spouse eligible to get benefit under the scheme?",
+        "response":"No. if any member of the family is an income tax payee in the last assessment year, then the family is not eligible for benefit under the scheme. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 3-4)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent":"generic_faq"
+    },
+    {
+        "question":"I am an income tax payee, can I register under PM Kisan scheme?",
+        "response":"No. if any member of the family is an income tax payee in the last assessment year, then the family is not eligible for benefit under the scheme. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 3-4)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent":"generic_faq"
+    },
+    {
+        "question":"I am an income tax payee, am I eligible for PM Kisan scheme?",
+        "response":"No. if any member of the family is an income tax payee in the last assessment year, then the family is not eligible for benefit under the scheme. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 3-4)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent":"generic_faq"
     },
     {
         "question":"How to check if my name is included in the list of beneficiaries?",
