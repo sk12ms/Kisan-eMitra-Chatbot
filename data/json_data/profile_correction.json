@@ -546,92 +546,92 @@
     },
     {
         "question":"e-KYC correction",
-        "response":"Kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"e-KYC details not correct",
-        "response":"Kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"e-KYC details incorrect",
-        "response":"Kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"Incorrect e-KYC details",
-        "response":"Kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"e-KYC details wrong",
-        "response":"Kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"Wrong e-KYC details",
-        "response":"Kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"I want to change my e-KYC details",
-        "response":"Kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"I want to update my e-KYC details",
-        "response":"Kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"How can I change my e-KYC details?",
-        "response":"Kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"Where can I update my e-KYC details?",
-        "response":"Kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"Where to update e-KYC details?",
-        "response":"Kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"Where and how to update e-KYC details?",
-        "response":"Kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"PM Kisan portal shows wrong/incorrect e-KYC details. Where can I change my e-KYC details?",
-        "response":"Kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"PM Kisan portal shows wrong/incorrect e-KYC details. Where can I update my e-KYC details?",
-        "response":"Kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"PM Kisan portal shows wrong/incorrect e-KYC details. Where can I change it?",
-        "response":"Kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"PM Kisan portal shows wrong/incorrect e-KYC details. Where can I update it?",
-        "response":"Kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"Can I change my e-KYC details?",
-        "response":"Kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
         "query_intent":"e-KYC Correction Required"
     },
     {
         "question":"Can I update my e-KYC details?",
-        "response":"Kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nPlease ensure that your aadhaar number is linked with your bank account at your bank branch to receive the installments on time.",
+        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
         "query_intent":"e-KYC Correction Required"
     },
     {
