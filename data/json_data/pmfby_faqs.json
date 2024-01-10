@@ -136,42 +136,42 @@
     },
     {
         "question":"Where do I get information about PMFBY?",
-        "response":"Contact nearest bank branch, PACS, Common Service Centre (CSC), representative of the insurance company working in the area or local agriculture office at District/Block level for information and insurance of notified crops.  Visit National Crop Insurance Portal www.pmfby.gov.in to get more details. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"Contact nearest bank branch, PACS, Common Service Centre (CSC), representative of the insurance company working in the area or local agriculture office at District/Block level for information and insurance of notified crops.  Visit National Crop Insurance Portal https://www.pmfby.gov.in/ to get more details. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
         "query_intent":"pmfby_faq"
     },
     {
         "question":"Where do I get information about PMFBY/RWBCIS?",
-        "response":"Contact nearest bank branch, PACS, Common Service Centre (CSC), representative of the insurance company working in the area or local agriculture office at District/Block level for information and insurance of notified crops.  Visit National Crop Insurance Portal www.pmfby.gov.in to get more details. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"Contact nearest bank branch, PACS, Common Service Centre (CSC), representative of the insurance company working in the area or local agriculture office at District/Block level for information and insurance of notified crops.  Visit National Crop Insurance Portal https://www.pmfby.gov.in/ to get more details. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
         "query_intent":"pmfby_faq"
     },
     {
         "question":"Where do I get information about RWBCIS?",
-        "response":"Contact nearest bank branch, PACS, Common Service Centre (CSC), representative of the insurance company working in the area or local agriculture office at District/Block level for information and insurance of notified crops.  Visit National Crop Insurance Portal www.pmfby.gov.in to get more details. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"Contact nearest bank branch, PACS, Common Service Centre (CSC), representative of the insurance company working in the area or local agriculture office at District/Block level for information and insurance of notified crops.  Visit National Crop Insurance Portal https://www.pmfby.gov.in/ to get more details. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
         "query_intent":"pmfby_faq"
     },
     {
         "question":"Where do I get information about Restructured Weather Based Crop Insurance Scheme?",
-        "response":"Contact nearest bank branch, PACS, Common Service Centre (CSC), representative of the insurance company working in the area or local agriculture office at District/Block level for information and insurance of notified crops.  Visit National Crop Insurance Portal www.pmfby.gov.in to get more details. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"Contact nearest bank branch, PACS, Common Service Centre (CSC), representative of the insurance company working in the area or local agriculture office at District/Block level for information and insurance of notified crops.  Visit National Crop Insurance Portal https://www.pmfby.gov.in/ to get more details. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
         "query_intent":"pmfby_faq"
     },
     {
         "question":"Where to find PMFBY information?",
-        "response":"Contact nearest bank branch, PACS, Common Service Centre (CSC), representative of the insurance company working in the area or local agriculture office at District/Block level for information and insurance of notified crops.  Visit National Crop Insurance Portal www.pmfby.gov.in to get more details. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"Contact nearest bank branch, PACS, Common Service Centre (CSC), representative of the insurance company working in the area or local agriculture office at District/Block level for information and insurance of notified crops.  Visit National Crop Insurance Portal https://www.pmfby.gov.in/ to get more details. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
         "query_intent":"pmfby_faq"
     },
     {
         "question":"Where to find PMFBY/RWBCIS information?",
-        "response":"Contact nearest bank branch, PACS, Common Service Centre (CSC), representative of the insurance company working in the area or local agriculture office at District/Block level for information and insurance of notified crops.  Visit National Crop Insurance Portal www.pmfby.gov.in to get more details. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"Contact nearest bank branch, PACS, Common Service Centre (CSC), representative of the insurance company working in the area or local agriculture office at District/Block level for information and insurance of notified crops.  Visit National Crop Insurance Portal https://www.pmfby.gov.in/ to get more details. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
         "query_intent":"pmfby_faq"
     },
     {
         "question":"Where do I get information about Pradhan Mantri Fasal Bima Yojana / RWBCIS?",
-        "response":"Contact nearest bank branch, PACS, Common Service Centre (CSC), representative of the insurance company working in the area or local agriculture office at District/Block level for information and insurance of notified crops.  Visit National Crop Insurance Portal www.pmfby.gov.in to get more details. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"Contact nearest bank branch, PACS, Common Service Centre (CSC), representative of the insurance company working in the area or local agriculture office at District/Block level for information and insurance of notified crops.  Visit National Crop Insurance Portal https://www.pmfby.gov.in/ to get more details. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
         "query_intent":"pmfby_faq"
     },
     {
         "question":"Where can I find the information about Pradhan Mantri Fasal Bima Yojana / RWBCIS?",
-        "response":"Contact nearest bank branch, PACS, Common Service Centre (CSC), representative of the insurance company working in the area or local agriculture office at District/Block level for information and insurance of notified crops.  Visit National Crop Insurance Portal www.pmfby.gov.in to get more details. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"Contact nearest bank branch, PACS, Common Service Centre (CSC), representative of the insurance company working in the area or local agriculture office at District/Block level for information and insurance of notified crops.  Visit National Crop Insurance Portal https://www.pmfby.gov.in/ to get more details. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
         "query_intent":"pmfby_faq"
     },
     {
@@ -566,12 +566,12 @@
     },
     {
         "question":"How do I track my application status on PMFBY portal?",
-        "response":"After login into PMFBY portal i.e. www.pmfby.gov.in, click on the tab “Application Status”. After clicking the tab, feed application number and captcha and click to check status. The new window displays current status of an application. \n\nReference: [FAQ of PMFBY (Page 7)](https://pmfby.gov.in/guidelines)",
+        "response":"After login into PMFBY portal i.e. https://www.pmfby.gov.in/, click on the tab “Application Status”. After clicking the tab, feed application number and captcha and click to check status. The new window displays current status of an application. \n\nReference: [FAQ of PMFBY (Page 7)](https://pmfby.gov.in/guidelines)",
         "query_intent":"pmfby_faq"
     },
     {
         "question":"How do I track my application status on Pradhan Mantri Fasal Bima Yojana portal?",
-        "response":"After login into PMFBY portal i.e. www.pmfby.gov.in, click on the tab “Application Status”. After clicking the tab, feed application number and captcha and click to check status. The new window displays current status of an application. \n\nReference: [FAQ of PMFBY (Page 7)](https://pmfby.gov.in/guidelines)",
+        "response":"After login into PMFBY portal i.e. https://www.pmfby.gov.in/, click on the tab “Application Status”. After clicking the tab, feed application number and captcha and click to check status. The new window displays current status of an application. \n\nReference: [FAQ of PMFBY (Page 7)](https://pmfby.gov.in/guidelines)",
         "query_intent":"pmfby_faq"
     },
     {
