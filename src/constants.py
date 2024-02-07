@@ -11,10 +11,13 @@ if not os.path.exists(audio_response_output_filepath):
     os.makedirs(audio_response_output_filepath)
 logo_filepath = os.path.join(root_dir, "images", "PM_Kisan_Logo.png")
 DATA_PATH = "./data/json_data/"
+LOGGING_DATA_PATH = "./data/api_logs/"
 PAGE_CONTENT_COLUMN = "question"
 OUTPUT_PATH = "./vector_store/"
 if not os.path.exists(OUTPUT_PATH):
     os.makedirs(OUTPUT_PATH)
+if not os.path.exists(LOGGING_DATA_PATH):
+    os.makedirs(LOGGING_DATA_PATH)
 LOAD_FROM_EXISTING_INDEX_STORE = True
 
 RESPONSE_GENERATION_METHOD = "vector_store"     # can be any of: [intent_detection, vector_store]
