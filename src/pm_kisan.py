@@ -1,4 +1,7 @@
+import os
+import json
 import warnings
+from datetime import datetime
 import src.constants as constants_utils
 import src.farmer_profile as farmer_profile_utils
 import src.langchain_utils as langchain_utils
@@ -168,20 +171,38 @@ class PM_KISAN:
         """
             Detect intent of the query
         """
+        # Create the day-wise logs file
+        today = datetime.now().strftime("%Y-%m-%d")
+        api_log_filename = os.path.join(
+            constants_utils.LOGGING_DATA_PATH, f"detect_query_intent_{today}.json")
+
+        # Using Vector store method
         if response_generation_method == "vector_store":
             similar_query = self.vector_utils_obj.query(query)
             query_intent = similar_query[0][0].metadata["query_intent"]
-            logger.info(f"query_intent: {query_intent}")
-            return query_intent
         
+        # Using Zero-shot classification model classifier
         elif response_generation_method == "intent_detection":
-            return self.langchain_utils_obj.detect_query_intent(query)
+            query_intent = self.langchain_utils_obj.detect_query_intent(query)
+        
+        # Prepare the JSON line for logging query and it's intent
+        query_intent_json = {"query": query, "query_intent": query_intent}
+        with open(api_log_filename, 'a') as outfile:
+            json.dump(query_intent_json, outfile, indent=4)
+        
+        logger.info(f"query_intent: {query_intent}")
+        return query_intent
 
 
     def get_response_from_vector_store(self, query):
         """
             Get response from the vector store based on the similarity search
         """
+        # Create the day-wise logs file
+        today = datetime.now().strftime("%Y-%m-%d")
+        api_log_filename = os.path.join(
+            constants_utils.LOGGING_DATA_PATH, f"get_bot_response_{today}.json")
+        
         # Find similar queries from vector store for the user given query
         similar_query = self.vector_utils_obj.query(query)
         logger.info(f"Similar query retrieved from vector store: {similar_query}")
@@ -202,6 +223,11 @@ class PM_KISAN:
         else:
             # Default response
             response = constants_utils.DEFAULT_RESPONSE
+        
+        # Prepare the JSON line for logging query, it's intent, and response
+        query_intent_response_json = {"query": query, "query_intent": query_intent, "response": response}
+        with open(api_log_filename, 'a') as outfile:
+            json.dump(query_intent_response_json, outfile, indent=4)
         
         return response
 
