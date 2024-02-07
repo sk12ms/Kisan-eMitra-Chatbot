@@ -188,7 +188,8 @@ class PM_KISAN:
         # Prepare the JSON line for logging query and it's intent
         query_intent_json = {"query": query, "query_intent": query_intent}
         with open(api_log_filename, 'a') as outfile:
-            json.dump(query_intent_json, outfile, indent=4)
+            json.dump(query_intent_json, outfile)
+            outfile.write("\n")
         
         logger.info(f"query_intent: {query_intent}")
         return query_intent
@@ -227,7 +228,8 @@ class PM_KISAN:
         # Prepare the JSON line for logging query, it's intent, and response
         query_intent_response_json = {"query": query, "query_intent": query_intent, "response": response}
         with open(api_log_filename, 'a') as outfile:
-            json.dump(query_intent_response_json, outfile, indent=4)
+            json.dump(query_intent_response_json, outfile)
+            outfile.write("\n")
         
         return response
 
