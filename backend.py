@@ -62,7 +62,6 @@ def get_faqs(language="English"):
 
 @app.get("/detect_query_intent")
 def detect_query_intent(query, user_id=user_id, language="English", response_generation_method=constants_utils.RESPONSE_GENERATION_METHOD, api_key: str = Security(get_api_key)):
-    # Detect query intent
     return pm_kisan_obj.detect_query_intent(
         query,
         user_id,
@@ -73,10 +72,6 @@ def detect_query_intent(query, user_id=user_id, language="English", response_gen
 
 @app.get("/get_bot_response")
 def get_bot_response(query, language="English", user_id=user_id, api_key: str = Security(get_api_key)):
-    # Get farmer profile of the given user_id
-    # pm_kisan_obj.user_id = user_id if not user_id.isdigit() else int(user_id)
-    # pm_kisan_obj.get_farmer_profile(source="db", format="dict")
-    # Get response
     return pm_kisan_obj.get_bot_response(
         user_id=user_id,
         history=[[query, ""]],
