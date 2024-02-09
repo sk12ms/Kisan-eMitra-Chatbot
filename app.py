@@ -18,8 +18,8 @@ disable_btn = gr.Button.update(interactive=False)
 
 class DomState:
     def __init__(self):
-        farmer_sr_no = random.choice([19877818, 77536629, 27918510, 46572514, 29123085, 7939825, 26119179, 913112, 7533641, 19801917])
-        self.pm_kisan_obj = pm_kisan.PM_KISAN(farmer_sr_no)
+        self.user_id = random.choice([19877818, 77536629, 27918510, 46572514, 29123085, 7939825, 26119179, 913112, 7533641, 19801917])
+        self.pm_kisan_obj = pm_kisan.PM_KISAN(self.user_id)
 
     
     def get_greeting_message(self):
@@ -40,7 +40,7 @@ class DomState:
 
     
     def get_bot_response(self, history, language):
-        response = self.pm_kisan_obj.get_bot_response(history, language)
+        response = self.pm_kisan_obj.get_bot_response(user_id=self.user_id, history=history, language=language)
 
         history[-1][1] = ""
         # Stream response like ChatGPT
@@ -57,7 +57,7 @@ class DomState:
             language
         )
         
-        response = self.pm_kisan_obj.get_bot_response(history, language)
+        response = self.pm_kisan_obj.get_bot_response(user_id=self.user_id, history=history, language=language)
 
         history[-1][1] = ""
         # Stream response like ChatGPT

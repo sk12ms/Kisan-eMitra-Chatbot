@@ -14,7 +14,7 @@ warnings.filterwarnings("ignore")
 
 
 class PM_KISAN:
-    def __init__(self, farmer_sr_no):
+    def __init__(self, user_id):
         # Instantiate FARMER_PROFILE class object
         self.farmer_profile_obj = farmer_profile_utils.FARMER_PROFILE()
         # Instantiate langchain_utils class object
@@ -24,10 +24,10 @@ class PM_KISAN:
         # Instantiate vector_utils class object
         self.vector_utils_obj = vector_store_utils.VECTOR_STORE_UTILS()
 
-        self.farmer_sr_no = farmer_sr_no
+        self.user_id = user_id
         # Load farmer profile from DB
         self.load_farmer_profile()
-        # Get farmer profile of the given farmer_sr_no
+        # Get farmer profile of the given user_id
         self.get_farmer_profile(source="db", format="dict")
 
         # Load index from the vector store
@@ -72,10 +72,10 @@ class PM_KISAN:
         """
         if source == "db":
             self.farmer_profile = self.farmer_profile_obj.get_farmer_profile_from_db(
-                farmer_sr_no=self.farmer_sr_no, format=format)
+                user_id=self.user_id, format=format)
         elif source == "dummy":
             self.farmer_profile = self.farmer_profile_obj.get_dummy_farmer_profile(
-                format=format, farmer_sr_no=self.farmer_sr_no)
+                format=format, user_id=self.user_id)
         else:
             # By default return as the FARMER_PROFILE object
             self.farmer_profile = self.farmer_profile_obj.__dict__
@@ -167,7 +167,7 @@ class PM_KISAN:
         return response
     
 
-    def detect_query_intent(self, query, response_generation_method=constants_utils.RESPONSE_GENERATION_METHOD):
+    def detect_query_intent(self, query, user_id, language, response_generation_method=constants_utils.RESPONSE_GENERATION_METHOD):
         """
             Detect intent of the query
         """
@@ -186,7 +186,7 @@ class PM_KISAN:
             query_intent = self.langchain_utils_obj.detect_query_intent(query)
         
         # Prepare the JSON line for logging query and it's intent
-        query_intent_json = {"query": query, "query_intent": query_intent}
+        query_intent_json = {"user_id": user_id, "query": query, "query_intent": query_intent, "language": language}
         with open(api_log_filename, 'a') as outfile:
             json.dump(query_intent_json, outfile)
             outfile.write("\n")
@@ -199,11 +199,6 @@ class PM_KISAN:
         """
             Get response from the vector store based on the similarity search
         """
-        # Create the day-wise logs file
-        today = datetime.now().strftime("%Y-%m-%d")
-        api_log_filename = os.path.join(
-            constants_utils.LOGGING_DATA_PATH, f"get_bot_response_{today}.json")
-        
         # Find similar queries from vector store for the user given query
         similar_query = self.vector_utils_obj.query(query)
         logger.info(f"Similar query retrieved from vector store: {similar_query}")
@@ -225,19 +220,18 @@ class PM_KISAN:
             # Default response
             response = constants_utils.DEFAULT_RESPONSE
         
-        # Prepare the JSON line for logging query, it's intent, and response
-        query_intent_response_json = {"query": query, "query_intent": query_intent, "response": response}
-        with open(api_log_filename, 'a') as outfile:
-            json.dump(query_intent_response_json, outfile)
-            outfile.write("\n")
-        
-        return response
+        return query_intent, response
 
 
-    def get_bot_response(self, history, language):
+    def get_bot_response(self, user_id, history, language):
         """
             Get response from the chatbot for the user asked query in the selected language
         """
+        # Create the day-wise logs file
+        today = datetime.now().strftime("%Y-%m-%d")
+        api_log_filename = os.path.join(
+            constants_utils.LOGGING_DATA_PATH, f"get_bot_response_{today}.json")
+        
         query = history[-1][0]
         logger.info(f"Query: {query}")
         
@@ -252,16 +246,22 @@ class PM_KISAN:
             
             if constants_utils.RESPONSE_GENERATION_METHOD == "vector_store":
                 # Find similar query
-                response = self.get_response_from_vector_store(query)
+                query_intent, response = self.get_response_from_vector_store(query=query)
 
             elif constants_utils.RESPONSE_GENERATION_METHOD == "intent_detection":
                 # Detect intent of the query
-                query_intent = self.detect_query_intent(query)
+                query_intent = self.detect_query_intent(query=query, user_id=user_id, language=language)
                 # Get chatbot response
                 response = self.langchain_utils_obj.get_bot_response(query_intent, self.farmer_profile)
             
             # Post process the answer
             response = self.post_process_response(response)
+        
+        # Prepare the JSON line for logging query, it's intent, and response
+        query_intent_response_json = {"user_id": user_id, "query": query, "query_intent": query_intent, "language": language, "response": response}
+        with open(api_log_filename, 'a') as outfile:
+            json.dump(query_intent_response_json, outfile)
+            outfile.write("\n")
         
         # Translate English response to the Indic language
         if language != "English":

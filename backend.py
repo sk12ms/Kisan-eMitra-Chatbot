@@ -30,8 +30,8 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-farmer_sr_no = 19877818
-pm_kisan_obj = pm_kisan.PM_KISAN(farmer_sr_no=farmer_sr_no)
+user_id = 19877818
+pm_kisan_obj = pm_kisan.PM_KISAN(user_id=user_id)
 
 def get_api_key(api_key_header: str = Security(api_key_header)) -> str:
     if api_key_header in api_keys:
@@ -43,9 +43,9 @@ def get_api_key(api_key_header: str = Security(api_key_header)) -> str:
 
 
 @app.get("/get_greeting_message")
-def get_greeting_message(farmer_sr_no: int=farmer_sr_no):
-    # Get farmer profile of the given farmer_sr_no
-    pm_kisan_obj.farmer_sr_no = farmer_sr_no
+def get_greeting_message(user_id: int=user_id):
+    # Get farmer profile of the given user_id
+    pm_kisan_obj.user_id = user_id
     pm_kisan_obj.get_farmer_profile(source="db", format="dict")
     return pm_kisan_obj.get_greeting_message()
 
@@ -61,18 +61,21 @@ def get_faqs(language="English"):
 
 
 @app.get("/detect_query_intent")
-def detect_query_intent(query, response_generation_method=constants_utils.RESPONSE_GENERATION_METHOD, api_key: str = Security(get_api_key)):
+def detect_query_intent(query, user_id=user_id, language="English", response_generation_method=constants_utils.RESPONSE_GENERATION_METHOD, api_key: str = Security(get_api_key)):
     # Detect query intent
-    return pm_kisan_obj.detect_query_intent(query, response_generation_method)
+    return pm_kisan_obj.detect_query_intent(
+        query,
+        user_id,
+        language,
+        response_generation_method
+    )
 
 
 @app.get("/get_bot_response")
-def get_bot_response(query, language="English", farmer_sr_no: int=farmer_sr_no, api_key: str = Security(get_api_key)):
-    # Get farmer profile of the given farmer_sr_no
-    pm_kisan_obj.farmer_sr_no = farmer_sr_no
-    pm_kisan_obj.get_farmer_profile(source="db", format="dict")
+def get_bot_response(query, language="English", user_id=user_id, api_key: str = Security(get_api_key)):
     # Get response
     return pm_kisan_obj.get_bot_response(
+        user_id=user_id,
         history=[[query, ""]],
         language=language
     )
