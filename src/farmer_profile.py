@@ -12,9 +12,9 @@ class FARMER_PROFILE:
         self.utils_obj = utils.UTILS()
 
 
-    def get_dummy_farmer_profile(self, format="dict", farmer_sr_no=7533641):
+    def get_dummy_farmer_profile(self, format="dict", user_id=7533641):
         # Basic info
-        self.Sr_No: int = farmer_sr_no
+        self.Sr_No: int = user_id
         self.Farmer_Name: str = "Rama Krishna"
         self.DOB: str = "2000-11-11"
         self.Age: int = random.randint(25, 100)
@@ -180,13 +180,13 @@ class FARMER_PROFILE:
         self.beneficiary_installments_transactions = self.utils_obj.convert_datetimestamp_columns_to_datetime_string(self.beneficiary_installments_transactions, fillna=True)
 
     
-    def get_farmer_profile_from_db(self, farmer_sr_no, format="dict"):
-        logger.info(f"Retrieving farmer profile for farmer serial number: {farmer_sr_no}")
+    def get_farmer_profile_from_db(self, user_id, format="dict"):
+        logger.info(f"Retrieving farmer profile for farmer serial number: {user_id}")
         
         # Get dbt_kisan_details details
-        farmer_details = self.kisan_details[self.kisan_details.Sr_No == farmer_sr_no]
+        farmer_details = self.kisan_details[self.kisan_details.Sr_No == user_id]
         # Get DBT_Kisan_Details_Flag details
-        farmer_flag_details = self.kisan_details_flag[self.kisan_details_flag.Reg_SrNo == farmer_sr_no]
+        farmer_flag_details = self.kisan_details_flag[self.kisan_details_flag.Reg_SrNo == user_id]
         # Get BenTransactionInstallments_1 details
         farmer_flag_reg_no = farmer_flag_details.Reg_No.unique()[0]
         farmer_installment_transaction_details = self.beneficiary_installments_transactions[self.beneficiary_installments_transactions.reg_no == farmer_flag_reg_no]
