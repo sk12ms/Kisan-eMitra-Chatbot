@@ -30,7 +30,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-user_id = 19877818
+user_id = constants_utils.USER_ID
 pm_kisan_obj = pm_kisan.PM_KISAN(user_id)
 
 def get_api_key(api_key_header: str = Security(api_key_header)) -> str:

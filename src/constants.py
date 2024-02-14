@@ -30,6 +30,8 @@ golden_dataset_filename = "Golden_records_grievances_Updated_19th-June.xlsx"
 # Grievance report dataset
 grievance_report_filename = "05-31-2023-09:49:25::Grievance_Report.csv"
 
+# user_id to fetch the dummy user profile from DB dataset
+USER_ID = 19877818
 
 
 ######## LLM Model #########

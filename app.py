@@ -40,11 +40,11 @@ class DomState:
 
     
     def get_bot_response(self, history, language):
-        response = self.pm_kisan_obj.get_bot_response(user_id=self.user_id, history=history, language=language)
+        query_intent_response_json = self.pm_kisan_obj.get_bot_response(user_id=self.user_id, history=history, language=language)
 
         history[-1][1] = ""
         # Stream response like ChatGPT
-        for char in response:
+        for char in query_intent_response_json["response"]:
             history[-1][1] += char
             time.sleep(constants_utils.CHATBOT_STREAMING_SLEEP_TIME)
             yield [history] + [enable_btn,]*3
@@ -57,11 +57,11 @@ class DomState:
             language
         )
         
-        response = self.pm_kisan_obj.get_bot_response(user_id=self.user_id, history=history, language=language)
+        query_intent_response_json = self.pm_kisan_obj.get_bot_response(user_id=self.user_id, history=history, language=language)
 
         history[-1][1] = ""
         # Stream response like ChatGPT
-        for char in response:
+        for char in query_intent_response_json["response"]:
             history[-1][1] += char
             time.sleep(constants_utils.CHATBOT_STREAMING_SLEEP_TIME)
             yield [_, history] + [enable_btn,]*3
