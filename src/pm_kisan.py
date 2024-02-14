@@ -227,7 +227,7 @@ class PM_KISAN:
         return query_intent, response
 
 
-    def get_bot_response(self, user_id, history, language):
+    def get_bot_response(self, user_id, session_id, history, language):
         """
             Get response from the chatbot for the user asked query in the selected language
         """
@@ -265,6 +265,7 @@ class PM_KISAN:
         # Prepare the JSON line for logging query, it's intent, and response
         query_intent_response_json = {
             "user_id": user_id,
+            "session_id": session_id,
             "query": query,
             "query_intent": query_intent,
             "language": language,

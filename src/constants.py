@@ -32,6 +32,8 @@ grievance_report_filename = "05-31-2023-09:49:25::Grievance_Report.csv"
 
 # user_id to fetch the dummy user profile from DB dataset
 USER_ID = 19877818
+# Dummy session_id for internal demo app. Actual session_id gets passed when the official chatbot calls our API.
+SESSION_ID = 123456
 
 
 ######## LLM Model #########

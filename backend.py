@@ -71,9 +71,10 @@ def detect_query_intent(query, user_id=user_id, language="English", response_gen
 
 
 @app.get("/get_bot_response")
-def get_bot_response(query, language="English", user_id=user_id, api_key: str = Security(get_api_key)):
+def get_bot_response(query, user_id=user_id, session_id=constants_utils.SESSION_ID, language="English", api_key: str = Security(get_api_key)):
     return pm_kisan_obj.get_bot_response(
         user_id=user_id,
+        session_id=session_id,
         history=[[query, ""]],
         language=language
     )
