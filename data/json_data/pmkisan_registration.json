@@ -228,5 +228,20 @@
         "question":"Check registration number of PM Kisan Samman Nidhi?",
         "response":"You can check your registration number through `KNOW YOUR REGISTRATION NUMBER` module at https://www.pmkisan.gov.in/KnowYour_Registration.aspx.",
         "query_intent":"Registration Number Details"
+    },
+    {
+        "question":"I can't find my registration number of PM Kisan Samman Nidhi",
+        "response":"You can check your registration number through `KNOW YOUR REGISTRATION NUMBER` module at https://www.pmkisan.gov.in/KnowYour_Registration.aspx.",
+        "query_intent":"Registration Number Details"
+    },
+    {
+        "question":"I can't find my registration number of PM Kisan",
+        "response":"You can check your registration number through `KNOW YOUR REGISTRATION NUMBER` module at https://www.pmkisan.gov.in/KnowYour_Registration.aspx.",
+        "query_intent":"Registration Number Details"
+    },
+    {
+        "question":"Can't find my registration number of PM Kisan",
+        "response":"You can check your registration number through `KNOW YOUR REGISTRATION NUMBER` module at https://www.pmkisan.gov.in/KnowYour_Registration.aspx.",
+        "query_intent":"Registration Number Details"
     }
 ]

@@ -40,6 +40,16 @@
         "query_intent":"PM Kisan Scheme FAQ"
     },
     {
+        "question":"What are the benefits of the PM Kisan program?",
+        "response":"Under the PM Kisan scheme all landholding farmers' families shall be provided the financial benefit of Rs.6,000 per annum per family, payable in three equal installments of Rs.2,000 each, every four months. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent":"PM Kisan Scheme FAQ"
+    },
+    {
+        "question":"What are the benefits of the Pradhan Mantri Kisan Samman Nidhi program?",
+        "response":"Under the PM Kisan scheme all landholding farmers' families shall be provided the financial benefit of Rs.6,000 per annum per family, payable in three equal installments of Rs.2,000 each, every four months. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent":"PM Kisan Scheme FAQ"
+    },
+    {
         "question":"When was the scheme launched?",
         "response":"The PM Kisan scheme was launched by the honorable Prime Minister on 24th February, 2019. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
         "query_intent":"PM Kisan Scheme FAQ"
@@ -385,6 +395,31 @@
         "query_intent":"PM Kisan Registration FAQ"
     },
     {
+        "question":"How can I activate PM Kisan?",
+        "response":"To register for PM Kisan benefit follow the below steps: \n    1. Go to the official PM Kisan website at https://pmkisan.gov.in/ \n    2. Click on the `New Farmer Registration` option on the homepage \n    3. On the next page, enter your aadhaar number, Mobile number, and select State, click on `Get OTP` \n    4. If your aadhaar details are correct and verified from UIDAI and e-KYC response received, you will be taken to the registration page with pre-filled information received from UIDAI as e-KYC response. \n\nFill in the required details, such as your category and, land details, apart from pre-filled information. \nAfter filling in all the details, click on the `Save` button to complete the registration process.",
+        "query_intent":"PM Kisan Registration FAQ"
+    },
+    {
+        "question":"How can I activate PM Kisan account?",
+        "response":"To register for PM Kisan benefit follow the below steps: \n    1. Go to the official PM Kisan website at https://pmkisan.gov.in/ \n    2. Click on the `New Farmer Registration` option on the homepage \n    3. On the next page, enter your aadhaar number, Mobile number, and select State, click on `Get OTP` \n    4. If your aadhaar details are correct and verified from UIDAI and e-KYC response received, you will be taken to the registration page with pre-filled information received from UIDAI as e-KYC response. \n\nFill in the required details, such as your category and, land details, apart from pre-filled information. \nAfter filling in all the details, click on the `Save` button to complete the registration process.",
+        "query_intent":"PM Kisan Registration FAQ"
+    },
+    {
+        "question":"How can I activate Pradhan Mantri Kisan Samman Nidhi?",
+        "response":"To register for PM Kisan benefit follow the below steps: \n    1. Go to the official PM Kisan website at https://pmkisan.gov.in/ \n    2. Click on the `New Farmer Registration` option on the homepage \n    3. On the next page, enter your aadhaar number, Mobile number, and select State, click on `Get OTP` \n    4. If your aadhaar details are correct and verified from UIDAI and e-KYC response received, you will be taken to the registration page with pre-filled information received from UIDAI as e-KYC response. \n\nFill in the required details, such as your category and, land details, apart from pre-filled information. \nAfter filling in all the details, click on the `Save` button to complete the registration process.",
+        "query_intent":"PM Kisan Registration FAQ"
+    },
+    {
+        "question":"I want activate Pradhan Mantri Kisan Samman Nidhi account",
+        "response":"To register for PM Kisan benefit follow the below steps: \n    1. Go to the official PM Kisan website at https://pmkisan.gov.in/ \n    2. Click on the `New Farmer Registration` option on the homepage \n    3. On the next page, enter your aadhaar number, Mobile number, and select State, click on `Get OTP` \n    4. If your aadhaar details are correct and verified from UIDAI and e-KYC response received, you will be taken to the registration page with pre-filled information received from UIDAI as e-KYC response. \n\nFill in the required details, such as your category and, land details, apart from pre-filled information. \nAfter filling in all the details, click on the `Save` button to complete the registration process.",
+        "query_intent":"PM Kisan Registration FAQ"
+    },
+    {
+        "question":"I want activate PM Kisan",
+        "response":"To register for PM Kisan benefit follow the below steps: \n    1. Go to the official PM Kisan website at https://pmkisan.gov.in/ \n    2. Click on the `New Farmer Registration` option on the homepage \n    3. On the next page, enter your aadhaar number, Mobile number, and select State, click on `Get OTP` \n    4. If your aadhaar details are correct and verified from UIDAI and e-KYC response received, you will be taken to the registration page with pre-filled information received from UIDAI as e-KYC response. \n\nFill in the required details, such as your category and, land details, apart from pre-filled information. \nAfter filling in all the details, click on the `Save` button to complete the registration process.",
+        "query_intent":"PM Kisan Registration FAQ"
+    },
+    {
         "question":"Is there any fee for PM Kisan Registration?",
         "response":"No. There is no fee for PM Kisan registration. It is a free-of-cost scheme aimed at providing financial assistance to the farmer families.",
         "query_intent":"PM Kisan Registration FAQ"
@@ -547,77 +582,82 @@
     {
         "question":"What is e-KYC in PM Kisan?",
         "response":"e-KYC (Electronic Know Your Customer) is a process of online verification of the farmer's identity and other details using aadhaar authentication. It is used for the registration of farmers under the PM Kisan scheme.",
-        "query_intent":"PM Kisan Registration FAQ"
+        "query_intent":"PM Kisan e-KYC FAQ"
     },
     {
         "question":"What is e-KYC in Pradhan Mantri Kisan Samman Nidhi?",
         "response":"e-KYC (Electronic Know Your Customer) is a process of online verification of the farmer's identity and other details using aadhaar authentication. It is used for the registration of farmers under the PM Kisan scheme.",
-        "query_intent":"PM Kisan Registration FAQ"
+        "query_intent":"PM Kisan e-KYC FAQ"
     },
     {
         "question":"Is e-KYC mandatory for PM Kisan registration?",
         "response":"Yes. e-KYC is mandatory for getting the benefits of PM Kisan scheme.",
-        "query_intent":"PM Kisan Registration FAQ"
+        "query_intent":"PM Kisan e-KYC FAQ"
     },
     {
         "question":"Is e-KYC mandatory for Pradhan Mantri Kisan Samman Nidhi registration?",
         "response":"Yes. e-KYC is mandatory for getting the benefits of PM Kisan scheme.",
-        "query_intent":"PM Kisan Registration FAQ"
+        "query_intent":"PM Kisan e-KYC FAQ"
     },
     {
         "question":"Why is e-KYC required in PM Kisan?",
         "response":"e-KYC is required in PM Kisan to verify the identity of farmers and prevent fraud. It ensures that the benefits of the scheme are only given to genuine farmers and not misused by anyone else.",
-        "query_intent":"PM Kisan Registration FAQ"
+        "query_intent":"PM Kisan e-KYC FAQ"
     },
     {
         "question":"Why is e-KYC required in Pradhan Mantri Kisan Samman Nidhi?",
         "response":"e-KYC is required in PM Kisan to verify the identity of farmers and prevent fraud. It ensures that the benefits of the scheme are only given to genuine farmers and not misused by anyone else.",
-        "query_intent":"PM Kisan Registration FAQ"
+        "query_intent":"PM Kisan e-KYC FAQ"
     },
     {
         "question":"There is no physical document is required for e-KYC in PM Kisan, the only thing is required farmer must have aadhaar number. How can a farmer do the e-KYC or get it done?",
         "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
-        "query_intent":"PM Kisan Registration FAQ"
+        "query_intent":"PM Kisan e-KYC FAQ"
     },
     {
         "question":"How can I do my e-KYC from CSC?",
         "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
-        "query_intent":"PM Kisan Registration FAQ"
+        "query_intent":"PM Kisan e-KYC FAQ"
     },
     {
-        "question":"E-KYC on mobile for PM Kisan?",
+        "question":"How to do e-KYC?",
+        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
+        "query_intent":"PM Kisan e-KYC FAQ"
+    },
+    {
+        "question":"e-KYC on mobile for PM Kisan?",
         "response":"Farmers has to download PM Kisan mobile app from Google PlayStore from this link: https://play.google.com/store/apps/details?id=com.nic.project.pmkisan&pli=1. \n\nAlternately, they can also click on the `Download PM Kisan Mobile App` module under the `FARMERS CORNER`. \nThen farmers need to login into the App by using either aadhaar number or PM Kisan registration number. \nOnce farmers logged in the App then he/she shall be able to do e-KYC by clicking `e-KYC` button from the App.",
-        "query_intent":"PM Kisan Registration FAQ"
+        "query_intent":"PM Kisan e-KYC FAQ"
     },
     {
         "question":"How to do e-KYC through PM Kisan mobile app?",
         "response":"Farmers has to download PM Kisan mobile app from Google PlayStore from this link: https://play.google.com/store/apps/details?id=com.nic.project.pmkisan&pli=1. \n\nAlternately, they can also click on the `Download PM Kisan Mobile App` module under the `FARMERS CORNER`. \nThen farmers need to login into the App by using either aadhaar number or PM Kisan registration number. \nOnce farmers logged in the App then he/she shall be able to do e-KYC by clicking `e-KYC` button from the App.",
-        "query_intent":"PM Kisan Registration FAQ"
+        "query_intent":"PM Kisan e-KYC FAQ"
     },
     {
         "question":"How to do e-KYC through Pradhan Mantri Kisan Samman Nidhi mobile app?",
         "response":"Farmers has to download PM Kisan mobile app from Google PlayStore from this link: https://play.google.com/store/apps/details?id=com.nic.project.pmkisan&pli=1. \n\nAlternately, they can also click on the `Download PM Kisan Mobile App` module under the `FARMERS CORNER`. \nThen farmers need to login into the App by using either aadhaar number or PM Kisan registration number. \nOnce farmers logged in the App then he/she shall be able to do e-KYC by clicking `e-KYC` button from the App.",
-        "query_intent":"PM Kisan Registration FAQ"
+        "query_intent":"PM Kisan e-KYC FAQ"
     },
     {
         "question":"Is there any validity period for e-KYC in PM Kisan?",
         "response":"Yes. Currently e-KYC in PM Kisan will be valid for only one year. Once a farmer's e-KYC is completed, it remains valid for the entire duration one year and farmer needs to do e-KYC again after completion of one year. \nHowever, farmers need to ensure that their aadhaar details are updated regularly to avoid any discrepancies or issues with their payments.",
-        "query_intent":"PM Kisan Registration FAQ"
+        "query_intent":"PM Kisan e-KYC FAQ"
     },
     {
         "question":"Is there any validity period for e-KYC in Pradhan Mantri Kisan Samman Nidhi?",
         "response":"Yes. Currently e-KYC in PM Kisan will be valid for only one year. Once a farmer's e-KYC is completed, it remains valid for the entire duration one year and farmer needs to do e-KYC again after completion of one year. \nHowever, farmers need to ensure that their aadhaar details are updated regularly to avoid any discrepancies or issues with their payments.",
-        "query_intent":"PM Kisan Registration FAQ"
+        "query_intent":"PM Kisan e-KYC FAQ"
     },
     {
         "question":"What are the different modes of e-KYC has been provided for the farmers on PM Kisan?",
         "response":"Farmer can do their e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
-        "query_intent":"PM Kisan Registration FAQ"
+        "query_intent":"PM Kisan e-KYC FAQ"
     },
     {
         "question":"What are the different modes of e-KYC has been provided for the farmers on Pradhan Mantri Kisan Samman Nidhi?",
         "response":"Farmer can do their e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
-        "query_intent":"PM Kisan Registration FAQ"
+        "query_intent":"PM Kisan e-KYC FAQ"
     },
     {
         "question":"What is a bank account aadhaar seeding?",
@@ -716,6 +756,11 @@
     },
     {
         "question":"How to check PM Kisan beneficiary status?",
+        "response":"Follow the below mentioned steps to check the PM Kisan beneficiary status: \n    1. Go to the `Know Your Status` module in the PM Kisan portal by clicking on the link https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. \n    2. Enter either your mobile number or registration number in the given box. \n    3. Type in the captcha code displayed on the screen. \n    4. Click on the `Get Data` button. \n\nYour PM Kisan Samman Nidhi status will appear on the screen. \nIt is important to note that the exact process to check your PM Kisan Samman Nidhi status may vary slightly based on your state or region. \n\nYou can also check your status by contacting your nearest agriculture department or calling the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "query_intent":"PM Kisan Status Check FAQ"
+    },
+    {
+        "question":"My PM Kisan status check not opening. What should I do?",
         "response":"Follow the below mentioned steps to check the PM Kisan beneficiary status: \n    1. Go to the `Know Your Status` module in the PM Kisan portal by clicking on the link https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. \n    2. Enter either your mobile number or registration number in the given box. \n    3. Type in the captcha code displayed on the screen. \n    4. Click on the `Get Data` button. \n\nYour PM Kisan Samman Nidhi status will appear on the screen. \nIt is important to note that the exact process to check your PM Kisan Samman Nidhi status may vary slightly based on your state or region. \n\nYou can also check your status by contacting your nearest agriculture department or calling the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"PM Kisan Status Check FAQ"
     },
