@@ -390,12 +390,22 @@
         "query_intent":"Mobile Correction Required"
     },
     {
+        "question":"Phone number correction",
+        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Mobile Correction Required"
+    },
+    {
         "question":"Mobile not correct",
         "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Mobile incorrect",
+        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Mobile Correction Required"
+    },
+    {
+        "question":"Phone number incorrect",
         "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
@@ -425,12 +435,22 @@
         "query_intent":"Mobile Correction Required"
     },
     {
+        "question":"I want to update my phone number",
+        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Mobile Correction Required"
+    },
+    {
         "question":"How can I change my mobile number?",
         "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
     {
         "question":"Where can I update my mobile number?",
+        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Mobile Correction Required"
+    },
+    {
+        "question":"Where can I update my phone number?",
         "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
@@ -460,6 +480,11 @@
         "query_intent":"Mobile Correction Required"
     },
     {
+        "question":"Can I change my phone number?",
+        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Mobile Correction Required"
+    },
+    {
         "question":"Can I update my mobile number?",
         "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
@@ -476,6 +501,16 @@
     },
     {
         "question":"Contact number incorrect",
+        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Mobile Correction Required"
+    },
+    {
+        "question":"Phone no change",
+        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Mobile Correction Required"
+    },
+    {
+        "question":"Phone number change",
         "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
@@ -500,6 +535,11 @@
         "query_intent":"Mobile Correction Required"
     },
     {
+        "question":"I want to change my phone number",
+        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Mobile Correction Required"
+    },
+    {
         "question":"I want to update my contact number",
         "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
@@ -510,7 +550,17 @@
         "query_intent":"Mobile Correction Required"
     },
     {
+        "question":"How can I change my phone number?",
+        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Mobile Correction Required"
+    },
+    {
         "question":"Where can I update my contact number?",
+        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Mobile Correction Required"
+    },
+    {
+        "question":"Where can I update my phone number?",
         "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Mobile Correction Required"
     },
