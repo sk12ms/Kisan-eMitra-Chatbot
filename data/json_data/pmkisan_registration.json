@@ -2,246 +2,251 @@
     {
         "question":"Registration rejected",
         "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"Registration rejected"
+        "query_intent":"PM Kisan Registration Rejected"
     },
     {
         "question":"Registration rejected. What to do?",
         "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"Registration rejected"
+        "query_intent":"PM Kisan Registration Rejected"
     },
     {
         "question":"Registration rejected. What should I do?",
         "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"Registration rejected"
+        "query_intent":"PM Kisan Registration Rejected"
     },
     {
         "question":"Why my Registration rejected?",
         "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"Registration rejected"
+        "query_intent":"PM Kisan Registration Rejected"
     },
     {
         "question":"Why my Registration has been rejected?",
         "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"Registration rejected"
+        "query_intent":"PM Kisan Registration Rejected"
     },
     {
         "question":"My registration rejected. What should I do?",
         "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"Registration rejected"
+        "query_intent":"PM Kisan Registration Rejected"
     },
     {
         "question":"My PM Kisan registration rejected. What should I do?",
         "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"Registration rejected"
+        "query_intent":"PM Kisan Registration Rejected"
     },
     {
         "question":"My PM Kisan benefit registration rejected. What should I do?",
         "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"Registration rejected"
+        "query_intent":"PM Kisan Registration Rejected"
     },
     {
         "question":"My PM Kisan benefit registration rejected",
         "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"Registration rejected"
+        "query_intent":"PM Kisan Registration Rejected"
     },
     {
         "question":"PM Kisan portal shows registration rejected.",
         "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"Registration rejected"
+        "query_intent":"PM Kisan Registration Rejected"
     },
     {
         "question":"PM Kisan portal shows registration rejected. What should I do?",
         "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"Registration rejected"
+        "query_intent":"PM Kisan Registration Rejected"
     },
     {
         "question":"Portal shows registration rejected.",
         "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"Registration rejected"
+        "query_intent":"PM Kisan Registration Rejected"
     },
     {
         "question":"Website shows registration rejected.",
         "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"Registration rejected"
+        "query_intent":"PM Kisan Registration Rejected"
     },
     {
         "question":"Portal shows registration rejected. What to do?",
         "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"Registration rejected"
+        "query_intent":"PM Kisan Registration Rejected"
     },
     {
         "question":"Website shows registration rejected. What to do?",
         "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"Registration rejected"
+        "query_intent":"PM Kisan Registration Rejected"
     },
     {
         "question":"How can I re-register?",
         "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"Registration rejected"
+        "query_intent":"PM Kisan Registration Rejected"
     },
     {
         "question":"How to re-register?",
         "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"Registration rejected"
+        "query_intent":"PM Kisan Registration Rejected"
     },
     {
         "question":"How to self re-register?",
         "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"Registration rejected"
+        "query_intent":"PM Kisan Registration Rejected"
     },
     {
         "question":"How can I re-register on PM Kisan portal?",
         "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"Registration rejected"
+        "query_intent":"PM Kisan Registration Rejected"
     },
     {
         "question":"How can I re-register on PM Kisan website?",
         "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"Registration rejected"
+        "query_intent":"PM Kisan Registration Rejected"
     },
     {
         "question":"I have not received any communication regarding the approval of my online application. Please update me.",
         "response":"Thanks for applying. \nPlease wait for a few days to receive any update from the PM Kisan portal. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
-        "query_intent":"Registration"
+        "query_intent":"PM Kisan Registration"
     },
     {
         "question":"The online application I submitted is still pending for approval. Can you provide an update?",
         "response":"Thanks for applying. \nPlease wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
-        "query_intent":"Registration"
+        "query_intent":"PM Kisan Registration"
     },
     {
         "question":"The approval process for my online application seems to be stuck. Can you check and resolve it?",
         "response":"I can understand your problem. \nPlease wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
-        "query_intent":"Registration"
+        "query_intent":"PM Kisan Registration"
     },
     {
         "question":"The approval for my online application is delayed. Can you expedite the process?",
         "response":"I can understand your problem. \nPlease wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
-        "query_intent":"Registration"
+        "query_intent":"PM Kisan Registration"
     },
     {
         "question":"The approval for my online application is taking longer than expected. Can you expedite it?",
         "response":"I can understand your problem. \nPlease wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
-        "query_intent":"Registration"
+        "query_intent":"PM Kisan Registration"
     },
     {
         "question":"My application has been pending approval for quite some time now. It's frustrating. Please expedite the process.",
         "response":"I can understand your problem. \nPlease wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
-        "query_intent":"Registration"
+        "query_intent":"PM Kisan Registration"
     },
     {
         "question":"Pending application approval.",
         "response":"Please wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
-        "query_intent":"Registration"
+        "query_intent":"PM Kisan Registration"
     },
     {
         "question":"The status of my online application is still showing as pending. Can you provide an update?",
         "response":"Please wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
-        "query_intent":"Registration"
+        "query_intent":"PM Kisan Registration"
     },
     {
         "question":"My online application is still pending for approval. When will it be processed?",
         "response":"Please wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
-        "query_intent":"Registration"
+        "query_intent":"PM Kisan Registration"
     },
     {
         "question":"Application is still pending approval.",
         "response":"Please wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
-        "query_intent":"Registration"
+        "query_intent":"PM Kisan Registration"
     },
     {
         "question":"My application is still pending approval. This is very inconvenient.",
         "response":"Please wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
-        "query_intent":"Registration"
+        "query_intent":"PM Kisan Registration"
     },
     {
         "question":"How to know my PM Kisan registration number?",
         "response":"You can check your registration number through `KNOW YOUR REGISTRATION NUMBER` module at https://www.pmkisan.gov.in/KnowYour_Registration.aspx.",
-        "query_intent":"Registration Number Details"
+        "query_intent":"PM Kisan Registration Number Details"
     },
     {
         "question":"How to know my PM Kisan benefit registration number?",
         "response":"You can check your registration number through `KNOW YOUR REGISTRATION NUMBER` module at https://www.pmkisan.gov.in/KnowYour_Registration.aspx.",
-        "query_intent":"Registration Number Details"
+        "query_intent":"PM Kisan Registration Number Details"
     },
     {
         "question":"How to know registration number of PM Kisan benefit?",
         "response":"You can check your registration number through `KNOW YOUR REGISTRATION NUMBER` module at https://www.pmkisan.gov.in/KnowYour_Registration.aspx.",
-        "query_intent":"Registration Number Details"
+        "query_intent":"PM Kisan Registration Number Details"
     },
     {
         "question":"How to know registration number of PM Kisan?",
         "response":"You can check your registration number through `KNOW YOUR REGISTRATION NUMBER` module at https://www.pmkisan.gov.in/KnowYour_Registration.aspx.",
-        "query_intent":"Registration Number Details"
+        "query_intent":"PM Kisan Registration Number Details"
     },
     {
         "question":"How to know registration number of PM Kisan Samman Nidhi?",
         "response":"You can check your registration number through `KNOW YOUR REGISTRATION NUMBER` module at https://www.pmkisan.gov.in/KnowYour_Registration.aspx.",
-        "query_intent":"Registration Number Details"
+        "query_intent":"PM Kisan Registration Number Details"
     },
     {
         "question":"Where can I check my PM Kisan registration number?",
         "response":"You can check your registration number through `KNOW YOUR REGISTRATION NUMBER` module at https://www.pmkisan.gov.in/KnowYour_Registration.aspx.",
-        "query_intent":"Registration Number Details"
+        "query_intent":"PM Kisan Registration Number Details"
     },
     {
         "question":"Where can I check my PM Kisan benefit registration number?",
         "response":"You can check your registration number through `KNOW YOUR REGISTRATION NUMBER` module at https://www.pmkisan.gov.in/KnowYour_Registration.aspx.",
-        "query_intent":"Registration Number Details"
+        "query_intent":"PM Kisan Registration Number Details"
     },
     {
         "question":"Where can I check registration number of PM Kisan benefit?",
         "response":"You can check your registration number through `KNOW YOUR REGISTRATION NUMBER` module at https://www.pmkisan.gov.in/KnowYour_Registration.aspx.",
-        "query_intent":"Registration Number Details"
+        "query_intent":"PM Kisan Registration Number Details"
     },
     {
         "question":"Where can I check registration number of PM Kisan?",
         "response":"You can check your registration number through `KNOW YOUR REGISTRATION NUMBER` module at https://www.pmkisan.gov.in/KnowYour_Registration.aspx.",
-        "query_intent":"Registration Number Details"
+        "query_intent":"PM Kisan Registration Number Details"
     },
     {
         "question":"Where can I check registration number of PM Kisan Samman Nidhi?",
         "response":"You can check your registration number through `KNOW YOUR REGISTRATION NUMBER` module at https://www.pmkisan.gov.in/KnowYour_Registration.aspx.",
-        "query_intent":"Registration Number Details"
+        "query_intent":"PM Kisan Registration Number Details"
     },
     {
         "question":"Check my PM Kisan registration number?",
         "response":"You can check your registration number through `KNOW YOUR REGISTRATION NUMBER` module at https://www.pmkisan.gov.in/KnowYour_Registration.aspx.",
-        "query_intent":"Registration Number Details"
+        "query_intent":"PM Kisan Registration Number Details"
     },
     {
         "question":"Check my PM Kisan benefit registration number?",
         "response":"You can check your registration number through `KNOW YOUR REGISTRATION NUMBER` module at https://www.pmkisan.gov.in/KnowYour_Registration.aspx.",
-        "query_intent":"Registration Number Details"
+        "query_intent":"PM Kisan Registration Number Details"
     },
     {
         "question":"Check registration number of PM Kisan benefit?",
         "response":"You can check your registration number through `KNOW YOUR REGISTRATION NUMBER` module at https://www.pmkisan.gov.in/KnowYour_Registration.aspx.",
-        "query_intent":"Registration Number Details"
+        "query_intent":"PM Kisan Registration Number Details"
     },
     {
         "question":"Check registration number of PM Kisan?",
         "response":"You can check your registration number through `KNOW YOUR REGISTRATION NUMBER` module at https://www.pmkisan.gov.in/KnowYour_Registration.aspx.",
-        "query_intent":"Registration Number Details"
+        "query_intent":"PM Kisan Registration Number Details"
     },
     {
         "question":"Check registration number of PM Kisan Samman Nidhi?",
         "response":"You can check your registration number through `KNOW YOUR REGISTRATION NUMBER` module at https://www.pmkisan.gov.in/KnowYour_Registration.aspx.",
-        "query_intent":"Registration Number Details"
+        "query_intent":"PM Kisan Registration Number Details"
     },
     {
         "question":"I can't find my registration number of PM Kisan Samman Nidhi",
         "response":"You can check your registration number through `KNOW YOUR REGISTRATION NUMBER` module at https://www.pmkisan.gov.in/KnowYour_Registration.aspx.",
-        "query_intent":"Registration Number Details"
+        "query_intent":"PM Kisan Registration Number Details"
     },
     {
         "question":"I can't find my registration number of PM Kisan",
         "response":"You can check your registration number through `KNOW YOUR REGISTRATION NUMBER` module at https://www.pmkisan.gov.in/KnowYour_Registration.aspx.",
-        "query_intent":"Registration Number Details"
+        "query_intent":"PM Kisan Registration Number Details"
     },
     {
         "question":"Can't find my registration number of PM Kisan",
         "response":"You can check your registration number through `KNOW YOUR REGISTRATION NUMBER` module at https://www.pmkisan.gov.in/KnowYour_Registration.aspx.",
-        "query_intent":"Registration Number Details"
+        "query_intent":"PM Kisan Registration Number Details"
+    },
+    {
+        "question":"Where is your registration number for PM Samman Nidhi?",
+        "response":"You can check your registration number through `KNOW YOUR REGISTRATION NUMBER` module at https://www.pmkisan.gov.in/KnowYour_Registration.aspx.",
+        "query_intent":"PM Kisan Registration Number Details"
     }
 ]

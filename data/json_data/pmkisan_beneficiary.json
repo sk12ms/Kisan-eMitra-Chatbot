@@ -193,5 +193,10 @@
         "question":"Why my name is not available in the list of beneficiaries in PM Kisan?",
         "response":"The beneficiary lists would be displayed at Panchayats to ensure greater transparency and information. Further, States/UTs would notify the sanction of benefit to the beneficiary through system generated SMS. They can check the beneficiary list through `Beneficiary List` module at https://pmkisan.gov.in/Rpt_BeneficiaryStatus_pub.aspx. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 5)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf).",
         "query_intent":"PM Kisan Beneficiary Details Check FAQ"
+    },
+    {
+        "question":"How do I know my name is not on the list of PM Kisan?",
+        "response":"The beneficiary lists would be displayed at Panchayats to ensure greater transparency and information. Further, States/UTs would notify the sanction of benefit to the beneficiary through system generated SMS. They can check the beneficiary list through `Beneficiary List` module at https://pmkisan.gov.in/Rpt_BeneficiaryStatus_pub.aspx. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 5)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf).",
+        "query_intent":"PM Kisan Beneficiary Details Check FAQ"
     }
 ]

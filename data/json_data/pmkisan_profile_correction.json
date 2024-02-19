@@ -1,5 +1,25 @@
 [
     {
+        "question":"After entering aadhar details next page not opening",
+        "response":"Sorry for the inconvenience you are facing in updating your aadhar details. \nPlease try again by updating your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Aadhar Details Correction Required"
+    },
+    {
+        "question":"After fill the aadhar card details personal details page not open",
+        "response":"Sorry for the inconvenience you are facing in updating your aadhar details. \nPlease try again by updating your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Aadhar Details Correction Required"
+    },
+    {
+        "question":"After entering aadhar details personal details not showing",
+        "response":"Sorry for the inconvenience you are facing in updating your aadhar details. \nPlease try again by updating your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx. \nKindly note that the updation of details takes some time. Please check after some time.",
+        "query_intent":"Aadhar Details Correction Required"
+    },
+    {
+        "question":"After entering aadhar details next page not opening",
+        "response":"Sorry for the inconvenience you are facing in updating your aadhar details. \nPlease try again by updating your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Aadhar Details Correction Required"
+    },
+    {
         "question":"I have been trying to correct my Aadhar details on the portal but it's not getting updated. This needs to be sorted out soon.",
         "response":"Sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Aadhar Details Correction Required"
@@ -43,6 +63,21 @@
         "question":"I am facing issues with the Aadhaar correction process. Can you guide me through it?",
         "response":"Sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"Aadhar Details Correction Required"
+    },
+    {
+        "question":"I am facing difficulty in this Aadhaar issue while doing a new registration. What will I do?",
+        "response":"Sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"Aadhar Details Correction Required"
+    },
+    {
+        "question":"Please let me know how I can correct my aadhaar number?",
+        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent":"Name Correction Required"
+    },
+    {
+        "question":"Please tell me how do I update my aadhaar?",
+        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent":"Name Correction Required"
     },
     {
         "question":"Update name as per aadhar",

@@ -1,5 +1,10 @@
 [
     {
+        "question":"Please cancel my account",
+        "response":"You can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
+        "query_intent":"Surrender"
+    },
+    {
         "question":"Voluntary surrender",
         "response":"You can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
         "query_intent":"Surrender"
@@ -85,34 +90,19 @@
         "query_intent":"Surrender"
     },
     {
-        "question":"Farmer dead, close account",
-        "response":"You can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
-        "query_intent":"Surrender, Account Holder Expired"
-    },
-    {
-        "question":"Farmer dead, terminate account",
-        "response":"You can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
-        "query_intent":"Surrender, Account Holder Expired"
-    },
-    {
         "question":"Close account",
-        "response":"You can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
+        "response":"You can close your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
+        "query_intent":"Surrender"
+    },
+    {
+        "question":"How to close my PM Kisan account?",
+        "response":"You can close your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
         "query_intent":"Surrender"
     },
     {
         "question":"Terminate account",
-        "response":"You can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
+        "response":"You can terminate your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
         "query_intent":"Surrender"
-    },
-    {
-        "question":"Beneficiary became dead, close the account",
-        "response":"You are requested to kindly visit the officer at <<Office Address>> with death certificate of the deceased beneficiary and request the officer to close the account of the beneficiary. Alternatively, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
-        "query_intent":"Surrender, Account Holder Expired"
-    },
-    {
-        "question":"Beneficiary became dead, terminate the account",
-        "response":"You are requested to kindly visit the officer at <<Office Address>> with death certificate of the deceased beneficiary and request the officer to close the account of the beneficiary. Alternatively, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
-        "query_intent":"Surrender, Account Holder Expired"
     },
     {
         "question":"Benefit surrendered",
@@ -138,5 +128,55 @@
         "question":"PM Kisan website show benefit surrendered. What to do?",
         "response":"Your payment has been stopped as you have surrendered your benefit.",
         "query_intent":"Surrender"
+    },
+    {
+        "question":"Beneficiary became dead, close the account",
+        "response":"You are requested to kindly visit the officer at <<Office Address>> with death certificate of the deceased beneficiary and request the officer to close the account of the beneficiary. Alternatively, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
+        "query_intent":"Surrender, Account Holder Expired"
+    },
+    {
+        "question":"Farmer dead, close account",
+        "response":"You can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
+        "query_intent":"Surrender, Account Holder Expired"
+    },
+    {
+        "question":"Farmer dead, terminate account",
+        "response":"You can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
+        "query_intent":"Surrender, Account Holder Expired"
+    },
+    {
+        "question":"Beneficiary became dead, terminate the account",
+        "response":"You are requested to kindly visit the officer at <<Office Address>> with death certificate of the deceased beneficiary and request the officer to close the account of the beneficiary. Alternatively, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
+        "query_intent":"Surrender, Account Holder Expired"
+    },
+    {
+        "question":"What to do if the beneficiary dies?",
+        "response":"You are requested to kindly visit the officer at <<Office Address>> with death certificate of the deceased beneficiary and request the officer to close the account of the beneficiary. Alternatively, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
+        "query_intent":"Surrender, Account Holder Expired"
+    },
+    {
+        "question":"What to do after a farmer's death?",
+        "response":"You are requested to kindly visit the officer at <<Office Address>> with death certificate of the deceased beneficiary and request the officer to close the account of the beneficiary. Alternatively, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
+        "query_intent":"Surrender, Account Holder Expired"
+    },
+    {
+        "question":"What to do after beneficiary death?",
+        "response":"You are requested to kindly visit the officer at <<Office Address>> with death certificate of the deceased beneficiary and request the officer to close the account of the beneficiary. Alternatively, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
+        "query_intent":"Surrender, Account Holder Expired"
+    },
+    {
+        "question":"How to stop funds after you die?",
+        "response":"You are requested to kindly visit the officer at <<Office Address>> with death certificate of the deceased beneficiary and request the officer to close the account of the beneficiary. Alternatively, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
+        "query_intent":"Surrender, Account Holder Expired"
+    },
+    {
+        "question":"How to remove your name from the scheme if the farmer dies?",
+        "response":"You are requested to kindly visit the officer at <<Office Address>> with death certificate of the deceased beneficiary and request the officer to close the account of the beneficiary. Alternatively, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
+        "query_intent":"Surrender, Account Holder Expired"
+    },
+    {
+        "question":"How to update the farmers death?",
+        "response":"You are requested to kindly visit the officer at <<Office Address>> with death certificate of the deceased beneficiary and request the officer to close the account of the beneficiary. Alternatively, you can surrender your PM Kisan benefit through `Voluntary Surrender of PM Kisan Benefits` module at https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx.",
+        "query_intent":"Surrender, Account Holder Expired"
     }
 ]

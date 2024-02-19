@@ -1,0 +1,22 @@
+[
+    {
+        "question":"Unable to login with aadhar no",
+        "response":"Sorry for the inconvenience you are facing with login using aadhar number. Please try after some time.",
+        "query_intent":"Login Issue"
+    },
+    {
+        "question":"Unable to login with aadhar number",
+        "response":"Sorry for the inconvenience you are facing with login using aadhar number. Please try after some time.",
+        "query_intent":"Login Issue"
+    },
+    {
+        "question":"Unable to log in with aadhar no",
+        "response":"Sorry for the inconvenience you are facing with login using aadhar number. Please try after some time.",
+        "query_intent":"Login Issue"
+    },
+    {
+        "question":"Unable to log in with aadhar number",
+        "response":"Sorry for the inconvenience you are facing with login using aadhar number. Please try after some time.",
+        "query_intent":"Login Issue"
+    }
+]
