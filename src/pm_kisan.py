@@ -14,7 +14,7 @@ warnings.filterwarnings("ignore")
 
 
 class PM_KISAN:
-    def __init__(self, user_id):
+    def __init__(self, user_id=constants_utils.USER_ID):
         # Instantiate FARMER_PROFILE class object
         self.farmer_profile_obj = farmer_profile_utils.FARMER_PROFILE()
         # Instantiate langchain_utils class object
@@ -186,7 +186,13 @@ class PM_KISAN:
             query_intent = self.langchain_utils_obj.detect_query_intent(query)
         
         # Prepare the JSON line for logging query and it's intent
-        query_intent_json = {"user_id": user_id, "query": query, "query_intent": query_intent, "language": language}
+        query_intent_json = {
+            "user_id": user_id,
+            "query": query,
+            "query_intent": query_intent,
+            "language": language,
+            "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S.%s")
+        }
         with open(api_log_filename, 'a') as outfile:
             json.dump(query_intent_json, outfile)
             outfile.write("\n")
@@ -212,7 +218,6 @@ class PM_KISAN:
             query_intent = similar_query[0][0].metadata["query_intent"]
             # Append greeting prefix
             if query_intent not in ["convo_starter"]:
-                # response = f"Dear <<Beneficiary Name>>, {response}"
                 response = f"Dear Beneficiary, {response}"
         
         # Handle query to ask follow up questions
@@ -223,7 +228,7 @@ class PM_KISAN:
         return query_intent, response
 
 
-    def get_bot_response(self, user_id, history, language):
+    def get_bot_response(self, user_id, session_id, history, language):
         """
             Get response from the chatbot for the user asked query in the selected language
         """
@@ -244,6 +249,7 @@ class PM_KISAN:
                 query = self.get_indic_google_translate(text=query, source_language=language, target_language="English")
                 logger.info(f"Query translated to English is: {query}")
             
+            # Detect query intent and get the response
             if constants_utils.RESPONSE_GENERATION_METHOD == "vector_store":
                 # Find similar query
                 query_intent, response = self.get_response_from_vector_store(query=query)
@@ -258,7 +264,15 @@ class PM_KISAN:
             response = self.post_process_response(response)
         
         # Prepare the JSON line for logging query, it's intent, and response
-        query_intent_response_json = {"user_id": user_id, "query": query, "query_intent": query_intent, "language": language, "response": response}
+        query_intent_response_json = {
+            "user_id": user_id,
+            "session_id": session_id,
+            "query": query,
+            "query_intent": query_intent,
+            "language": language,
+            "response": response,
+            "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S.%s")
+        }
         with open(api_log_filename, 'a') as outfile:
             json.dump(query_intent_response_json, outfile)
             outfile.write("\n")

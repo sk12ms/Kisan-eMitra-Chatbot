@@ -1,4 +1,5 @@
 import os
+import random
 
 # Root directory
 root_dir = os.getcwd()
@@ -30,6 +31,10 @@ golden_dataset_filename = "Golden_records_grievances_Updated_19th-June.xlsx"
 # Grievance report dataset
 grievance_report_filename = "05-31-2023-09:49:25::Grievance_Report.csv"
 
+# user_id to fetch the dummy user profile from DB dataset
+USER_ID = random.choice([19877818, 77536629, 27918510, 46572514, 29123085, 7939825, 26119179, 913112, 7533641, 19801917])
+# Dummy session_id for internal demo app. Actual session_id gets passed when the official chatbot calls our API.
+SESSION_ID = random.randint(1, 10000)
 
 
 ######## LLM Model #########

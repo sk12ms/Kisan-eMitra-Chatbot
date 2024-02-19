@@ -40,7 +40,7 @@ class DomState:
 
     
     def get_bot_response(self, history, language):
-        response = self.pm_kisan_obj.get_bot_response(user_id=self.user_id, history=history, language=language)
+        response = self.pm_kisan_obj.get_bot_response(user_id=self.user_id, session_id=constants_utils.SESSION_ID, history=history, language=language)
 
         history[-1][1] = ""
         # Stream response like ChatGPT
@@ -57,7 +57,7 @@ class DomState:
             language
         )
         
-        response = self.pm_kisan_obj.get_bot_response(user_id=self.user_id, history=history, language=language)
+        response = self.pm_kisan_obj.get_bot_response(user_id=self.user_id, session_id=constants_utils.SESSION_ID, history=history, language=language)
 
         history[-1][1] = ""
         # Stream response like ChatGPT
