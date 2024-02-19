@@ -147,22 +147,22 @@
     {
         "question":"How many times the benefit will be given in a year?",
         "response":"Under the PM Kisan scheme all landholding farmers' families shall be provided the financial benefit of Rs.6000/- per annum per family payable in three equal installments of Rs.200O/- each, every four months. The period of 1st installment under the scheme is from 01-12-2O18 to 31-03-2019, that of 2nd installment from 01-04-2019 to 31-07-2019, 3rd installment from 01-08-2019 to 30-11-2019, and so on. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 2)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"How many times the benefit will be given in a year under PM Kisan?",
         "response":"Under the PM Kisan scheme all landholding farmers' families shall be provided the financial benefit of Rs.6000/- per annum per family payable in three equal installments of Rs.200O/- each, every four months. The period of 1st installment under the scheme is from 01-12-2O18 to 31-03-2019, that of 2nd installment from 01-04-2019 to 31-07-2019, 3rd installment from 01-08-2019 to 30-11-2019, and so on. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 2)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"How many times the benefit will be given in a year under Pradhan Mantri Kisan Samman Nidhi?",
         "response":"Under the PM Kisan scheme all landholding farmers' families shall be provided the financial benefit of Rs.6000/- per annum per family payable in three equal installments of Rs.200O/- each, every four months. The period of 1st installment under the scheme is from 01-12-2O18 to 31-03-2019, that of 2nd installment from 01-04-2019 to 31-07-2019, 3rd installment from 01-08-2019 to 30-11-2019, and so on. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 2)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"Are the scheme's benefits admissible to only Small & Marginal Farmers' (SMF) families?",
         "response":"No. In the beginning when the PM Kisan scheme was launched on 24th February 2019, its benefits were admissible only to Small & Marginal Farmers' (SMF) families with combined landholding up to 2 hectares. The scheme was later on revised w.e.f. 01006-2019 and extended to all farmer families irrespective of the size of their landholdings. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"Who are not eligible to get benefits under the scheme?",
@@ -242,52 +242,52 @@
     {
         "question":"What will happen if the beneficiary gives incorrect declaration for the implementation of the scheme?",
         "response":"In case of incorrect declaration the beneficiary shall be liable for recovery of transferred financial benefit and other penal actions as per law. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 3)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"My application is rejected for not a land owner as on 01.02.2019? What to do?",
         "response":"The cut-off date for determination of eligibility of beneficiaries under the scheme shall be 01-02-2019, provided the individual must have land holding before 01-02-2019, and no changes thereafter shall be considered for eligibility of benefit under the scheme for the next 5 years except the transfer of land on succession in case of death of landholder. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 3)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"My application is rejected for not a land owner as on 01-02-2019? What to do?",
         "response":"The cut-off date for determination of eligibility of beneficiaries under the scheme shall be 01-02-2019, provided the individual must have land holding before 01-02-2019, and no changes thereafter shall be considered for eligibility of benefit under the scheme for the next 5 years except the transfer of land on succession in case of death of landholder. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 3)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"Is it possible to apply with the land record of 2021?",
         "response":"The cut-off date for determination of eligibility of beneficiaries under the scheme shall be 01-02-2019, provided the individual must have land holding before 01-02-2019, and no changes thereafter shall be considered for eligibility of benefit under the scheme for the next 5 years except the transfer of land on succession in case of death of landholder. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 3)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"What is the cut-off date for determination of eligibility of beneficiaries under the scheme?",
         "response":"The cut-off date for determination of eligibility of beneficiaries under the scheme shall be 01-02-2019, provided the individual must have land holding before 01-02-2019, and no changes thereafter shall be considered for eligibility of benefit under the scheme for the next 5 years except the transfer of land on succession in case of death of landholder. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 3)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"What is the cut-off date for determination of eligibility of beneficiaries under the PM Kisan scheme?",
         "response":"The cut-off date for determination of eligibility of beneficiaries under the scheme shall be 01-02-2019, provided the individual must have land holding before 01-02-2019, and no changes thereafter shall be considered for eligibility of benefit under the scheme for the next 5 years except the transfer of land on succession in case of death of landholder. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 3)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"What is the cut-off date for determination of eligibility of beneficiaries under the Pradhan Mantri Kisan Samman Nidhi scheme?",
         "response":"The cut-off date for determination of eligibility of beneficiaries under the scheme shall be 01-02-2019, provided the individual must have land holding before 01-02-2019, and no changes thereafter shall be considered for eligibility of benefit under the scheme for the next 5 years except the transfer of land on succession in case of death of landholder. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 3)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":" What is the cut-off date for 'minor' children becoming 'major' under the scheme?",
         "response":"The cut-off date for 'minor' children becoming 'major' is 01-02-2019. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 7)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":" What is the cut-off date for 'minor' children becoming 'major' under the PM Kisan scheme?",
         "response":"The cut-off date for 'minor' children becoming 'major' is 01-02-2019. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 7)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":" What is the cut-off date for 'minor' children becoming 'major' under the Pradhan Mantri Kisan Samman Nidhi scheme?",
         "response":"The cut-off date for 'minor' children becoming 'major' is 01-02-2019. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 7)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"Whether the scheme benefits will be allowed in cases where the transfer of ownership of cultivable land takes place on account of succession due to death of the landowner?",
@@ -302,17 +302,17 @@
     {
         "question":"What is the definition of 'family' under the scheme?",
         "response":"A landholder farmer's family is defined as a family comprising of husband, wife and minor children who own cultivable land as per the land records of the concerned State/UT. The existing land-ownership system will be used for identification of beneficiaries for calculation of benefit. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 4)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"What is the definition of 'family' under the PM Kisan scheme?",
         "response":"A landholder farmer's family is defined as a family comprising of husband, wife and minor children who own cultivable land as per the land records of the concerned State/UT. The existing land-ownership system will be used for identification of beneficiaries for calculation of benefit. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 4)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"What is the definition of 'family' under the Pradhan Mantri Kisan Samman Nidhi scheme?",
         "response":"A landholder farmer's family is defined as a family comprising of husband, wife and minor children who own cultivable land as per the land records of the concerned State/UT. The existing land-ownership system will be used for identification of beneficiaries for calculation of benefit. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 4)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"Is any person / farmer who is not having land holding in his / her own name, but is cultivating land owned by his / her father / forefathers is eligible to get benefit under the scheme?",
@@ -332,42 +332,42 @@
     {
         "question":"How the beneficiaries under the scheme will be identified and shortlisted for payment of intended benefit?",
         "response":"The responsibility of identifying the eligible farmers' families for benefit under the scheme is entirely of the State/UT governments. The prevailing land-ownership system/record of land in different States/Union Territories will be used to identify the intended beneficiaries for transfer of scheme benefits. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 4)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"How the beneficiaries under the PM Kisan scheme will be identified and shortlisted for payment of intended benefit?",
         "response":"The responsibility of identifying the eligible farmers' families for benefit under the scheme is entirely of the State/UT governments. The prevailing land-ownership system/record of land in different States/Union Territories will be used to identify the intended beneficiaries for transfer of scheme benefits. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 4)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"How the beneficiaries under the Pradhan Mantri Kisan Samman Nidhi scheme will be identified and shortlisted for payment of intended benefit?",
         "response":"The responsibility of identifying the eligible farmers' families for benefit under the scheme is entirely of the State/UT governments. The prevailing land-ownership system/record of land in different States/Union Territories will be used to identify the intended beneficiaries for transfer of scheme benefits. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 4)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"What is the mandatory information required to be submitted on PM Kisan portal for the transfer of benefits?",
         "response":"The following information and documents are required to be furnished by the farmers for enrollment under PM Kisan scheme: \n    1. Name, Age, Gender and Category (SC/ST). \n    2. Aadhaar Number [except in case of farmers in the States of Assam, Meghalaya, and J&K (now UTs of J&K and Laddakh), where aadhaar number has not been issued to most of the citizens, and therefore these states have been exempted from the requirement till 31st March, 2020. In these States/UTs, aadhaar number shall be collected for those beneficiaries where it is available and for others alternate prescribed documents can be collected for identity verification purposes by the States/UT governments, like Aadhaar Enrollment Number and / or any other prescribed documents for purposes of the identification such as Driving Licence, Voters' ID Card, NREGA Job Card, or any other identification documents issued by Central/State/UT governments or their authoritres, etc.). \n    3. Bank account number and IFSC Code. \n    4. Mobile number - though it is not mandatory but it is advised that when available it may be provided so that the information related to transfer of benefit can be communicated. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 4-5)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"In case of landholding owned by family members are spread across different revenue records in the same or different villages, districts, states, how the benefit will be transferred to the family?",
         "response":"In such cases the farmer's family will be entitled to get the benefit at one place only. The State Nodal Officers (SNOs) will ensure that no duplicate payments are released to any family. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 6)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"If there are multiple farmers' families whose names are recorded on a single landholding whether each farmer's family is eligible to get benefit of the scheme? If so, what is the quantum of minimum financial benefit that such families will get under the scheme?",
         "response":"Each of such farmer family would be separately eligible for the benefit under the scheme upto the extent of Rs. 6000/- provided they are otherwise eligible as per scheme guidelines. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 6)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"Will be monetary benefit under the scheme be directly credited into beneficiary accounts?",
         "response":"The benefits will be directly credited into aadhaar seeded bank accounts of beneficiaries. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 6)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"Can States/UTs provide certified lists of beneficiaries on the PM Kisan portal in phases or in batches as and when they are finalized?",
         "response":"Yes. States/UTs can provide list of eligible beneficiaries as and when they are finalized based on the eligibility criteria in batches/phrases. The benefits will be released on regular basis based on the approved list provided by the States/UTs. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 6-7)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"Whether farmers in villages situated in urban areas are eligible for the benefit of the scheme?",
@@ -382,22 +382,22 @@
     {
         "question":"What is the prescribed mechanism for validation of information / declaration furnished by the beneficiaries?",
         "response":"The State/UT governments are free to decide about the appropriate mechanism / authority for validation of information / declaration furnished by the beneficiary. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 7)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"Whether farmers may avail the benefit of the scheme against agricultural land being used for non-agricultural purposes?",
         "response":"No. Agricultural land being used for non-agricultural purposes will not be covered for benefit under the scheme. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 7)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"What is the procedure of release of installments to the beneficiaries?",
         "response":"Below is the procedure to release the installments to the beneficiaries: \n\n    1. An exclusive web-portal, namely, https://pmkisan.gov.in has been created for uploading of beneficiaries' data by the State/UT governments. \n    2. The eligible farmers may apply with the village Patwaris, revenue officials or other designated officers / agencies and submit their required details to them. \n    3. Nodal Officers appointed by State/UT governments at Block / Taluk / District level process the data and transfer them to State Nodal Officers (SNOs). \n    4. State Nodal Officers (SNOs) finally authenticate the data and upload them in batches from time-to-time on the portal. \n    5. The data of beneficiaries uploaded by the State Nodal Officers (SNOs) passes through a multi-level verification by the National Informatics Centre (NIC), the Public Finance Management System (PFMS) and the banks. \n    6. Based on the verified / validated data the SNOs sign the Request For Transfer (RFT) of fund containing the total number of beneficiaries contained in a particular batch and total amount of fund to be transferred for that batch, and upload it on the portal. \n    7. Based on the RFT, the PFMS issues a Fund Transfer Order (FTO). \n    8. Based on the FTO, the Department of Agriculture, Cooperation & Farmers Welfare issues the sanction order for the amount mentioned in the FTO. \n    9. The amount is transferred to the bank accounts of the beneficiaries, held in destination banks, through the accredited bank of Department and the sponsoring bank of the State/UT governments, using the PFMS portal. The destination bank can be a Schedule Bank, Post Office, Rural Bank, Cooperative Bank, or any other Financial Institution. The entire banking transaction is managed and monitored by the National Payment Corporation of India (NPCI). \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 7-8)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"If a farmer registered under the scheme does not receive any installment in any 4 monthly period for any reason, whether he / she will be able to receive the same later on?",
         "response":"Yes. The beneficiaries whose names are uploaded on PM Kisan portal by the concerned State/UT governments in a particular 4 monthly period, shall be entitled to receive the benefit for that period with effect from that 4 monthly period itself. If they do not receive the payment of installment pertaining to that 4 monthly period and subsequent installments for any reason, except due to rejection for falling within the exclusion criteria, they are entitled to receive the benefits of all the due installments as and when the cause of delay is removed / resolved. \n\nFor example, if an eligible farmer's name has been uploaded on the PM Kisan portal by the State/UT government during the 4 monthly period of December, 2018 - March, 2019, he/she is entitled to get the installment pertaining to December, 2018 - March, 2019 period, and also all subsequent installments. \n\nFurther, if the eligible farmer's name is uploaded on the PM Kisan portal during the 4 monthly period of April-July, 2019, he/she is entitled to get the installment pertarning to April-July, 2019 period and also all subsequent installments. \n\nMany beneficiaries, who have received installments pertaining to December, 2018 - March, 2019 period and April-July, 2019 period were not able to receive the installment pertaining to August-November, 2019 period. The reason for this delay was the mandatory requirement of release of all installments pertaining to the 4 monthly period August-November, 2019 and onwards only on the basis of aadhaar seeded data of beneficiaries. This work of Aadhaar seeding of data of beneficiaries had not been completed by many State/UT governments. Therefore, the central government relaxed this mandatory requirement till 30th November, 2019. \n\nThe State/UT governments are required to complete the work of aadhaar seeding of 100% beneficiaries by 30th November, 2019, so that the beneficiaries are able to receive the installment pertaining to the 4 monthly period of December, 2019 - March, 2020, and all subsequent installments. Beneficiaries in the states of Assam, Meghalaya, and J&K (now UTs of J&K and Laddakh) have been exempted from all aadhaar related requirements till 31st March, 2020, by which time these states are also required to complete the process of aadhaar enrollment of all eligible farmers as well as aadhaar seeding of their data under this scheme. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 8-9)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"Can farmers apply for PM Kisan online?",
@@ -492,7 +492,7 @@
     {
         "question":"How will the beneficiaries under the scheme be identified and shortlisted for payment of the intended benefit?",
         "response":"The responsibility of identifying the eligible farmers' families for benefit under the scheme is entirely of the State/UT Governments. The prevailing land-ownership system/record of land in different States/Union Territories will be used to identify the intended beneficiaries for transfer of scheme benefits.",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"How can I self-register through the PM Kisan mobile app?",
@@ -502,7 +502,7 @@
     {
         "question":"How can I download the PM Kisan mobile app?",
         "response":"You can click on the `Download PM Kisan Mobile App` button on the PM Kisan homepage https://pmkisan.gov.in/. \nOr you can download the PM Kisan mobile app from Google PlayStore from this link: https://play.google.com/store/apps/details?id=com.nic.project.pmkisan&pli=1.",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"What documents are required for self-registration in PM Kisan?",
@@ -767,7 +767,7 @@
     {
         "question":"What is the remedy available for eligible beneficiary if his/her name is not included in the list of beneficiaries?",
         "response":"All such farmer families whose names are not included in the list of beneficiaries can approach the District Level Grievance Redressal Monitoring Committee in their districts for inclusion of their names in the beneficiary list. \n\nFurther, the Government has created an exclusive `FARMERS CORNER` in the PM Kisan web-portal https://pmkisan.gov.in giving the following facilities to the farmers through three separate options / links: \n1. *New Farmer's Registration* - Through this link, the farmers can submit their details online. The online form has certain mandatory fields as well self-declaration regarding the eligibility. Once the form is filled in and submitted successfully by the farmer, the same is forwarded by an automated process to the State Nodal Officer (SNO) for verification. The SNO verifies the details filled in by the farmer and uploads the verified data on the PM Kisan portal. Thereafter the data is processed through an established system for payment. \n2. *Edit Aadhaar details* - Through this link the farmer can edit his/ her name himself / herself as per details in the aadhaar card. The edited name then gets updated after authentication through the system. \n3. *Beneficiary Status* - Through this link, by quoting their aadhaar number or bank account number or the registered mobile number, the beneficiaries can themselves ascertain the status of payment of their installments. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 5)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent":"PM Kisan FAQ"
+        "query_intent":"PM Kisan Scheme FAQ"
     },
     {
         "question":"How to check the status of Self Registered farmers in PM Kisan portal?",
