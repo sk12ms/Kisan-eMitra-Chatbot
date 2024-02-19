@@ -190,7 +190,8 @@ class PM_KISAN:
             "user_id": user_id,
             "query": query,
             "query_intent": query_intent,
-            "language": language
+            "language": language,
+            "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S.%s")
         }
         with open(api_log_filename, 'a') as outfile:
             json.dump(query_intent_json, outfile)
@@ -269,7 +270,8 @@ class PM_KISAN:
             "query": query,
             "query_intent": query_intent,
             "language": language,
-            "response": response
+            "response": response,
+            "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S.%s")
         }
         with open(api_log_filename, 'a') as outfile:
             json.dump(query_intent_response_json, outfile)
