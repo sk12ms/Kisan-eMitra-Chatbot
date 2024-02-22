@@ -1,0 +1,12 @@
+[
+    {
+        "question":"While pressing aadhar number and captcha it shows record not found",
+        "response":"There is no PM Kisan beneficiary account found for the details provided. \n\nTo register for PM Kisan benefit follow the below steps: \n    1. Go to the official PM Kisan website at https://pmkisan.gov.in/ \n    2. Click on the `New Farmer Registration` option on the homepage \n    3. On the next page, enter your aadhaar number, Mobile number, and select State, click on `Get OTP` \n    4. If your aadhaar details are correct and verified from UIDAI and e-KYC response received, you will be taken to the registration page with pre-filled information received from UIDAI as e-KYC response. \n\nFill in the required details, such as your category and, land details, apart from pre-filled information. \nAfter filling in all the details, click on the `Save` button to complete the registration process. \n\nIf you face any issues with the registration, kindly contact your nearest Common Service Center (CSC) for further assistance.",
+        "query_intent":"PM Kisan Records Not Found"
+    },
+    {
+        "question":"While iam updating aadhar details also it shows records not found or corrected",
+        "response":"There is no PM Kisan beneficiary account found for the details provided. \n\nTo register for PM Kisan benefit follow the below steps: \n    1. Go to the official PM Kisan website at https://pmkisan.gov.in/ \n    2. Click on the `New Farmer Registration` option on the homepage \n    3. On the next page, enter your aadhaar number, Mobile number, and select State, click on `Get OTP` \n    4. If your aadhaar details are correct and verified from UIDAI and e-KYC response received, you will be taken to the registration page with pre-filled information received from UIDAI as e-KYC response. \n\nFill in the required details, such as your category and, land details, apart from pre-filled information. \nAfter filling in all the details, click on the `Save` button to complete the registration process. \n\nIf you face any issues with the registration, kindly contact your nearest Common Service Center (CSC) for further assistance.",
+        "query_intent":"PM Kisan Records Not Found"
+    }
+]

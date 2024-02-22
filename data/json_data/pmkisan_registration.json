@@ -248,5 +248,15 @@
         "question":"Where is your registration number for PM Samman Nidhi?",
         "response":"You can check your registration number through `KNOW YOUR REGISTRATION NUMBER` module at https://www.pmkisan.gov.in/KnowYour_Registration.aspx.",
         "query_intent":"PM Kisan Registration Number Details"
+    },
+    {
+        "question":"My registration date is 16/7/2020 but now my registration date looks different",
+        "response":"Kindly re-register through the `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent":"PM Kisan Registration Issue"
+    },
+    {
+        "question":"I am not able to check my registration status. There is an error.",
+        "response":"Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
+        "query_intent":"PM Kisan Registration Issue"
     }
 ]
