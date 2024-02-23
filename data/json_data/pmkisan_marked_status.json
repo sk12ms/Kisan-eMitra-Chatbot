@@ -2,316 +2,316 @@
     {
         "question":"Marked as ineligible",
         "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as ineligible"
+        "query_intent":"Marked as Ineligible"
     },
     {
         "question":"I've been marked as ineligible",
         "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as ineligible"
+        "query_intent":"Marked as Ineligible"
     },
     {
         "question":"Marked as not eligible",
         "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as ineligible"
+        "query_intent":"Marked as Ineligible"
     },
     {
         "question":"I've been marked as not eligible",
         "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as ineligible"
+        "query_intent":"Marked as Ineligible"
     },
     {
         "question":"I've been marked as ineligible. What to do?",
         "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as ineligible"
+        "query_intent":"Marked as Ineligible"
     },
     {
         "question":"I've been marked as ineligible. What should I do?",
         "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as ineligible"
+        "query_intent":"Marked as Ineligible"
     },
     {
         "question":"I've been marked as not eligible. What to do?",
         "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as ineligible"
+        "query_intent":"Marked as Ineligible"
     },
     {
         "question":"I've been marked as not eligible. What should I do?",
         "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as ineligible"
+        "query_intent":"Marked as Ineligible"
     },
     {
         "question":"Why I have been marked as ineligible?",
         "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as ineligible"
+        "query_intent":"Marked as Ineligible"
     },
     {
         "question":"Why I have been marked as not eligible?",
         "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as ineligible"
+        "query_intent":"Marked as Ineligible"
     },
     {
         "question":"PM Kisan website shows marked as ineligible",
         "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as ineligible"
+        "query_intent":"Marked as Ineligible"
     },
     {
         "question":"PM Kisan website shows marked as not eligible",
         "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as ineligible"
+        "query_intent":"Marked as Ineligible"
     },
     {
         "question":"PM Kisan website shows marked as ineligible. What to do?",
         "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as ineligible"
+        "query_intent":"Marked as Ineligible"
     },
     {
         "question":"PM Kisan website shows marked as not eligible. What to do?",
         "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as ineligible"
+        "query_intent":"Marked as Ineligible"
     },
     {
         "question":"PM Kisan portal shows marked as ineligible",
         "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as ineligible"
+        "query_intent":"Marked as Ineligible"
     },
     {
         "question":"PM Kisan portal shows marked as not eligible",
         "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as ineligible"
+        "query_intent":"Marked as Ineligible"
     },
     {
         "question":"PM Kisan portal shows marked as ineligible. What to do?",
         "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as ineligible"
+        "query_intent":"Marked as Ineligible"
     },
     {
         "question":"PM Kisan portal shows marked as not eligible. What to do?",
         "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as ineligible"
+        "query_intent":"Marked as Ineligible"
     },
     {
         "question":"Marked as inactive",
         "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as inactive"
+        "query_intent":"Marked as Inactive"
     },
     {
         "question":"Marked as not active",
         "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as inactive"
+        "query_intent":"Marked as Inactive"
     },
     {
         "question":"I've been marked as inactive",
         "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as inactive"
+        "query_intent":"Marked as Inactive"
     },
     {
         "question":"I've been marked as not active",
         "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as inactive"
+        "query_intent":"Marked as Inactive"
     },
     {
         "question":"I've been marked as inactive. What to do?",
         "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as inactive"
+        "query_intent":"Marked as Inactive"
     },
     {
         "question":"I've been marked as not active. What to do?",
         "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as inactive"
+        "query_intent":"Marked as Inactive"
     },
     {
         "question":"I've been marked as inactive. What should I do?",
         "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as inactive"
+        "query_intent":"Marked as Inactive"
     },
     {
         "question":"I've been marked as not active. What should I do?",
         "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as inactive"
+        "query_intent":"Marked as Inactive"
     },
     {
         "question":"Why I have been marked as inactive?",
         "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as inactive"
+        "query_intent":"Marked as Inactive"
     },
     {
         "question":"Why I have been marked as not active?",
         "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as inactive"
+        "query_intent":"Marked as Inactive"
     },
     {
         "question":"PM Kisan website shows marked as inactive",
         "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as inactive"
+        "query_intent":"Marked as Inactive"
     },
     {
         "question":"PM Kisan website shows marked as not active",
         "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as inactive"
+        "query_intent":"Marked as Inactive"
     },
     {
         "question":"PM Kisan website shows marked as inactive. What to do?",
         "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as inactive"
+        "query_intent":"Marked as Inactive"
     },
     {
         "question":"PM Kisan website shows marked as not active. What to do?",
         "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as inactive"
+        "query_intent":"Marked as Inactive"
     },
     {
         "question":"PM Kisan portal shows marked as inactive",
         "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as inactive"
+        "query_intent":"Marked as Inactive"
     },
     {
         "question":"PM Kisan portal shows marked as not active",
         "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as inactive"
+        "query_intent":"Marked as Inactive"
     },
     {
         "question":"PM Kisan portal shows marked as inactive. What to do?",
         "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as inactive"
+        "query_intent":"Marked as Inactive"
     },
     {
         "question":"PM Kisan portal shows marked as not active. What to do?",
         "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
-        "query_intent":"Marked as inactive"
+        "query_intent":"Marked as Inactive"
     },
     {
         "question":"Marked as dead",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"Marked as expired",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"I've been marked as dead",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"I've been marked as expired",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"I've been marked as dead. What to do?",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"I've been marked as expired. What to do?",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"I've been marked as dead. What should I do?",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"I've been marked as expired. What should I do?",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"Why I have been marked as dead?",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"Why I have been marked as expired?",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"PM Kisan website shows marked as dead",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"PM Kisan website shows marked as expired",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"PM Kisan website shows marked as dead. What to do?",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"PM Kisan website shows marked as expired. What to do?",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"PM Kisan portal shows marked as dead",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"PM Kisan portal shows marked as expired",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"PM Kisan portal shows marked as dead. What to do?",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"PM Kisan portal shows marked as expired. What to do?",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"Marked as deceased",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"I've been marked as deceased",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"I've been marked as deceased. What to do?",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"I've been marked as deceased. What should I do?",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"Why I have been marked as deceased?",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"PM Kisan website shows marked as deceased",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"PM Kisan website shows marked as deceased. What to do?",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"PM Kisan portal shows marked as deceased",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     },
     {
         "question":"PM Kisan portal shows marked as deceased. What to do?",
         "response":"Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. According to our records, beneficiary's date of death is <<Date of Death>>. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme.",
-        "query_intent":"Marked as dead"
+        "query_intent":"Marked as Dead"
     }
 ]
