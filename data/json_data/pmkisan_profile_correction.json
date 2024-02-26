@@ -205,23 +205,13 @@
         "query_intent":"PM Kisan Aadhar Details Correction Required"
     },
     {
-        "question":"Please let me know how I can correct my aadhaar number?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
-    },
-    {
-        "question":"Please tell me how do I update my aadhaar?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
-    },
-    {
         "question":"Update name as per aadhar",
         "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
         "query_intent":"PM Kisan Name Correction Required"
     },
     {
         "question":"Update details as per aadhar",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "response":"You can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"PM Kisan Name Correction Required"
     },
     {
