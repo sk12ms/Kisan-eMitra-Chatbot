@@ -850,6 +850,16 @@
         "query_intent":"PM Kisan Status Check FAQ"
     },
     {
+        "question":"How to know the status of PM Kisan account?",
+        "response":"Follow the below mentioned steps to check the PM Kisan beneficiary status: \n    1. Go to the `Know Your Status` module in the PM Kisan portal by clicking on the link https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. \n    2. Enter either your mobile number or registration number in the given box. \n    3. Type in the captcha code displayed on the screen. \n    4. Click on the `Get Data` button. \n\nYour PM Kisan Samman Nidhi status will appear on the screen. \nIt is important to note that the exact process to check your PM Kisan Samman Nidhi status may vary slightly based on your state or region. \n\nYou can also check your status by contacting your nearest agriculture department or calling the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "query_intent":"PM Kisan Status Check FAQ"
+    },
+    {
+        "question":"How to know the status of my PM Kisan Samman Nidhi Yojana account?",
+        "response":"Follow the below mentioned steps to check the PM Kisan beneficiary status: \n    1. Go to the `Know Your Status` module in the PM Kisan portal by clicking on the link https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. \n    2. Enter either your mobile number or registration number in the given box. \n    3. Type in the captcha code displayed on the screen. \n    4. Click on the `Get Data` button. \n\nYour PM Kisan Samman Nidhi status will appear on the screen. \nIt is important to note that the exact process to check your PM Kisan Samman Nidhi status may vary slightly based on your state or region. \n\nYou can also check your status by contacting your nearest agriculture department or calling the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "query_intent":"PM Kisan Status Check FAQ"
+    },
+    {
         "question":"PM Kisan status?",
         "response":"Follow the below mentioned steps to check the PM Kisan beneficiary status: \n    1. Go to the `Know Your Status` module in the PM Kisan portal by clicking on the link https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. \n    2. Enter either your mobile number or registration number in the given box. \n    3. Type in the captcha code displayed on the screen. \n    4. Click on the `Get Data` button. \n\nYour PM Kisan Samman Nidhi status will appear on the screen. \nIt is important to note that the exact process to check your PM Kisan Samman Nidhi status may vary slightly based on your state or region. \n\nYou can also check your status by contacting your nearest agriculture department or calling the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"PM Kisan Status Check FAQ"
