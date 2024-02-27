@@ -685,6 +685,36 @@
         "query_intent":"PM Kisan e-KYC FAQ"
     },
     {
+        "question":"How do I know if my Aadhaar is seeded?",
+        "response":"You can check your Aadhaar seeding status with your bank account on the UIDAI website at https://uidai.gov.in/my-aadhaar/avail-aadhaar-services.html. If your Aadhaar is not seeded, please visit the bank branch where your account is maintained and submit a filled-in form with your Aadhaar number and bank details. \nAfter one week, check your Aadhaar seeding status on the UIDAI website. \n\nAlternately, you can open new Aadhaar linked account by visiting the nearest India Post Payments Bank (IPPB) branch.",
+        "query_intent":"PM Kisan Bank Account Aadhaar Seeding FAQ"
+    },
+    {
+        "question":"How do I know if my Aadhaar seeding is done?",
+        "response":"You can check your Aadhaar seeding status with your bank account on the UIDAI website at https://uidai.gov.in/my-aadhaar/avail-aadhaar-services.html. If your Aadhaar is not seeded, please visit the bank branch where your account is maintained and submit a filled-in form with your Aadhaar number and bank details. \nAfter one week, check your Aadhaar seeding status on the UIDAI website. \n\nAlternately, you can open new Aadhaar linked account by visiting the nearest India Post Payments Bank (IPPB) branch.",
+        "query_intent":"PM Kisan Bank Account Aadhaar Seeding FAQ"
+    },
+    {
+        "question":"How to know if my Aadhaar seeding is done?",
+        "response":"You can check your Aadhaar seeding status with your bank account on the UIDAI website at https://uidai.gov.in/my-aadhaar/avail-aadhaar-services.html. If your Aadhaar is not seeded, please visit the bank branch where your account is maintained and submit a filled-in form with your Aadhaar number and bank details. \nAfter one week, check your Aadhaar seeding status on the UIDAI website. \n\nAlternately, you can open new Aadhaar linked account by visiting the nearest India Post Payments Bank (IPPB) branch.",
+        "query_intent":"PM Kisan Bank Account Aadhaar Seeding FAQ"
+    },
+    {
+        "question":"How to check if my Aadhaar seeding is done?",
+        "response":"You can check your Aadhaar seeding status with your bank account on the UIDAI website at https://uidai.gov.in/my-aadhaar/avail-aadhaar-services.html. If your Aadhaar is not seeded, please visit the bank branch where your account is maintained and submit a filled-in form with your Aadhaar number and bank details. \nAfter one week, check your Aadhaar seeding status on the UIDAI website. \n\nAlternately, you can open new Aadhaar linked account by visiting the nearest India Post Payments Bank (IPPB) branch.",
+        "query_intent":"PM Kisan Bank Account Aadhaar Seeding FAQ"
+    },
+    {
+        "question":"Check if my Aadhaar seeding is done?",
+        "response":"You can check your Aadhaar seeding status with your bank account on the UIDAI website at https://uidai.gov.in/my-aadhaar/avail-aadhaar-services.html. If your Aadhaar is not seeded, please visit the bank branch where your account is maintained and submit a filled-in form with your Aadhaar number and bank details. \nAfter one week, check your Aadhaar seeding status on the UIDAI website. \n\nAlternately, you can open new Aadhaar linked account by visiting the nearest India Post Payments Bank (IPPB) branch.",
+        "query_intent":"PM Kisan Bank Account Aadhaar Seeding FAQ"
+    },
+    {
+        "question":"Check Aadhaar seeding",
+        "response":"You can check your Aadhaar seeding status with your bank account on the UIDAI website at https://uidai.gov.in/my-aadhaar/avail-aadhaar-services.html. If your Aadhaar is not seeded, please visit the bank branch where your account is maintained and submit a filled-in form with your Aadhaar number and bank details. \nAfter one week, check your Aadhaar seeding status on the UIDAI website. \n\nAlternately, you can open new Aadhaar linked account by visiting the nearest India Post Payments Bank (IPPB) branch.",
+        "query_intent":"PM Kisan Bank Account Aadhaar Seeding FAQ"
+    },
+    {
         "question":"What is a bank account aadhaar seeding?",
         "response":"Aadhaar seeding is a process of linking a beneficiary's aadhaar number (12-digit) with their bank account to ensure that the benefits are transferred directly into their own account through DBT.",
         "query_intent":"PM Kisan Bank Account Aadhaar Seeding FAQ"
