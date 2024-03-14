@@ -1,7 +1,9 @@
 import random
 import pandas as pd
+import requests
 
 import src.utils as utils
+import src.constants as constants_utils
 from src.logger_utils import logger
 logger = logger.getLogger(__name__)
 
@@ -10,6 +12,32 @@ class FARMER_PROFILE:
     def __init__(self) -> None:
         # Instantiate utils object
         self.utils_obj = utils.UTILS()
+
+        # Base URL to get the farmer profile
+        self.farmer_profile = {}
+        self.base_url = constants_utils.FARMER_PROFILE_API_BASE_URL
+        self.get_farmer_profile_from_api()
+
+
+    def get_farmer_profile_from_api(self, types="Aadhar", values="351962453910"):
+        if types not in constants_utils.AUTHENTICATION_TYPES:
+            logger.error(f"Invalid value of Types: {types}")
+            return self.farmer_profile
+
+        # Prepare the payload for POST request
+        payload = f"Types={types}&Values={values}"
+        headers = {
+            "Token": "FHGBHFYBT268Gpf37hmJ6RY"
+        }
+
+        response = requests.post(
+            self.base_url,
+            json=payload,
+            headers=headers,
+        )
+        # import pdb; pdb.set_trace()
+        self.farmer_profile = response.json()
+        return self.farmer_profile
 
 
     def get_dummy_farmer_profile(self, format="dict", user_id=7533641):

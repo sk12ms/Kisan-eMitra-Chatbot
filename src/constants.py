@@ -24,6 +24,16 @@ LOAD_FROM_EXISTING_INDEX_STORE = True
 RESPONSE_GENERATION_METHOD = "vector_store"     # can be any of: [intent_detection, vector_store]
 
 
+# Farmer Profile API params
+FARMER_PROFILE_API_BASE_URL = "https://exlink.pmkisan.gov.in/Services/chatbotservice.asmx/ChatbotUserDetails"
+AUTHENTICATION_TYPES = [
+    "Ben_Id",           # PM kisan registration id
+    "Aadhar",           # 12 digit Aadhaar number
+    "Mobile",           # PM kisan registration id
+    "MobileAadhar"      # Mobile number + last 4 digits of Aadhaar number
+]
+
+
 # Golden dataset
 # golden_dataset_filename = "Golden_records_grievances_Updated.xlsx"
 golden_dataset_filename = "Golden_records_grievances_Updated_19th-June.xlsx"
