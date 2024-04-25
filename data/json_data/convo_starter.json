@@ -475,11 +475,6 @@
         "query_intent":"convo_starter"
     },
     {
-        "question":"Namaste",
-        "response":"Namaste Beneficiary, Welcome to PM Kisan chatbot. How may I help you? \nYou can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_starter"
-    },
-    {
         "question":"Welcome",
         "response":"Hi Beneficiary, Welcome to PM Kisan chatbot. How may I help you? \nYou can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
         "query_intent":"convo_starter"
@@ -722,11 +717,6 @@
     {
         "question":"Good to see you, how have you been?",
         "response":"Hi Beneficiary, nice to see you too. How are you? \nWelcome to PM Kisan chatbot. How may I help you? \nYou can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_starter"
-    },
-    {
-        "question":"Hi, what brings you here?",
-        "response":"Hi Beneficiary, Welcome to PM Kisan chatbot. How may I help you? \nYou can ask me the question related to your PM Kisan account. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
         "query_intent":"convo_starter"
     },
     {

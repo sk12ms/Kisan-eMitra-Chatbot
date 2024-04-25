@@ -150,11 +150,6 @@
         "query_intent":"convo_progress"
     },
     {
-        "question":"That's relevant answer",
-        "response":"Thanks for your feedback. How may I help you further?",
-        "query_intent":"convo_progress"
-    },
-    {
         "question":"That's reliable answer",
         "response":"Thanks for your feedback. How may I help you further?",
         "query_intent":"convo_progress"
@@ -171,11 +166,6 @@
     },
     {
         "question":"I like the answer",
-        "response":"Thanks for your feedback. How may I help you further?",
-        "query_intent":"convo_progress"
-    },
-    {
-        "question":"Answer is correct",
         "response":"Thanks for your feedback. How may I help you further?",
         "query_intent":"convo_progress"
     },
