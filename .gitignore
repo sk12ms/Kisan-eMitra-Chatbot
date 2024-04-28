@@ -12,3 +12,5 @@ data/*.wav
 data/finetune/
 data/golden_dataset/
 vector_store/
+ingestor/*.csv
+ingestor/*.txt
