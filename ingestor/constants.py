@@ -2,16 +2,17 @@ KNOWLEDGE_BASE_PATH = "../data/json_data"
 
 LOG_FILE_PATH = "./logs.txt"
 
-LOGO_FILE_PATH = "../images/PM_Kisan_Logo.png"
-
 LLM_MODEL_NAME = "gpt-3.5-turbo-0125"
 LLM_MODEL_PROMPT_COST = 0.0005
 LLM_MODEL_COMPLETION_COST = 0.0015
 LLM_RESPONSE_MAX_TOKENS = 2048
+LLM_TEMPERATURE = 0
 
 PROMPTS = {
     "QUESTION GENERATION": """You are an Indian government policy expert for farmers. Given the user input, generate a list of questions that ask the same question in different ways. Do not generate anything that would have a different answer than the user input. Generate at most {num} questions. Do not output anything but a numbered list of questions.\nUser Input: ```{inspiration}```\nOutput: """,
+
     "SPELLING MISTAKE GENERATION": """You are an Indian government policy expert for farmers. Given the user input, generate a list of questions that ask the same question but with minor spelling mistakes. Do not generate any different question than the user input. Generate at most {num} questions. Do not output anything but a numbered list of questions.\nUser Input: ```{inspiration}```\nOutput: """,
+
     "HINGLISH GENERATION": """You are an Indian government policy expert for farmers. Given the user input, generate a list of questions that ask the same question but in different ways of Hindi + English (Hinglish). Do not generate any different question than the user input. Generate at most {num} questions. Do not output anything but a numbered list of questions.\nUser Input: ```{inspiration}```\nOutput: """,
 }
 

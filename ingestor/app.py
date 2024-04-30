@@ -15,52 +15,22 @@ class DomState:
     
     def select_widget(self, choice):
         if choice == "Generate Questions":
-            return [
-                gr.update(visible=True),
-                gr.update(visible=False),
-                gr.update(visible=False),
-                gr.update(visible=False),
-                gr.update(visible=False),
-            ]
+            return [gr.update(visible=True)] + [gr.update(visible=False)] * 4
 
         elif choice == "Generate Response":
-            return [
-                gr.update(visible=False),
-                gr.update(visible=True),
-                gr.update(visible=False),
-                gr.update(visible=False),
-                gr.update(visible=False),
-            ]
+            return [gr.update(visible=False), gr.update(visible=True)] + [gr.update(visible=False)] * 3
 
         elif choice == "Analyse PDFs For FAQs":
-            return [
-                gr.update(visible=False),
-                gr.update(visible=False),
-                gr.update(visible=True),
-                gr.update(visible=False),
-                gr.update(visible=False),
-            ]
+            return [gr.update(visible=False)] * 2 + [gr.update(visible=True)] + [gr.update(visible=False)] * 2
 
         elif choice == "Add A Question To The Knowledge Base":
-            return [
-                gr.update(visible=False),
-                gr.update(visible=False),
-                gr.update(visible=False),
-                gr.update(visible=True),
-                gr.update(visible=False),
-            ]
+            return [gr.update(visible=False)] * 3 + [gr.update(visible=True), gr.update(visible=False)]
         
         elif choice == "Add Questions CSV To The Knowledge Base":
-            return [
-                gr.update(visible=False),
-                gr.update(visible=False),
-                gr.update(visible=False),
-                gr.update(visible=False),
-                gr.update(visible=True)
-            ]
+            return [gr.update(visible=False)] * 4 + [gr.update(visible=True)]
 
         else:
-            return [gr.update(visible=True), gr.update(visible=False), gr.update(visible=False), gr.update(visible=False), gr.update(visible=False),]
+            return [gr.update(visible=True)] + [gr.update(visible=False)] * 4
         
 
     def enable_elements(self, password):
@@ -102,7 +72,7 @@ class DomState:
 ##########################################################################################
 ######### Gradi Demo UI #########
 def build_demo():
-    with gr.Blocks(title='PM Kisan', theme=gr.themes.Soft()) as demo:
+    with gr.Blocks(title='Kisan-eMitra GenAI Portal', theme=gr.themes.Soft()) as demo:
         dom = DomState()
         
         with gr.Row():
@@ -110,10 +80,7 @@ def build_demo():
                 label="Enter password to become an admin user",
                 type="password",
                 iteractable=True
-            )
-
-            gr.Image(constants.LOGO_FILE_PATH, shape=(5, 5))
-            
+            )  
 
         with gr.Row():
             input_radio = gr.Radio(
@@ -122,7 +89,7 @@ def build_demo():
                     "Generate Response",
                     "Analyse PDFs For FAQs",
                 ],
-                label="Select input format",
+                label="Select task",
                 value="Generate Questions"
             )
 
@@ -155,7 +122,7 @@ def build_demo():
 
             output_question = gr.Textbox(
                 label="Questions generated",
-                placeholder="Your questions will be generated here",
+                placeholder="Generated questions would be shown here",
                 iteractable=False
             )
             
@@ -186,7 +153,7 @@ def build_demo():
 
             output_response = gr.Textbox(
                 label="Response generated",
-                placeholder="Your response will be generated here",
+                placeholder="Generated response would be shown here",
                 iteractable=False
             )
 

@@ -14,7 +14,7 @@ class MAIN:
         self.llm = ChatOpenAI(
             model_name=constants.LLM_MODEL_NAME,
             max_tokens=constants.LLM_RESPONSE_MAX_TOKENS,
-            temperature=0,
+            temperature=constants.LLM_TEMPERATURE,
         )
 
         self.prompt_token_counter = (
