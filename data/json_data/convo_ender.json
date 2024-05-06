@@ -385,11 +385,6 @@
         "query_intent":"convo_ender"
     },
     {
-        "question":"Good night",
-        "response":"Good night! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
-        "query_intent":"convo_ender"
-    },
-    {
         "question":"I need to hit the bricks",
         "response":"Goodbye! It was nice interacting with you. See you soon on the PM Kisan chatbot again.",
         "query_intent":"convo_ender"

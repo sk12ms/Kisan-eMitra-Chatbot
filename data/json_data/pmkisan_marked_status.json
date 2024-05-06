@@ -1,182 +1,182 @@
 [
     {
         "question":"Marked as ineligible",
-        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Ineligible"
     },
     {
         "question":"I've been marked as ineligible",
-        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Ineligible"
     },
     {
         "question":"Marked as not eligible",
-        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Ineligible"
     },
     {
         "question":"I've been marked as not eligible",
-        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Ineligible"
     },
     {
         "question":"I've been marked as ineligible. What to do?",
-        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Ineligible"
     },
     {
         "question":"I've been marked as ineligible. What should I do?",
-        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Ineligible"
     },
     {
         "question":"I've been marked as not eligible. What to do?",
-        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Ineligible"
     },
     {
         "question":"I've been marked as not eligible. What should I do?",
-        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Ineligible"
     },
     {
         "question":"Why I have been marked as ineligible?",
-        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Ineligible"
     },
     {
         "question":"Why I have been marked as not eligible?",
-        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Ineligible"
     },
     {
         "question":"PM Kisan website shows marked as ineligible",
-        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Ineligible"
     },
     {
         "question":"PM Kisan website shows marked as not eligible",
-        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Ineligible"
     },
     {
         "question":"PM Kisan website shows marked as ineligible. What to do?",
-        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Ineligible"
     },
     {
         "question":"PM Kisan website shows marked as not eligible. What to do?",
-        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Ineligible"
     },
     {
         "question":"PM Kisan portal shows marked as ineligible",
-        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Ineligible"
     },
     {
         "question":"PM Kisan portal shows marked as not eligible",
-        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Ineligible"
     },
     {
         "question":"PM Kisan portal shows marked as ineligible. What to do?",
-        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Ineligible"
     },
     {
         "question":"PM Kisan portal shows marked as not eligible. What to do?",
-        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"You have been marked as ineligible because <<Ineligibility Reason>>. \nIf you are not satisfied with the ineligibility reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Ineligible"
     },
     {
         "question":"Marked as inactive",
-        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Inactive"
     },
     {
         "question":"Marked as not active",
-        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Inactive"
     },
     {
         "question":"I've been marked as inactive",
-        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Inactive"
     },
     {
         "question":"I've been marked as not active",
-        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Inactive"
     },
     {
         "question":"I've been marked as inactive. What to do?",
-        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Inactive"
     },
     {
         "question":"I've been marked as not active. What to do?",
-        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Inactive"
     },
     {
         "question":"I've been marked as inactive. What should I do?",
-        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Inactive"
     },
     {
         "question":"I've been marked as not active. What should I do?",
-        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Inactive"
     },
     {
         "question":"Why I have been marked as inactive?",
-        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Inactive"
     },
     {
         "question":"Why I have been marked as not active?",
-        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Inactive"
     },
     {
         "question":"PM Kisan website shows marked as inactive",
-        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Inactive"
     },
     {
         "question":"PM Kisan website shows marked as not active",
-        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Inactive"
     },
     {
         "question":"PM Kisan website shows marked as inactive. What to do?",
-        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Inactive"
     },
     {
         "question":"PM Kisan website shows marked as not active. What to do?",
-        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Inactive"
     },
     {
         "question":"PM Kisan portal shows marked as inactive",
-        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Inactive"
     },
     {
         "question":"PM Kisan portal shows marked as not active",
-        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Inactive"
     },
     {
         "question":"PM Kisan portal shows marked as inactive. What to do?",
-        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Inactive"
     },
     {
         "question":"PM Kisan portal shows marked as not active. What to do?",
-        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response":"Your are marked as inactive due to <<Inactive Reason>>. \nIf you are not satisfied with the reason, please contact the officer at your nearest PM Kisan office. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent":"Marked as Inactive"
     },
     {

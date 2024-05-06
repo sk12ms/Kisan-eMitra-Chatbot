@@ -6,7 +6,7 @@ gradio==3.40.1
 faiss-cpu==1.7.4
 indic-nlp-library==0.91
 sentence-transformers==2.2.2
-googletrans==3.1.0a0
+googletrans@git+https://github.com/c-goosen/py-googletrans.git@d57157cc5cc37f5a24a184e52f9674a7b78cfd3c
 openpyxl
 lxml
 einops

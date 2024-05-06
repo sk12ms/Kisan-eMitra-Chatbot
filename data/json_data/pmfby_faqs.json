@@ -240,6 +240,36 @@
         "query_intent":"PMFBY FAQ"
     },
     {
+        "question":"What is the insurance premium to be paid under PMFBY?",
+        "response":"Farmers need to pay premium of 2.0% for Kharif crop, 1.5% for Rabi crops and upto 5% for horticulture and commercial crops of the sum insured. There is no change in the premium rates payable by the farmers under revamped PMFBY. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "query_intent":"PMFBY FAQ"
+    },
+    {
+        "question":"What is the insurance premium to be paid under Pradhan Mantri Fasal Bima Yojana?",
+        "response":"Farmers need to pay premium of 2.0% for Kharif crop, 1.5% for Rabi crops and upto 5% for horticulture and commercial crops of the sum insured. There is no change in the premium rates payable by the farmers under revamped PMFBY. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "query_intent":"PMFBY FAQ"
+    },
+    {
+        "question":"What is the insurance premium to be paid under the scheme?",
+        "response":"Farmers need to pay premium of 2.0% for Kharif crop, 1.5% for Rabi crops and upto 5% for horticulture and commercial crops of the sum insured. There is no change in the premium rates payable by the farmers under revamped PMFBY. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "query_intent":"PMFBY FAQ"
+    },
+    {
+        "question":"What is the premium rate under PMFBY?",
+        "response":"Farmers need to pay premium of 2.0% for Kharif crop, 1.5% for Rabi crops and upto 5% for horticulture and commercial crops of the sum insured. There is no change in the premium rates payable by the farmers under revamped PMFBY. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "query_intent":"PMFBY FAQ"
+    },
+    {
+        "question":"What is the premium rate under Pradhan Mantri Fasal Bima Yojana?",
+        "response":"Farmers need to pay premium of 2.0% for Kharif crop, 1.5% for Rabi crops and upto 5% for horticulture and commercial crops of the sum insured. There is no change in the premium rates payable by the farmers under revamped PMFBY. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "query_intent":"PMFBY FAQ"
+    },
+    {
+        "question":"What is the premium rate under the scheme?",
+        "response":"Farmers need to pay premium of 2.0% for Kharif crop, 1.5% for Rabi crops and upto 5% for horticulture and commercial crops of the sum insured. There is no change in the premium rates payable by the farmers under revamped PMFBY. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "query_intent":"PMFBY FAQ"
+    },
+    {
         "question":"What are the enrolment channels open for a farmer to participate in PMFBY?",
         "response":"The enrolment channels open for a farmer to participate in PMFBY/RWBCIS are as follow: \n\n    1. Common Service Centers (CSC) local access facilities serving rural and remote locations for delivering Govt's e-Services like social welfare schemes, healthcare, financial, education and agriculture services etc. \n    2. Nearest bank branch or primary agriculture cooperative societies in the village of bock. \n    3. Nearest post office in the village or block. \n    4. Insurance intermediary: insurance company's representatives are available in the village or block to help farmers in the enrolment process. \n    5. Self-enrolment through web portal. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
         "query_intent":"PMFBY FAQ"
@@ -261,6 +291,31 @@
     },
     {
         "question":"What are the enrolment channels open for a farmer to participate in Pradhan Mantri Fasal Bima Yojana / RWBCIS?",
+        "response":"The enrolment channels open for a farmer to participate in PMFBY/RWBCIS are as follow: \n\n    1. Common Service Centers (CSC) local access facilities serving rural and remote locations for delivering Govt's e-Services like social welfare schemes, healthcare, financial, education and agriculture services etc. \n    2. Nearest bank branch or primary agriculture cooperative societies in the village of bock. \n    3. Nearest post office in the village or block. \n    4. Insurance intermediary: insurance company's representatives are available in the village or block to help farmers in the enrolment process. \n    5. Self-enrolment through web portal. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "query_intent":"PMFBY FAQ"
+    },
+    {
+        "question":"How can I enroll under PMFBY?",
+        "response":"The enrolment channels open for a farmer to participate in PMFBY/RWBCIS are as follow: \n\n    1. Common Service Centers (CSC) local access facilities serving rural and remote locations for delivering Govt's e-Services like social welfare schemes, healthcare, financial, education and agriculture services etc. \n    2. Nearest bank branch or primary agriculture cooperative societies in the village of bock. \n    3. Nearest post office in the village or block. \n    4. Insurance intermediary: insurance company's representatives are available in the village or block to help farmers in the enrolment process. \n    5. Self-enrolment through web portal. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "query_intent":"PMFBY FAQ"
+    },
+    {
+        "question":"How can I enroll under PMFBY/RWBCIS?",
+        "response":"The enrolment channels open for a farmer to participate in PMFBY/RWBCIS are as follow: \n\n    1. Common Service Centers (CSC) local access facilities serving rural and remote locations for delivering Govt's e-Services like social welfare schemes, healthcare, financial, education and agriculture services etc. \n    2. Nearest bank branch or primary agriculture cooperative societies in the village of bock. \n    3. Nearest post office in the village or block. \n    4. Insurance intermediary: insurance company's representatives are available in the village or block to help farmers in the enrolment process. \n    5. Self-enrolment through web portal. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "query_intent":"PMFBY FAQ"
+    },
+    {
+        "question":"How can I enroll under RWBCIS?",
+        "response":"The enrolment channels open for a farmer to participate in PMFBY/RWBCIS are as follow: \n\n    1. Common Service Centers (CSC) local access facilities serving rural and remote locations for delivering Govt's e-Services like social welfare schemes, healthcare, financial, education and agriculture services etc. \n    2. Nearest bank branch or primary agriculture cooperative societies in the village of bock. \n    3. Nearest post office in the village or block. \n    4. Insurance intermediary: insurance company's representatives are available in the village or block to help farmers in the enrolment process. \n    5. Self-enrolment through web portal. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "query_intent":"PMFBY FAQ"
+    },
+    {
+        "question":"How can I enroll under Pradhan Mantri Fasal Bima Yojana?",
+        "response":"The enrolment channels open for a farmer to participate in PMFBY/RWBCIS are as follow: \n\n    1. Common Service Centers (CSC) local access facilities serving rural and remote locations for delivering Govt's e-Services like social welfare schemes, healthcare, financial, education and agriculture services etc. \n    2. Nearest bank branch or primary agriculture cooperative societies in the village of bock. \n    3. Nearest post office in the village or block. \n    4. Insurance intermediary: insurance company's representatives are available in the village or block to help farmers in the enrolment process. \n    5. Self-enrolment through web portal. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "query_intent":"PMFBY FAQ"
+    },
+    {
+        "question":"How can I enroll under Restructured Weather Based Crop Insurance Scheme?",
         "response":"The enrolment channels open for a farmer to participate in PMFBY/RWBCIS are as follow: \n\n    1. Common Service Centers (CSC) local access facilities serving rural and remote locations for delivering Govt's e-Services like social welfare schemes, healthcare, financial, education and agriculture services etc. \n    2. Nearest bank branch or primary agriculture cooperative societies in the village of bock. \n    3. Nearest post office in the village or block. \n    4. Insurance intermediary: insurance company's representatives are available in the village or block to help farmers in the enrolment process. \n    5. Self-enrolment through web portal. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
         "query_intent":"PMFBY FAQ"
     },
@@ -656,17 +711,17 @@
     },
     {
         "question":"Where do I report my complaint in case of delay in claim settlement?",
-        "response":"The Krishi Rakshak Helpline and Portal (KRPH), is a dedicated centralized Grievance Redressal Portal developed to facilitate farmer's query or grievance pertaining to PMFBY/RWBCS implementation. Farmers can call on centralized toll free number 14447 for any help on enrolment, claims status or crop loss intimations. \n\nReference: [FAQ of PMFBY (Page 9)](https://pmfby.gov.in/guidelines)",
+        "response":"The Krishi Rakshak Helpline and Portal (KRPH), is a dedicated centralized Grievance Redressal Portal developed to facilitate farmer's query or grievance pertaining to PMFBY/RWBCIS implementation. Farmers can call on centralized toll free number 14447 for any help on enrolment, claims status or crop loss intimations. \n\nReference: [FAQ of PMFBY (Page 9)](https://pmfby.gov.in/guidelines)",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"Where do I report my complaint in case of delay in insurance claim settlement?",
-        "response":"The Krishi Rakshak Helpline and Portal (KRPH), is a dedicated centralized Grievance Redressal Portal developed to facilitate farmer's query or grievance pertaining to PMFBY/RWBCS implementation. Farmers can call on centralized toll free number 14447 for any help on enrolment, claims status or crop loss intimations. \n\nReference: [FAQ of PMFBY (Page 9)](https://pmfby.gov.in/guidelines)",
+        "response":"The Krishi Rakshak Helpline and Portal (KRPH), is a dedicated centralized Grievance Redressal Portal developed to facilitate farmer's query or grievance pertaining to PMFBY/RWBCIS implementation. Farmers can call on centralized toll free number 14447 for any help on enrolment, claims status or crop loss intimations. \n\nReference: [FAQ of PMFBY (Page 9)](https://pmfby.gov.in/guidelines)",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"Where do I report my complaint in case of delay in crop insurance claim settlement?",
-        "response":"The Krishi Rakshak Helpline and Portal (KRPH), is a dedicated centralized Grievance Redressal Portal developed to facilitate farmer's query or grievance pertaining to PMFBY/RWBCS implementation. Farmers can call on centralized toll free number 14447 for any help on enrolment, claims status or crop loss intimations. \n\nReference: [FAQ of PMFBY (Page 9)](https://pmfby.gov.in/guidelines)",
+        "response":"The Krishi Rakshak Helpline and Portal (KRPH), is a dedicated centralized Grievance Redressal Portal developed to facilitate farmer's query or grievance pertaining to PMFBY/RWBCIS implementation. Farmers can call on centralized toll free number 14447 for any help on enrolment, claims status or crop loss intimations. \n\nReference: [FAQ of PMFBY (Page 9)](https://pmfby.gov.in/guidelines)",
         "query_intent":"PMFBY FAQ"
     },
     {

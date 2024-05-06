@@ -60,22 +60,12 @@
         "query_intent":"PM Kisan Aadhar Details Correction Required"
     },
     {
-        "question":"After entering the aadhar details personal details page not showing",
-        "response":"Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
-    },
-    {
         "question":"Personal details page not showing after entering the aadhar details",
         "response":"Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
         "query_intent":"PM Kisan Aadhar Details Correction Required"
     },
     {
         "question":"After fill aadhar details personal details page not showing",
-        "response":"Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
-    },
-    {
-        "question":"After filling the aadhar details personal details page not showing",
         "response":"Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
         "query_intent":"PM Kisan Aadhar Details Correction Required"
     },
@@ -606,11 +596,6 @@
     },
     {
         "question":"Where can I update my mobile number?",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
-    },
-    {
-        "question":"Where can I update my phone number?",
         "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
         "query_intent":"PM Kisan Mobile Correction Required"
     },
