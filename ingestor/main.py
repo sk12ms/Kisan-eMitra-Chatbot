@@ -67,7 +67,7 @@ class MAIN:
         docs = [d.page_content for d in PyPDFLoader(filename).load_and_split()]
         questions, answers, question_list = [], [], []
 
-        for doc in docs[1:2]:
+        for doc in docs:
             prompt = constants.KB_GENERATION_PROMPT.format(source=doc)
             response = self.get_llm_response(self.llm.predict, prompt)
             question_list.append(response)
