@@ -36,32 +36,32 @@
     },
     {
         "question":"When was the scheme launched?",
-        "response":"The Pradhan Mantri Fasal Bima Yojana scheme was launched on 18th February 2016, by the honorable Prime Minister. \n\nReference: [Pradhan Mantri Fasal Bima Yojana (PMFBY) Revamped Operational Guidelines (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"The Pradhan Mantri Fasal Bima Yojana scheme was launched on 18th February 2016, by the honorable Prime Minister of India.\n\nLet me know if you need more information about PMFBY!",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"When was the PMFBY scheme launched?",
-        "response":"The Pradhan Mantri Fasal Bima Yojana scheme was launched on 18th February 2016, by the honorable Prime Minister. \n\nReference: [Pradhan Mantri Fasal Bima Yojana (PMFBY) Revamped Operational Guidelines (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"The Pradhan Mantri Fasal Bima Yojana scheme was launched on 18th February 2016, by the honorable Prime Minister of India.\n\nLet me know if you need more information about PMFBY!",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"When was the Pradhan Mantri Fasal Bima Yojana scheme launched?",
-        "response":"The Pradhan Mantri Fasal Bima Yojana scheme was launched on 18th February 2016, by the honorable Prime Minister. \n\nReference: [Pradhan Mantri Fasal Bima Yojana (PMFBY) Revamped Operational Guidelines (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"The Pradhan Mantri Fasal Bima Yojana scheme was launched on 18th February 2016, by the honorable Prime Minister of India.\n\nLet me know if you need more information about PMFBY!",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"From which date the scheme has come into effect?",
-        "response":"The scheme was revamped in February 2020 and made voluntary for all the farmers for particpation. \n\nReference: [Pradhan Mantri Fasal Bima Yojana (PMFBY) Revamped Operational Guidelines (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"The Scheme, launched in 2016, was revamped in February 2020 and made voluntary for all the farmers for participation.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"From which date the PMFBY scheme has come into effect?",
-        "response":"The scheme was revamped in February 2020 and made voluntary for all the farmers for particpation. \n\nReference: [Pradhan Mantri Fasal Bima Yojana (PMFBY) Revamped Operational Guidelines (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"The Scheme, launched in 2016, was revamped in February 2020 and made voluntary for all the farmers for participation.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"From which date the Pradhan Mantri Fasal Bima Yojana scheme has come into effect?",
-        "response":"The scheme was revamped in February 2020 and made voluntary for all the farmers for particpation. \n\nReference: [Pradhan Mantri Fasal Bima Yojana (PMFBY) Revamped Operational Guidelines (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"The Scheme, launched in 2016, was revamped in February 2020 and made voluntary for all the farmers for participation.",
         "query_intent":"PMFBY FAQ"
     },
     {
@@ -111,87 +111,87 @@
     },
     {
         "question":"Why farmers should avail crop insurance?",
-        "response":"An adverse weather/climatic conditions can cause significant damage to standing crops such as heavy rains, floods, hailstones, cloudbursts, landslide and natural fire etc, causing damage to crop partially or wholly. It impacts our hard-working farmers severely, burdening them economically and socially. Therefore, it is imperative to provide economic and social security to the farmers so that they are protected from probable crop loss with the help of crop insurance. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"Adverse weather/climatic conditions such as heavy rains, floods, hailstones, cloudbursts, landslide and natural fire etc, can cause significant damage to crops, partially or wholly. It can burden you economically and socially. Therefore, it is imperative to have economic and social security with the help of crop insurance so that you are protected from probable crop loss.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"Why farmers should opt for the crop insurance?",
-        "response":"An adverse weather/climatic conditions can cause significant damage to standing crops such as heavy rains, floods, hailstones, cloudbursts, landslide and natural fire etc, causing damage to crop partially or wholly. It impacts our hard-working farmers severely, burdening them economically and socially. Therefore, it is imperative to provide economic and social security to the farmers so that they are protected from probable crop loss with the help of crop insurance. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"Adverse weather/climatic conditions such as heavy rains, floods, hailstones, cloudbursts, landslide and natural fire etc, can cause significant damage to crops, partially or wholly. It can burden you economically and socially. Therefore, it is imperative to have economic and social security with the help of crop insurance so that you are protected from probable crop loss.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"Why farmers need crop insurance?",
-        "response":"An adverse weather/climatic conditions can cause significant damage to standing crops such as heavy rains, floods, hailstones, cloudbursts, landslide and natural fire etc, causing damage to crop partially or wholly. It impacts our hard-working farmers severely, burdening them economically and socially. Therefore, it is imperative to provide economic and social security to the farmers so that they are protected from probable crop loss with the help of crop insurance. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"Adverse weather/climatic conditions such as heavy rains, floods, hailstones, cloudbursts, landslide and natural fire etc, can cause significant damage to crops, partially or wholly. It can burden you economically and socially. Therefore, it is imperative to have economic and social security with the help of crop insurance so that you are protected from probable crop loss.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"Why farmers require crop insurance?",
-        "response":"An adverse weather/climatic conditions can cause significant damage to standing crops such as heavy rains, floods, hailstones, cloudbursts, landslide and natural fire etc, causing damage to crop partially or wholly. It impacts our hard-working farmers severely, burdening them economically and socially. Therefore, it is imperative to provide economic and social security to the farmers so that they are protected from probable crop loss with the help of crop insurance. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"Adverse weather/climatic conditions such as heavy rains, floods, hailstones, cloudbursts, landslide and natural fire etc, can cause significant damage to crops, partially or wholly. It can burden you economically and socially. Therefore, it is imperative to have economic and social security with the help of crop insurance so that you are protected from probable crop loss.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What is the provisioning under PMFBY to help farmers?",
-        "response":"Pradhan Mantri Fasal Bima Yojana (PMFBY) launched in 2016, aims at providing crop insurance protection to farmers, when notified crops are damaged due to unexpected natural calamities. Notified crops are the crops identified by the State Govts to be covered under crop insurance. Field crops like cereals, pulses and oilseeds are covered under PMFBY while horticulture crops mainly fruit, and vegetable crops are covered under Restructured Weather Based Crop Insurance Scheme (RWBCIS). The scheme offers very low premium rates for farmers to participate in the scheme. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"Pradhan Mantri Fasal Bima Yojana (PMFBY) provides crop insurance protection to farmers in case of damage to notified crops due to unexpected natural calamities. Notified crops are those identified by State Governments to be covered under crop insurance. Field crops like cereals, pulses, and oilseeds are covered under PMFBY, while horticulture crops such as fruits and vegetables are covered under the Restructured Weather Based Crop Insurance Scheme (RWBCIS). The scheme offers farmers very low premium rates to participate in the insurance scheme.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What is the provisioning under PMFBY/RWBCIS to help farmers?",
-        "response":"Pradhan Mantri Fasal Bima Yojana (PMFBY) launched in 2016, aims at providing crop insurance protection to farmers, when notified crops are damaged due to unexpected natural calamities. Notified crops are the crops identified by the State Govts to be covered under crop insurance. Field crops like cereals, pulses and oilseeds are covered under PMFBY while horticulture crops mainly fruit, and vegetable crops are covered under Restructured Weather Based Crop Insurance Scheme (RWBCIS). The scheme offers very low premium rates for farmers to participate in the scheme. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"Pradhan Mantri Fasal Bima Yojana (PMFBY) provides crop insurance protection to farmers in case of damage to notified crops due to unexpected natural calamities. Notified crops are those identified by State Governments to be covered under crop insurance. Field crops like cereals, pulses, and oilseeds are covered under PMFBY, while horticulture crops such as fruits and vegetables are covered under the Restructured Weather Based Crop Insurance Scheme (RWBCIS). The scheme offers farmers very low premium rates to participate in the insurance scheme.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What is the provisioning under RWBCIS to help farmers?",
-        "response":"Pradhan Mantri Fasal Bima Yojana (PMFBY) launched in 2016, aims at providing crop insurance protection to farmers, when notified crops are damaged due to unexpected natural calamities. Notified crops are the crops identified by the State Govts to be covered under crop insurance. Field crops like cereals, pulses and oilseeds are covered under PMFBY while horticulture crops mainly fruit, and vegetable crops are covered under Restructured Weather Based Crop Insurance Scheme (RWBCIS). The scheme offers very low premium rates for farmers to participate in the scheme. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"Pradhan Mantri Fasal Bima Yojana (PMFBY) provides crop insurance protection to farmers in case of damage to notified crops due to unexpected natural calamities. Notified crops are those identified by State Governments to be covered under crop insurance. Field crops like cereals, pulses, and oilseeds are covered under PMFBY, while horticulture crops such as fruits and vegetables are covered under the Restructured Weather Based Crop Insurance Scheme (RWBCIS). The scheme offers farmers very low premium rates to participate in the insurance scheme.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What is the provisioning under Restructured Weather Based Crop Insurance Scheme to help farmers?",
-        "response":"Pradhan Mantri Fasal Bima Yojana (PMFBY) launched in 2016, aims at providing crop insurance protection to farmers, when notified crops are damaged due to unexpected natural calamities. Notified crops are the crops identified by the State Govts to be covered under crop insurance. Field crops like cereals, pulses and oilseeds are covered under PMFBY while horticulture crops mainly fruit, and vegetable crops are covered under Restructured Weather Based Crop Insurance Scheme (RWBCIS). The scheme offers very low premium rates for farmers to participate in the scheme. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"Pradhan Mantri Fasal Bima Yojana (PMFBY) provides crop insurance protection to farmers in case of damage to notified crops due to unexpected natural calamities. Notified crops are those identified by State Governments to be covered under crop insurance. Field crops like cereals, pulses, and oilseeds are covered under PMFBY, while horticulture crops such as fruits and vegetables are covered under the Restructured Weather Based Crop Insurance Scheme (RWBCIS). The scheme offers farmers very low premium rates to participate in the insurance scheme.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What is the provisioning under Pradhan Mantri Fasal Bima Yojana / RWBCIS to help farmers?",
-        "response":"Pradhan Mantri Fasal Bima Yojana (PMFBY) launched in 2016, aims at providing crop insurance protection to farmers, when notified crops are damaged due to unexpected natural calamities. Notified crops are the crops identified by the State Govts to be covered under crop insurance. Field crops like cereals, pulses and oilseeds are covered under PMFBY while horticulture crops mainly fruit, and vegetable crops are covered under Restructured Weather Based Crop Insurance Scheme (RWBCIS). The scheme offers very low premium rates for farmers to participate in the scheme. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"Pradhan Mantri Fasal Bima Yojana (PMFBY) provides crop insurance protection to farmers in case of damage to notified crops due to unexpected natural calamities. Notified crops are those identified by State Governments to be covered under crop insurance. Field crops like cereals, pulses, and oilseeds are covered under PMFBY, while horticulture crops such as fruits and vegetables are covered under the Restructured Weather Based Crop Insurance Scheme (RWBCIS). The scheme offers farmers very low premium rates to participate in the insurance scheme.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"Where do I get information about PMFBY?",
-        "response":"Contact nearest bank branch, PACS, Common Service Centre (CSC), representative of the insurance company working in the area or local agriculture office at District/Block level for information and insurance of notified crops.  Visit National Crop Insurance Portal https://www.pmfby.gov.in/ to get more details. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"You can reach out to the nearest Bank Branch/Banking Correspondent, Primary Agriculture Credit Societies (PACS), Common Service Centre (CSC), representative of the insurance company in your area, or the local agriculture office at District/Block level for information and insurance of notified crops. For more details, you can also visit the National Crop Insurance Portal at www.pmfby.gov.in.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"Where do I get information about PMFBY/RWBCIS?",
-        "response":"Contact nearest bank branch, PACS, Common Service Centre (CSC), representative of the insurance company working in the area or local agriculture office at District/Block level for information and insurance of notified crops.  Visit National Crop Insurance Portal https://www.pmfby.gov.in/ to get more details. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"You can reach out to the nearest Bank Branch/Banking Correspondent, Primary Agriculture Credit Societies (PACS), Common Service Centre (CSC), representative of the insurance company in your area, or the local agriculture office at District/Block level for information and insurance of notified crops. For more details, you can also visit the National Crop Insurance Portal at www.pmfby.gov.in.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"Where do I get information about RWBCIS?",
-        "response":"Contact nearest bank branch, PACS, Common Service Centre (CSC), representative of the insurance company working in the area or local agriculture office at District/Block level for information and insurance of notified crops.  Visit National Crop Insurance Portal https://www.pmfby.gov.in/ to get more details. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"You can reach out to the nearest Bank Branch/Banking Correspondent, Primary Agriculture Credit Societies (PACS), Common Service Centre (CSC), representative of the insurance company in your area, or the local agriculture office at District/Block level for information and insurance of notified crops. For more details, you can also visit the National Crop Insurance Portal at www.pmfby.gov.in.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"Where do I get information about Restructured Weather Based Crop Insurance Scheme?",
-        "response":"Contact nearest bank branch, PACS, Common Service Centre (CSC), representative of the insurance company working in the area or local agriculture office at District/Block level for information and insurance of notified crops.  Visit National Crop Insurance Portal https://www.pmfby.gov.in/ to get more details. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"You can reach out to the nearest Bank Branch/Banking Correspondent, Primary Agriculture Credit Societies (PACS), Common Service Centre (CSC), representative of the insurance company in your area, or the local agriculture office at District/Block level for information and insurance of notified crops. For more details, you can also visit the National Crop Insurance Portal at www.pmfby.gov.in.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"Where to find PMFBY information?",
-        "response":"Contact nearest bank branch, PACS, Common Service Centre (CSC), representative of the insurance company working in the area or local agriculture office at District/Block level for information and insurance of notified crops.  Visit National Crop Insurance Portal https://www.pmfby.gov.in/ to get more details. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"You can reach out to the nearest Bank Branch/Banking Correspondent, Primary Agriculture Credit Societies (PACS), Common Service Centre (CSC), representative of the insurance company in your area, or the local agriculture office at District/Block level for information and insurance of notified crops. For more details, you can also visit the National Crop Insurance Portal at www.pmfby.gov.in.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"Where to find PMFBY/RWBCIS information?",
-        "response":"Contact nearest bank branch, PACS, Common Service Centre (CSC), representative of the insurance company working in the area or local agriculture office at District/Block level for information and insurance of notified crops.  Visit National Crop Insurance Portal https://www.pmfby.gov.in/ to get more details. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"You can reach out to the nearest Bank Branch/Banking Correspondent, Primary Agriculture Credit Societies (PACS), Common Service Centre (CSC), representative of the insurance company in your area, or the local agriculture office at District/Block level for information and insurance of notified crops. For more details, you can also visit the National Crop Insurance Portal at www.pmfby.gov.in.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"Where do I get information about Pradhan Mantri Fasal Bima Yojana / RWBCIS?",
-        "response":"Contact nearest bank branch, PACS, Common Service Centre (CSC), representative of the insurance company working in the area or local agriculture office at District/Block level for information and insurance of notified crops.  Visit National Crop Insurance Portal https://www.pmfby.gov.in/ to get more details. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"You can reach out to the nearest Bank Branch/Banking Correspondent, Primary Agriculture Credit Societies (PACS), Common Service Centre (CSC), representative of the insurance company in your area, or the local agriculture office at District/Block level for information and insurance of notified crops. For more details, you can also visit the National Crop Insurance Portal at www.pmfby.gov.in.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"Where can I find the information about Pradhan Mantri Fasal Bima Yojana / RWBCIS?",
-        "response":"Contact nearest bank branch, PACS, Common Service Centre (CSC), representative of the insurance company working in the area or local agriculture office at District/Block level for information and insurance of notified crops.  Visit National Crop Insurance Portal https://www.pmfby.gov.in/ to get more details. \n\nReference: [FAQ of PMFBY (Page 1)](https://pmfby.gov.in/guidelines)",
+        "response":"You can reach out to the nearest Bank Branch/Banking Correspondent, Primary Agriculture Credit Societies (PACS), Common Service Centre (CSC), representative of the insurance company in your area, or the local agriculture office at District/Block level for information and insurance of notified crops. For more details, you can also visit the National Crop Insurance Portal at www.pmfby.gov.in.",
         "query_intent":"PMFBY FAQ"
     },
     {
@@ -226,97 +226,97 @@
     },
     {
         "question":"What are the premium rates to be paid by the farmers for enrolment under PMFBY?",
-        "response":"Farmers need to pay premium of 2.0% for Kharif crop, 1.5% for Rabi crops and upto 5% for horticulture and commercial crops of the sum insured. There is no change in the premium rates payable by the farmers under revamped PMFBY. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "response":"The premium rates for enrolment under PMFBY are 2% for Kharif crop, 1.5% for Rabi crops, and up to 5% for horticulture and commercial crops of the sum insured.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What are the premium rates to be paid by the farmers for enrolment under Pradhan Mantri Fasal Bima Yojana?",
-        "response":"Farmers need to pay premium of 2.0% for Kharif crop, 1.5% for Rabi crops and upto 5% for horticulture and commercial crops of the sum insured. There is no change in the premium rates payable by the farmers under revamped PMFBY. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "response":"The premium rates for enrolment under PMFBY are 2% for Kharif crop, 1.5% for Rabi crops, and up to 5% for horticulture and commercial crops of the sum insured.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What are the premium rates to be paid by the farmers for enrolment under the scheme?",
-        "response":"Farmers need to pay premium of 2.0% for Kharif crop, 1.5% for Rabi crops and upto 5% for horticulture and commercial crops of the sum insured. There is no change in the premium rates payable by the farmers under revamped PMFBY. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "response":"The premium rates for enrolment under PMFBY are 2% for Kharif crop, 1.5% for Rabi crops, and up to 5% for horticulture and commercial crops of the sum insured.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What is the insurance premium to be paid under PMFBY?",
-        "response":"Farmers need to pay premium of 2.0% for Kharif crop, 1.5% for Rabi crops and upto 5% for horticulture and commercial crops of the sum insured. There is no change in the premium rates payable by the farmers under revamped PMFBY. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "response":"The premium rates for enrolment under PMFBY are 2% for Kharif crop, 1.5% for Rabi crops, and up to 5% for horticulture and commercial crops of the sum insured.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What is the insurance premium to be paid under Pradhan Mantri Fasal Bima Yojana?",
-        "response":"Farmers need to pay premium of 2.0% for Kharif crop, 1.5% for Rabi crops and upto 5% for horticulture and commercial crops of the sum insured. There is no change in the premium rates payable by the farmers under revamped PMFBY. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "response":"The premium rates for enrolment under PMFBY are 2% for Kharif crop, 1.5% for Rabi crops, and up to 5% for horticulture and commercial crops of the sum insured.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What is the insurance premium to be paid under the scheme?",
-        "response":"Farmers need to pay premium of 2.0% for Kharif crop, 1.5% for Rabi crops and upto 5% for horticulture and commercial crops of the sum insured. There is no change in the premium rates payable by the farmers under revamped PMFBY. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "response":"The premium rates for enrolment under PMFBY are 2% for Kharif crop, 1.5% for Rabi crops, and up to 5% for horticulture and commercial crops of the sum insured.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What is the premium rate under PMFBY?",
-        "response":"Farmers need to pay premium of 2.0% for Kharif crop, 1.5% for Rabi crops and upto 5% for horticulture and commercial crops of the sum insured. There is no change in the premium rates payable by the farmers under revamped PMFBY. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "response":"The premium rates for enrolment under PMFBY are 2% for Kharif crop, 1.5% for Rabi crops, and up to 5% for horticulture and commercial crops of the sum insured.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What is the premium rate under Pradhan Mantri Fasal Bima Yojana?",
-        "response":"Farmers need to pay premium of 2.0% for Kharif crop, 1.5% for Rabi crops and upto 5% for horticulture and commercial crops of the sum insured. There is no change in the premium rates payable by the farmers under revamped PMFBY. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "response":"The premium rates for enrolment under PMFBY are 2% for Kharif crop, 1.5% for Rabi crops, and up to 5% for horticulture and commercial crops of the sum insured.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What is the premium rate under the scheme?",
-        "response":"Farmers need to pay premium of 2.0% for Kharif crop, 1.5% for Rabi crops and upto 5% for horticulture and commercial crops of the sum insured. There is no change in the premium rates payable by the farmers under revamped PMFBY. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "response":"The premium rates for enrolment under PMFBY are 2% for Kharif crop, 1.5% for Rabi crops, and up to 5% for horticulture and commercial crops of the sum insured.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What are the enrolment channels open for a farmer to participate in PMFBY?",
-        "response":"The enrolment channels open for a farmer to participate in PMFBY/RWBCIS are as follow: \n\n    1. Common Service Centers (CSC) local access facilities serving rural and remote locations for delivering Govt's e-Services like social welfare schemes, healthcare, financial, education and agriculture services etc. \n    2. Nearest bank branch or primary agriculture cooperative societies in the village of bock. \n    3. Nearest post office in the village or block. \n    4. Insurance intermediary: insurance company's representatives are available in the village or block to help farmers in the enrolment process. \n    5. Self-enrolment through web portal. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "response":"Common Service Centers (CSC) are local access facilities that serve rural and remote locations, providing various government e-Services including enrollment for schemes like PMFBY/RWBCIS. You can also enroll through the nearest bank branch, primary agriculture cooperative societies, post office, insurance intermediary, or self-enrollment via the web portal https://www.pmfby.gov.in/farmerLogin.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What are the enrolment channels open for a farmer to participate in PMFBY/RWBCIS?",
-        "response":"The enrolment channels open for a farmer to participate in PMFBY/RWBCIS are as follow: \n\n    1. Common Service Centers (CSC) local access facilities serving rural and remote locations for delivering Govt's e-Services like social welfare schemes, healthcare, financial, education and agriculture services etc. \n    2. Nearest bank branch or primary agriculture cooperative societies in the village of bock. \n    3. Nearest post office in the village or block. \n    4. Insurance intermediary: insurance company's representatives are available in the village or block to help farmers in the enrolment process. \n    5. Self-enrolment through web portal. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "response":"Common Service Centers (CSC) are local access facilities that serve rural and remote locations, providing various government e-Services including enrollment for schemes like PMFBY/RWBCIS. You can also enroll through the nearest bank branch, primary agriculture cooperative societies, post office, insurance intermediary, or self-enrollment via the web portal https://www.pmfby.gov.in/farmerLogin.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What are the enrolment channels open for a farmer to participate in RWBCIS?",
-        "response":"The enrolment channels open for a farmer to participate in PMFBY/RWBCIS are as follow: \n\n    1. Common Service Centers (CSC) local access facilities serving rural and remote locations for delivering Govt's e-Services like social welfare schemes, healthcare, financial, education and agriculture services etc. \n    2. Nearest bank branch or primary agriculture cooperative societies in the village of bock. \n    3. Nearest post office in the village or block. \n    4. Insurance intermediary: insurance company's representatives are available in the village or block to help farmers in the enrolment process. \n    5. Self-enrolment through web portal. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "response":"Common Service Centers (CSC) are local access facilities that serve rural and remote locations, providing various government e-Services including enrollment for schemes like PMFBY/RWBCIS. You can also enroll through the nearest bank branch, primary agriculture cooperative societies, post office, insurance intermediary, or self-enrollment via the web portal https://www.pmfby.gov.in/farmerLogin.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What are the enrolment channels open for a farmer to participate in Restructured Weather Based Crop Insurance Scheme?",
-        "response":"The enrolment channels open for a farmer to participate in PMFBY/RWBCIS are as follow: \n\n    1. Common Service Centers (CSC) local access facilities serving rural and remote locations for delivering Govt's e-Services like social welfare schemes, healthcare, financial, education and agriculture services etc. \n    2. Nearest bank branch or primary agriculture cooperative societies in the village of bock. \n    3. Nearest post office in the village or block. \n    4. Insurance intermediary: insurance company's representatives are available in the village or block to help farmers in the enrolment process. \n    5. Self-enrolment through web portal. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "response":"Common Service Centers (CSC) are local access facilities that serve rural and remote locations, providing various government e-Services including enrollment for schemes like PMFBY/RWBCIS. You can also enroll through the nearest bank branch, primary agriculture cooperative societies, post office, insurance intermediary, or self-enrollment via the web portal https://www.pmfby.gov.in/farmerLogin.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What are the enrolment channels open for a farmer to participate in Pradhan Mantri Fasal Bima Yojana / RWBCIS?",
-        "response":"The enrolment channels open for a farmer to participate in PMFBY/RWBCIS are as follow: \n\n    1. Common Service Centers (CSC) local access facilities serving rural and remote locations for delivering Govt's e-Services like social welfare schemes, healthcare, financial, education and agriculture services etc. \n    2. Nearest bank branch or primary agriculture cooperative societies in the village of bock. \n    3. Nearest post office in the village or block. \n    4. Insurance intermediary: insurance company's representatives are available in the village or block to help farmers in the enrolment process. \n    5. Self-enrolment through web portal. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "response":"Common Service Centers (CSC) are local access facilities that serve rural and remote locations, providing various government e-Services including enrollment for schemes like PMFBY/RWBCIS. You can also enroll through the nearest bank branch, primary agriculture cooperative societies, post office, insurance intermediary, or self-enrollment via the web portal https://www.pmfby.gov.in/farmerLogin.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"How can I enroll under PMFBY?",
-        "response":"The enrolment channels open for a farmer to participate in PMFBY/RWBCIS are as follow: \n\n    1. Common Service Centers (CSC) local access facilities serving rural and remote locations for delivering Govt's e-Services like social welfare schemes, healthcare, financial, education and agriculture services etc. \n    2. Nearest bank branch or primary agriculture cooperative societies in the village of bock. \n    3. Nearest post office in the village or block. \n    4. Insurance intermediary: insurance company's representatives are available in the village or block to help farmers in the enrolment process. \n    5. Self-enrolment through web portal. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "response":"Common Service Centers (CSC) are local access facilities that serve rural and remote locations, providing various government e-Services including enrollment for schemes like PMFBY/RWBCIS. You can also enroll through the nearest bank branch, primary agriculture cooperative societies, post office, insurance intermediary, or self-enrollment via the web portal https://www.pmfby.gov.in/farmerLogin.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"How can I enroll under PMFBY/RWBCIS?",
-        "response":"The enrolment channels open for a farmer to participate in PMFBY/RWBCIS are as follow: \n\n    1. Common Service Centers (CSC) local access facilities serving rural and remote locations for delivering Govt's e-Services like social welfare schemes, healthcare, financial, education and agriculture services etc. \n    2. Nearest bank branch or primary agriculture cooperative societies in the village of bock. \n    3. Nearest post office in the village or block. \n    4. Insurance intermediary: insurance company's representatives are available in the village or block to help farmers in the enrolment process. \n    5. Self-enrolment through web portal. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "response":"Common Service Centers (CSC) are local access facilities that serve rural and remote locations, providing various government e-Services including enrollment for schemes like PMFBY/RWBCIS. You can also enroll through the nearest bank branch, primary agriculture cooperative societies, post office, insurance intermediary, or self-enrollment via the web portal https://www.pmfby.gov.in/farmerLogin.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"How can I enroll under RWBCIS?",
-        "response":"The enrolment channels open for a farmer to participate in PMFBY/RWBCIS are as follow: \n\n    1. Common Service Centers (CSC) local access facilities serving rural and remote locations for delivering Govt's e-Services like social welfare schemes, healthcare, financial, education and agriculture services etc. \n    2. Nearest bank branch or primary agriculture cooperative societies in the village of bock. \n    3. Nearest post office in the village or block. \n    4. Insurance intermediary: insurance company's representatives are available in the village or block to help farmers in the enrolment process. \n    5. Self-enrolment through web portal. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "response":"Common Service Centers (CSC) are local access facilities that serve rural and remote locations, providing various government e-Services including enrollment for schemes like PMFBY/RWBCIS. You can also enroll through the nearest bank branch, primary agriculture cooperative societies, post office, insurance intermediary, or self-enrollment via the web portal https://www.pmfby.gov.in/farmerLogin.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"How can I enroll under Pradhan Mantri Fasal Bima Yojana?",
-        "response":"The enrolment channels open for a farmer to participate in PMFBY/RWBCIS are as follow: \n\n    1. Common Service Centers (CSC) local access facilities serving rural and remote locations for delivering Govt's e-Services like social welfare schemes, healthcare, financial, education and agriculture services etc. \n    2. Nearest bank branch or primary agriculture cooperative societies in the village of bock. \n    3. Nearest post office in the village or block. \n    4. Insurance intermediary: insurance company's representatives are available in the village or block to help farmers in the enrolment process. \n    5. Self-enrolment through web portal. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "response":"Common Service Centers (CSC) are local access facilities that serve rural and remote locations, providing various government e-Services including enrollment for schemes like PMFBY/RWBCIS. You can also enroll through the nearest bank branch, primary agriculture cooperative societies, post office, insurance intermediary, or self-enrollment via the web portal https://www.pmfby.gov.in/farmerLogin.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"How can I enroll under Restructured Weather Based Crop Insurance Scheme?",
-        "response":"The enrolment channels open for a farmer to participate in PMFBY/RWBCIS are as follow: \n\n    1. Common Service Centers (CSC) local access facilities serving rural and remote locations for delivering Govt's e-Services like social welfare schemes, healthcare, financial, education and agriculture services etc. \n    2. Nearest bank branch or primary agriculture cooperative societies in the village of bock. \n    3. Nearest post office in the village or block. \n    4. Insurance intermediary: insurance company's representatives are available in the village or block to help farmers in the enrolment process. \n    5. Self-enrolment through web portal. \n\nReference: [FAQ of PMFBY (Page 2)](https://pmfby.gov.in/guidelines)",
+        "response":"Common Service Centers (CSC) are local access facilities that serve rural and remote locations, providing various government e-Services including enrollment for schemes like PMFBY/RWBCIS. You can also enroll through the nearest bank branch, primary agriculture cooperative societies, post office, insurance intermediary, or self-enrollment via the web portal https://www.pmfby.gov.in/farmerLogin.",
         "query_intent":"PMFBY FAQ"
     },
     {
@@ -576,7 +576,7 @@
     },
     {
         "question":"What is prevented sowing?",
-        "response":"The insured area is protected from the risk of prevented sowing due to adverse weather conditions. This risk will be applicable in case more than 75% of the crop in the normal sowing area is affected due to adverse seasonal/weather conditions or due to deficit rainfall resulting into prevented sowing/ planting/germination. In such case, claim payment will be 25% of the sum assured. This provision is invoked only after State Govt issue the notification in this regard. \n\nReference: [FAQ of PMFBY (Page 6)](https://pmfby.gov.in/guidelines)",
+        "response":"Prevented sowing refers to the situation where more than 75% of the crop  area is affected due to adverse seasonal or weather conditions, leading to the inability to sow, plant, or germinate the crops. In such cases, a claim payment of 25% of the sum assured can be made, subject to the State Government issuing a notification regarding this situation.",
         "query_intent":"PMFBY FAQ"
     },
     {
@@ -596,47 +596,47 @@
     },
     {
         "question":"Do I get an acknowledgement receipt / SMS on enrolment?",
-        "response":"Yes. On successful submission of application on CSC centre, an acknowledgement receipt with a unique identification number will be generated. Insurance companies are sending acknowledgement receipts to loanee farmers through post office. Also, information is sent through SMS to the registered mobile number of the farmer. \n\nReference: [FAQ of PMFBY (Page 7)](https://pmfby.gov.in/guidelines)",
+        "response":"Yes, you will receive an acknowledgement receipt with a unique identification number upon successful submission of your application at the CSC centre. Additionally, insurance companies send acknowledgement receipts to loanee farmers through the post office. You will also receive information through SMS on the registered mobile number.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"Do I get an acknowledgement receipt on enrolment?",
-        "response":"Yes. On successful submission of application on CSC centre, an acknowledgement receipt with a unique identification number will be generated. Insurance companies are sending acknowledgement receipts to loanee farmers through post office. Also, information is sent through SMS to the registered mobile number of the farmer. \n\nReference: [FAQ of PMFBY (Page 7)](https://pmfby.gov.in/guidelines)",
+        "response":"Yes, you will receive an acknowledgement receipt with a unique identification number upon successful submission of your application at the CSC centre. Additionally, insurance companies send acknowledgement receipts to loanee farmers through the post office. You will also receive information through SMS on the registered mobile number.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"Do I get an acknowledgement SMS on enrolment?",
-        "response":"Yes. On successful submission of application on CSC centre, an acknowledgement receipt with a unique identification number will be generated. Insurance companies are sending acknowledgement receipts to loanee farmers through post office. Also, information is sent through SMS to the registered mobile number of the farmer. \n\nReference: [FAQ of PMFBY (Page 7)](https://pmfby.gov.in/guidelines)",
+        "response":"Yes, you will receive an acknowledgement receipt with a unique identification number upon successful submission of your application at the CSC centre. Additionally, insurance companies send acknowledgement receipts to loanee farmers through the post office. You will also receive information through SMS on the registered mobile number.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"Do I get an acknowledgement receipt / SMS on enrolment of PMFBY scheme?",
-        "response":"Yes. On successful submission of application on CSC centre, an acknowledgement receipt with a unique identification number will be generated. Insurance companies are sending acknowledgement receipts to loanee farmers through post office. Also, information is sent through SMS to the registered mobile number of the farmer. \n\nReference: [FAQ of PMFBY (Page 7)](https://pmfby.gov.in/guidelines)",
+        "response":"Yes, you will receive an acknowledgement receipt with a unique identification number upon successful submission of your application at the CSC centre. Additionally, insurance companies send acknowledgement receipts to loanee farmers through the post office. You will also receive information through SMS on the registered mobile number.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"Do I get an acknowledgement receipt on enrolment of PMFBY scheme?",
-        "response":"Yes. On successful submission of application on CSC centre, an acknowledgement receipt with a unique identification number will be generated. Insurance companies are sending acknowledgement receipts to loanee farmers through post office. Also, information is sent through SMS to the registered mobile number of the farmer. \n\nReference: [FAQ of PMFBY (Page 7)](https://pmfby.gov.in/guidelines)",
+        "response":"Yes, you will receive an acknowledgement receipt with a unique identification number upon successful submission of your application at the CSC centre. Additionally, insurance companies send acknowledgement receipts to loanee farmers through the post office. You will also receive information through SMS on the registered mobile number.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"Do I get an acknowledgement SMS on enrolment of PMFBY scheme?",
-        "response":"Yes. On successful submission of application on CSC centre, an acknowledgement receipt with a unique identification number will be generated. Insurance companies are sending acknowledgement receipts to loanee farmers through post office. Also, information is sent through SMS to the registered mobile number of the farmer. \n\nReference: [FAQ of PMFBY (Page 7)](https://pmfby.gov.in/guidelines)",
+        "response":"Yes, you will receive an acknowledgement receipt with a unique identification number upon successful submission of your application at the CSC centre. Additionally, insurance companies send acknowledgement receipts to loanee farmers through the post office. You will also receive information through SMS on the registered mobile number.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"Do I get an acknowledgement receipt / SMS on enrolment of Pradhan Mantri Fasal Bima Yojana scheme?",
-        "response":"Yes. On successful submission of application on CSC centre, an acknowledgement receipt with a unique identification number will be generated. Insurance companies are sending acknowledgement receipts to loanee farmers through post office. Also, information is sent through SMS to the registered mobile number of the farmer. \n\nReference: [FAQ of PMFBY (Page 7)](https://pmfby.gov.in/guidelines)",
+        "response":"Yes, you will receive an acknowledgement receipt with a unique identification number upon successful submission of your application at the CSC centre. Additionally, insurance companies send acknowledgement receipts to loanee farmers through the post office. You will also receive information through SMS on the registered mobile number.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"Do I get an acknowledgement receipt on enrolment of Pradhan Mantri Fasal Bima Yojana scheme?",
-        "response":"Yes. On successful submission of application on CSC centre, an acknowledgement receipt with a unique identification number will be generated. Insurance companies are sending acknowledgement receipts to loanee farmers through post office. Also, information is sent through SMS to the registered mobile number of the farmer. \n\nReference: [FAQ of PMFBY (Page 7)](https://pmfby.gov.in/guidelines)",
+        "response":"Yes, you will receive an acknowledgement receipt with a unique identification number upon successful submission of your application at the CSC centre. Additionally, insurance companies send acknowledgement receipts to loanee farmers through the post office. You will also receive information through SMS on the registered mobile number.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"Do I get an acknowledgement SMS on enrolment of Pradhan Mantri Fasal Bima Yojana scheme?",
-        "response":"Yes. On successful submission of application on CSC centre, an acknowledgement receipt with a unique identification number will be generated. Insurance companies are sending acknowledgement receipts to loanee farmers through post office. Also, information is sent through SMS to the registered mobile number of the farmer. \n\nReference: [FAQ of PMFBY (Page 7)](https://pmfby.gov.in/guidelines)",
+        "response":"Yes, you will receive an acknowledgement receipt with a unique identification number upon successful submission of your application at the CSC centre. Additionally, insurance companies send acknowledgement receipts to loanee farmers through the post office. You will also receive information through SMS on the registered mobile number.",
         "query_intent":"PMFBY FAQ"
     },
     {
@@ -651,12 +651,67 @@
     },
     {
         "question":"What is Crop Insurance App?",
-        "response":"Crop Insurance App is an android based app developed by the Ministry of Agriculture and Farmers Welfare (MoAFW), Government of India (GoI) for facilitating Crop Loss Intimation during Localized Calamities and Post-Harvest losses. Farmers can also download this app from Google Play Store. \n\nThis app provides the following crop insurance services: \n    1. Download Crop Insurance Policy: After enroling in the crop insurance scheme, farmers can download their policy details by entering the application number. \n    2. Know Your Insurance Premium: Premium details for notified crop of notified area are also provided along with details of Central and State subsidy and farmer share. This facility is available to both registered and unregistered users. \n    3. Crop Loss Intimation and Status report: Farmers can report a Crop Loss during Localized Calamity and Post-Harvest Losses. Farmers can also check the status of crop loss intimations. There is facility to upload picture and video of the field for crop damage. After submission, confirmation message will reflect along with Docket Number. \n\nReference: [FAQ of PMFBY (Page 7-8)](https://pmfby.gov.in/guidelines)",
+        "response":"Crop Insurance App is an android based app developed by the Ministry of Agriculture and Farmers Welfare, Government of India for facilitating Crop Loss Intimation during Localized Calamities and Post-Harvest Losses. Farmers can also download this app from Google Play Store here: https://play.google.com/store/apps/details?id=in.farmguide.farmerapp.central&pcampaignid=web_share.",
+        "query_intent":"PMFBY FAQ"
+    },
+    {
+        "question":"Crop Insurance App kya hai?",
+        "response":"Crop Insurance App is an android based app developed by the Ministry of Agriculture and Farmers Welfare, Government of India for facilitating Crop Loss Intimation during Localized Calamities and Post-Harvest Losses. Farmers can also download this app from Google Play Store here: https://play.google.com/store/apps/details?id=in.farmguide.farmerapp.central&pcampaignid=web_share.",
+        "query_intent":"PMFBY FAQ"
+    },
+    {
+        "question":"What Crop Insurance App?",
+        "response":"Crop Insurance App is an android based app developed by the Ministry of Agriculture and Farmers Welfare, Government of India for facilitating Crop Loss Intimation during Localized Calamities and Post-Harvest Losses. Farmers can also download this app from Google Play Store here: https://play.google.com/store/apps/details?id=in.farmguide.farmerapp.central&pcampaignid=web_share.",
+        "query_intent":"PMFBY FAQ"
+    },
+    {
+        "question":"What is the usage of the crop Insurance app?",
+        "response":"This app provides a comprehensive set of crop insurance services. Farmers can easily download their crop insurance policy, check premium details, report crop losses, and even upload pictures and videos for crop damage assessment.",
+        "query_intent":"PMFBY FAQ"
+    },
+    {
+        "question":"What usage of the crop Insurance app?",
+        "response":"This app provides a comprehensive set of crop insurance services. Farmers can easily download their crop insurance policy, check premium details, report crop losses, and even upload pictures and videos for crop damage assessment.",
+        "query_intent":"PMFBY FAQ"
+    },
+    {
+        "question":"Usage of the crop Insurance app",
+        "response":"This app provides a comprehensive set of crop insurance services. Farmers can easily download their crop insurance policy, check premium details, report crop losses, and even upload pictures and videos for crop damage assessment.",
+        "query_intent":"PMFBY FAQ"
+    },
+    {
+        "question":"What is the usage of the insurance app",
+        "response":"This app provides a comprehensive set of crop insurance services. Farmers can easily download their crop insurance policy, check premium details, report crop losses, and even upload pictures and videos for crop damage assessment.",
+        "query_intent":"PMFBY FAQ"
+    },
+    {
+        "question":"Usage of the insurance app",
+        "response":"This app provides a comprehensive set of crop insurance services. Farmers can easily download their crop insurance policy, check premium details, report crop losses, and even upload pictures and videos for crop damage assessment.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"Where does I get detailed information of the implementing insurance company and which insurance company is operating in my area for this season?",
-        "response":"You can avail the detailed information of the implementing Insurance Company from CSCs / Bank Branches / District or Block Level Agriculture Officers. To know the name of the implementing insurance company in the region you can contact to District or Block Level Agriculture Officers. You may also check it on PMFBY portal in Insurance Premium Calculator. \n\nReference: [FAQ of PMFBY (Page 8)](https://pmfby.gov.in/guidelines)",
+        "response":"You can find detailed information about the implementing Insurance Company at CSCs, Bank Branches, or by contacting District or Block Level Agriculture Officers. To know which insurance company is operating in your area for this season, you can reach out to the District or Block Level Agriculture Officers. Another way is to check the PMFBY portal https://pmfby.gov.in/  and use the Insurance Premium Calculator on the home page.",
+        "query_intent":"PMFBY FAQ"
+    },
+    {
+        "question":"Detailed information of the implementing insurance company and which insurance company is operating in my area",
+        "response":"You can find detailed information about the implementing Insurance Company at CSCs, Bank Branches, or by contacting District or Block Level Agriculture Officers. To know which insurance company is operating in your area for this season, you can reach out to the District or Block Level Agriculture Officers. Another way is to check the PMFBY portal https://pmfby.gov.in/  and use the Insurance Premium Calculator on the home page.",
+        "query_intent":"PMFBY FAQ"
+    },
+    {
+        "question":"Detailed information of the implementing insurance company",
+        "response":"You can find detailed information about the implementing Insurance Company at CSCs, Bank Branches, or by contacting District or Block Level Agriculture Officers. To know which insurance company is operating in your area for this season, you can reach out to the District or Block Level Agriculture Officers. Another way is to check the PMFBY portal https://pmfby.gov.in/  and use the Insurance Premium Calculator on the home page.",
+        "query_intent":"PMFBY FAQ"
+    },
+    {
+        "question":"Which insurance company is operating in my area",
+        "response":"You can find detailed information about the implementing Insurance Company at CSCs, Bank Branches, or by contacting District or Block Level Agriculture Officers. To know which insurance company is operating in your area for this season, you can reach out to the District or Block Level Agriculture Officers. Another way is to check the PMFBY portal https://pmfby.gov.in/  and use the Insurance Premium Calculator on the home page.",
+        "query_intent":"PMFBY FAQ"
+    },
+    {
+        "question":"Information of the implementing insurance company",
+        "response":"You can find detailed information about the implementing Insurance Company at CSCs, Bank Branches, or by contacting District or Block Level Agriculture Officers. To know which insurance company is operating in your area for this season, you can reach out to the District or Block Level Agriculture Officers. Another way is to check the PMFBY portal https://pmfby.gov.in/  and use the Insurance Premium Calculator on the home page.",
         "query_intent":"PMFBY FAQ"
     },
     {
@@ -671,22 +726,32 @@
     },
     {
         "question":"How much is the CSC charge for enrolment under crop insurance other than premium amount?",
-        "response":"The enrolment under PMFBY/RWBICS is totally free and farmer need not to pay any extra fee to the VLE for the same. VLE should not charge any extra amount from farmer other than farmer share of premium. If he/she faulters in it, then a legal/administrative action may be taken against the concerned VLE. \n\nReference: [FAQ of PMFBY (Page 8)](https://pmfby.gov.in/guidelines)",
+        "response":"The enrolment under PMFBY/RWBICS is completely free for farmers. CSCs/VLEs should not charge any additional amount from farmers other than the premium. If they do, legal or administrative action may be taken against them.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"How much is the VLE charge for enrolment under crop insurance other than premium amount?",
-        "response":"The enrolment under PMFBY/RWBICS is totally free and farmer need not to pay any extra fee to the VLE for the same. VLE should not charge any extra amount from farmer other than farmer share of premium. If he/she faulters in it, then a legal/administrative action may be taken against the concerned VLE. \n\nReference: [FAQ of PMFBY (Page 8)](https://pmfby.gov.in/guidelines)",
+        "response":"The enrolment under PMFBY/RWBICS is completely free for farmers. CSCs/VLEs should not charge any additional amount from farmers other than the premium. If they do, legal or administrative action may be taken against them.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"How much is the CSC/VLE charge for enrolment under crop insurance other than premium amount?",
-        "response":"The enrolment under PMFBY/RWBICS is totally free and farmer need not to pay any extra fee to the VLE for the same. VLE should not charge any extra amount from farmer other than farmer share of premium. If he/she faulters in it, then a legal/administrative action may be taken against the concerned VLE. \n\nReference: [FAQ of PMFBY (Page 8)](https://pmfby.gov.in/guidelines)",
+        "response":"The enrolment under PMFBY/RWBICS is completely free for farmers. CSCs/VLEs should not charge any additional amount from farmers other than the premium. If they do, legal or administrative action may be taken against them.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"Whom do I approach in the event of natural calamity like Localized Calamities or post-harvest losses?",
-        "response":"Affected farmers should intimate to concerned Insurance Company / Bank / PACS / CSC / Block and District officers / State Officer of local agriculture department or on Toll free number of Insurance Company within 72 hours of the occurrence of the event. Affected farmers can lodge his/her crop loss intimation directly through Crop Insurance App. \n\nReference: [FAQ of PMFBY (Page 8)](https://pmfby.gov.in/guidelines)",
+        "response":"In the event of natural calamities like Localized Calamities or Post-Harvest Losses, you should reach out to the concerned Insurance Company, Bank, PACS/CSC, Block and District officers, State Officer of the local agriculture department, or call the Toll-free number of the Insurance Company within 72 hours of the occurrence. You can also directly lodge your crop loss intimation through the Crop Insurance App https://play.google.com/store/apps/details?id=in.farmguide.farmerapp.central&pcampaignid=web_share.",
+        "query_intent":"PMFBY FAQ"
+    },
+    {
+        "question":"Whom do I approach in the event of Localized Calamities",
+        "response":"In the event of natural calamities like Localized Calamities or Post-Harvest Losses, you should reach out to the concerned Insurance Company, Bank, PACS/CSC, Block and District officers, State Officer of the local agriculture department, or call the Toll-free number of the Insurance Company within 72 hours of the occurrence. You can also directly lodge your crop loss intimation through the Crop Insurance App https://play.google.com/store/apps/details?id=in.farmguide.farmerapp.central&pcampaignid=web_share.",
+        "query_intent":"PMFBY FAQ"
+    },
+    {
+        "question":"Whom do I approach in the event of post-harvest losses?",
+        "response":"In the event of natural calamities like Localized Calamities or Post-Harvest Losses, you should reach out to the concerned Insurance Company, Bank, PACS/CSC, Block and District officers, State Officer of the local agriculture department, or call the Toll-free number of the Insurance Company within 72 hours of the occurrence. You can also directly lodge your crop loss intimation through the Crop Insurance App https://play.google.com/store/apps/details?id=in.farmguide.farmerapp.central&pcampaignid=web_share.",
         "query_intent":"PMFBY FAQ"
     },
     {
@@ -726,62 +791,62 @@
     },
     {
         "question":"What is grievance redressal mechanism established under the scheme?",
-        "response":"The grievance redressal mechanism established under PMFBY/RWBCIS is as follow: \n\n    A. Primary Level: \n    1. District Agriculture Officer to respond to Farmers, Banks, ICs etc within 7 days of receipt of grievance. \n    2. In case of dissatisfaction, the matter may be brought to District Level Grievance Redressal Committee (DGRC). \n\n    B. District Level Grievance Committee: \n    1. Members of DGRC committee- Headed by District Magistrate / Collector, Representatives of farmers, LDM/Banks, DDM NABARD, Insurance Company, Concerned State Authority / Department as Members. \n    2. In case of dissatisfaction, the matter may be brought to the State Level Grievance Redressal Committee (SGRC) within 15 days from the decision of DGRC. \n    3. Grievance matter exceeds ₹ 25 Lakh in monetary terms, the matter may be directly raised to State level Grievance Redressal Committee. \n    B. State Level Grievance Redressal Committee (SGRC): \n    1. Members of Committee- Headed by Principal Secretary / Secretary of the Nodal Department, SLBC/Banks, CGM NABARD, Insurance Company, Concerned State Authority / Department as Members. \n    2. Committee will dispose the matter within 15 days. \n    3. The decision of the Committee shall be accepted by all the parties. \n\nReference: [FAQ of PMFBY (Page 9)](https://pmfby.gov.in/guidelines)",
+        "response":"The grievance redressal mechanism under PMFBY/RWBCIS involves different levels of committees to address farmers' concerns. At the primary level, the District Agriculture Officer responds to grievances within 7 days. If there is dissatisfaction, the matter can be escalated to the District Level Grievance Redressal Committee (DGRC). If needed, grievances can be further escalated to the State Level Grievance Redressal Committee (SGRC) within 15 days. It's important that all parties accept the decision made by the committee.\n\nIn addition Krishi Rakshak Portal and Helpline no 14447 is also started by Crop Insurance Division for farmers to lodge their grievances, report crop loss and also to get information about the scheme..",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What is grievance redressal mechanism established under PMFBY/RWBCIS?",
-        "response":"The grievance redressal mechanism established under PMFBY/RWBCIS is as follow: \n\n    A. Primary Level: \n    1. District Agriculture Officer to respond to Farmers, Banks, ICs etc within 7 days of receipt of grievance. \n    2. In case of dissatisfaction, the matter may be brought to District Level Grievance Redressal Committee (DGRC). \n\n    B. District Level Grievance Committee: \n    1. Members of DGRC committee- Headed by District Magistrate / Collector, Representatives of farmers, LDM/Banks, DDM NABARD, Insurance Company, Concerned State Authority / Department as Members. \n    2. In case of dissatisfaction, the matter may be brought to the State Level Grievance Redressal Committee (SGRC) within 15 days from the decision of DGRC. \n    3. Grievance matter exceeds ₹ 25 Lakh in monetary terms, the matter may be directly raised to State level Grievance Redressal Committee. \n    B. State Level Grievance Redressal Committee (SGRC): \n    1. Members of Committee- Headed by Principal Secretary / Secretary of the Nodal Department, SLBC/Banks, CGM NABARD, Insurance Company, Concerned State Authority / Department as Members. \n    2. Committee will dispose the matter within 15 days. \n    3. The decision of the Committee shall be accepted by all the parties. \n\nReference: [FAQ of PMFBY (Page 9)](https://pmfby.gov.in/guidelines)",
+        "response":"The grievance redressal mechanism under PMFBY/RWBCIS involves different levels of committees to address farmers' concerns. At the primary level, the District Agriculture Officer responds to grievances within 7 days. If there is dissatisfaction, the matter can be escalated to the District Level Grievance Redressal Committee (DGRC). If needed, grievances can be further escalated to the State Level Grievance Redressal Committee (SGRC) within 15 days. It's important that all parties accept the decision made by the committee.\n\nIn addition Krishi Rakshak Portal and Helpline no 14447 is also started by Crop Insurance Division for farmers to lodge their grievances, report crop loss and also to get information about the scheme..",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What is grievance redressal mechanism established under PMFBY?",
-        "response":"The grievance redressal mechanism established under PMFBY/RWBCIS is as follow: \n\n    A. Primary Level: \n    1. District Agriculture Officer to respond to Farmers, Banks, ICs etc within 7 days of receipt of grievance. \n    2. In case of dissatisfaction, the matter may be brought to District Level Grievance Redressal Committee (DGRC). \n\n    B. District Level Grievance Committee: \n    1. Members of DGRC committee- Headed by District Magistrate / Collector, Representatives of farmers, LDM/Banks, DDM NABARD, Insurance Company, Concerned State Authority / Department as Members. \n    2. In case of dissatisfaction, the matter may be brought to the State Level Grievance Redressal Committee (SGRC) within 15 days from the decision of DGRC. \n    3. Grievance matter exceeds ₹ 25 Lakh in monetary terms, the matter may be directly raised to State level Grievance Redressal Committee. \n    B. State Level Grievance Redressal Committee (SGRC): \n    1. Members of Committee- Headed by Principal Secretary / Secretary of the Nodal Department, SLBC/Banks, CGM NABARD, Insurance Company, Concerned State Authority / Department as Members. \n    2. Committee will dispose the matter within 15 days. \n    3. The decision of the Committee shall be accepted by all the parties. \n\nReference: [FAQ of PMFBY (Page 9)](https://pmfby.gov.in/guidelines)",
+        "response":"The grievance redressal mechanism under PMFBY/RWBCIS involves different levels of committees to address farmers' concerns. At the primary level, the District Agriculture Officer responds to grievances within 7 days. If there is dissatisfaction, the matter can be escalated to the District Level Grievance Redressal Committee (DGRC). If needed, grievances can be further escalated to the State Level Grievance Redressal Committee (SGRC) within 15 days. It's important that all parties accept the decision made by the committee.\n\nIn addition Krishi Rakshak Portal and Helpline no 14447 is also started by Crop Insurance Division for farmers to lodge their grievances, report crop loss and also to get information about the scheme..",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What is grievance redressal mechanism established under Pradhan Mantri Fasal Bima Yojana / RWBCIS?",
-        "response":"The grievance redressal mechanism established under PMFBY/RWBCIS is as follow: \n\n    A. Primary Level: \n    1. District Agriculture Officer to respond to Farmers, Banks, ICs etc within 7 days of receipt of grievance. \n    2. In case of dissatisfaction, the matter may be brought to District Level Grievance Redressal Committee (DGRC). \n\n    B. District Level Grievance Committee: \n    1. Members of DGRC committee- Headed by District Magistrate / Collector, Representatives of farmers, LDM/Banks, DDM NABARD, Insurance Company, Concerned State Authority / Department as Members. \n    2. In case of dissatisfaction, the matter may be brought to the State Level Grievance Redressal Committee (SGRC) within 15 days from the decision of DGRC. \n    3. Grievance matter exceeds ₹ 25 Lakh in monetary terms, the matter may be directly raised to State level Grievance Redressal Committee. \n    B. State Level Grievance Redressal Committee (SGRC): \n    1. Members of Committee- Headed by Principal Secretary / Secretary of the Nodal Department, SLBC/Banks, CGM NABARD, Insurance Company, Concerned State Authority / Department as Members. \n    2. Committee will dispose the matter within 15 days. \n    3. The decision of the Committee shall be accepted by all the parties. \n\nReference: [FAQ of PMFBY (Page 9)](https://pmfby.gov.in/guidelines)",
+        "response":"The grievance redressal mechanism under PMFBY/RWBCIS involves different levels of committees to address farmers' concerns. At the primary level, the District Agriculture Officer responds to grievances within 7 days. If there is dissatisfaction, the matter can be escalated to the District Level Grievance Redressal Committee (DGRC). If needed, grievances can be further escalated to the State Level Grievance Redressal Committee (SGRC) within 15 days. It's important that all parties accept the decision made by the committee.\n\nIn addition Krishi Rakshak Portal and Helpline no 14447 is also started by Crop Insurance Division for farmers to lodge their grievances, report crop loss and also to get information about the scheme..",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What is grievance redressal mechanism established under RWBCIS?",
-        "response":"The grievance redressal mechanism established under PMFBY/RWBCIS is as follow: \n\n    A. Primary Level: \n    1. District Agriculture Officer to respond to Farmers, Banks, ICs etc within 7 days of receipt of grievance. \n    2. In case of dissatisfaction, the matter may be brought to District Level Grievance Redressal Committee (DGRC). \n\n    B. District Level Grievance Committee: \n    1. Members of DGRC committee- Headed by District Magistrate / Collector, Representatives of farmers, LDM/Banks, DDM NABARD, Insurance Company, Concerned State Authority / Department as Members. \n    2. In case of dissatisfaction, the matter may be brought to the State Level Grievance Redressal Committee (SGRC) within 15 days from the decision of DGRC. \n    3. Grievance matter exceeds ₹ 25 Lakh in monetary terms, the matter may be directly raised to State level Grievance Redressal Committee. \n    B. State Level Grievance Redressal Committee (SGRC): \n    1. Members of Committee- Headed by Principal Secretary / Secretary of the Nodal Department, SLBC/Banks, CGM NABARD, Insurance Company, Concerned State Authority / Department as Members. \n    2. Committee will dispose the matter within 15 days. \n    3. The decision of the Committee shall be accepted by all the parties. \n\nReference: [FAQ of PMFBY (Page 9)](https://pmfby.gov.in/guidelines)",
+        "response":"The grievance redressal mechanism under PMFBY/RWBCIS involves different levels of committees to address farmers' concerns. At the primary level, the District Agriculture Officer responds to grievances within 7 days. If there is dissatisfaction, the matter can be escalated to the District Level Grievance Redressal Committee (DGRC). If needed, grievances can be further escalated to the State Level Grievance Redressal Committee (SGRC) within 15 days. It's important that all parties accept the decision made by the committee.\n\nIn addition Krishi Rakshak Portal and Helpline no 14447 is also started by Crop Insurance Division for farmers to lodge their grievances, report crop loss and also to get information about the scheme..",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What is grievance redressal mechanism established under Restructured Weather Based Crop Insurance Scheme?",
-        "response":"The grievance redressal mechanism established under PMFBY/RWBCIS is as follow: \n\n    A. Primary Level: \n    1. District Agriculture Officer to respond to Farmers, Banks, ICs etc within 7 days of receipt of grievance. \n    2. In case of dissatisfaction, the matter may be brought to District Level Grievance Redressal Committee (DGRC). \n\n    B. District Level Grievance Committee: \n    1. Members of DGRC committee- Headed by District Magistrate / Collector, Representatives of farmers, LDM/Banks, DDM NABARD, Insurance Company, Concerned State Authority / Department as Members. \n    2. In case of dissatisfaction, the matter may be brought to the State Level Grievance Redressal Committee (SGRC) within 15 days from the decision of DGRC. \n    3. Grievance matter exceeds ₹ 25 Lakh in monetary terms, the matter may be directly raised to State level Grievance Redressal Committee. \n    B. State Level Grievance Redressal Committee (SGRC): \n    1. Members of Committee- Headed by Principal Secretary / Secretary of the Nodal Department, SLBC/Banks, CGM NABARD, Insurance Company, Concerned State Authority / Department as Members. \n    2. Committee will dispose the matter within 15 days. \n    3. The decision of the Committee shall be accepted by all the parties. \n\nReference: [FAQ of PMFBY (Page 9)](https://pmfby.gov.in/guidelines)",
+        "response":"The grievance redressal mechanism under PMFBY/RWBCIS involves different levels of committees to address farmers' concerns. At the primary level, the District Agriculture Officer responds to grievances within 7 days. If there is dissatisfaction, the matter can be escalated to the District Level Grievance Redressal Committee (DGRC). If needed, grievances can be further escalated to the State Level Grievance Redressal Committee (SGRC) within 15 days. It's important that all parties accept the decision made by the committee.\n\nIn addition Krishi Rakshak Portal and Helpline no 14447 is also started by Crop Insurance Division for farmers to lodge their grievances, report crop loss and also to get information about the scheme..",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What precautions farmer to take while applying for the scheme?",
-        "response":"The precautions farmer to take while applying for PMFBY/RWBCIS are as follow: \n\n    1. Farmer need to share correct crop details and area while enrolment. Any discrepancy in details will result into rejection of application by Insurance Company at the time of approval. \n    2. Provide correct bank details as claim amount is being directly transferred in farmer's account under Direct Benefit Transfer (DBT) policy of GoI. \n    3. Farmers may be denied claim payment due to incorrect information in case of loss assessment for localized calamities or post-harvest losses. \n    4. In case of localized calamity and post-harvest losses, the insured farmer needs to intimate within 72 hours to the concerned bank, insurance company, or local agriculture department. \n\nReference: [FAQ of PMFBY (Page 9)](https://pmfby.gov.in/guidelines)",
+        "response":"When applying for PMFBY/RWBCIS, it is important for farmers to ensure they share accurate crop details and area during enrollment. Any discrepancies in this information could lead to the rejection of the application by the Insurance Company during the approval process. Additionally, providing correct bank details is crucial as the claim amount is directly transferred to the farmer's account under the Direct Benefit Transfer (DBT) policy of the Government of India. It's also essential to remember that incorrect information could result in claim payment denial, especially during loss assessment for localized calamities or post-harvest losses. In the event of a localized calamity or post-harvest losses, farmers must promptly inform the concerned bank, insurance company, or local agriculture department within 72 hours.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What precautions farmer to take while applying for PMFBY?",
-        "response":"The precautions farmer to take while applying for PMFBY/RWBCIS are as follow: \n\n    1. Farmer need to share correct crop details and area while enrolment. Any discrepancy in details will result into rejection of application by Insurance Company at the time of approval. \n    2. Provide correct bank details as claim amount is being directly transferred in farmer's account under Direct Benefit Transfer (DBT) policy of GoI. \n    3. Farmers may be denied claim payment due to incorrect information in case of loss assessment for localized calamities or post-harvest losses. \n    4. In case of localized calamity and post-harvest losses, the insured farmer needs to intimate within 72 hours to the concerned bank, insurance company, or local agriculture department. \n\nReference: [FAQ of PMFBY (Page 9)](https://pmfby.gov.in/guidelines)",
+        "response":"When applying for PMFBY/RWBCIS, it is important for farmers to ensure they share accurate crop details and area during enrollment. Any discrepancies in this information could lead to the rejection of the application by the Insurance Company during the approval process. Additionally, providing correct bank details is crucial as the claim amount is directly transferred to the farmer's account under the Direct Benefit Transfer (DBT) policy of the Government of India. It's also essential to remember that incorrect information could result in claim payment denial, especially during loss assessment for localized calamities or post-harvest losses. In the event of a localized calamity or post-harvest losses, farmers must promptly inform the concerned bank, insurance company, or local agriculture department within 72 hours.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What precautions farmer to take while applying for PMFBY/RWBCIS?",
-        "response":"The precautions farmer to take while applying for PMFBY/RWBCIS are as follow: \n\n    1. Farmer need to share correct crop details and area while enrolment. Any discrepancy in details will result into rejection of application by Insurance Company at the time of approval. \n    2. Provide correct bank details as claim amount is being directly transferred in farmer's account under Direct Benefit Transfer (DBT) policy of GoI. \n    3. Farmers may be denied claim payment due to incorrect information in case of loss assessment for localized calamities or post-harvest losses. \n    4. In case of localized calamity and post-harvest losses, the insured farmer needs to intimate within 72 hours to the concerned bank, insurance company, or local agriculture department. \n\nReference: [FAQ of PMFBY (Page 9)](https://pmfby.gov.in/guidelines)",
+        "response":"When applying for PMFBY/RWBCIS, it is important for farmers to ensure they share accurate crop details and area during enrollment. Any discrepancies in this information could lead to the rejection of the application by the Insurance Company during the approval process. Additionally, providing correct bank details is crucial as the claim amount is directly transferred to the farmer's account under the Direct Benefit Transfer (DBT) policy of the Government of India. It's also essential to remember that incorrect information could result in claim payment denial, especially during loss assessment for localized calamities or post-harvest losses. In the event of a localized calamity or post-harvest losses, farmers must promptly inform the concerned bank, insurance company, or local agriculture department within 72 hours.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What precautions farmer to take while applying for RWBCIS?",
-        "response":"The precautions farmer to take while applying for PMFBY/RWBCIS are as follow: \n\n    1. Farmer need to share correct crop details and area while enrolment. Any discrepancy in details will result into rejection of application by Insurance Company at the time of approval. \n    2. Provide correct bank details as claim amount is being directly transferred in farmer's account under Direct Benefit Transfer (DBT) policy of GoI. \n    3. Farmers may be denied claim payment due to incorrect information in case of loss assessment for localized calamities or post-harvest losses. \n    4. In case of localized calamity and post-harvest losses, the insured farmer needs to intimate within 72 hours to the concerned bank, insurance company, or local agriculture department. \n\nReference: [FAQ of PMFBY (Page 9)](https://pmfby.gov.in/guidelines)",
+        "response":"When applying for PMFBY/RWBCIS, it is important for farmers to ensure they share accurate crop details and area during enrollment. Any discrepancies in this information could lead to the rejection of the application by the Insurance Company during the approval process. Additionally, providing correct bank details is crucial as the claim amount is directly transferred to the farmer's account under the Direct Benefit Transfer (DBT) policy of the Government of India. It's also essential to remember that incorrect information could result in claim payment denial, especially during loss assessment for localized calamities or post-harvest losses. In the event of a localized calamity or post-harvest losses, farmers must promptly inform the concerned bank, insurance company, or local agriculture department within 72 hours.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What precautions farmer to take while applying for Pradhan Mantri Fasal Bima Yojana / RWBCIS?",
-        "response":"The precautions farmer to take while applying for PMFBY/RWBCIS are as follow: \n\n    1. Farmer need to share correct crop details and area while enrolment. Any discrepancy in details will result into rejection of application by Insurance Company at the time of approval. \n    2. Provide correct bank details as claim amount is being directly transferred in farmer's account under Direct Benefit Transfer (DBT) policy of GoI. \n    3. Farmers may be denied claim payment due to incorrect information in case of loss assessment for localized calamities or post-harvest losses. \n    4. In case of localized calamity and post-harvest losses, the insured farmer needs to intimate within 72 hours to the concerned bank, insurance company, or local agriculture department. \n\nReference: [FAQ of PMFBY (Page 9)](https://pmfby.gov.in/guidelines)",
+        "response":"When applying for PMFBY/RWBCIS, it is important for farmers to ensure they share accurate crop details and area during enrollment. Any discrepancies in this information could lead to the rejection of the application by the Insurance Company during the approval process. Additionally, providing correct bank details is crucial as the claim amount is directly transferred to the farmer's account under the Direct Benefit Transfer (DBT) policy of the Government of India. It's also essential to remember that incorrect information could result in claim payment denial, especially during loss assessment for localized calamities or post-harvest losses. In the event of a localized calamity or post-harvest losses, farmers must promptly inform the concerned bank, insurance company, or local agriculture department within 72 hours.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What precautions farmer to take while applying for Restructured Weather Based Crop Insurance Scheme?",
-        "response":"The precautions farmer to take while applying for PMFBY/RWBCIS are as follow: \n\n    1. Farmer need to share correct crop details and area while enrolment. Any discrepancy in details will result into rejection of application by Insurance Company at the time of approval. \n    2. Provide correct bank details as claim amount is being directly transferred in farmer's account under Direct Benefit Transfer (DBT) policy of GoI. \n    3. Farmers may be denied claim payment due to incorrect information in case of loss assessment for localized calamities or post-harvest losses. \n    4. In case of localized calamity and post-harvest losses, the insured farmer needs to intimate within 72 hours to the concerned bank, insurance company, or local agriculture department. \n\nReference: [FAQ of PMFBY (Page 9)](https://pmfby.gov.in/guidelines)",
+        "response":"When applying for PMFBY/RWBCIS, it is important for farmers to ensure they share accurate crop details and area during enrollment. Any discrepancies in this information could lead to the rejection of the application by the Insurance Company during the approval process. Additionally, providing correct bank details is crucial as the claim amount is directly transferred to the farmer's account under the Direct Benefit Transfer (DBT) policy of the Government of India. It's also essential to remember that incorrect information could result in claim payment denial, especially during loss assessment for localized calamities or post-harvest losses. In the event of a localized calamity or post-harvest losses, farmers must promptly inform the concerned bank, insurance company, or local agriculture department within 72 hours.",
         "query_intent":"PMFBY FAQ"
     },
     {
@@ -806,17 +871,17 @@
     },
     {
         "question":"What are the new changes introduced in estimation of crop losses or claim computation for timely claim payment?",
-        "response":"To ensure timely claim payment to farmers, several technological solutions such as YES-TECH and WINDS initiatives and DIGI-Claim module and mandatory use of CCE Agri App for real time capturing of CCEs have been initiated. \n\nReference: [FAQ of PMFBY (Page 10)](https://pmfby.gov.in/guidelines)",
+        "response":"To ensure that farmers receive timely claim payments, the government has introduced various technological solutions like YES-TECH and WINDS initiatives, DIGI-Claim module, and the mandatory use of Crop Cutting Experiments (CCE) Agri App for real-time capturing of CCEs. These initiatives aim to streamline the estimation of crop losses and claim computation processes.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What are the new changes introduced in estimation of crop losses or claim computation for timely insurance claim payment?",
-        "response":"To ensure timely claim payment to farmers, several technological solutions such as YES-TECH and WINDS initiatives and DIGI-Claim module and mandatory use of CCE Agri App for real time capturing of CCEs have been initiated. \n\nReference: [FAQ of PMFBY (Page 10)](https://pmfby.gov.in/guidelines)",
+        "response":"To ensure that farmers receive timely claim payments, the government has introduced various technological solutions like YES-TECH and WINDS initiatives, DIGI-Claim module, and the mandatory use of Crop Cutting Experiments (CCE) Agri App for real-time capturing of CCEs. These initiatives aim to streamline the estimation of crop losses and claim computation processes.",
         "query_intent":"PMFBY FAQ"
     },
     {
         "question":"What are the new changes introduced in estimation of crop losses or claim computation for timely crop insurance claim payment?",
-        "response":"To ensure timely claim payment to farmers, several technological solutions such as YES-TECH and WINDS initiatives and DIGI-Claim module and mandatory use of CCE Agri App for real time capturing of CCEs have been initiated. \n\nReference: [FAQ of PMFBY (Page 10)](https://pmfby.gov.in/guidelines)",
+        "response":"To ensure that farmers receive timely claim payments, the government has introduced various technological solutions like YES-TECH and WINDS initiatives, DIGI-Claim module, and the mandatory use of Crop Cutting Experiments (CCE) Agri App for real-time capturing of CCEs. These initiatives aim to streamline the estimation of crop losses and claim computation processes.",
         "query_intent":"PMFBY FAQ"
     }
 ]
