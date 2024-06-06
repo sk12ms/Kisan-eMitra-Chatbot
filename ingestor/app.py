@@ -34,11 +34,13 @@ class DomState:
         
 
     def enable_elements(self, password):
-        global global_password
+        global user_password, global_password
         if password == global_password:
-            return [gr.update(visible=True)]*7 + [gr.update(choices=["Generate Questions", "Generate Response", "Analyse PDFs For FAQs", "Add A Question To The Knowledge Base", "Add Questions CSV To The Knowledge Base"])]
+            return [gr.update(visible=True)]*7 + [gr.update(visible=True, choices=["Generate Questions", "Generate Response", "Analyse PDFs For FAQs", "Add A Question To The Knowledge Base", "Add Questions CSV To The Knowledge Base"])]
+        elif password == user_password:
+            return [gr.update(visible=False)]*7 + [gr.update(visible=True, choices=["Generate Questions", "Generate Response", "Analyse PDFs For FAQs"])]
         else:
-            return [gr.update(visible=False)]*8 + [gr.update(choices=["Generate Questions", "Generate Response", "Analyse PDFs For FAQs"])]
+            return [gr.update(visible=False)]*7 + [gr.update(visible=False)]
 
     def get_prompt(self, prompt_type):
         return constants.PROMPTS[prompt_type]
@@ -77,9 +79,9 @@ def build_demo():
         
         with gr.Row():
             password = gr.Textbox(
-                label="Enter password to become an admin user",
+                label="Enter password to become a user/admin",
                 type="password",
-                iteractable=True
+                interactive=True
             )  
 
         with gr.Row():
@@ -90,10 +92,11 @@ def build_demo():
                     "Analyse PDFs For FAQs",
                 ],
                 label="Select task",
-                value="Generate Questions"
+                value=None,
+                visible=False
             )
 
-        with gr.Column(visible=True) as colGen:
+        with gr.Column(visible=False) as colGen:
             prompt_type = gr.Dropdown(
                 choices=list(constants.PROMPTS.keys()),
                 label="Select generation type",
@@ -105,7 +108,7 @@ def build_demo():
                 placeholder="Your prompt to generate a question",
                 value=constants.PROMPTS[list(constants.PROMPTS.keys())[0]],
                 visible=False,
-                iteractable=False
+                interactive=False
             )
 
             num = gr.Dropdown(
@@ -117,13 +120,13 @@ def build_demo():
             question_inspiration = gr.Textbox(
                 label="Question inspiration",
                 placeholder="Type your prompt here and press enter",
-                iteractable=True
+                interactive=True
             )
 
             output_question = gr.Textbox(
                 label="Questions generated",
                 placeholder="Generated questions would be shown here",
-                iteractable=False
+                interactive=False
             )
             
             prompt_type.change(
@@ -142,19 +145,19 @@ def build_demo():
             corresponding_question = gr.Textbox(
                 label="Question inspiration",
                 placeholder="Type your response's corresponding question, leave empty is no question is present",
-                iteractable=True
+                interactive=True
             )
 
             response_inspiration = gr.Textbox(
                 label="Response inspiration",
                 placeholder="Type your prompt here and press enter",
-                iteractable=True
+                interactive=True
             )
 
             output_response = gr.Textbox(
                 label="Response generated",
                 placeholder="Generated response would be shown here",
-                iteractable=False
+                interactive=False
             )
 
             response_inspiration.submit(
@@ -196,22 +199,22 @@ def build_demo():
                 label="File to add questions to",
                 value = None,
                 choices=os.listdir(constants.KNOWLEDGE_BASE_PATH),
-                iteractable=True
+                interactive=True
             )
 
             query_intent = gr.Textbox(
                 label="Intent to add to knowledge base",
-                iteractable=True
+                interactive=True
             )
 
             question = gr.Textbox(
                 label="Question to add to knowledge base",
-                iteractable=True
+                interactive=True
             )
 
             answer = gr.Textbox(
                 label="Answer to add to knowledge base",
-                iteractable=True
+                interactive=True
             )
 
             add_pair_knowledge = gr.Button("Add to Knowledge Base")
@@ -219,7 +222,7 @@ def build_demo():
             pair_message = gr.Textbox(
                 label="Your knowledge updation status",
                 placeholder="Your status of addition to the knowledge base will be shown here",
-                iteractable=False,
+                interactive=False,
             )
 
             pair_filepath.submit(
@@ -245,7 +248,7 @@ def build_demo():
                 label="File to add questions to",
                 value = None,
                 choices=os.listdir(constants.KNOWLEDGE_BASE_PATH),
-                iteractable=True
+                interactive=True
             )
 
             qa_csv = gr.File()
@@ -255,7 +258,7 @@ def build_demo():
             csv_message = gr.Textbox(
                 label="Your knowledge updation status",
                 placeholder="Your status of addition to the knowledge base will be shown here",
-                iteractable=False,
+                interactive=False,
             )
 
             csv_filepath.submit(
@@ -358,9 +361,11 @@ def build_demo():
     return demo
 
 parser = argparse.ArgumentParser(description='Kisan E Mitra Argument Parser')
-parser.add_argument('--password', '-p', type=str, default="abc123")
+parser.add_argument('--user_password', '-u', type=str, default="abc")
+parser.add_argument('--admin_password', '-a', type=str, default="abc123")
 args = parser.parse_args()
-global_password = args.password
+user_password = args.user_password
+global_password = args.admin_password
 
 demo = build_demo()
 demo.launch(server_name="0.0.0.0", server_port=7860)
