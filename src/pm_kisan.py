@@ -217,8 +217,8 @@ class PM_KISAN:
             # Extract query intent
             query_intent = similar_query[0][0].metadata["query_intent"]
             # Append greeting prefix
-            if query_intent not in ["convo_starter"]:
-                response = f"Dear Beneficiary, {response}"
+            # if query_intent not in ["convo_starter"]:
+            #     response = f"Dear Beneficiary, {response}"
         
         # Handle query to ask follow up questions
         else:
