@@ -69,7 +69,7 @@ If you have a grievance related to the PM Kisan scheme, you can raise it by foll
 If you are not satisfied, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.
 """
 
-DEFAULT_RESPONSE = "Dear <<Beneficiary Name>>, I could not able to understand your query. Please provide me more details about your query. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below."
+DEFAULT_RESPONSE = "Dear <<Beneficiary Name>>, I was not able to understand your query. Please provide me with more details about your query. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below."
 
 
 # Query intent types. We can have multiple class labels for a single query and handle it in the query intent detection.
