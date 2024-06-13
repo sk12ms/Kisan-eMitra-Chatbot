@@ -223,8 +223,7 @@ class PM_KISAN:
         # Handle query to ask follow up questions
         else:
             # Default response
-            query_intent = "Invalid"
-            response = constants_utils.DEFAULT_RESPONSE["response"]
+            response, query_intent = constants_utils.DEFAULT_RESPONSE["response"], constants_utils.DEFAULT_RESPONSE["query_intent"]
         
         return query_intent, response
 

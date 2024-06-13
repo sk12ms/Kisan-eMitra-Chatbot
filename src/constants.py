@@ -71,7 +71,7 @@ If you are not satisfied, please contact on the PM Kisan Samman Nidhi helpline n
 
 DEFAULT_RESPONSE = {
     "question": "default",
-    "response": "I was not able to understand your query. Please provide me with more details about your query. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+    "response": "I was not able to understand your query. Please provide me with more details about it. \nYou can also click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
     "query_intent": "Invalid",
 }
 
