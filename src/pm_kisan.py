@@ -228,7 +228,7 @@ class PM_KISAN:
         return query_intent, response
 
 
-    def get_bot_response(self, user_id, session_id, history, language):
+    def get_bot_response(self, user_id, session_id, scheme_name, history, language):
         """
             Get response from the chatbot for the user asked query in the selected language
         """
@@ -238,7 +238,7 @@ class PM_KISAN:
             constants_utils.LOGGING_DATA_PATH, f"get_bot_response_{today}.json")
         
         query = history[-1][0]
-        logger.info(f"Query: {query}")
+        logger.info(f"Query: {query} for Scheme Name: {scheme_name}")
         
         if not query or len(query.strip()) == 0:
             logger.warning(f"Empty query!")
