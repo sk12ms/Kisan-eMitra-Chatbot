@@ -178,8 +178,8 @@ class PM_KISAN:
 
         # Using Vector store method
         if response_generation_method == "vector_store":
-            similar_query = self.vector_utils_obj.query(query, scheme_name)
-            query_intent = similar_query[0][0].metadata["query_intent"]
+            similar_query, _ = self.vector_utils_obj.query(query, scheme_name)
+            query_intent = similar_query.metadata["query_intent"]
         
         # Using Zero-shot classification model classifier
         elif response_generation_method == "intent_detection":
@@ -207,16 +207,15 @@ class PM_KISAN:
             Get response from the vector store based on the similarity search
         """
         # Find similar queries from vector store for the user given query
-        similar_query = self.vector_utils_obj.query(query, scheme_name)
-        logger.info(f"Similar query retrieved from vector store: {similar_query}")
+        similar_query, similarity_score = self.vector_utils_obj.query(query, scheme_name)
+        logger.info(f"Similar query retrieved from vector store: {similar_query} with Score: {similarity_score}")
         
         # Check similarity score threshold
-        similarity_score = similar_query[0][1]
         if similarity_score >= constants_utils.SIMILARITY_SCORE_THRESHOLD:
             # Extract response
-            response = similar_query[0][0].metadata["response"]
+            response = similar_query.metadata["response"]
             # Extract query intent
-            query_intent = similar_query[0][0].metadata["query_intent"]
+            query_intent = similar_query.metadata["query_intent"]
             # Append greeting prefix
             # if query_intent not in ["convo_starter"]:
             #     response = f"Dear Beneficiary, {response}"
@@ -224,6 +223,7 @@ class PM_KISAN:
         # Handle query to ask follow up questions
         else:
             # Default response
+            query_intent = "Invalid"
             response = constants_utils.DEFAULT_RESPONSE["response"]
         
         return query_intent, response
