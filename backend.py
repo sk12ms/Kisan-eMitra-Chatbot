@@ -61,17 +61,18 @@ def get_faqs(language="English"):
 
 
 @app.get("/detect_query_intent")
-def detect_query_intent(query, user_id=user_id, language="English", response_generation_method=constants_utils.RESPONSE_GENERATION_METHOD, api_key: str = Security(get_api_key)):
+def detect_query_intent(query, user_id=user_id, language="English", response_generation_method=constants_utils.RESPONSE_GENERATION_METHOD, scheme_name="PM Kisan", api_key: str = Security(get_api_key)):
     return pm_kisan_obj.detect_query_intent(
         query,
         user_id,
         language,
+        scheme_name,
         response_generation_method
     )
 
 
 @app.get("/get_bot_response")
-def get_bot_response(query, user_id=user_id, session_id=constants_utils.SESSION_ID, language="English", scheme_name="general", api_key: str = Security(get_api_key)):
+def get_bot_response(query, user_id=user_id, session_id=constants_utils.SESSION_ID, language="English", scheme_name="PM Kisan", api_key: str = Security(get_api_key)):
     return pm_kisan_obj.get_bot_response(
         user_id=user_id,
         session_id=session_id,

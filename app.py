@@ -39,8 +39,8 @@ class DomState:
         return self.pm_kisan_obj.submit_bot_query(query, history, language) + [disable_btn,]*3
 
     
-    def get_bot_response(self, history, language):
-        query_intent_response_json = self.pm_kisan_obj.get_bot_response(user_id=self.user_id, session_id=constants_utils.SESSION_ID, history=history, language=language)
+    def get_bot_response(self, history, language, scheme_name):
+        query_intent_response_json = self.pm_kisan_obj.get_bot_response(user_id=self.user_id, session_id=constants_utils.SESSION_ID, history=history, language=language, scheme_name=scheme_name)
 
         history[-1][1] = ""
         # Stream response like ChatGPT
@@ -57,7 +57,7 @@ class DomState:
             language
         )
         
-        query_intent_response_json = self.pm_kisan_obj.get_bot_response(user_id=self.user_id, session_id=constants_utils.SESSION_ID, history=history, language=language)
+        query_intent_response_json = self.pm_kisan_obj.get_bot_response(user_id=self.user_id, session_id=constants_utils.SESSION_ID, history=history, language=language, scheme_name="PM Kisan")
 
         history[-1][1] = ""
         # Stream response like ChatGPT
@@ -165,6 +165,13 @@ def build_demo():
                 value=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE,
             )
 
+            scheme = gr.Dropdown(
+                constants_utils.VALID_SCHEME_NAMES,
+                label="Select language",
+                value=constants_utils.VALID_SCHEME_NAMES[0],
+                interactive=True
+            )
+
             # Select the input format (Text, Audio)
             input_format = gr.Radio(
                 [
@@ -219,7 +226,7 @@ def build_demo():
                 [transcribed_query, chatbot] + btn_list,
             ).then(
                 dom.get_bot_response,
-                [chatbot, language],
+                [chatbot, language, scheme],
                 [chatbot] + btn_list
             ).then(
                 dom.text_to_speech,
@@ -334,7 +341,7 @@ def build_demo():
                 [query, chatbot] + btn_list,
             ).then(
                 dom.get_bot_response,
-                [chatbot, language],
+                [chatbot, language, scheme],
                 [chatbot] + btn_list
             )
 
@@ -436,6 +443,6 @@ if __name__ == "__main__":
     ).launch(
         server_name=args.host,
         server_port=args.port,
-        share=args.share,
+        share=False,
         max_threads=10
     )

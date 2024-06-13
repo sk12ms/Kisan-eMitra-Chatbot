@@ -165,6 +165,19 @@ class VECTOR_STORE_UTILS:
     def query(
         self,
         query,
+        scheme_name,
         similarity_top_k=constants_utils.SIMILARITY_TOP_K,
     ):
-        return self.index.similarity_search_with_relevance_scores(query, k=similarity_top_k)
+        print("HERE\n\n\n")
+        similar_queries = self.index.similarity_search_with_relevance_scores(query, k=similarity_top_k)
+        chosen_similar_query = [constants_utils.DEFAULT_RESPONSE, 0]
+        for similar_query, score in similar_queries:
+            if similar_query.metadata["scheme_name"] == scheme_name:
+                print(similar_query, score)
+                chosen_similar_query = [similar_query, score]
+                break
+        print("Selected", chosen_similar_query)
+        print()
+        import pdb
+        pdb.set_trace()
+        return chosen_similar_query
