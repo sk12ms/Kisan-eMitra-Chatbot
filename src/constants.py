@@ -43,7 +43,7 @@ LLM_VOICE_MODEL_NAME = "whisper-1"
 LLM_QUERY_INTENT_DETECTION_MODEL_NAME = "facebook/bart-large-mnli"
 
 # Vector store creation related constants
-SIMILARITY_TOP_K = 1
+SIMILARITY_TOP_K = 10
 SIMILARITY_SCORE_THRESHOLD = 0.7
 EMBEDDING_MODEL = "thenlper/gte-large"      # can also use "openai", "intfloat/e5-large-v2"     # For the latest model, check: https://huggingface.co/spaces/mteb/leaderboard
 TEXT_SPLITTER_CHUNK_SIZE = 1000
@@ -51,7 +51,7 @@ TEXT_SPLITTER_CHUNK_OVERLAP = 200
 TEXT_SPLITTER_SEPARATOR = "\n\n"
 CHATBOT_STREAMING_SLEEP_TIME = 0.01
 
-
+VALID_SCHEME_NAMES = ["PM Kisan", "Kisan Credit Card", "PM Fasal Bima Yojana"]
 
 ######## PM Kisan application level flags #########
 # Greeting message on farmer login and launch of the chatbot
@@ -69,7 +69,11 @@ If you have a grievance related to the PM Kisan scheme, you can raise it by foll
 If you are not satisfied, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.
 """
 
-DEFAULT_RESPONSE = "Dear <<Beneficiary Name>>, I was not able to understand your query. Please provide me with more details about your query. \nYou can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below."
+DEFAULT_RESPONSE = {
+    "question": "default",
+    "response": "I was not able to understand your query. Please provide me with more details about it. \nYou can also click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+    "query_intent": "Invalid",
+}
 
 
 # Query intent types. We can have multiple class labels for a single query and handle it in the query intent detection.

@@ -167,7 +167,7 @@ class PM_KISAN:
         return response
     
 
-    def detect_query_intent(self, query, user_id, language, response_generation_method=constants_utils.RESPONSE_GENERATION_METHOD):
+    def detect_query_intent(self, query, user_id, language, scheme_name="PM Kisan", response_generation_method=constants_utils.RESPONSE_GENERATION_METHOD):
         """
             Detect intent of the query
         """
@@ -178,8 +178,8 @@ class PM_KISAN:
 
         # Using Vector store method
         if response_generation_method == "vector_store":
-            similar_query = self.vector_utils_obj.query(query)
-            query_intent = similar_query[0][0].metadata["query_intent"]
+            similar_query, _ = self.vector_utils_obj.query(query, scheme_name)
+            query_intent = similar_query.metadata["query_intent"]
         
         # Using Zero-shot classification model classifier
         elif response_generation_method == "intent_detection":
@@ -191,6 +191,7 @@ class PM_KISAN:
             "query": query,
             "query_intent": query_intent,
             "language": language,
+            "scheme_name": scheme_name,
             "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S.%s")
         }
         with open(api_log_filename, 'a') as outfile:
@@ -201,21 +202,20 @@ class PM_KISAN:
         return query_intent_json
 
 
-    def get_response_from_vector_store(self, query):
+    def get_response_from_vector_store(self, query, scheme_name):
         """
             Get response from the vector store based on the similarity search
         """
         # Find similar queries from vector store for the user given query
-        similar_query = self.vector_utils_obj.query(query)
-        logger.info(f"Similar query retrieved from vector store: {similar_query}")
+        similar_query, similarity_score = self.vector_utils_obj.query(query, scheme_name)
+        logger.info(f"Similar query retrieved from vector store: {similar_query} with Score: {similarity_score}")
         
         # Check similarity score threshold
-        similarity_score = similar_query[0][1]
         if similarity_score >= constants_utils.SIMILARITY_SCORE_THRESHOLD:
             # Extract response
-            response = similar_query[0][0].metadata["response"]
+            response = similar_query.metadata["response"]
             # Extract query intent
-            query_intent = similar_query[0][0].metadata["query_intent"]
+            query_intent = similar_query.metadata["query_intent"]
             # Append greeting prefix
             # if query_intent not in ["convo_starter"]:
             #     response = f"Dear Beneficiary, {response}"
@@ -223,7 +223,7 @@ class PM_KISAN:
         # Handle query to ask follow up questions
         else:
             # Default response
-            response = constants_utils.DEFAULT_RESPONSE
+            response, query_intent = constants_utils.DEFAULT_RESPONSE["response"], constants_utils.DEFAULT_RESPONSE["query_intent"]
         
         return query_intent, response
 
@@ -252,11 +252,11 @@ class PM_KISAN:
             # Detect query intent and get the response
             if constants_utils.RESPONSE_GENERATION_METHOD == "vector_store":
                 # Find similar query
-                query_intent, response = self.get_response_from_vector_store(query=query)
+                query_intent, response = self.get_response_from_vector_store(query=query, scheme_name=scheme_name)
 
             elif constants_utils.RESPONSE_GENERATION_METHOD == "intent_detection":
                 # Detect intent of the query
-                query_intent = self.detect_query_intent(query=query, user_id=user_id, language=language)
+                query_intent = self.detect_query_intent(query=query, user_id=user_id, language=language, scheme_name=scheme_name)
                 # Get chatbot response
                 response = self.langchain_utils_obj.get_bot_response(query_intent, self.farmer_profile)
             
@@ -271,6 +271,7 @@ class PM_KISAN:
             "query_intent": query_intent,
             "language": language,
             "response": response,
+            "scheme_name": scheme_name,
             "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S.%s")
         }
         with open(api_log_filename, 'a') as outfile:

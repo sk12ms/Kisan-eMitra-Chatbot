@@ -6,15 +6,15 @@ import warnings
 
 import sys
 from pathlib import Path
+from langchain_community.document_loaders import DataFrameLoader
+from langchain_community.vectorstores import FAISS
+from langchain_community.embeddings import OpenAIEmbeddings, HuggingFaceEmbeddings
+
 sys.path.append(str(Path(__file__).resolve().parent.parent))
 import src.constants as constants_utils
 from src.logger_utils import logger
 logger = logger.getLogger(__name__)
 
-from langchain.vectorstores import FAISS
-from langchain.embeddings import HuggingFaceEmbeddings
-from langchain.embeddings.openai import OpenAIEmbeddings
-from langchain.document_loaders import DataFrameLoader
 
 openai_api_key = constants_utils.OPENAI_API_KEY
 
@@ -89,7 +89,7 @@ class VECTOR_STORE_UTILS:
             index = None
         else:
             try:
-                index = FAISS.load_local(constants_utils.OUTPUT_PATH, self.embeddings)
+                index = FAISS.load_local(constants_utils.OUTPUT_PATH, self.embeddings, allow_dangerous_deserialization=True)
                 logger.info(f"Index loaded from: {constants_utils.OUTPUT_PATH} successfully!")
             except Exception as e:
                 logger.error(f"Cannot load index from {constants_utils.OUTPUT_PATH}: {e}")
@@ -165,6 +165,14 @@ class VECTOR_STORE_UTILS:
     def query(
         self,
         query,
+        scheme_name,
         similarity_top_k=constants_utils.SIMILARITY_TOP_K,
     ):
-        return self.index.similarity_search_with_relevance_scores(query, k=similarity_top_k)
+        if scheme_name in constants_utils.VALID_SCHEME_NAMES:
+            similar_queries = self.index.similarity_search_with_relevance_scores(query, k=1, fetch_k=similarity_top_k, filter={"scheme_name": scheme_name})
+        else:
+            similar_queries = self.index.similarity_search_with_relevance_scores(query, k=1, fetch_k=similarity_top_k)
+        chosen_similar_query = [constants_utils.DEFAULT_RESPONSE, 0]
+        if similar_queries:
+            chosen_similar_query = similar_queries[0]
+        return chosen_similar_query

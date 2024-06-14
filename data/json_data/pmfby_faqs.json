@@ -2,926 +2,1111 @@
     {
         "question": "What is Pradhan Mantri Fasal Bima Yojana (PMFBY)?",
         "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) is a Government Scheme that aims at providing crop insurance protection to farmers  when notified crops are damaged due to unexpected natural calamities like hailstorm  drought  floods  cyclones  heavy and unseasonal rains  attack of disease and pests etc.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is Pradhan Mantri Fasal Bima Yojana?",
         "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) is a Government Scheme that aims at providing crop insurance protection to farmers  when notified crops are damaged due to unexpected natural calamities like hailstorm  drought  floods  cyclones  heavy and unseasonal rains  attack of disease and pests etc.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is PMFBY?",
         "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) is a Government Scheme that aims at providing crop insurance protection to farmers  when notified crops are damaged due to unexpected natural calamities like hailstorm  drought  floods  cyclones  heavy and unseasonal rains  attack of disease and pests etc.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the benefits of the PMFBY scheme?",
         "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) is a Government Scheme that aims at providing crop insurance protection to farmers  when notified crops are damaged due to unexpected natural calamities like hailstorm  drought  floods  cyclones  heavy and unseasonal rains  attack of disease and pests etc.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the benefits of the PMFBY?",
         "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) is a Government Scheme that aims at providing crop insurance protection to farmers  when notified crops are damaged due to unexpected natural calamities like hailstorm  drought  floods  cyclones  heavy and unseasonal rains  attack of disease and pests etc.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the benefits of the PMFBY account?",
         "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) is a Government Scheme that aims at providing crop insurance protection to farmers  when notified crops are damaged due to unexpected natural calamities like hailstorm  drought  floods  cyclones  heavy and unseasonal rains  attack of disease and pests etc.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the benefits of the Pradhan Mantri Fasal Bima Yojana (PMFBY) scheme?",
         "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) is a Government Scheme that aims at providing crop insurance protection to farmers  when notified crops are damaged due to unexpected natural calamities like hailstorm  drought  floods  cyclones  heavy and unseasonal rains  attack of disease and pests etc.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "When was the scheme launched?",
         "response": "The PMFBY scheme was launched on 18th February 2016  by the honorable Prime Minister of India.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "When was the PMFBY scheme launched?",
         "response": "The PMFBY scheme was launched on 18th February 2016  by the honorable Prime Minister of India.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "When was the Pradhan Mantri Fasal Bima Yojana scheme launched?",
         "response": "The PMFBY scheme was launched on 18th February 2016  by the honorable Prime Minister of India.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "From which date the scheme has come into effect?",
         "response": "The Scheme  launched in 2016 was revamped in February 2020 and made voluntary for all the farmers for participation.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "From which date the PMFBY scheme has come into effect?",
         "response": "The Scheme  launched in 2016 was revamped in February 2020 and made voluntary for all the farmers for participation.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "From which date the Pradhan Mantri Fasal Bima Yojana scheme has come into effect?",
         "response": "The Scheme  launched in 2016 was revamped in February 2020 and made voluntary for all the farmers for participation.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Who are eligible to get benefits under the scheme?",
         "response": "All farmers  including tenant farmers and sharecroppers cultivating notified crops in notified areas are eligible for crop insurance.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Who are eligible to get benefits under the PMFBY scheme?",
         "response": "All farmers  including tenant farmers and sharecroppers cultivating notified crops in notified areas are eligible for crop insurance.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Who are eligible to get benefits under the Pradhan Mantri Fasal Bima Yojana scheme?",
         "response": "All farmers  including tenant farmers and sharecroppers cultivating notified crops in notified areas are eligible for crop insurance.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Who are not eligible to get benefits under the scheme?",
         "response": "Farmers not cultivating notified crops and farmer groups/collectives are not eligible for the benefits under the scheme. You can find more details on the official website: https://pmfby.gov.in",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Who are not eligible to get benefits under the PMFBY scheme?",
         "response": "Farmers not cultivating notified crops and farmer groups/collectives are not eligible for the benefits under the scheme. You can find more details on the official website: https://pmfby.gov.in",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Who are not eligible to get benefits under the Pradhan Mantri Fasal Bima Yojana scheme?",
         "response": "Farmers not cultivating notified crops and farmer groups/collectives are not eligible for the benefits under the scheme. You can find more details on the official website: https://pmfby.gov.in",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is crop insurance?",
         "response": "Crop insurance is a crucial tool that helps farmers safeguard themselves from financial losses caused by unexpected natural disasters such as hailstorms  droughts  floods  cyclones  heavy rains  diseases  and pests. It provides a safety net for farmers in case of such unforeseen events.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is CI?",
         "response": "Crop insurance is a crucial tool that helps farmers safeguard themselves from financial losses caused by unexpected natural disasters such as hailstorms  droughts  floods  cyclones  heavy rains  diseases  and pests. It provides a safety net for farmers in case of such unforeseen events.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is Crop Insurance (CI)?",
         "response": "Crop insurance is a crucial tool that helps farmers safeguard themselves from financial losses caused by unexpected natural disasters such as hailstorms  droughts  floods  cyclones  heavy rains  diseases  and pests. It provides a safety net for farmers in case of such unforeseen events.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Why farmers should avail crop insurance?",
         "response": "Adverse weather/climatic conditions such as heavy rains  floods  hailstones  cloudbursts  landslide and natural fire etc  can cause significant damage to crops  partially or wholly. It can burden you economically and socially. Therefore  it is imperative to have economic and social security with the help of crop insurance so that you are protected from probable crop loss.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Why farmers should opt for the crop insurance?",
         "response": "Adverse weather/climatic conditions such as heavy rains  floods  hailstones  cloudbursts  landslide and natural fire etc  can cause significant damage to crops  partially or wholly. It can burden you economically and socially. Therefore  it is imperative to have economic and social security with the help of crop insurance so that you are protected from probable crop loss.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Why farmers need crop insurance?",
         "response": "Adverse weather/climatic conditions such as heavy rains  floods  hailstones  cloudbursts  landslide and natural fire etc  can cause significant damage to crops  partially or wholly. It can burden you economically and socially. Therefore  it is imperative to have economic and social security with the help of crop insurance so that you are protected from probable crop loss.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Why farmers require crop insurance?",
         "response": "Adverse weather/climatic conditions such as heavy rains  floods  hailstones  cloudbursts  landslide and natural fire etc  can cause significant damage to crops  partially or wholly. It can burden you economically and socially. Therefore  it is imperative to have economic and social security with the help of crop insurance so that you are protected from probable crop loss.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the provisioning under PMFBY to help farmers?",
         "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) provides crop insurance protection to farmers in case of damage to notified crops due to unexpected natural calamities. Notified crops are those identified by State Governments to be covered under crop insurance. Field crops like cereals  pulses  and oilseeds are covered under PMFBY  while horticulture crops such as fruits and vegetables are covered under the Restructured Weather Based Crop Insurance Scheme (RWBCIS). The scheme offers farmers very low premium rates to participate in the insurance scheme.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the provisioning under PMFBY/RWBCIS to help farmers?",
         "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) provides crop insurance protection to farmers in case of damage to notified crops due to unexpected natural calamities. Notified crops are those identified by State Governments to be covered under crop insurance. Field crops like cereals  pulses  and oilseeds are covered under PMFBY  while horticulture crops such as fruits and vegetables are covered under the Restructured Weather Based Crop Insurance Scheme (RWBCIS). The scheme offers farmers very low premium rates to participate in the insurance scheme.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the provisioning under RWBCIS to help farmers?",
         "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) provides crop insurance protection to farmers in case of damage to notified crops due to unexpected natural calamities. Notified crops are those identified by State Governments to be covered under crop insurance. Field crops like cereals  pulses  and oilseeds are covered under PMFBY  while horticulture crops such as fruits and vegetables are covered under the Restructured Weather Based Crop Insurance Scheme (RWBCIS). The scheme offers farmers very low premium rates to participate in the insurance scheme.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the provisioning under Restructured Weather Based Crop Insurance Scheme to help farmers?",
         "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) provides crop insurance protection to farmers in case of damage to notified crops due to unexpected natural calamities. Notified crops are those identified by State Governments to be covered under crop insurance. Field crops like cereals  pulses  and oilseeds are covered under PMFBY  while horticulture crops such as fruits and vegetables are covered under the Restructured Weather Based Crop Insurance Scheme (RWBCIS). The scheme offers farmers very low premium rates to participate in the insurance scheme.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the provisioning under Pradhan Mantri Fasal Bima Yojana / RWBCIS to help farmers?",
         "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) provides crop insurance protection to farmers in case of damage to notified crops due to unexpected natural calamities. Notified crops are those identified by State Governments to be covered under crop insurance. Field crops like cereals  pulses  and oilseeds are covered under PMFBY  while horticulture crops such as fruits and vegetables are covered under the Restructured Weather Based Crop Insurance Scheme (RWBCIS). The scheme offers farmers very low premium rates to participate in the insurance scheme.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Where do I get information about PMFBY?",
         "response": "You can call on toll-free Krishi Rakshak helpline no 14447 or reach out to the nearest Bank Branch/Banking Correspondent, Primary Agriculture Credit Societies (PACS), Common Service Centre (CSC), representative of the insurance company in your area, or the local agriculture office at District/Block level for information and insurance of notified crops. For more details, you can also visit the National Crop Insurance Portal at www.pmfby.gov.in.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Where do I get information about PMFBY/RWBCIS?",
         "response": "You can call on toll-free Krishi Rakshak helpline no 14447 or reach out to the nearest Bank Branch/Banking Correspondent, Primary Agriculture Credit Societies (PACS), Common Service Centre (CSC), representative of the insurance company in your area, or the local agriculture office at District/Block level for information and insurance of notified crops. For more details, you can also visit the National Crop Insurance Portal at www.pmfby.gov.in.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Where do I get information about RWBCIS?",
         "response": "You can call on toll-free Krishi Rakshak helpline no 14447 or reach out to the nearest Bank Branch/Banking Correspondent, Primary Agriculture Credit Societies (PACS), Common Service Centre (CSC), representative of the insurance company in your area, or the local agriculture office at District/Block level for information and insurance of notified crops. For more details, you can also visit the National Crop Insurance Portal at www.pmfby.gov.in.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Where do I get information about Restructured Weather Based Crop Insurance Scheme?",
         "response": "You can call on toll-free Krishi Rakshak helpline no 14447 or reach out to the nearest Bank Branch/Banking Correspondent, Primary Agriculture Credit Societies (PACS), Common Service Centre (CSC), representative of the insurance company in your area, or the local agriculture office at District/Block level for information and insurance of notified crops. For more details, you can also visit the National Crop Insurance Portal at www.pmfby.gov.in.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Where to find PMFBY information?",
         "response": "You can call on toll-free Krishi Rakshak helpline no 14447 or reach out to the nearest Bank Branch/Banking Correspondent, Primary Agriculture Credit Societies (PACS), Common Service Centre (CSC), representative of the insurance company in your area, or the local agriculture office at District/Block level for information and insurance of notified crops. For more details, you can also visit the National Crop Insurance Portal at www.pmfby.gov.in.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Where to find PMFBY/RWBCIS information?",
         "response": "You can call on toll-free Krishi Rakshak helpline no 14447 or reach out to the nearest Bank Branch/Banking Correspondent, Primary Agriculture Credit Societies (PACS), Common Service Centre (CSC), representative of the insurance company in your area, or the local agriculture office at District/Block level for information and insurance of notified crops. For more details, you can also visit the National Crop Insurance Portal at www.pmfby.gov.in.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Where do I get information about Pradhan Mantri Fasal Bima Yojana / RWBCIS?",
         "response": "You can call on toll-free Krishi Rakshak helpline no 14447 or reach out to the nearest Bank Branch/Banking Correspondent, Primary Agriculture Credit Societies (PACS), Common Service Centre (CSC), representative of the insurance company in your area, or the local agriculture office at District/Block level for information and insurance of notified crops. For more details, you can also visit the National Crop Insurance Portal at www.pmfby.gov.in.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Where can I find the information about Pradhan Mantri Fasal Bima Yojana / RWBCIS?",
         "response": "You can call on toll-free Krishi Rakshak helpline no 14447 or reach out to the nearest Bank Branch/Banking Correspondent, Primary Agriculture Credit Societies (PACS), Common Service Centre (CSC), representative of the insurance company in your area, or the local agriculture office at District/Block level for information and insurance of notified crops. For more details, you can also visit the National Crop Insurance Portal at www.pmfby.gov.in.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Which category of farmers are eligible to enrol under PMFBY?",
         "response": "All farmers  including tenant farmers and sharecroppers cultivating notified crops in notified areas are eligible for crop insurance. The enrollment has been made voluntary for all farmers  so now farmers can join the scheme as per their willingness.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What all categories of farmers are eligible to enrol under PMFBY?",
         "response": "All farmers  including tenant farmers and sharecroppers cultivating notified crops in notified areas are eligible for crop insurance. The enrollment has been made voluntary for all farmers  so now farmers can join the scheme as per their willingness.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Which category of farmers are eligible to enrol under Pradhan Mantri Fasal Bima Yojana?",
         "response": "All farmers  including tenant farmers and sharecroppers cultivating notified crops in notified areas are eligible for crop insurance. The enrollment has been made voluntary for all farmers  so now farmers can join the scheme as per their willingness.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Which crops are covered under the scheme?",
         "response": "Crops notified by the State Govt at the beginnnig of each season are covered under crops insurance scheme. The scheme includes all food grain  oilseed crops  and annual commercial/annual horticulture crops in both Kharif and Rabi seasons.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Which crops are covered under the Pradhan Mantri Fasal Bima Yojana scheme?",
         "response": "Crops notified by the State Govt at the beginnnig of each season are covered under crops insurance scheme. The scheme includes all food grain  oilseed crops  and annual commercial/annual horticulture crops in both Kharif and Rabi seasons.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Which crops are covered under the PMFBY scheme?",
         "response": "Crops notified by the State Govt at the beginnnig of each season are covered under crops insurance scheme. The scheme includes all food grain  oilseed crops  and annual commercial/annual horticulture crops in both Kharif and Rabi seasons.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the premium rates to be paid by the farmers for enrolment under PMFBY?",
         "response": "The premium rates for enrolment under PMFBY are 2% for Kharif crop  1.5% for Rabi crops  and up to 5% for horticulture and commercial crops of the sum insured.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the premium rates to be paid by the farmers for enrolment under Pradhan Mantri Fasal Bima Yojana?",
         "response": "The premium rates for enrolment under PMFBY are 2% for Kharif crop  1.5% for Rabi crops  and up to 5% for horticulture and commercial crops of the sum insured.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the premium rates to be paid by the farmers for enrolment under the scheme?",
         "response": "The premium rates for enrolment under PMFBY are 2% for Kharif crop  1.5% for Rabi crops  and up to 5% for horticulture and commercial crops of the sum insured.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the insurance premium to be paid under PMFBY?",
         "response": "The premium rates for enrolment under PMFBY are 2% for Kharif crop  1.5% for Rabi crops  and up to 5% for horticulture and commercial crops of the sum insured.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the insurance premium to be paid under Pradhan Mantri Fasal Bima Yojana?",
         "response": "The premium rates for enrolment under PMFBY are 2% for Kharif crop  1.5% for Rabi crops  and up to 5% for horticulture and commercial crops of the sum insured.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the insurance premium to be paid under the scheme?",
         "response": "The premium rates for enrolment under PMFBY are 2% for Kharif crop  1.5% for Rabi crops  and up to 5% for horticulture and commercial crops of the sum insured.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the premium rate under PMFBY?",
         "response": "The premium rates for enrolment under PMFBY are 2% for Kharif crop  1.5% for Rabi crops  and up to 5% for horticulture and commercial crops of the sum insured.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the premium rate under Pradhan Mantri Fasal Bima Yojana?",
         "response": "The premium rates for enrolment under PMFBY are 2% for Kharif crop  1.5% for Rabi crops  and up to 5% for horticulture and commercial crops of the sum insured.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the premium rate under the scheme?",
         "response": "The premium rates for enrolment under PMFBY are 2% for Kharif crop  1.5% for Rabi crops  and up to 5% for horticulture and commercial crops of the sum insured.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the enrolment channels open for a farmer to participate in PMFBY?",
         "response": "You can visit your nearest Common Service Centre (CSC) to enroll in PMFBY/RWBCIS. You can also enroll through the nearest bank branch  primary agriculture cooperative societies  post office  insurance intermediary  or self-enrollment via the web portal. https://www.pmfby.gov.in/farmerLogin",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the enrolment channels open for a farmer to participate in PMFBY/RWBCIS?",
         "response": "You can visit your nearest Common Service Centre (CSC) to enroll in PMFBY/RWBCIS. You can also enroll through the nearest bank branch  primary agriculture cooperative societies  post office  insurance intermediary  or self-enrollment via the web portal. https://www.pmfby.gov.in/farmerLogin",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the enrolment channels open for a farmer to participate in RWBCIS?",
         "response": "You can visit your nearest Common Service Centre (CSC) to enroll in PMFBY/RWBCIS. You can also enroll through the nearest bank branch  primary agriculture cooperative societies  post office  insurance intermediary  or self-enrollment via the web portal. https://www.pmfby.gov.in/farmerLogin",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the enrolment channels open for a farmer to participate in Restructured Weather Based Crop Insurance Scheme?",
         "response": "You can visit your nearest Common Service Centre (CSC) to enroll in PMFBY/RWBCIS. You can also enroll through the nearest bank branch  primary agriculture cooperative societies  post office  insurance intermediary  or self-enrollment via the web portal. https://www.pmfby.gov.in/farmerLogin",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the enrolment channels open for a farmer to participate in Pradhan Mantri Fasal Bima Yojana / RWBCIS?",
         "response": "You can visit your nearest Common Service Centre (CSC) to enroll in PMFBY/RWBCIS. You can also enroll through the nearest bank branch  primary agriculture cooperative societies  post office  insurance intermediary  or self-enrollment via the web portal. https://www.pmfby.gov.in/farmerLogin",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "How can I enroll under PMFBY?",
         "response": "You can visit your nearest Common Service Centre (CSC) to enroll in PMFBY/RWBCIS. You can also enroll through the nearest bank branch  primary agriculture cooperative societies  post office  insurance intermediary  or self-enrollment via the web portal. https://www.pmfby.gov.in/farmerLogin",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "How can I enroll under PMFBY/RWBCIS?",
         "response": "You can visit your nearest Common Service Centre (CSC) to enroll in PMFBY/RWBCIS. You can also enroll through the nearest bank branch  primary agriculture cooperative societies  post office  insurance intermediary  or self-enrollment via the web portal. https://www.pmfby.gov.in/farmerLogin",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "How can I enroll under RWBCIS?",
         "response": "You can visit your nearest Common Service Centre (CSC) to enroll in PMFBY/RWBCIS. You can also enroll through the nearest bank branch  primary agriculture cooperative societies  post office  insurance intermediary  or self-enrollment via the web portal. https://www.pmfby.gov.in/farmerLogin",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "How can I enroll under Pradhan Mantri Fasal Bima Yojana?",
         "response": "You can visit your nearest Common Service Centre (CSC) to enroll in PMFBY/RWBCIS. You can also enroll through the nearest bank branch  primary agriculture cooperative societies  post office  insurance intermediary  or self-enrollment via the web portal. https://www.pmfby.gov.in/farmerLogin",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "How can I enroll under Restructured Weather Based Crop Insurance Scheme?",
         "response": "You can visit your nearest Common Service Centre (CSC) to enroll in PMFBY/RWBCIS. You can also enroll through the nearest bank branch  primary agriculture cooperative societies  post office  insurance intermediary  or self-enrollment via the web portal. https://www.pmfby.gov.in/farmerLogin",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Farmers who can enrol in PMFBY?",
         "response": "Non-loanee farmers can enroll by contacting the nearest Common Service Centre (CSC)  banks  or insurance intermediaries. Loanee farmers can approach the bank branches from where they have availed the seasonal agriculture loan/KCC. Farmers with savings or Jan Dhan accounts can also enroll at their bank branches. Online registration through the PMFBY web portal is another option. Intermediaries of insurance companies can also assist in enrollment. Door-to-door enrollment using the App for Intermediary Enrolment (AIDE) App is also available.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Farmers who can enrol in PMFBY/RWBCIS?",
         "response": "Non-loanee farmers can enroll by contacting the nearest Common Service Centre (CSC)  banks  or insurance intermediaries. Loanee farmers can approach the bank branches from where they have availed the seasonal agriculture loan/KCC. Farmers with savings or Jan Dhan accounts can also enroll at their bank branches. Online registration through the PMFBY web portal is another option. Intermediaries of insurance companies can also assist in enrollment. Door-to-door enrollment using the App for Intermediary Enrolment (AIDE) App is also available.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Farmers who can enrol in RWBCIS?",
         "response": "Non-loanee farmers can enroll by contacting the nearest Common Service Centre (CSC)  banks  or insurance intermediaries. Loanee farmers can approach the bank branches from where they have availed the seasonal agriculture loan/KCC. Farmers with savings or Jan Dhan accounts can also enroll at their bank branches. Online registration through the PMFBY web portal is another option. Intermediaries of insurance companies can also assist in enrollment. Door-to-door enrollment using the App for Intermediary Enrolment (AIDE) App is also available.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Farmers who can enrol in Restructured Weather Based Crop Insurance Scheme?",
         "response": "Non-loanee farmers can enroll by contacting the nearest Common Service Centre (CSC)  banks  or insurance intermediaries. Loanee farmers can approach the bank branches from where they have availed the seasonal agriculture loan/KCC. Farmers with savings or Jan Dhan accounts can also enroll at their bank branches. Online registration through the PMFBY web portal is another option. Intermediaries of insurance companies can also assist in enrollment. Door-to-door enrollment using the App for Intermediary Enrolment (AIDE) App is also available.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Farmers who can enrol in Pradhan Mantri Fasal Bima Yojana?",
         "response": "Non-loanee farmers can enroll by contacting the nearest Common Service Centre (CSC)  banks  or insurance intermediaries. Loanee farmers can approach the bank branches from where they have availed the seasonal agriculture loan/KCC. Farmers with savings or Jan Dhan accounts can also enroll at their bank branches. Online registration through the PMFBY web portal is another option. Intermediaries of insurance companies can also assist in enrollment. Door-to-door enrollment using the App for Intermediary Enrolment (AIDE) App is also available.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Farmers who can enrol in Pradhan Mantri Fasal Bima Yojana / RWBCIS?",
         "response": "Non-loanee farmers can enroll by contacting the nearest Common Service Centre (CSC)  banks  or insurance intermediaries. Loanee farmers can approach the bank branches from where they have availed the seasonal agriculture loan/KCC. Farmers with savings or Jan Dhan accounts can also enroll at their bank branches. Online registration through the PMFBY web portal is another option. Intermediaries of insurance companies can also assist in enrollment. Door-to-door enrollment using the App for Intermediary Enrolment (AIDE) App is also available.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the role of banks in enroling the Loanee farmers under the scheme?",
         "response": "Banks play a crucial role in PMFBY/RWBCIS scheme by ensuring the enrolment of interested farmers as well as farmers who have taken seasonal loans/KCC loan , maintaining proper records, carrying out awareness activities , encouraging farmers to join the scheme and timely data entry on the PMFBY portal.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the role of banks in enroling the Loanee farmers under PMFBY/RWBCIS?",
         "response": "Banks play a crucial role in PMFBY/RWBCIS scheme by ensuring the enrolment of interested farmers as well as farmers who have taken seasonal loans/KCC loan , maintaining proper records, carrying out awareness activities , encouraging farmers to join the scheme and timely data entry on the PMFBY portal.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the role of banks in enroling the Loanee farmers under PMFBY?",
         "response": "Banks play a crucial role in PMFBY/RWBCIS scheme by ensuring the enrolment of interested farmers as well as farmers who have taken seasonal loans/KCC loan , maintaining proper records, carrying out awareness activities , encouraging farmers to join the scheme and timely data entry on the PMFBY portal.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the role of banks in enroling the Loanee farmers under Pradhan Mantri Fasal Bima Yojana / RWBCIS?",
         "response": "Banks play a crucial role in PMFBY/RWBCIS scheme by ensuring the enrolment of interested farmers as well as farmers who have taken seasonal loans/KCC loan , maintaining proper records, carrying out awareness activities , encouraging farmers to join the scheme and timely data entry on the PMFBY portal.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the role of banks in enroling the Loanee farmers under RWBCIS?",
         "response": "Banks play a crucial role in PMFBY/RWBCIS scheme by ensuring the enrolment of interested farmers as well as farmers who have taken seasonal loans/KCC loan , maintaining proper records, carrying out awareness activities , encouraging farmers to join the scheme and timely data entry on the PMFBY portal.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the role of banks in enroling the Loanee farmers under Restructured Weather Based Crop Insurance Scheme?",
         "response": "Banks play a crucial role in PMFBY/RWBCIS scheme by ensuring the enrolment of interested farmers as well as farmers who have taken seasonal loans/KCC loan , maintaining proper records, carrying out awareness activities , encouraging farmers to join the scheme and timely data entry on the PMFBY portal.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Is there any change in the enrolment process to be followed compared to the previous one?",
         "response": "No. there are no changes made by the Central Government or State Government.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the self-declaration to be submitted to bank by the existing loanee farmer?",
         "response": "To submit a self-declaration to the bank as an existing loanee farmer who does not wish to be enrolled under the scheme  you can do so by providing a written statement to your serving bank branch  at least 7 days before the cut-off date for enrolment for the respective season. If you do not submit this self-declaration  the premium amount for the notified crops will be deducted from your account by the bank.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the cut-off date for enrolment under the scheme?",
         "response": "The cut-off dates for enrolment under PMFBY/RWBCIS can vary depending on the crop calendar of each state. It is advisable to verify the specific dates from the notification issued by the State Government before the enrolment period begins.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the cut-off date for enrolment under PMFBY?",
         "response": "The cut-off dates for enrolment under PMFBY/RWBCIS can vary depending on the crop calendar of each state. It is advisable to verify the specific dates from the notification issued by the State Government before the enrolment period begins.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the cut-off date for enrolment under PMFBY/RWBCIS?",
         "response": "The cut-off dates for enrolment under PMFBY/RWBCIS can vary depending on the crop calendar of each state. It is advisable to verify the specific dates from the notification issued by the State Government before the enrolment period begins.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the cut-off date for enrolment under Pradhan Mantri Fasal Bima Yojana / RWBCIS?",
         "response": "The cut-off dates for enrolment under PMFBY/RWBCIS can vary depending on the crop calendar of each state. It is advisable to verify the specific dates from the notification issued by the State Government before the enrolment period begins.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the cut-off date for enrolment under Restructured Weather Based Crop Insurance Scheme?",
         "response": "The cut-off dates for enrolment under PMFBY/RWBCIS can vary depending on the crop calendar of each state. It is advisable to verify the specific dates from the notification issued by the State Government before the enrolment period begins.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the supportive documents required?",
         "response": "Supporting Alternative Documents required are:\n\u2022 Sowing Certificate (Patwari or Gram Panchayat) or other documents by the State Government.\n\u2022 Self-Declaration of the intent to sow the proposed crop or sown crop",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Which are the documents required for enrolment in crop insurance scheme?",
         "response": "To enrol in the crop insurance scheme  you will need to provide certain mandatory documents. These include your Land Rights Documents such as Record of Right (RoR) and Land Possession Certificate (LPC)  an updated Aadhar Card  and your Bank Passbook (First Page with details of bank accounts).",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the documents required for enrolment in crop insurance scheme?",
         "response": "To enrol in the crop insurance scheme  you will need to provide certain mandatory documents. These include your Land Rights Documents such as Record of Right (RoR) and Land Possession Certificate (LPC)  an updated Aadhar Card  and your Bank Passbook (First Page with details of bank accounts).",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the documents required for enrolment in CI scheme?",
         "response": "To enrol in the crop insurance scheme  you will need to provide certain mandatory documents. These include your Land Rights Documents such as Record of Right (RoR) and Land Possession Certificate (LPC)  an updated Aadhar Card  and your Bank Passbook (First Page with details of bank accounts).",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the supportive documents required for tenant farmers?",
         "response": "Mandatory document for tenant farmer: \n\u2022         Record of Land Rights\n\u2022         Land Possession Certificate\n\u2022         Contract Agreement in case of lease deed and shared crop / No objection certificate issue by land owner.  \n\u2022         Identity card\n\u2022         Aadhar Card (Latest)\n\u2022         Bank Passbook (First Page \u2013 having details of bank accounts)",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Which are the documents required for enrolment in crop insurance scheme for tenant farmers?",
         "response": "Mandatory document for tenant farmer: \n\u2022         Record of Land Rights\n\u2022         Land Possession Certificate\n\u2022         Contract Agreement in case of lease deed and shared crop / No objection certificate issue by land owner.  \n\u2022         Identity card\n\u2022         Aadhar Card (Latest)\n\u2022         Bank Passbook (First Page \u2013 having details of bank accounts)",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the documents required for enrolment in crop insurance scheme for tenant farmers?",
         "response": "Mandatory document for tenant farmer: \n\u2022         Record of Land Rights\n\u2022         Land Possession Certificate\n\u2022         Contract Agreement in case of lease deed and shared crop / No objection certificate issue by land owner.  \n\u2022         Identity card\n\u2022         Aadhar Card (Latest)\n\u2022         Bank Passbook (First Page \u2013 having details of bank accounts)",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the documents required for enrolment in CI scheme for tenant farmers?",
         "response": "Mandatory document for tenant farmer: \n\u2022         Record of Land Rights\n\u2022         Land Possession Certificate\n\u2022         Contract Agreement in case of lease deed and shared crop / No objection certificate issue by land owner.  \n\u2022         Identity card\n\u2022         Aadhar Card (Latest)\n\u2022         Bank Passbook (First Page \u2013 having details of bank accounts)",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the supportive alternate documents required?",
         "response": "Supporting Alternative Documents required include a Sowing Certificate issued by Patwari or Gram Panchayat  or any other documents specified by the State Government. Additionally  a Self-Declaration stating the intent to sow the proposed crop or the crop that has already been sown is also necessary.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What charges farmers need to pay to get enrol under the scheme?",
         "response": "Enrolment under PMFBY is absolutely free of charge. Farmers only need to pay their share of the premium amount.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What charges farmers need to pay to get enrol under PMFBY?",
         "response": "Enrolment under PMFBY is absolutely free of charge. Farmers only need to pay their share of the premium amount.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What charges farmers need to pay to get enrol under PMFBY/RWBCIS?",
         "response": "Enrolment under PMFBY is absolutely free of charge. Farmers only need to pay their share of the premium amount.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What charges farmers need to pay to get enrol under Pradhan Mantri Fasal Bima Yojana / RWBCIS?",
         "response": "Enrolment under PMFBY is absolutely free of charge. Farmers only need to pay their share of the premium amount.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What charges farmers need to pay to get enrol under RWBCIS?",
         "response": "Enrolment under PMFBY is absolutely free of charge. Farmers only need to pay their share of the premium amount.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What charges farmers need to pay to get enrol under Restructured Weather Based Crop Insurance Scheme?",
         "response": "Enrolment under PMFBY is absolutely free of charge. Farmers only need to pay their share of the premium amount.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the recent changes made in revamped PMFBY for farmer participation?",
         "response": "Under the revamped scheme  farmers can now voluntarily enroll in the Revamped PMFBY/RWBCIS. Loanee farmers who do not wish to be part of the scheme can choose to Opt Out by submitting a self-declaration to their bank branch. Additionally  all Savings or Jan Dhan Account holding farmers are eligible to participate by enrolling through their respective bank branches. It's important for farmers to inform the bank branches if they wish to participate in the scheme while renewing or applying for a Kisan Credit Card. Farmers also have the flexibility to change the insured crop name up to 2 working days before the cut-off date for enrollment. The premium rates for the scheme remain the same as before.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the recent changes made in revamped PMFBY/RWBCIS for farmer participation?",
         "response": "Under the revamped scheme  farmers can now voluntarily enroll in the Revamped PMFBY/RWBCIS. Loanee farmers who do not wish to be part of the scheme can choose to Opt Out by submitting a self-declaration to their bank branch. Additionally  all Savings or Jan Dhan Account holding farmers are eligible to participate by enrolling through their respective bank branches. It's important for farmers to inform the bank branches if they wish to participate in the scheme while renewing or applying for a Kisan Credit Card. Farmers also have the flexibility to change the insured crop name up to 2 working days before the cut-off date for enrollment. The premium rates for the scheme remain the same as before.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the recent changes made in revamped Pradhan Mantri Fasal Bima Yojana / RWBCIS for farmer participation?",
         "response": "Under the revamped scheme  farmers can now voluntarily enroll in the Revamped PMFBY/RWBCIS. Loanee farmers who do not wish to be part of the scheme can choose to Opt Out by submitting a self-declaration to their bank branch. Additionally  all Savings or Jan Dhan Account holding farmers are eligible to participate by enrolling through their respective bank branches. It's important for farmers to inform the bank branches if they wish to participate in the scheme while renewing or applying for a Kisan Credit Card. Farmers also have the flexibility to change the insured crop name up to 2 working days before the cut-off date for enrollment. The premium rates for the scheme remain the same as before.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the recent changes made in revamped RWBCIS for farmer participation?",
         "response": "Under the revamped scheme  farmers can now voluntarily enroll in the Revamped PMFBY/RWBCIS. Loanee farmers who do not wish to be part of the scheme can choose to Opt Out by submitting a self-declaration to their bank branch. Additionally  all Savings or Jan Dhan Account holding farmers are eligible to participate by enrolling through their respective bank branches. It's important for farmers to inform the bank branches if they wish to participate in the scheme while renewing or applying for a Kisan Credit Card. Farmers also have the flexibility to change the insured crop name up to 2 working days before the cut-off date for enrollment. The premium rates for the scheme remain the same as before.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the recent changes made in revamped Restructured Weather Based Crop Insurance Scheme for farmer participation?",
         "response": "Under the revamped scheme  farmers can now voluntarily enroll in the Revamped PMFBY/RWBCIS. Loanee farmers who do not wish to be part of the scheme can choose to Opt Out by submitting a self-declaration to their bank branch. Additionally  all Savings or Jan Dhan Account holding farmers are eligible to participate by enrolling through their respective bank branches. It's important for farmers to inform the bank branches if they wish to participate in the scheme while renewing or applying for a Kisan Credit Card. Farmers also have the flexibility to change the insured crop name up to 2 working days before the cut-off date for enrollment. The premium rates for the scheme remain the same as before.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Since when the new changes in the scheme are applicable?",
         "response": "All the proposed changes are effective from kharif 2020 season.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Since when the new changes in PMFBY are applicable?",
         "response": "All the proposed changes are effective from kharif 2020 season.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Since when the new changes in Pradhan Mantri Fasal Bima Yojana are applicable?",
         "response": "All the proposed changes are effective from kharif 2020 season.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "How sum insured will be calculated after recent changes announced in the scheme?",
         "response": "The sum insured will be calculated based on various options provided to State Governments  such as Scale of Finance determined by District Level Technical Committee  District level value of Notional Average Yield x Minimum Support Price for any district-crop combination  Farmgate price for crops without MSP  and weighted average market price for the previous season. Each district may choose the most suitable method for their specific crop combinations.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "How sum insured will be calculated after recent changes announced in the PMFBY scheme?",
         "response": "The sum insured will be calculated based on various options provided to State Governments  such as Scale of Finance determined by District Level Technical Committee  District level value of Notional Average Yield x Minimum Support Price for any district-crop combination  Farmgate price for crops without MSP  and weighted average market price for the previous season. Each district may choose the most suitable method for their specific crop combinations.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "How sum insured will be calculated after recent changes announced in the Pradhan Mantri Fasal Bima Yojana scheme?",
         "response": "The sum insured will be calculated based on various options provided to State Governments  such as Scale of Finance determined by District Level Technical Committee  District level value of Notional Average Yield x Minimum Support Price for any district-crop combination  Farmgate price for crops without MSP  and weighted average market price for the previous season. Each district may choose the most suitable method for their specific crop combinations.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Which are the risks covered under PMFBY?",
         "response": "Prevented Sowing  Mid \u2013 Season Adversity  Localized Calamity  Post \u2013 Harvest Loss and Widespread Calamity are the risks covered under PMFBY/RWBCIS.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Which are the risks covered under PMFBY/RWBCIS?",
         "response": "Prevented Sowing  Mid \u2013 Season Adversity  Localized Calamity  Post \u2013 Harvest Loss and Widespread Calamity are the risks covered under PMFBY/RWBCIS.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Which are the risks covered under RWBCIS?",
         "response": "Prevented Sowing  Mid \u2013 Season Adversity  Localized Calamity  Post \u2013 Harvest Loss and Widespread Calamity are the risks covered under PMFBY/RWBCIS.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Which are the risks covered under Pradhan Mantri Fasal Bima Yojana / RWBCIS?",
         "response": "Prevented Sowing  Mid \u2013 Season Adversity  Localized Calamity  Post \u2013 Harvest Loss and Widespread Calamity are the risks covered under PMFBY/RWBCIS.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Which are the risks covered under Restructured Weather Based Crop Insurance Scheme?",
         "response": "Prevented Sowing  Mid \u2013 Season Adversity  Localized Calamity  Post \u2013 Harvest Loss and Widespread Calamity are the risks covered under PMFBY/RWBCIS.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is prevented sowing?",
         "response": "Prevented sowing refers to the situation where more than 75% of the crop  area is affected due to adverse seasonal or weather conditions  leading to the inability to sow  plant  or germinate the crops. In such cases  a claim payment of 25% of the sum assured can be made  subject to the State Government issuing a notification regarding this situation.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is mid-season adversity?",
         "response": "Mid-season adversity refers to various challenges that can affect crop production during the growing period  such as drought  floods  pests  diseases  and natural disasters like storms and cyclones. The government provides risk protection against these adversities to support farmers in case their crop production is significantly reduced. The compensation amount is determined based on the extent of the losses incurred by the farmers.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is localized calamity?",
         "response": "Localized calamity refers to risks such as hailstorm  landslide  inundation  cloud burst  and natural fire due to lightning that affect isolated farms in a specific area. When such events occur  a joint survey is conducted by the State Government and Insurance Company to assess the crop loss on an individual farm basis. If a farmer is insured and experiences crop loss due to a localized calamity  they should inform the relevant authorities within 72 hours of the incident  providing details of the insured crop and affected area.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are post-harvest losses?",
         "response": "Post-Harvest Losses refer to the yield loss of crops that are harvested and left in the field for drying for up to 2 weeks after harvesting. This loss is assessed against specific risks like Hailstorm  Cyclone  Cyclonic rains  and Unseasonal rains. If there is a crop loss  the insured farmer should inform the relevant authorities within 72 hours  providing details of the insured crop and affected area. The assessment of loss is done on an individual farm basis.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Do I get an acknowledgement receipt / SMS on enrolment?",
         "response": "Yes  you will receive an acknowledgement receipt with a unique identification number upon successful submission of your application at the CSC centre. Additionally  insurance companies send acknowledgement receipts to loanee farmers through the post office. You will also receive information through SMS on the registered mobile number.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Do I get an acknowledgement receipt on enrolment?",
         "response": "Yes  you will receive an acknowledgement receipt with a unique identification number upon successful submission of your application at the CSC centre. Additionally  insurance companies send acknowledgement receipts to loanee farmers through the post office. You will also receive information through SMS on the registered mobile number.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Do I get an acknowledgement SMS on enrolment?",
         "response": "Yes  you will receive an acknowledgement receipt with a unique identification number upon successful submission of your application at the CSC centre. Additionally  insurance companies send acknowledgement receipts to loanee farmers through the post office. You will also receive information through SMS on the registered mobile number.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Do I get an acknowledgement receipt / SMS on enrolment of PMFBY scheme?",
         "response": "Yes  you will receive an acknowledgement receipt with a unique identification number upon successful submission of your application at the CSC centre. Additionally  insurance companies send acknowledgement receipts to loanee farmers through the post office. You will also receive information through SMS on the registered mobile number.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Do I get an acknowledgement receipt on enrolment of PMFBY scheme?",
         "response": "Yes  you will receive an acknowledgement receipt with a unique identification number upon successful submission of your application at the CSC centre. Additionally  insurance companies send acknowledgement receipts to loanee farmers through the post office. You will also receive information through SMS on the registered mobile number.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Do I get an acknowledgement SMS on enrolment of PMFBY scheme?",
         "response": "Yes  you will receive an acknowledgement receipt with a unique identification number upon successful submission of your application at the CSC centre. Additionally  insurance companies send acknowledgement receipts to loanee farmers through the post office. You will also receive information through SMS on the registered mobile number.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Do I get an acknowledgement receipt / SMS on enrolment of Pradhan Mantri Fasal Bima Yojana scheme?",
         "response": "Yes  you will receive an acknowledgement receipt with a unique identification number upon successful submission of your application at the CSC centre. Additionally  insurance companies send acknowledgement receipts to loanee farmers through the post office. You will also receive information through SMS on the registered mobile number.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Do I get an acknowledgement receipt on enrolment of Pradhan Mantri Fasal Bima Yojana scheme?",
         "response": "Yes  you will receive an acknowledgement receipt with a unique identification number upon successful submission of your application at the CSC centre. Additionally  insurance companies send acknowledgement receipts to loanee farmers through the post office. You will also receive information through SMS on the registered mobile number.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Do I get an acknowledgement SMS on enrolment of Pradhan Mantri Fasal Bima Yojana scheme?",
         "response": "Yes  you will receive an acknowledgement receipt with a unique identification number upon successful submission of your application at the CSC centre. Additionally  insurance companies send acknowledgement receipts to loanee farmers through the post office. You will also receive information through SMS on the registered mobile number.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "How do I track my application status on PMFBY portal?",
         "response": "After logging into the PMFBY Portal at www.pmfby.gov.in  you can easily track your application status by clicking on the tab \"Application Status\". Simply enter your application number and captcha  then click to check the status. A new window will display the current status of your application.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "How do I track my application status on Pradhan Mantri Fasal Bima Yojana portal?",
         "response": "After logging into the PMFBY Portal at www.pmfby.gov.in  you can easily track your application status by clicking on the tab \"Application Status\". Simply enter your application number and captcha  then click to check the status. A new window will display the current status of your application.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is Crop Insurance App?",
         "response": "Crop Insurance App is an android based app developed by the Ministry of Agriculture and Farmers Welfare  Government of India for facilitating Crop Loss Intimation during Localized Calamities and Post-Harvest Losses. Farmers can also download this app from Google Play Store here:   https://play.google.com/store/apps/details?id=in.farmguide.farmerapp.central&pcampaignid=web_share",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Crop Insurance App kya hai?",
         "response": "Crop Insurance App is an android based app developed by the Ministry of Agriculture and Farmers Welfare  Government of India for facilitating Crop Loss Intimation during Localized Calamities and Post-Harvest Losses. Farmers can also download this app from Google Play Store here:   https://play.google.com/store/apps/details?id=in.farmguide.farmerapp.central&pcampaignid=web_share",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What Crop Insurance App?",
         "response": "Crop Insurance App is an android based app developed by the Ministry of Agriculture and Farmers Welfare  Government of India for facilitating Crop Loss Intimation during Localized Calamities and Post-Harvest Losses. Farmers can also download this app from Google Play Store here:   https://play.google.com/store/apps/details?id=in.farmguide.farmerapp.central&pcampaignid=web_share",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the usage of the crop Insurance app?",
         "response": "This app provides a comprehensive set of crop insurance services. Farmers can easily download their crop insurance policy  check premium details  report crop losses  and even upload pictures and videos for crop damage assessment.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What usage of the crop Insurance app?",
         "response": "This app provides a comprehensive set of crop insurance services. Farmers can easily download their crop insurance policy  check premium details  report crop losses  and even upload pictures and videos for crop damage assessment.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Usage of the crop Insurance app",
         "response": "This app provides a comprehensive set of crop insurance services. Farmers can easily download their crop insurance policy  check premium details  report crop losses  and even upload pictures and videos for crop damage assessment.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the usage of the insurance app",
         "response": "This app provides a comprehensive set of crop insurance services. Farmers can easily download their crop insurance policy  check premium details  report crop losses  and even upload pictures and videos for crop damage assessment.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Usage of the insurance app",
         "response": "This app provides a comprehensive set of crop insurance services. Farmers can easily download their crop insurance policy  check premium details  report crop losses  and even upload pictures and videos for crop damage assessment.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Where does I get detailed information of the implementing insurance company and which insurance company is operating in my area for this season?",
         "response": "You can find detailed information about the implementing Insurance Company by contacting on toll free Krishi Rakshak helpline no 14447, CSCs, Bank Branches  or by contacting District or Block Level Agriculture Officers. To know which insurance company is operating in your area for this season  you can reach out to the District or Block Level Agriculture Officers. Another way is to check the PMFBY portal:  https://pmfby.gov.in/  and use the Insurance Premium Calculator on the home page.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Detailed information of the implementing insurance company and which insurance company is operating in my area",
         "response": "You can find detailed information about the implementing Insurance Company by contacting on toll free Krishi Rakshak helpline no 14447, CSCs, Bank Branches  or by contacting District or Block Level Agriculture Officers. To know which insurance company is operating in your area for this season  you can reach out to the District or Block Level Agriculture Officers. Another way is to check the PMFBY portal:  https://pmfby.gov.in/  and use the Insurance Premium Calculator on the home page.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Detailed information of the implementing insurance company",
         "response": "You can find detailed information about the implementing Insurance Company by contacting on toll free Krishi Rakshak helpline no 14447, CSCs, Bank Branches  or by contacting District or Block Level Agriculture Officers. To know which insurance company is operating in your area for this season  you can reach out to the District or Block Level Agriculture Officers. Another way is to check the PMFBY portal:  https://pmfby.gov.in/  and use the Insurance Premium Calculator on the home page.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Which insurance company is operating in my area",
         "response": "You can find detailed information about the implementing Insurance Company by contacting on toll free Krishi Rakshak helpline no 14447, CSCs, Bank Branches  or by contacting District or Block Level Agriculture Officers. To know which insurance company is operating in your area for this season  you can reach out to the District or Block Level Agriculture Officers. Another way is to check the PMFBY portal:  https://pmfby.gov.in/  and use the Insurance Premium Calculator on the home page.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Information of the implementing insurance company",
         "response": "You can find detailed information about the implementing Insurance Company by contacting on toll free Krishi Rakshak helpline no 14447, CSCs, Bank Branches  or by contacting District or Block Level Agriculture Officers. To know which insurance company is operating in your area for this season  you can reach out to the District or Block Level Agriculture Officers. Another way is to check the PMFBY portal:  https://pmfby.gov.in/  and use the Insurance Premium Calculator on the home page.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is an Insurance Unit?",
         "response": "The Insurance Unit is basically a defined area by the State Government for the implementation of the Scheme. It could be a Village  Village Panchayat  Revenue Circle  Patwar Halka  District  Taluka  or any other equivalent administrative unit.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Does the crop insurance premium will directly be debited from my loan account or I have to inform the bank for debiting premium amount from my loan account?",
         "response": "If you have not submitted an Opt out declaration to your serving bank branch at least 7 days before the enrollment cutoff date  then the premium will be directly deducted from your loan account.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "How much is the CSC/VLE charge for enrolment under crop insurance other than premium amount?",
         "response": "The enrolment under PMFBY/RWBICS is completely free for farmers. CSCs/VLEs should not charge any additional amount from farmers other than the premium. If they do  legal or administrative action may be taken against them.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Whom do I approach in the event of natural calamity like Localized Calamities or post-harvest losses?",
         "response": "In the event of natural calamities like Localized Calamities or Post-Harvest Losses  you should reach out to the concerned Insurance Company  Bank  PACS/CSC  Block and District officers  State Officer of the local agriculture department  or call the Toll-free number of the Insurance Company within 72 hours of the occurrence. You can also directly lodge your crop loss intimation through the Crop Insurance App: https://play.google.com/store/apps/details?id=in.farmguide.farmerapp.central&pcampaignid=web_share .",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Whom do I approach in the event of Localized Calamities",
         "response": "In the event of natural calamities like Localized Calamities or Post-Harvest Losses  you should reach out to the concerned Insurance Company  Bank  PACS/CSC  Block and District officers  State Officer of the local agriculture department  or call the Toll-free number of the Insurance Company within 72 hours of the occurrence. You can also directly lodge your crop loss intimation through the Crop Insurance App: https://play.google.com/store/apps/details?id=in.farmguide.farmerapp.central&pcampaignid=web_share .",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Whom do I approach in the event of post-harvest losses?",
         "response": "In the event of natural calamities like Localized Calamities or Post-Harvest Losses  you should reach out to the concerned Insurance Company  Bank  PACS/CSC  Block and District officers  State Officer of the local agriculture department  or call the Toll-free number of the Insurance Company within 72 hours of the occurrence. You can also directly lodge your crop loss intimation through the Crop Insurance App: https://play.google.com/store/apps/details?id=in.farmguide.farmerapp.central&pcampaignid=web_share .",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the process for informing incidents of crop losses and obtaining insurance claims?",
         "response": "The process for informing incidents of crop losses and obtaining Insurance Claims involves reporting the loss within 72 hours through\n1) Insurance Company, Bank, or State Government Officers directly \n2) Crop insurace mobile app \n3) Calling on toll free Krishi Rakshak Helpline no 14447. \nThe information is then forwarded to the insurance company for assessment  and the claim payment is made to eligible farmers within 15 days.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the process for informing incidents of crop losses and obtaining crop insurance claims?",
         "response": "The process for informing incidents of crop losses and obtaining Insurance Claims involves reporting the loss within 72 hours through\n1) Insurance Company, Bank, or State Government Officers directly \n2) Crop insurace mobile app \n3) Calling on toll free Krishi Rakshak Helpline no 14447. \nThe information is then forwarded to the insurance company for assessment  and the claim payment is made to eligible farmers within 15 days.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is general timeline for settlement of claims by the insurance companies?",
         "response": "Insurance Companies are generally expected to settle the claims within 21 days of receiving final actual yield data from the State Govt  as long as the State share of subsidy is released. State Govts should ideally provide final actual yield data within one month of the crop being harvested.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is general timeline for settlement of claims by the crop insurance companies?",
         "response": "Insurance Companies are generally expected to settle the claims within 21 days of receiving final actual yield data from the State Govt  as long as the State share of subsidy is released. State Govts should ideally provide final actual yield data within one month of the crop being harvested.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Where do I report my complaint in case of delay in claim settlement?",
         "response": "If you are facing any delays in claim settlement  you can report your complaint through the Krishi Rakshak Helpline and Portal (KRPH). You can call the centralized toll-free number 14447 for assistance with any issues related to PMFBY/RWBCS implementation.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Where do I report my complaint in case of delay in insurance claim settlement?",
         "response": "If you are facing any delays in claim settlement  you can report your complaint through the Krishi Rakshak Helpline and Portal (KRPH). You can call the centralized toll-free number 14447 for assistance with any issues related to PMFBY/RWBCS implementation.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Where do I report my complaint in case of delay in crop insurance claim settlement?",
         "response": "If you are facing any delays in claim settlement  you can report your complaint through the Krishi Rakshak Helpline and Portal (KRPH). You can call the centralized toll-free number 14447 for assistance with any issues related to PMFBY/RWBCS implementation.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is grievance redressal mechanism established under the scheme?",
         "response": "The grievance redressal mechanism under PMFBY/RWBCIS involves different levels of committees to address farmers' concerns. At the primary level, the District Agriculture Officer responds to grievances within 7 days. If there is dissatisfaction, the matter can be escalated to the District Level Grievance Redressal Committee (DGRC). If needed, grievances can be further escalated to the State Level Grievance Redressal Committee (SGRC) within 15 days. It's important that all parties accept the decision made by the committee. \n\nIn addition Krishi Rakshak Portal and Helpline no 14447 is also started by Crop Insurance Division for farmers to lodge their grievances, report crop loss and also to get information about the scheme",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is grievance redressal mechanism established under PMFBY/RWBCIS?",
         "response": "The grievance redressal mechanism under PMFBY/RWBCIS involves different levels of committees to address farmers' concerns. At the primary level, the District Agriculture Officer responds to grievances within 7 days. If there is dissatisfaction, the matter can be escalated to the District Level Grievance Redressal Committee (DGRC). If needed, grievances can be further escalated to the State Level Grievance Redressal Committee (SGRC) within 15 days. It's important that all parties accept the decision made by the committee. \n\nIn addition Krishi Rakshak Portal and Helpline no 14447 is also started by Crop Insurance Division for farmers to lodge their grievances, report crop loss and also to get information about the scheme",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is grievance redressal mechanism established under PMFBY?",
         "response": "The grievance redressal mechanism under PMFBY/RWBCIS involves different levels of committees to address farmers' concerns. At the primary level, the District Agriculture Officer responds to grievances within 7 days. If there is dissatisfaction, the matter can be escalated to the District Level Grievance Redressal Committee (DGRC). If needed, grievances can be further escalated to the State Level Grievance Redressal Committee (SGRC) within 15 days. It's important that all parties accept the decision made by the committee. \n\nIn addition Krishi Rakshak Portal and Helpline no 14447 is also started by Crop Insurance Division for farmers to lodge their grievances, report crop loss and also to get information about the scheme",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is grievance redressal mechanism established under Pradhan Mantri Fasal Bima Yojana / RWBCIS?",
         "response": "The grievance redressal mechanism under PMFBY/RWBCIS involves different levels of committees to address farmers' concerns. At the primary level, the District Agriculture Officer responds to grievances within 7 days. If there is dissatisfaction, the matter can be escalated to the District Level Grievance Redressal Committee (DGRC). If needed, grievances can be further escalated to the State Level Grievance Redressal Committee (SGRC) within 15 days. It's important that all parties accept the decision made by the committee. \n\nIn addition Krishi Rakshak Portal and Helpline no 14447 is also started by Crop Insurance Division for farmers to lodge their grievances, report crop loss and also to get information about the scheme",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is grievance redressal mechanism established under RWBCIS?",
         "response": "The grievance redressal mechanism under PMFBY/RWBCIS involves different levels of committees to address farmers' concerns. At the primary level, the District Agriculture Officer responds to grievances within 7 days. If there is dissatisfaction, the matter can be escalated to the District Level Grievance Redressal Committee (DGRC). If needed, grievances can be further escalated to the State Level Grievance Redressal Committee (SGRC) within 15 days. It's important that all parties accept the decision made by the committee. \n\nIn addition Krishi Rakshak Portal and Helpline no 14447 is also started by Crop Insurance Division for farmers to lodge their grievances, report crop loss and also to get information about the scheme",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is grievance redressal mechanism established under Restructured Weather Based Crop Insurance Scheme?",
         "response": "The grievance redressal mechanism under PMFBY/RWBCIS involves different levels of committees to address farmers' concerns. At the primary level, the District Agriculture Officer responds to grievances within 7 days. If there is dissatisfaction, the matter can be escalated to the District Level Grievance Redressal Committee (DGRC). If needed, grievances can be further escalated to the State Level Grievance Redressal Committee (SGRC) within 15 days. It's important that all parties accept the decision made by the committee. \n\nIn addition Krishi Rakshak Portal and Helpline no 14447 is also started by Crop Insurance Division for farmers to lodge their grievances, report crop loss and also to get information about the scheme",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What precautions farmer to take while applying for the scheme?",
         "response": "When applying for PMFBY/RWBCIS  it is important for farmers to ensure they share accurate crop details and area during enrollment. Any discrepancies in this information could lead to the rejection of the application by the Insurance Company during the approval process. Additionally  providing correct bank details is crucial as the claim amount is directly transferred to the farmer's account under the Direct Benefit Transfer (DBT) policy of the Government of India. It's also essential to remember that incorrect information could result in claim payment denial  especially during loss assessment for localized calamities or post-harvest losses. In the event of a localized calamity or post-harvest losses  farmers must promptly inform the concerned bank  insurance company  or local agriculture department within 72 hours.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What precautions farmer to take while applying for PMFBY?",
         "response": "When applying for PMFBY/RWBCIS  it is important for farmers to ensure they share accurate crop details and area during enrollment. Any discrepancies in this information could lead to the rejection of the application by the Insurance Company during the approval process. Additionally  providing correct bank details is crucial as the claim amount is directly transferred to the farmer's account under the Direct Benefit Transfer (DBT) policy of the Government of India. It's also essential to remember that incorrect information could result in claim payment denial  especially during loss assessment for localized calamities or post-harvest losses. In the event of a localized calamity or post-harvest losses  farmers must promptly inform the concerned bank  insurance company  or local agriculture department within 72 hours.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What precautions farmer to take while applying for PMFBY/RWBCIS?",
         "response": "When applying for PMFBY/RWBCIS  it is important for farmers to ensure they share accurate crop details and area during enrollment. Any discrepancies in this information could lead to the rejection of the application by the Insurance Company during the approval process. Additionally  providing correct bank details is crucial as the claim amount is directly transferred to the farmer's account under the Direct Benefit Transfer (DBT) policy of the Government of India. It's also essential to remember that incorrect information could result in claim payment denial  especially during loss assessment for localized calamities or post-harvest losses. In the event of a localized calamity or post-harvest losses  farmers must promptly inform the concerned bank  insurance company  or local agriculture department within 72 hours.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What precautions farmer to take while applying for RWBCIS?",
         "response": "When applying for PMFBY/RWBCIS  it is important for farmers to ensure they share accurate crop details and area during enrollment. Any discrepancies in this information could lead to the rejection of the application by the Insurance Company during the approval process. Additionally  providing correct bank details is crucial as the claim amount is directly transferred to the farmer's account under the Direct Benefit Transfer (DBT) policy of the Government of India. It's also essential to remember that incorrect information could result in claim payment denial  especially during loss assessment for localized calamities or post-harvest losses. In the event of a localized calamity or post-harvest losses  farmers must promptly inform the concerned bank  insurance company  or local agriculture department within 72 hours.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What precautions farmer to take while applying for Pradhan Mantri Fasal Bima Yojana / RWBCIS?",
         "response": "When applying for PMFBY/RWBCIS  it is important for farmers to ensure they share accurate crop details and area during enrollment. Any discrepancies in this information could lead to the rejection of the application by the Insurance Company during the approval process. Additionally  providing correct bank details is crucial as the claim amount is directly transferred to the farmer's account under the Direct Benefit Transfer (DBT) policy of the Government of India. It's also essential to remember that incorrect information could result in claim payment denial  especially during loss assessment for localized calamities or post-harvest losses. In the event of a localized calamity or post-harvest losses  farmers must promptly inform the concerned bank  insurance company  or local agriculture department within 72 hours.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What precautions farmer to take while applying for Restructured Weather Based Crop Insurance Scheme?",
         "response": "When applying for PMFBY/RWBCIS  it is important for farmers to ensure they share accurate crop details and area during enrollment. Any discrepancies in this information could lead to the rejection of the application by the Insurance Company during the approval process. Additionally  providing correct bank details is crucial as the claim amount is directly transferred to the farmer's account under the Direct Benefit Transfer (DBT) policy of the Government of India. It's also essential to remember that incorrect information could result in claim payment denial  especially during loss assessment for localized calamities or post-harvest losses. In the event of a localized calamity or post-harvest losses  farmers must promptly inform the concerned bank  insurance company  or local agriculture department within 72 hours.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What provision are made in revamped PMFBY to ensure that insurance companies provide better service to farmers?",
         "response": "Under the revamped PMFBY  Insurance Companies are now allotted business for three years. This means that farmers will receive crop insurance service from the same insurance company for three consecutive years. This change eliminates the need for farmers to visit different insurance companies every season in case of crop losses. Additionally  Insurance Companies are required to provide a fully functional toll-free number for farmers to access relevant information. Moreover  Insurance Companies must establish offices at district and block levels and deploy skilled manpower to assist farmers effectively.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What provision are made in revamped PMFBY to ensure that crop insurance companies provide better service to farmers?",
         "response": "Under the revamped PMFBY  Insurance Companies are now allotted business for three years. This means that farmers will receive crop insurance service from the same insurance company for three consecutive years. This change eliminates the need for farmers to visit different insurance companies every season in case of crop losses. Additionally  Insurance Companies are required to provide a fully functional toll-free number for farmers to access relevant information. Moreover  Insurance Companies must establish offices at district and block levels and deploy skilled manpower to assist farmers effectively.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What provision are made in revamped Pradhan Mantri Fasal Bima Yojana to ensure that insurance companies provide better service to farmers?",
         "response": "Under the revamped PMFBY  Insurance Companies are now allotted business for three years. This means that farmers will receive crop insurance service from the same insurance company for three consecutive years. This change eliminates the need for farmers to visit different insurance companies every season in case of crop losses. Additionally  Insurance Companies are required to provide a fully functional toll-free number for farmers to access relevant information. Moreover  Insurance Companies must establish offices at district and block levels and deploy skilled manpower to assist farmers effectively.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What provision are made in revamped Pradhan Mantri Fasal Bima Yojana to ensure that crop insurance companies provide better service to farmers?",
         "response": "Under the revamped PMFBY  Insurance Companies are now allotted business for three years. This means that farmers will receive crop insurance service from the same insurance company for three consecutive years. This change eliminates the need for farmers to visit different insurance companies every season in case of crop losses. Additionally  Insurance Companies are required to provide a fully functional toll-free number for farmers to access relevant information. Moreover  Insurance Companies must establish offices at district and block levels and deploy skilled manpower to assist farmers effectively.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the new changes introduced in estimation of crop losses or claim computation for timely claim payment?",
         "response": "To ensure that farmers receive timely claim payments  the government has introduced various technological solutions like YES-TECH and WINDS initiatives  DIGI-Claim module  and the mandatory use of Crop Cutting Experiments (CCE) Agri App for real-time capturing of CCEs. These initiatives aim to streamline the estimation of crop losses and claim computation processes.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the new changes introduced in estimation of crop losses or claim computation for timely insurance claim payment?",
         "response": "To ensure that farmers receive timely claim payments  the government has introduced various technological solutions like YES-TECH and WINDS initiatives  DIGI-Claim module  and the mandatory use of Crop Cutting Experiments (CCE) Agri App for real-time capturing of CCEs. These initiatives aim to streamline the estimation of crop losses and claim computation processes.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the new changes introduced in estimation of crop losses or claim computation for timely crop insurance claim payment?",
         "response": "To ensure that farmers receive timely claim payments  the government has introduced various technological solutions like YES-TECH and WINDS initiatives  DIGI-Claim module  and the mandatory use of Crop Cutting Experiments (CCE) Agri App for real-time capturing of CCEs. These initiatives aim to streamline the estimation of crop losses and claim computation processes.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Do I am able to enrol under PMFBY/RWBCIS if I have savings account/Jan Dhan Account in any bank?",
         "response": "That's correct! All Savings or Jan Dhan Account holding farmers can enroll in the scheme through their respective bank branches.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Do I am able to enrol under PMFBY if I have savings account in any bank?",
         "response": "That's correct! All Savings or Jan Dhan Account holding farmers can enroll in the scheme through their respective bank branches.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Do I am able to enrol under PMFBY if I have Jan Dhan Account in any bank?",
         "response": "That's correct! All Savings or Jan Dhan Account holding farmers can enroll in the scheme through their respective bank branches.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Do I am able to enrol under RWBCIS if I have savings account in any bank?",
         "response": "That's correct! All Savings or Jan Dhan Account holding farmers can enroll in the scheme through their respective bank branches.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Do I am able to enrol under RWBCIS if I have Jan Dhan Account in any bank?",
         "response": "That's correct! All Savings or Jan Dhan Account holding farmers can enroll in the scheme through their respective bank branches.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Do I am able to enrol under Pradhan Mantri Fasal Bima Yojana / RWBCIS if I have savings account/Jan Dhan Account in any bank?",
         "response": "That's correct! All Savings or Jan Dhan Account holding farmers can enroll in the scheme through their respective bank branches.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Do I am able to enrol under Restructured Weather Based Crop Insurance Scheme if I have savings account/Jan Dhan Account in any bank?",
         "response": "That's correct! All Savings or Jan Dhan Account holding farmers can enroll in the scheme through their respective bank branches.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "How much is the Common Service Centre (CSC)/Village Level Entrepreneur  (VLE) charge for enrolment under crop insurance other than premium amount?",
         "response": "Enrolment under PMFBY is absolutely free of charge. Farmers only need to pay their share of the premium amount.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "How much is the CSC charge for enrolment under crop insurance other than premium amount?",
         "response": "Enrolment under PMFBY is absolutely free of charge. Farmers only need to pay their share of the premium amount.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "How much is the VLE charge for enrolment under crop insurance other than premium amount?",
         "response": "Enrolment under PMFBY is absolutely free of charge. Farmers only need to pay their share of the premium amount.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "How much is the CSC/VLE charge for enrolment under crop insurance other than premium amount?",
         "response": "Enrolment under PMFBY is absolutely free of charge. Farmers only need to pay their share of the premium amount.",
-        "query_intent": "PMFBY FAQ"
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     }
 ]

@@ -1,5 +1,6 @@
-llama-index==0.6.0.alpha3
 langchain
+langchain-community
+openai
 sentencepiece
 transformers
 gradio==3.40.1
