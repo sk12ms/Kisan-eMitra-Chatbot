@@ -20,3 +20,4 @@ uvicorn
 python-multipart
 pandas==1.3.3
 python-dotenv
+pycryptodome==3.20.0
