@@ -60,6 +60,13 @@ TEXT_SPLITTER_SEPARATOR = "\n\n"
 CHATBOT_STREAMING_SLEEP_TIME = 0.01
 
 VALID_SCHEME_NAMES = ["PM Kisan", "Kisan Credit Card", "PM Fasal Bima Yojana"]
+SCHEME_NAME_OPTIONS = {
+    "PM Kisan": ["PM Kisan", "Kisan Samman Nidhi"],
+    "Kisan Credit Card": ["KCC", "Credit Scheme", "Credit Card"],
+    "PM Fasal Bima Yojana": ["FBY", "Fasal Bima", "Bima scheme", "Bima Yojana"]
+}
+DEFAULT_RESPONSE = "Sorry, I was not able to understand your query. Please provide me with more details about it.\nYou can also click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below."
+WRONG_SCHEME_RESPONSE = "Sorry, it seems like you are asking a question on a different scheme ({found_scheme_name}) than what you have selected ({scheme_name}). Please select the correct scheme from the options above."
 
 ######## PM Kisan application level flags #########
 # Greeting message on farmer login and launch of the chatbot
@@ -76,13 +83,6 @@ If you have a grievance related to the PM Kisan scheme, you can raise it by foll
 
 If you are not satisfied, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.
 """
-
-DEFAULT_RESPONSE = {
-    "question": "default",
-    "response": "I was not able to understand your query. Please provide me with more details about it. \nYou can also click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-    "query_intent": "Invalid",
-}
-
 
 # Query intent types. We can have multiple class labels for a single query and handle it in the query intent detection.
 QUERY_TYPES = {

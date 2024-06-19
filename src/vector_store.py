@@ -9,6 +9,8 @@ from pathlib import Path
 from langchain_community.document_loaders import DataFrameLoader
 from langchain_community.vectorstores import FAISS
 from langchain_community.embeddings import OpenAIEmbeddings, HuggingFaceEmbeddings
+from langchain.docstore.document import Document
+
 
 sys.path.append(str(Path(__file__).resolve().parent.parent))
 import src.constants as constants_utils
@@ -169,10 +171,24 @@ class VECTOR_STORE_UTILS:
         similarity_top_k=constants_utils.SIMILARITY_TOP_K,
     ):
         if scheme_name in constants_utils.VALID_SCHEME_NAMES:
-            similar_queries = self.index.similarity_search_with_relevance_scores(query, k=1, fetch_k=similarity_top_k, filter={"scheme_name": scheme_name})
+            found_scheme_name = self.detect_scheme_name(query, scheme_name)
+            if found_scheme_name != scheme_name:
+                response = constants_utils.WRONG_SCHEME_RESPONSE.format(found_scheme_name=found_scheme_name, scheme_name=scheme_name)
+                response_document = Document(page_content="", metadata={"response": response, "query_intent": "Invalid"})
+                return [response_document, 100]
+            else:
+                similar_queries = self.index.similarity_search_with_relevance_scores(query, k=1, fetch_k=similarity_top_k, filter={"scheme_name": scheme_name})
+                if not similar_queries:
+                    similar_queries = [None, 0]
+                return similar_queries
         else:
-            similar_queries = self.index.similarity_search_with_relevance_scores(query, k=1, fetch_k=similarity_top_k)
-        chosen_similar_query = [constants_utils.DEFAULT_RESPONSE, 0]
-        if similar_queries:
-            chosen_similar_query = similar_queries[0]
-        return chosen_similar_query
+            return self.index.similarity_search_with_relevance_scores(query, k=1)[0]
+
+    def detect_scheme_name(self, query, scheme_name):
+        found_scheme_name = scheme_name
+        for scheme_name_choice in constants_utils.SCHEME_NAME_OPTIONS:
+            for option in constants_utils.SCHEME_NAME_OPTIONS[scheme_name_choice]:
+                if option.lower() in query.lower():
+                    found_scheme_name = scheme_name_choice
+        return found_scheme_name
+

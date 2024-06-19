@@ -212,18 +212,13 @@ class PM_KISAN:
         
         # Check similarity score threshold
         if similarity_score >= constants_utils.SIMILARITY_SCORE_THRESHOLD:
-            # Extract response
-            response = similar_query.metadata["response"]
-            # Extract query intent
-            query_intent = similar_query.metadata["query_intent"]
+            # Extract response and query intent
+            response, query_intent = similar_query.metadata["response"], similar_query.metadata["query_intent"]
             # Append greeting prefix
             # if query_intent not in ["convo_starter"]:
             #     response = f"Dear Beneficiary, {response}"
-        
-        # Handle query to ask follow up questions
-        else:
-            # Default response
-            response, query_intent = constants_utils.DEFAULT_RESPONSE["response"], constants_utils.DEFAULT_RESPONSE["query_intent"]
+        else: # Default response
+            response, query_intent = constants_utils.DEFAULT_RESPONSE, "Invalid"
         
         return query_intent, response
 
