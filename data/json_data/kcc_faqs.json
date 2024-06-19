@@ -18,6 +18,12 @@
         "scheme_name": "Kisan Credit Card"
     },
     {
+        "question": "What is this scheme?",
+        "response": "The Kisan Credit Card (KCC) scheme provides timely and adequate credit support to farmers for their agricultural and allied needs. It offers financial assistance for various activities such as crop production, Animal Husbandry, Fisheries, investment in agriculture, and other related services. Farmers can avail loans under KCC at reduced interest rates.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
         "question": "When was the scheme launched?",
         "response": "The KCC scheme was introduced in 1998.",
         "query_intent": "KCC FAQ",
@@ -103,6 +109,18 @@
     },
     {
         "question": "What is the purpose of Kisan Credit Card (KCC) scheme?",
+        "response": "The purpose of the Kisan Credit Card (KCC) scheme is to cater to various financial needs related to agriculture and allied activities of farmers. This includes providing working capital for cultivation, covering post-harvest expenses, marketing expenses, meeting consumption requirements, and providing investment credit.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "What purpose does this scheme solve?",
+        "response": "The purpose of the Kisan Credit Card (KCC) scheme is to cater to various financial needs related to agriculture and allied activities of farmers. This includes providing working capital for cultivation, covering post-harvest expenses, marketing expenses, meeting consumption requirements, and providing investment credit.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "What is purpose of this scheme?",
         "response": "The purpose of the Kisan Credit Card (KCC) scheme is to cater to various financial needs related to agriculture and allied activities of farmers. This includes providing working capital for cultivation, covering post-harvest expenses, marketing expenses, meeting consumption requirements, and providing investment credit.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
@@ -270,6 +288,12 @@
         "scheme_name": "Kisan Credit Card"
     },
     {
+        "question": "How do I enrol in this scheme?",
+        "response": "The application process for the Kisan credit card can be done online or offline. If you prefer the online method, you can visit the website of the bank you wish to apply to and follow the steps provided to apply for KCC. Alternatively, you can choose to submit an offline application by visiting the branch of the bank or downloading the form from their website. Feel free to reach out to your nearest Bank/ Banking Correspondent if you need further assistance.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
         "question": "How to apply for Kisan Credit Card (KCC)?",
         "response": "The application process for the Kisan credit card can be done online or offline. If you prefer the online method, you can visit the website of the bank you wish to apply to and follow the steps provided to apply for KCC. Alternatively, you can choose to submit an offline application by visiting the branch of the bank or downloading the form from their website. Feel free to reach out to your nearest Bank/ Banking Correspondent if you need further assistance.",
         "query_intent": "KCC FAQ",
@@ -421,6 +445,30 @@
     },
     {
         "question": "Can we use card at merchant Point of Sale (POS) terminals?",
+        "response": "Yes, the Kisan Credit Card can be used at merchant POS terminals for purchasing seeds, fertilizers, pesticides, and other agricultural inputs.\nKCC holder can ask banks to issue RuPay card for the loan availed for doing POS transactions",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "Can i use KCC card to buy seeds?",
+        "response": "Yes, the Kisan Credit Card can be used at merchant POS terminals for purchasing seeds, fertilizers, pesticides, and other agricultural inputs.\nKCC holder can ask banks to issue RuPay card for the loan availed for doing POS transactions",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "Can i use  KCC card to buy fertilisers?",
+        "response": "Yes, the Kisan Credit Card can be used at merchant POS terminals for purchasing seeds, fertilizers, pesticides, and other agricultural inputs.\nKCC holder can ask banks to issue RuPay card for the loan availed for doing POS transactions",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "Can i use KCC card to buy pesticides?",
+        "response": "Yes, the Kisan Credit Card can be used at merchant POS terminals for purchasing seeds, fertilizers, pesticides, and other agricultural inputs.\nKCC holder can ask banks to issue RuPay card for the loan availed for doing POS transactions",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "Can i use KCC card to buy inputs?",
         "response": "Yes, the Kisan Credit Card can be used at merchant POS terminals for purchasing seeds, fertilizers, pesticides, and other agricultural inputs.\nKCC holder can ask banks to issue RuPay card for the loan availed for doing POS transactions",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
