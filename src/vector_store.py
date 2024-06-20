@@ -179,8 +179,8 @@ class VECTOR_STORE_UTILS:
             else:
                 similar_queries = self.index.similarity_search_with_relevance_scores(query, k=1, fetch_k=similarity_top_k, filter={"scheme_name": scheme_name})
                 if not similar_queries:
-                    similar_queries = [None, 0]
-                return similar_queries
+                    similar_queries = [[None, 0]]
+                return similar_queries[0]
         else:
             return self.index.similarity_search_with_relevance_scores(query, k=1)[0]
 
