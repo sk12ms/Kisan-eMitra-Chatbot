@@ -24,25 +24,7 @@
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
-        "question": "What are the benefits of the PMFBY scheme?",
-        "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) is a Government Scheme that aims at providing crop insurance protection to farmers  when notified crops are damaged due to unexpected natural calamities like hailstorm, drought, floods, cyclones, heavy and unseasonal rains, attack of disease and pests etc.",
-        "query_intent": "PMFBY FAQ",
-        "scheme_name": "PM Fasal Bima Yojana"
-    },
-    {
-        "question": "What are the benefits of the PMFBY?",
-        "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) is a Government Scheme that aims at providing crop insurance protection to farmers  when notified crops are damaged due to unexpected natural calamities like hailstorm, drought, floods, cyclones, heavy and unseasonal rains, attack of disease and pests etc.",
-        "query_intent": "PMFBY FAQ",
-        "scheme_name": "PM Fasal Bima Yojana"
-    },
-    {
-        "question": "What are the benefits of the PMFBY account?",
-        "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) is a Government Scheme that aims at providing crop insurance protection to farmers  when notified crops are damaged due to unexpected natural calamities like hailstorm, drought, floods, cyclones, heavy and unseasonal rains, attack of disease and pests etc.",
-        "query_intent": "PMFBY FAQ",
-        "scheme_name": "PM Fasal Bima Yojana"
-    },
-    {
-        "question": "What are the benefits of the Pradhan Mantri Fasal Bima Yojana (PMFBY) scheme?",
+        "question": "What is this scheme about?",
         "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) is a Government Scheme that aims at providing crop insurance protection to farmers  when notified crops are damaged due to unexpected natural calamities like hailstorm, drought, floods, cyclones, heavy and unseasonal rains, attack of disease and pests etc.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
@@ -193,6 +175,30 @@
     },
     {
         "question": "What benefits do I get?",
+        "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) provides crop insurance protection to farmers in case of damage to notified crops due to unexpected natural calamities. Notified crops are those identified by State Governments to be covered under crop insurance. Field crops like cereals, pulses and oilseeds are covered under PMFBY while horticulture crops such as fruits and vegetables are covered under the Restructured Weather Based Crop Insurance Scheme (RWBCIS). Farmers are offered very low premium rates to participate in the insurance schemes.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "What are the benefits of the PMFBY scheme?",
+        "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) provides crop insurance protection to farmers in case of damage to notified crops due to unexpected natural calamities. Notified crops are those identified by State Governments to be covered under crop insurance. Field crops like cereals, pulses and oilseeds are covered under PMFBY while horticulture crops such as fruits and vegetables are covered under the Restructured Weather Based Crop Insurance Scheme (RWBCIS). Farmers are offered very low premium rates to participate in the insurance schemes.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "What are the benefits of the PMFBY?",
+        "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) provides crop insurance protection to farmers in case of damage to notified crops due to unexpected natural calamities. Notified crops are those identified by State Governments to be covered under crop insurance. Field crops like cereals, pulses and oilseeds are covered under PMFBY while horticulture crops such as fruits and vegetables are covered under the Restructured Weather Based Crop Insurance Scheme (RWBCIS). Farmers are offered very low premium rates to participate in the insurance schemes.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "What are the benefits of the PMFBY account?",
+        "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) provides crop insurance protection to farmers in case of damage to notified crops due to unexpected natural calamities. Notified crops are those identified by State Governments to be covered under crop insurance. Field crops like cereals, pulses and oilseeds are covered under PMFBY while horticulture crops such as fruits and vegetables are covered under the Restructured Weather Based Crop Insurance Scheme (RWBCIS). Farmers are offered very low premium rates to participate in the insurance schemes.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "What are the benefits of the Pradhan Mantri Fasal Bima Yojana (PMFBY) scheme?",
         "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) provides crop insurance protection to farmers in case of damage to notified crops due to unexpected natural calamities. Notified crops are those identified by State Governments to be covered under crop insurance. Field crops like cereals, pulses and oilseeds are covered under PMFBY while horticulture crops such as fruits and vegetables are covered under the Restructured Weather Based Crop Insurance Scheme (RWBCIS). Farmers are offered very low premium rates to participate in the insurance schemes.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
