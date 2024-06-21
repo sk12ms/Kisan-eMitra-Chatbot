@@ -1526,19 +1526,19 @@
     {
         "question": "Can I get money under PM Kisan?",
         "response": "If you belong to an eligible landholding farmer family under the PM Kisan scheme, a financial assistance of ₹ 6,000 per year, payable in three equal installments of ₹ 2,000 each will be provided. To check your eligibility, please ask me about the eligibility criteria for the PM Kisan scheme.",
-        "query_intent": "PMFBY FAQ",
-        "scheme_name": "PM Fasal Bima Yojana"
+        "query_intent": "PM Kisan Scheme FAQ",
+        "scheme_name": "PM Kisan"
     },
     {
         "question": "Can I get money under Pradhan Mantri Kisan Samman Nidhi?",
         "response": "If you belong to an eligible landholding farmer family under the PM Kisan scheme, a financial assistance of ₹ 6,000 per year, payable in three equal installments of ₹ 2,000 each will be provided. To check your eligibility, please ask me about the eligibility criteria for the PM Kisan scheme.",
-        "query_intent": "PMFBY FAQ",
-        "scheme_name": "PM Fasal Bima Yojana"
+        "query_intent": "PM Kisan Scheme FAQ",
+        "scheme_name": "PM Kisan"
     },
     {
         "question": "Can I get ₹ under PM Kisan?",
         "response": "If you belong to an eligible landholding farmer family under the PM Kisan scheme, a financial assistance of ₹ 6,000 per year, payable in three equal installments of ₹ 2,000 each will be provided. To check your eligibility, please ask me about the eligibility criteria for the PM Kisan scheme.",
-        "query_intent": "PMFBY FAQ",
-        "scheme_name": "PM Fasal Bima Yojana"
+        "query_intent": "PM Kisan Scheme FAQ",
+        "scheme_name": "PM Kisan"
     }
 ]
