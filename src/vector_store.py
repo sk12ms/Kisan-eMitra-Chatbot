@@ -172,15 +172,16 @@ class VECTOR_STORE_UTILS:
     ):
         if scheme_name in constants_utils.VALID_SCHEME_NAMES:
             found_scheme_name = self.detect_scheme_name(query, scheme_name)
-            if found_scheme_name != scheme_name:
+            if found_scheme_name != scheme_name: # Some other scheme name has been mentioned
                 response = constants_utils.WRONG_SCHEME_RESPONSE.format(found_scheme_name=found_scheme_name, scheme_name=scheme_name)
                 response_document = Document(page_content="", metadata={"response": response, "query_intent": "Invalid"})
                 return [response_document, 100]
-            else:
-                similar_queries = self.index.similarity_search_with_relevance_scores(query, k=1, fetch_k=similarity_top_k, filter={"scheme_name": scheme_name})
-                if not similar_queries:
-                    similar_queries = [[None, 0]]
-                return similar_queries[0]
+            else: # Query the vector store
+                similar_queries = self.index.similarity_search_with_relevance_scores(query, k=similarity_top_k)
+                filtered_similar_queries = [similar_query for similar_query in similar_queries if similar_query[0].metadata["scheme_name"] in ["General", scheme_name]]
+                if not filtered_similar_queries:
+                    filtered_similar_queries = [[None, 0]]
+                return filtered_similar_queries[0]
         else:
             return self.index.similarity_search_with_relevance_scores(query, k=1)[0]
 
