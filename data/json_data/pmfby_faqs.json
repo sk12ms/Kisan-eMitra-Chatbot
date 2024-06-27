@@ -1180,5 +1180,41 @@
         "response": "Enrolment under PMFBY is absolutely free of charge. Farmers only need to pay their share of the premium amount.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "What is krishi rakshak helpline?",
+        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "Is there any helpline for Crop insurance?",
+        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "Can I get help?",
+        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "What is the helpline?",
+        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "How can i get help on PMFBY?",
+        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "Where can i lodge grievances/issues on crop insurance/PMFBY?",
+        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
     }
 ]
