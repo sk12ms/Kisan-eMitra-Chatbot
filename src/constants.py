@@ -61,7 +61,7 @@ CHATBOT_STREAMING_SLEEP_TIME = 0.01
 
 VALID_SCHEME_NAMES = ["PM Kisan", "Kisan Credit Card", "PM Fasal Bima Yojana"]
 SCHEME_NAME_OPTIONS = {
-    "PM Kisan": ["PM Kisan", "Kisan Samman Nidhi"],
+    "PM Kisan": ["PM Kisan", "Kisan Samman Nidhi", "PM Kishaan", "PM Kisaan", "PM Kishan"],
     "Kisan Credit Card": ["KCC", "Credit Scheme", "Credit Card"],
     "PM Fasal Bima Yojana": ["FBY", "Fasal Bima", "Bima scheme", "Bima Yojana"]
 }

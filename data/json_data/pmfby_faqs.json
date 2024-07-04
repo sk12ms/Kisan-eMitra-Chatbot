@@ -252,6 +252,30 @@
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
+        "question": "Where can I get crop insurance?",
+        "response": "You can call on toll-free Krishi Rakshak helpline no 14447 or reach out to the nearest Bank Branch/Banking Correspondent, Primary Agriculture Credit Societies (PACS), Common Service Centre (CSC), representative of the insurance company in your area, or the local agriculture office at District/Block level for information and insurance of notified crops. For more details, you can also visit the National Crop Insurance Portal at www.pmfby.gov.in.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "How can I get my crop insured?",
+        "response": "You can call on toll-free Krishi Rakshak helpline no 14447 or reach out to the nearest Bank Branch/Banking Correspondent, Primary Agriculture Credit Societies (PACS), Common Service Centre (CSC), representative of the insurance company in your area, or the local agriculture office at District/Block level for information and insurance of notified crops. For more details, you can also visit the National Crop Insurance Portal at www.pmfby.gov.in.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "How to get my crop insured?",
+        "response": "You can call on toll-free Krishi Rakshak helpline no 14447 or reach out to the nearest Bank Branch/Banking Correspondent, Primary Agriculture Credit Societies (PACS), Common Service Centre (CSC), representative of the insurance company in your area, or the local agriculture office at District/Block level for information and insurance of notified crops. For more details, you can also visit the National Crop Insurance Portal at www.pmfby.gov.in.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "How to avail crop insurance?",
+        "response": "You can call on toll-free Krishi Rakshak helpline no 14447 or reach out to the nearest Bank Branch/Banking Correspondent, Primary Agriculture Credit Societies (PACS), Common Service Centre (CSC), representative of the insurance company in your area, or the local agriculture office at District/Block level for information and insurance of notified crops. For more details, you can also visit the National Crop Insurance Portal at www.pmfby.gov.in.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
         "question": "Which category of farmers are eligible to enrol under PMFBY?",
         "response": "All farmers including tenant farmers and sharecroppers cultivating notified crops in notified areas are eligible for crop insurance. The enrollment has been made voluntary for all farmers so they can join the scheme as per their willingness.",
         "query_intent": "PMFBY FAQ",
@@ -403,6 +427,30 @@
     },
     {
         "question": "How can I enroll under Restructured Weather Based Crop Insurance Scheme?",
+        "response": "You can visit your nearest Common Service Centre (CSC) to enroll in PMFBY/RWBCIS. You can also enroll through the nearest bank branch, primary agriculture cooperative societies, post office, insurance intermediary or via the web portal: https://www.pmfby.gov.in/farmerLogin",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "By what means can crop insurance be done?",
+        "response": "You can visit your nearest Common Service Centre (CSC) to enroll in PMFBY/RWBCIS. You can also enroll through the nearest bank branch, primary agriculture cooperative societies, post office, insurance intermediary or via the web portal: https://www.pmfby.gov.in/farmerLogin",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "What are the different means to avail crop insurance?",
+        "response": "You can visit your nearest Common Service Centre (CSC) to enroll in PMFBY/RWBCIS. You can also enroll through the nearest bank branch, primary agriculture cooperative societies, post office, insurance intermediary or via the web portal: https://www.pmfby.gov.in/farmerLogin",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "What are ways to avail crop insurance?",
+        "response": "You can visit your nearest Common Service Centre (CSC) to enroll in PMFBY/RWBCIS. You can also enroll through the nearest bank branch, primary agriculture cooperative societies, post office, insurance intermediary or via the web portal: https://www.pmfby.gov.in/farmerLogin",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "How can I avail crop insurance?",
         "response": "You can visit your nearest Common Service Centre (CSC) to enroll in PMFBY/RWBCIS. You can also enroll through the nearest bank branch, primary agriculture cooperative societies, post office, insurance intermediary or via the web portal: https://www.pmfby.gov.in/farmerLogin",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
@@ -678,6 +726,30 @@
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
+        "question": "What are the new changes in Pradhan Mantri Fasal Bima Yojana?",
+        "response": "Under the revamped scheme, farmers can now voluntarily enroll in the PMFBY/RWBCIS. Loanee farmers who do not wish to be part of the scheme can choose to Opt Out by submitting a self-declaration to their bank branch. Additionally, all Savings or Jan Dhan Account holding farmers are eligible to participate by enrolling through their respective bank branches. It's important for farmers to inform the bank branches if they wish to participate in the scheme while renewing or applying for a Kisan Credit Card. Farmers also have the flexibility to change the insured crop name up to 2 working days before the cut-off date for enrollment. Additionally, farmers will now receive crop insurance service from the same insurance company for three consecutive years. The premium rates for the scheme remain the same as before.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "What are the new changes in Restructured Weather Based Crop Insurance Scheme?",
+        "response": "Under the revamped scheme, farmers can now voluntarily enroll in the PMFBY/RWBCIS. Loanee farmers who do not wish to be part of the scheme can choose to Opt Out by submitting a self-declaration to their bank branch. Additionally, all Savings or Jan Dhan Account holding farmers are eligible to participate by enrolling through their respective bank branches. It's important for farmers to inform the bank branches if they wish to participate in the scheme while renewing or applying for a Kisan Credit Card. Farmers also have the flexibility to change the insured crop name up to 2 working days before the cut-off date for enrollment. Additionally, farmers will now receive crop insurance service from the same insurance company for three consecutive years. The premium rates for the scheme remain the same as before.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "What are the changes in PMFBY Scheme? ",
+        "response": "Under the revamped scheme, farmers can now voluntarily enroll in the PMFBY/RWBCIS. Loanee farmers who do not wish to be part of the scheme can choose to Opt Out by submitting a self-declaration to their bank branch. Additionally, all Savings or Jan Dhan Account holding farmers are eligible to participate by enrolling through their respective bank branches. It's important for farmers to inform the bank branches if they wish to participate in the scheme while renewing or applying for a Kisan Credit Card. Farmers also have the flexibility to change the insured crop name up to 2 working days before the cut-off date for enrollment. Additionally, farmers will now receive crop insurance service from the same insurance company for three consecutive years. The premium rates for the scheme remain the same as before.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "What are the changes in RWBCIS Scheme?",
+        "response": "Under the revamped scheme, farmers can now voluntarily enroll in the PMFBY/RWBCIS. Loanee farmers who do not wish to be part of the scheme can choose to Opt Out by submitting a self-declaration to their bank branch. Additionally, all Savings or Jan Dhan Account holding farmers are eligible to participate by enrolling through their respective bank branches. It's important for farmers to inform the bank branches if they wish to participate in the scheme while renewing or applying for a Kisan Credit Card. Farmers also have the flexibility to change the insured crop name up to 2 working days before the cut-off date for enrollment. Additionally, farmers will now receive crop insurance service from the same insurance company for three consecutive years. The premium rates for the scheme remain the same as before.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
         "question": "Since when the new changes in the scheme are applicable?",
         "response": "All the proposed changes are effective from kharif 2020 season.",
         "query_intent": "PMFBY FAQ",
@@ -948,6 +1020,30 @@
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
+        "question": "Which natural calamities are covered under the scheme?",
+        "response": "PMFBY covers natural calamities like hailstorm, drought, floods, cyclones, heavy and unseasonal rains, attack of disease and pests etc.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "List the natural calamities are covered under the PMFBY?",
+        "response": "PMFBY covers natural calamities like hailstorm, drought, floods, cyclones, heavy and unseasonal rains, attack of disease and pests etc.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "What natural calamities are covered under PMFBY?",
+        "response": "PMFBY covers natural calamities like hailstorm, drought, floods, cyclones, heavy and unseasonal rains, attack of disease and pests etc.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "Crop loss due to which of the natural calamities are covered under the scheme?",
+        "response": "PMFBY covers natural calamities like hailstorm, drought, floods, cyclones, heavy and unseasonal rains, attack of disease and pests etc.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
         "question": "What is the process for informing incidents of crop losses and obtaining insurance claims?",
         "response": "The process for informing incidents of crop losses and obtaining Insurance Claims involves reporting the loss within 72 hours through\n1) Insurance Company, Bank, or State Government Officers directly \n2) Crop insurace mobile app \n3) Calling on toll free Krishi Rakshak Helpline no 14447. \nThe information is then forwarded to the insurance company for assessment  and the claim payment is made to eligible farmers within 15 days.",
         "query_intent": "PMFBY FAQ",
@@ -1022,6 +1118,60 @@
     {
         "question": "What is grievance redressal mechanism established under Restructured Weather Based Crop Insurance Scheme?",
         "response": "The grievance redressal mechanism under PMFBY/RWBCIS involves different levels of committees to address farmers' concerns. At the primary level, the District Agriculture Officer responds to grievances within 7 days. If there is dissatisfaction, the matter can be escalated to the District Level Grievance Redressal Committee (DGRC). If needed, grievances can be further escalated to the State Level Grievance Redressal Committee (SGRC) within 15 days. It's important that all parties accept the decision made by the committee. \n\nIn addition Krishi Rakshak Portal and Helpline no 14447 is also started by Crop Insurance Division for farmers to lodge their grievances, report crop loss and also to get information about the scheme",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "What is Krishi Rakshak helpline?",
+        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "Is there any helpline for Crop insurance?",
+        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "Can I get help for PMFBY?",
+        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "What is the helpline for PMFBY?",
+        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "How can I get help on PMFBY?",
+        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "Where can I lodge grievances on crop insurance?",
+        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "Where can I lodge issues on crop insurance?",
+        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "Where can I lodge grievances on PMFBY?",
+        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "Where can I lodge issues on PMFBY?",
+        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },

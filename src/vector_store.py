@@ -189,7 +189,9 @@ class VECTOR_STORE_UTILS:
         found_scheme_name = scheme_name
         for scheme_name_choice in constants_utils.SCHEME_NAME_OPTIONS:
             for option in constants_utils.SCHEME_NAME_OPTIONS[scheme_name_choice]:
-                if option.lower() in query.lower():
+                processed_query = "".join([i.lower() for i in query if i.isalpha()])
+                processed_option = "".join([i.lower() for i in option if i.isalpha()])
+                if processed_option in processed_query:
                     found_scheme_name = scheme_name_choice
         return found_scheme_name
 
