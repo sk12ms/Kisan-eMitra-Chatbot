@@ -1268,5 +1268,41 @@
         "question":"Where to get application form for agriculture credit loan for PM Kisan scheme?",
         "response":"You can download and fill the loan application form for agriculture credit from https://pmkisan.gov.in/Documents/Kcc.pdf.",
         "query_intent":"PM Kisan Agriculture Credit Loan"
+    },
+    {
+        "question": "Can I get money under PM Kisan?",
+        "response": "If you belong to an eligible landholding farmer family under the PM Kisan scheme, a financial assistance of ₹ 6,000 per year, payable in three equal installments of ₹ 2,000 each will be provided. To check your eligibility, please ask me about the eligibility criteria for the PM Kisan scheme.",
+        "query_intent": "PM Kisan Scheme FAQ",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question": "Can I get money under Pradhan Mantri Kisan Samman Nidhi?",
+        "response": "If you belong to an eligible landholding farmer family under the PM Kisan scheme, a financial assistance of ₹ 6,000 per year, payable in three equal installments of ₹ 2,000 each will be provided. To check your eligibility, please ask me about the eligibility criteria for the PM Kisan scheme.",
+        "query_intent": "PM Kisan Scheme FAQ",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question": "Can I get ₹ under PM Kisan?",
+        "response": "If you belong to an eligible landholding farmer family under the PM Kisan scheme, a financial assistance of ₹ 6,000 per year, payable in three equal installments of ₹ 2,000 each will be provided. To check your eligibility, please ask me about the eligibility criteria for the PM Kisan scheme.",
+        "query_intent": "PM Kisan Scheme FAQ",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question": "Can 2 members of a family get benefits of PM Kisan ?",
+        "response": "No, as per the guidelines of PMKISAN Scheme, only one member of a farmer family having cultivable land under his/her name as per Record of Right (RoR) is eligible for the scheme.",
+        "query_intent": "PM Kisan Scheme FAQ",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question": "Can multiple members of a family get benefits of PM Kisan ?",
+        "response": "No, as per the guidelines of PMKISAN Scheme, only one member of a farmer family having cultivable land under his/her name as per Record of Right (RoR) is eligible for the scheme.",
+        "query_intent": "PM Kisan Scheme FAQ",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question": "Can more members of a family get benefits of PM Kisan ?",
+        "response": "No, as per the guidelines of PMKISAN Scheme, only one member of a farmer family having cultivable land under his/her name as per Record of Right (RoR) is eligible for the scheme.",
+        "query_intent": "PM Kisan Scheme FAQ",
+        "scheme_name": "PM Kisan"
     }
 ]

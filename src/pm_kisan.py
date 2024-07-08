@@ -233,7 +233,8 @@ class PM_KISAN:
             Get response from the chatbot for the user asked query in the selected language
         """
         # Create the day-wise logs file
-        today = datetime.now().strftime("%Y-%m-%d")
+        time_start = datetime.now()
+        today = time_start.strftime("%Y-%m-%d")
         api_log_filename = os.path.join(
             constants_utils.LOGGING_DATA_PATH, f"get_bot_response_{today}.json")
         
@@ -264,6 +265,7 @@ class PM_KISAN:
             response = self.post_process_response(response)
         
         # Prepare the JSON line for logging query, it's intent, and response
+        response_time = (datetime.now() - time_start).total_seconds() * 1000
         query_intent_response_json = {
             "user_id": user_id,
             "session_id": session_id,
@@ -271,6 +273,7 @@ class PM_KISAN:
             "query_intent": query_intent,
             "language": language,
             "response": response,
+            "response_time": round(response_time),
             "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S.%s")
         }
         with open(api_log_filename, 'a') as outfile:
