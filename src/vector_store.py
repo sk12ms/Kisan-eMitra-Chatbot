@@ -6,6 +6,7 @@ import warnings
 from pathlib import Path
 
 import pandas as pd
+from langchain.docstore.document import Document
 from langchain_community.document_loaders import DataFrameLoader
 from langchain_community.embeddings import HuggingFaceEmbeddings, OpenAIEmbeddings
 from langchain_community.vectorstores import FAISS
@@ -169,8 +170,44 @@ class VECTOR_STORE_UTILS:
     def query(
         self,
         query,
+        scheme_name,
         similarity_top_k=constants_utils.SIMILARITY_TOP_K,
     ):
-        return self.index.similarity_search_with_relevance_scores(
-            query, k=similarity_top_k
-        )
+        if scheme_name in constants_utils.VALID_SCHEME_NAMES:
+            found_scheme_name = self.detect_scheme_name(query, scheme_name)
+            if (
+                found_scheme_name != scheme_name
+            ):  # Some other scheme name has been mentioned
+                response = constants_utils.WRONG_SCHEME_RESPONSE.format(
+                    found_scheme_name=found_scheme_name, scheme_name=scheme_name
+                )
+                response_document = Document(
+                    page_content="",
+                    metadata={"response": response, "query_intent": "Invalid"},
+                )
+                return [response_document, 100]
+            else:  # Query the vector store
+                similar_queries = self.index.similarity_search_with_relevance_scores(
+                    query, k=similarity_top_k
+                )
+                filtered_similar_queries = [
+                    similar_query
+                    for similar_query in similar_queries
+                    if similar_query[0].metadata["scheme_name"]
+                    in ["General", scheme_name]
+                ]
+                if not filtered_similar_queries:
+                    filtered_similar_queries = [[None, 0]]
+                return filtered_similar_queries[0]
+        else:
+            return self.index.similarity_search_with_relevance_scores(query, k=1)[0]
+
+    def detect_scheme_name(self, query, scheme_name):
+        found_scheme_name = scheme_name
+        for scheme_name_choice in constants_utils.SCHEME_NAME_OPTIONS:
+            for option in constants_utils.SCHEME_NAME_OPTIONS[scheme_name_choice]:
+                processed_query = "".join([i.lower() for i in query if i.isalpha()])
+                processed_option = "".join([i.lower() for i in option if i.isalpha()])
+                if processed_option in processed_query:
+                    found_scheme_name = scheme_name_choice
+        return found_scheme_name

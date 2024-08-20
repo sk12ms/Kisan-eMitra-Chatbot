@@ -64,12 +64,17 @@ def get_faqs(language="English"):
 
 @app.get("/detect_query_intent")
 def detect_query_intent(
-    query, user_id=user_id, language="English", api_key: str = Security(get_api_key)
+    query,
+    user_id=user_id,
+    language="English",
+    scheme_name="PM Kisan",
+    api_key: str = Security(get_api_key),
 ):
     return pm_kisan_obj.detect_query_intent(
         query,
         user_id,
         language,
+        scheme_name,
     )
 
 
@@ -79,10 +84,15 @@ def get_bot_response(
     user_id=user_id,
     session_id=constants_utils.SESSION_ID,
     language="English",
+    scheme_name="PM Kisan",
     api_key: str = Security(get_api_key),
 ):
     return pm_kisan_obj.get_bot_response(
-        user_id=user_id, session_id=session_id, history=[[query, ""]], language=language
+        user_id=user_id,
+        session_id=session_id,
+        scheme_name=scheme_name,
+        history=[[query, ""]],
+        language=language,
     )
 
 

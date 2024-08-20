@@ -194,33 +194,34 @@ class PM_KISAN:
         logger.info(f"query_intent: {query_intent}")
         return query_intent_json
 
-    def get_response_from_vector_store(self, query):
+    def get_response_from_vector_store(self, query, scheme_name):
         """
         Get response from the vector store based on the similarity search
         """
         # Find similar queries from vector store for the user given query
-        similar_query = self.vector_utils_obj.query(query)
-        logger.info(f"Similar query retrieved from vector store: {similar_query}")
+        similar_query, similarity_score = self.vector_utils_obj.query(
+            query, scheme_name
+        )
+        logger.info(
+            f"Similar query retrieved from vector store: {similar_query} with Score: {similarity_score}"
+        )
 
         # Check similarity score threshold
-        similarity_score = similar_query[0][1]
         if similarity_score >= constants_utils.SIMILARITY_SCORE_THRESHOLD:
-            # Extract response
-            response = similar_query[0][0].metadata["response"]
-            # Extract query intent
-            query_intent = similar_query[0][0].metadata["query_intent"]
+            # Extract response and query intent
+            response, query_intent = (
+                similar_query.metadata["response"],
+                similar_query.metadata["query_intent"],
+            )
             # Append greeting prefix
             # if query_intent not in ["convo_starter"]:
             #     response = f"Dear Beneficiary, {response}"
-
-        # Handle query to ask follow up questions
-        else:
-            # Default response
-            response = constants_utils.DEFAULT_RESPONSE
+        else:  # Default response
+            response, query_intent = constants_utils.DEFAULT_RESPONSE, "Invalid"
 
         return query_intent, response
 
-    def get_bot_response(self, user_id, session_id, history, language):
+    def get_bot_response(self, user_id, session_id, scheme_name, history, language):
         """
         Get response from the chatbot for the user asked query in the selected language
         """
@@ -232,7 +233,7 @@ class PM_KISAN:
         )
 
         query = history[-1][0]
-        logger.info(f"Query: {query}")
+        logger.info(f"Query: {query} for Scheme Name: {scheme_name}")
 
         if not query or len(query.strip()) == 0:
             logger.warning("Empty query!")
@@ -249,7 +250,7 @@ class PM_KISAN:
             if constants_utils.RESPONSE_GENERATION_METHOD == "vector_store":
                 # Find similar query
                 query_intent, response = self.get_response_from_vector_store(
-                    query=query
+                    query=query, scheme_name=scheme_name
                 )
 
             elif constants_utils.RESPONSE_GENERATION_METHOD == "intent_detection":
@@ -276,6 +277,7 @@ class PM_KISAN:
             "response": response,
             "response_time": round(response_time),
             "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S.%s"),
+            "scheme_name": scheme_name,
         }
         with open(api_log_filename, "a") as outfile:
             json.dump(query_intent_response_json, outfile)

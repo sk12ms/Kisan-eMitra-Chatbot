@@ -1,507 +1,608 @@
 [
     {
-        "question":"That's not correct answer",
-        "response":"I apologize! Can you please ask again with more details about your query?",
-        "query_intent":"convo_progress"
+        "question": "That's not correct answer",
+        "response": "I apologize! Can you please ask again with more details about your query?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That's not relevant answer",
-        "response":"I apologize! Can you please ask again with more details about your query?",
-        "query_intent":"convo_progress"
+        "question": "That's not relevant answer",
+        "response": "I apologize! Can you please ask again with more details about your query?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That's not the reliable answer",
-        "response":"I apologize! Can you please ask again with more details about your query?",
-        "query_intent":"convo_progress"
+        "question": "That's not the reliable answer",
+        "response": "I apologize! Can you please ask again with more details about your query?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That's not the correct answer what I expected",
-        "response":"I apologize! Can you please ask again with more details about your query?",
-        "query_intent":"convo_progress"
+        "question": "That's not the correct answer what I expected",
+        "response": "I apologize! Can you please ask again with more details about your query?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That's not the relevant answer what I expected",
-        "response":"I apologize! Can you please ask again with more details about your query?",
-        "query_intent":"convo_progress"
+        "question": "That's not the relevant answer what I expected",
+        "response": "I apologize! Can you please ask again with more details about your query?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That's wrong answer",
-        "response":"I apologize! Can you please ask again with more details about your query?",
-        "query_intent":"convo_progress"
+        "question": "That's wrong answer",
+        "response": "I apologize! Can you please ask again with more details about your query?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That's irrelevant answer",
-        "response":"I apologize! Can you please ask again with more details about your query?",
-        "query_intent":"convo_progress"
+        "question": "That's irrelevant answer",
+        "response": "I apologize! Can you please ask again with more details about your query?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That's unreliable answer",
-        "response":"I apologize! Can you please ask again with more details about your query?",
-        "query_intent":"convo_progress"
+        "question": "That's unreliable answer",
+        "response": "I apologize! Can you please ask again with more details about your query?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That's not the correct answer what I wanted",
-        "response":"I apologize! Can you please ask again with more details about your query?",
-        "query_intent":"convo_progress"
+        "question": "That's not the correct answer what I wanted",
+        "response": "I apologize! Can you please ask again with more details about your query?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That's incorrect answer",
-        "response":"I apologize! Can you please ask again with more details about your query?",
-        "query_intent":"convo_progress"
+        "question": "That's incorrect answer",
+        "response": "I apologize! Can you please ask again with more details about your query?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"I'm not happy with the answer",
-        "response":"I apologize! Can you please ask again with more details about your query?",
-        "query_intent":"convo_progress"
+        "question": "I'm not happy with the answer",
+        "response": "I apologize! Can you please ask again with more details about your query?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"I don't like the answer",
-        "response":"I apologize! Can you please ask again with more details about your query?",
-        "query_intent":"convo_progress"
+        "question": "I don't like the answer",
+        "response": "I apologize! Can you please ask again with more details about your query?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Answer is not correct",
-        "response":"I apologize! Can you please ask again with more details about your query?",
-        "query_intent":"convo_progress"
+        "question": "Answer is not correct",
+        "response": "I apologize! Can you please ask again with more details about your query?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Answer is incorrect",
-        "response":"I apologize! Can you please ask again with more details about your query?",
-        "query_intent":"convo_progress"
+        "question": "Answer is incorrect",
+        "response": "I apologize! Can you please ask again with more details about your query?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Answer is wrong",
-        "response":"I apologize! Can you please ask again with more details about your query?",
-        "query_intent":"convo_progress"
+        "question": "Answer is wrong",
+        "response": "I apologize! Can you please ask again with more details about your query?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Answer is irrelevant",
-        "response":"I apologize! Can you please ask again with more details about your query?",
-        "query_intent":"convo_progress"
+        "question": "Answer is irrelevant",
+        "response": "I apologize! Can you please ask again with more details about your query?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Answer is not reliable",
-        "response":"I apologize! Can you please ask again with more details about your query?",
-        "query_intent":"convo_progress"
+        "question": "Answer is not reliable",
+        "response": "I apologize! Can you please ask again with more details about your query?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Incorrect answer",
-        "response":"I apologize! Can you please ask again with more details about your query?",
-        "query_intent":"convo_progress"
+        "question": "Incorrect answer",
+        "response": "I apologize! Can you please ask again with more details about your query?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Wrong answer",
-        "response":"I apologize! Can you please ask again with more details about your query?",
-        "query_intent":"convo_progress"
+        "question": "Wrong answer",
+        "response": "I apologize! Can you please ask again with more details about your query?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Irrelevant answer",
-        "response":"I apologize! Can you please ask again with more details about your query?",
-        "query_intent":"convo_progress"
+        "question": "Irrelevant answer",
+        "response": "I apologize! Can you please ask again with more details about your query?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"I contacted the PM Kisan officer, but I did not receive a satisfactory reply",
-        "response":"I apologize on the officer's behalf. You can ask me your query with more details. \nAlternatively, you can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent":"convo_progress"
+        "question": "I contacted the PM Kisan officer, but I did not receive a satisfactory reply",
+        "response": "I apologize on the officer's behalf. You can ask me your query with more details. \nAlternatively, you can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"How can I help you?",
-        "response":"You can help me by providing more details about your query so that I can understand it better and provide you the quick solution.",
-        "query_intent":"convo_progress"
+        "question": "How can I help you?",
+        "response": "You can help me by providing more details about your query so that I can understand it better and provide you the quick solution.",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"I had a failed transaction when trying to pay for the premium. Can you assist?",
-        "response":"which transaction are you asking about? Please provide me more details. I'm tuned to answer any query about the PM Kisan benefit and your account.",
-        "query_intent":"convo_progress"
+        "question": "I had a failed transaction when trying to pay for the premium. Can you assist?",
+        "response": "which transaction are you asking about? Please provide me more details. I'm tuned to answer queries about your chosen scheme.",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Hello, do you have any questions for me?",
-        "response":"I don't have any questions for you. But if have any question related to PM Kisan benefit or your account, please ask me with some details. \nI'd be happy to assist you!",
-        "query_intent":"convo_progress"
+        "question": "Hello, do you have any questions for me?",
+        "response": "I don't have any questions for you. But if have any question related to your chosen scheme, please ask me with some details. \nI'd be happy to assist you!",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That's correct answer",
-        "response":"Thanks for your feedback. How may I help you further?",
-        "query_intent":"convo_progress"
+        "question": "That's correct answer",
+        "response": "Thanks for your feedback. How may I help you further?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That's relevant answer",
-        "response":"Thanks for your feedback. How may I help you further?",
-        "query_intent":"convo_progress"
+        "question": "That's relevant answer",
+        "response": "Thanks for your feedback. How may I help you further?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That's the reliable answer",
-        "response":"Thanks for your feedback. How may I help you further?",
-        "query_intent":"convo_progress"
+        "question": "That's the reliable answer",
+        "response": "Thanks for your feedback. How may I help you further?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That's the correct answer what I expected",
-        "response":"Thanks for your feedback. How may I help you further?",
-        "query_intent":"convo_progress"
+        "question": "That's the correct answer what I expected",
+        "response": "Thanks for your feedback. How may I help you further?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That's the relevant answer what I expected",
-        "response":"Thanks for your feedback. How may I help you further?",
-        "query_intent":"convo_progress"
+        "question": "That's the relevant answer what I expected",
+        "response": "Thanks for your feedback. How may I help you further?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That's right answer",
-        "response":"Thanks for your feedback. How may I help you further?",
-        "query_intent":"convo_progress"
+        "question": "That's right answer",
+        "response": "Thanks for your feedback. How may I help you further?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That's reliable answer",
-        "response":"Thanks for your feedback. How may I help you further?",
-        "query_intent":"convo_progress"
+        "question": "That's reliable answer",
+        "response": "Thanks for your feedback. How may I help you further?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That's the correct answer what I wanted",
-        "response":"Thanks for your feedback. How may I help you further?",
-        "query_intent":"convo_progress"
+        "question": "That's the correct answer what I wanted",
+        "response": "Thanks for your feedback. How may I help you further?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"I'm happy with the answer",
-        "response":"Thanks for your feedback. How may I help you further?",
-        "query_intent":"convo_progress"
+        "question": "I'm happy with the answer",
+        "response": "Thanks for your feedback. How may I help you further?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"I like the answer",
-        "response":"Thanks for your feedback. How may I help you further?",
-        "query_intent":"convo_progress"
+        "question": "I like the answer",
+        "response": "Thanks for your feedback. How may I help you further?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Answer is correct",
-        "response":"Thanks for your feedback. How may I help you further?",
-        "query_intent":"convo_progress"
+        "question": "Answer is correct",
+        "response": "Thanks for your feedback. How may I help you further?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Answer is right",
-        "response":"Thanks for your feedback. How may I help you further?",
-        "query_intent":"convo_progress"
+        "question": "Answer is right",
+        "response": "Thanks for your feedback. How may I help you further?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Answer is relevant",
-        "response":"Thanks for your feedback. How may I help you further?",
-        "query_intent":"convo_progress"
+        "question": "Answer is relevant",
+        "response": "Thanks for your feedback. How may I help you further?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Answer is reliable",
-        "response":"Thanks for your feedback. How may I help you further?",
-        "query_intent":"convo_progress"
+        "question": "Answer is reliable",
+        "response": "Thanks for your feedback. How may I help you further?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Correct answer",
-        "response":"Thanks for your feedback. How may I help you further?",
-        "query_intent":"convo_progress"
+        "question": "Correct answer",
+        "response": "Thanks for your feedback. How may I help you further?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Right answer",
-        "response":"Thanks for your feedback. How may I help you further?",
-        "query_intent":"convo_progress"
+        "question": "Right answer",
+        "response": "Thanks for your feedback. How may I help you further?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Relevant answer",
-        "response":"Thanks for your feedback. How may I help you further?",
-        "query_intent":"convo_progress"
+        "question": "Relevant answer",
+        "response": "Thanks for your feedback. How may I help you further?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Ok",
-        "response":"Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Ok",
+        "response": "Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Ok, that's it",
-        "response":"Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Ok, that's it",
+        "response": "Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That's perfect",
-        "response":"Thanks for your feedback. How may I help you further?",
-        "query_intent":"convo_progress"
+        "question": "That's perfect",
+        "response": "Thanks for your feedback. How may I help you further?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That makes sense",
-        "response":"Thanks for your feedback. How may I help you further?",
-        "query_intent":"convo_progress"
+        "question": "That makes sense",
+        "response": "Thanks for your feedback. How may I help you further?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Got it, thank you",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Got it, thank you",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Perfect, thank you",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Perfect, thank you",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Alright, thanks",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Alright, thanks",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Sounds good",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Sounds good",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"I'll keep that in mind",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "I'll keep that in mind",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Take it easy",
-        "response":"Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Take it easy",
+        "response": "Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"I got the answers I needed",
-        "response":"I'm glad to know this! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "I got the answers I needed",
+        "response": "I'm glad to know this! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Thanks, that was useful",
-        "response":"I'm happy to know that it was useful to you. Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Thanks, that was useful",
+        "response": "I'm happy to know that it was useful to you. Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Appreciate it",
-        "response":"Thanks for the appreciation. Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Appreciate it",
+        "response": "Thanks for the appreciation. Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"I appreciate it",
-        "response":"Thanks for the appreciation. Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "I appreciate it",
+        "response": "Thanks for the appreciation. Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Okay, I've got it",
-        "response":"Thanks! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Okay, I've got it",
+        "response": "Thanks! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That's it for now",
-        "response":"Thanks! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "That's it for now",
+        "response": "Thanks! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Okay, thanks",
-        "response":"Thanks! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Okay, thanks",
+        "response": "Thanks! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Okay",
-        "response":"Okay! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Okay",
+        "response": "Okay! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Got it",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Got it",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Works for me",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Works for me",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Alright, I got it",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Alright, I got it",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Understood",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Understood",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Thanks, that did the trick",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Thanks, that did the trick",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Okay, I understand",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Okay, I understand",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Great, that's all I needed to know",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Great, that's all I needed to know",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That's all I needed to know",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "That's all I needed to know",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"I'm off to other things",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "I'm off to other things",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That helps, thank you",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "That helps, thank you",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Alright, I got the information I needed",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Alright, I got the information I needed",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That answers my question, thanks",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "That answers my question, thanks",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Okay, I got all the information I need",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Okay, I got all the information I need",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That covers everything",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "That covers everything",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Great, thanks",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Great, thanks",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Thanks, you've been a great help",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Thanks, you've been a great help",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That makes sense, thanks",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "That makes sense, thanks",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Thanks, that's all the information I needed",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Thanks, that's all the information I needed",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"I've got the information I need, thank you",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "I've got the information I need, thank you",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That answers my question",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "That answers my question",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"It's been real",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "It's been real",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"It's been a pleasure",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "It's been a pleasure",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Appreciate your help",
-        "response":"Thanks for the appreciation. Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Appreciate your help",
+        "response": "Thanks for the appreciation. Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Thank you, I got it",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Thank you, I got it",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"I'm good now, thanks",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "I'm good now, thanks",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That clears it up, thanks",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "That clears it up, thanks",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"I appreciate the information",
-        "response":"Thanks for the appreciation. Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "I appreciate the information",
+        "response": "Thanks for the appreciation. Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"I'll take note of that",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "I'll take note of that",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Let's put a pin in this",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Let's put a pin in this",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Thanks for the info",
-        "response":"thanks! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Thanks for the info",
+        "response": "thanks! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"I have all the information I need",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "I have all the information I need",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Thanks",
-        "response":"thanks! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Thanks",
+        "response": "thanks! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"I've got what I needed, thanks",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "I've got what I needed, thanks",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"I'm clear now",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "I'm clear now",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That's all folks",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "That's all folks",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"That was helpful, thanks",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "That was helpful, thanks",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Thanks for the information",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Thanks for the information",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Thanks for the help",
-        "response":"thanks! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Thanks for the help",
+        "response": "thanks! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Okay, I understand now",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Okay, I understand now",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"This works",
-        "response":"that's great! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "This works",
+        "response": "that's great! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Thanks for the assistance",
-        "response":"thanks! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Thanks for the assistance",
+        "response": "thanks! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     },
     {
-        "question":"Thanks, you've answered all my questions",
-        "response":"thanks! Is there anything else I may help you?",
-        "query_intent":"convo_progress"
+        "question": "Thanks, you've answered all my questions",
+        "response": "thanks! Is there anything else I may help you?",
+        "query_intent": "convo_progress",
+        "scheme_name": "General"
     }
 ]
