@@ -88,10 +88,10 @@ def get_bot_response(
     api_key: str = Security(get_api_key),
 ):
     return pm_kisan_obj.get_bot_response(
+        query=query,
         user_id=user_id,
         session_id=session_id,
         scheme_name=scheme_name,
-        history=[[query, ""]],
         language=language,
     )
 

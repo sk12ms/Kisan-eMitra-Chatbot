@@ -73,9 +73,9 @@ class DomState:
 
     def get_bot_response(self, history, language, scheme_name):
         query_intent_response_json = self.pm_kisan_obj.get_bot_response(
+            query=history[-1][0],
             user_id=self.user_id,
             session_id=constants_utils.SESSION_ID,
-            history=history,
             language=language,
             scheme_name=scheme_name,
         )
@@ -101,9 +101,9 @@ class DomState:
         )
 
         query_intent_response_json = self.pm_kisan_obj.get_bot_response(
+            query=history[-1][0],
             user_id=self.user_id,
             session_id=constants_utils.SESSION_ID,
-            history=history,
             language=language,
             scheme_name="PM Kisan",
         )
