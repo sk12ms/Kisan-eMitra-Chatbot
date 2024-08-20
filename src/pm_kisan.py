@@ -15,45 +15,17 @@ warnings.filterwarnings("ignore")
 
 class PM_KISAN:
     def __init__(self, user_id=constants_utils.USER_ID):
-        # Instantiate FARMER_PROFILE class object
-        self.farmer_profile_obj = farmer_profile_utils.FARMER_PROFILE()
-        # Instantiate langchain_utils class object
-        self.langchain_utils_obj = langchain_utils.LANGCHAIN_UTILS()
-        # Instantiate translator_utils class object
-        self.translator_utils_obj = translator_utils.TRANSLATOR()
-        # Instantiate vector_utils class object
-        self.vector_utils_obj = vector_store_utils.VECTOR_STORE_UTILS()
+        self.farmer_profile_obj = farmer_profile_utils.FARMER_PROFILE()  # Instantiate FARMER_PROFILE class object
+        self.langchain_utils_obj = langchain_utils.LANGCHAIN_UTILS()  # Instantiate langchain_utils class object
+        self.translator_utils_obj = translator_utils.TRANSLATOR()  # Instantiate translator_utils class object
+        self.vector_utils_obj = vector_store_utils.VECTOR_STORE_UTILS()  # Instantiate vector_utils class object
 
         self.user_id = user_id
-        # Load farmer profile from DB
-        self.load_farmer_profile()
-        # Get farmer profile of the given user_id
-        self.get_farmer_profile(source="db", format="dict")
+        self.load_farmer_profile()  # Load farmer profile from DB
+        self.get_farmer_profile(source="db", format="dict")  # Get farmer profile of the given user_id
 
-        # Load index from the vector store
-        if constants_utils.RESPONSE_GENERATION_METHOD == "vector_store":
+        if constants_utils.RESPONSE_GENERATION_METHOD == "vector_store":  # Load index from the vector store
             self.load_create_index()
-        
-        # Create the dictionary for caching the INDIC language translation for most frequent queries and FAQs
-        # self.translate_most_frequent_queries_faqs_to_indic_language()
-        
-    
-    def translate_most_frequent_queries_faqs_to_indic_language(self):
-        self.mfaqs_indic = {
-            constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE: constants_utils.MOST_FREQUENT_QUERIES[:]
-        }
-        self.faqs_indic = {
-            constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE: constants_utils.FAQs[:]
-        }
-
-        # Translate the most frequent queries and FAQs at the loading of the app (do this only once as most frequent queries and FAQs doesn't change at the runtime.)
-        for language in list(constants_utils.INDIC_LANGUAGES.keys()):
-            if language == constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE:
-                continue
-            # Get most frequent queries into the selected language
-            self.mfaqs_indic[language] = self.get_most_frequent_queries(language=language)
-            # Get FAQs into the selected language
-            self.faqs_indic[language] = self.get_faqs(language=language)
 
     
     def load_create_index(self):
@@ -119,19 +91,8 @@ class PM_KISAN:
         ]
     
 
-    def upvote_response(self):
-        logger.info(f"Upvote answer")
-        return [""]
-    
-
-    def downvote_response(self):
-        logger.info(f"Downvote answer")
-        return [""]
-    
-
-    def harmful_unethical_response(self):
-        logger.info(f"Harmful or Unethical answer")
-        return [""]
+    def response_feedback(self, message):
+        logger.info(message)
 
 
     def submit_bot_query(self, query, history, language):
@@ -167,7 +128,7 @@ class PM_KISAN:
         return response
     
 
-    def detect_query_intent(self, query, user_id, language, response_generation_method=constants_utils.RESPONSE_GENERATION_METHOD):
+    def detect_query_intent(self, query, user_id, language):
         """
             Detect intent of the query
         """
@@ -175,15 +136,9 @@ class PM_KISAN:
         today = datetime.now().strftime("%Y-%m-%d")
         api_log_filename = os.path.join(
             constants_utils.LOGGING_DATA_PATH, f"detect_query_intent_{today}.json")
-
-        # Using Vector store method
-        if response_generation_method == "vector_store":
-            similar_query = self.vector_utils_obj.query(query)
-            query_intent = similar_query[0][0].metadata["query_intent"]
         
         # Using Zero-shot classification model classifier
-        elif response_generation_method == "intent_detection":
-            query_intent = self.langchain_utils_obj.detect_query_intent(query)
+        query_intent = self.langchain_utils_obj.detect_query_intent(query)
         
         # Prepare the JSON line for logging query and it's intent
         query_intent_json = {
@@ -303,25 +258,6 @@ class PM_KISAN:
         return self.translator_utils_obj.text_to_speech(audio_file, response, language, backend)
 
 
-    def clear_history(self, language):
-        """
-            Clear current session chat history and display the greeting message in the user selected language
-        """
-        greeting_message = self.post_process_response(response=constants_utils.GREETING_MESSAGE)
-        greeting_message = self.get_indic_google_translate(
-            text=greeting_message,
-            source_language=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE,
-            target_language=language
-        )
-        # Post process the answer
-        # return self.langchain_utils_obj.post_process_response(response, farmer_profile)
-        return ["", [("", greeting_message),]]
-    
-
-    def clear_audios(self):
-        return [None]*2
-    
-
     def get_indic_google_translate(self, text, source_language=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE, target_language="Hindi"):
         """
             Translates the text from source_language into the target_language
@@ -329,20 +265,3 @@ class PM_KISAN:
         return self.translator_utils_obj.get_indic_google_translate(
             text, source_language, target_language
         )
-    
-
-    def click_handler_for_language_selection(self, history, language):
-        """
-            Translate current session chat history into the user selected language
-        """
-        logger.info(f"Selected language: {language}")
-        translated_history = []
-        for hist in history:
-            query = ""
-            response = ""
-            if hist[0]:
-                query = self.get_indic_google_translate(hist[0], source_language=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE, target_language=language)
-            if hist[1]:
-                response = self.get_indic_google_translate(hist[1], source_language=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE, target_language=language)
-            translated_history.append([query, response])
-        return translated_history

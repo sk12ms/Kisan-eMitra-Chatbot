@@ -61,12 +61,11 @@ def get_faqs(language="English"):
 
 
 @app.get("/detect_query_intent")
-def detect_query_intent(query, user_id=user_id, language="English", response_generation_method=constants_utils.RESPONSE_GENERATION_METHOD, api_key: str = Security(get_api_key)):
+def detect_query_intent(query, user_id=user_id, language="English", api_key: str = Security(get_api_key)):
     return pm_kisan_obj.detect_query_intent(
         query,
         user_id,
         language,
-        response_generation_method
     )
 
 
@@ -82,17 +81,17 @@ def get_bot_response(query, user_id=user_id, session_id=constants_utils.SESSION_
 
 @app.get("/upvote_response")
 def upvote_response():
-    return pm_kisan_obj.upvote_response()
+    return pm_kisan_obj.response_feedback("Upvote answer")
 
 
 @app.get("/downvote_response")
 def downvote_response():
-    return pm_kisan_obj.downvote_response()
+    return pm_kisan_obj.response_feedback("Downvote answer")
 
 
 @app.get("/harmful_unethical_response")
 def harmful_unethical_response():
-    return pm_kisan_obj.harmful_unethical_response()
+    return pm_kisan_obj.response_feedback("Harmful or Unethical answer")
 
 
 @app.get("/get_languages")

@@ -28,11 +28,17 @@ class DomState:
 
 
     def clear_history(self, language):
-        return self.pm_kisan_obj.clear_history(language) + [disable_btn,]*3
+        greeting_message = self.pm_kisan_obj.post_process_response(response=constants_utils.GREETING_MESSAGE)
+        greeting_message = self.pm_kisan_obj.get_indic_google_translate(
+            text=greeting_message,
+            source_language=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE,
+            target_language=language
+        )
+        return ["", [("", greeting_message),]] + [disable_btn,]*3
 
     
     def clear_audios(self):
-        return self.pm_kisan_obj.clear_audios()
+        return [None]*2
 
 
     def submit_bot_query(self, query, history, language):
@@ -68,15 +74,18 @@ class DomState:
     
 
     def upvote_response(self):
-        return self.pm_kisan_obj.upvote_response() + [disable_btn,]*3
+        self.pm_kisan_obj.response_feedback("Upvote answer")
+        return [""] + [disable_btn,]*3
 
 
     def downvote_response(self):
-        return self.pm_kisan_obj.downvote_response() + [disable_btn,]*3
+        self.pm_kisan_obj.response_feedback("Downvote answer")
+        return [""] + [disable_btn,]*3
 
 
     def harmful_unethical_response(self):
-        return self.pm_kisan_obj.harmful_unethical_response() + [disable_btn,]*3
+        self.pm_kisan_obj.response_feedback("Harmful or Unethical answer")
+        return [""] + [disable_btn,]*3
     
 
     def load_demo(self):
@@ -130,9 +139,24 @@ class DomState:
 
     
     def click_handler_for_language_selection(self, history, language):
-        return [
-            self.pm_kisan_obj.click_handler_for_language_selection(history, language)
-        ] + [disable_btn,]*3
+        """
+            Translate current session chat history into the user selected language
+        """
+        logger.info(f"Selected language: {language}")
+        translated_history = []
+        for hist in history:
+            query = self.pm_kisan_obj.get_indic_google_translate(
+                hist[0],
+                source_language=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE,
+                target_language=language
+            ) if hist[0] else ""
+            response = self.pm_kisan_obj.get_indic_google_translate(
+                hist[1],
+                source_language=constants_utils.DEFAULT_QUERY_INPUT_LANGUAGE,
+                target_language=language
+            ) if hist[1] else ""
+            translated_history.append([query, response])
+        return [translated_history] + [disable_btn,]*3
 
 
     def click_handler_for_most_frequently_queries_faqs_on_language_selection(self, language):
@@ -407,7 +431,7 @@ if __name__ == "__main__":
     
     parser.add_argument(
         "--share",
-        action="store_false",
+        default=False,
         help="Whether to generate a public, shareable link.",
     )
 
@@ -418,16 +442,8 @@ if __name__ == "__main__":
         help="The concurrency count of the gradio queue.",
     )
 
-    parser.add_argument(
-        "--load_from_existing_index_store",
-        action="store_false",
-        help="Wheater to load the existing index store or create from scratch? Default: Load from the existing index.\nNOTE: Loading from the existing index saves the cost of creating the embeddings if we are using OpenAI's embedding model. In case of open-source model, cost of embedding creation is free but it takes a long time if there are large number of documents/files to be indexed.",
-    )
-
     args = parser.parse_args()
     logger.info(f"args: {args}")
-
-    constants_utils.LOAD_FROM_EXISTING_INDEX_STORE = args.load_from_existing_index_store
 
     # Launch the demo
     demo = build_demo()
