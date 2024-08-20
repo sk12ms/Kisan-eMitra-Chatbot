@@ -9,6 +9,7 @@ googletrans@git+https://github.com/c-goosen/py-googletrans.git@d57157cc5cc37f5a2
 openpyxl
 lxml
 einops
+xformers
 ffmpeg
 ffprobe
 boto3
