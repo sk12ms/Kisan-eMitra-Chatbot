@@ -11,10 +11,10 @@ import src.constants as constants_utils
 from src.logger_utils import logger
 logger = logger.getLogger(__name__)
 
-from langchain.vectorstores import FAISS
-from langchain.embeddings import HuggingFaceEmbeddings
-from langchain.embeddings.openai import OpenAIEmbeddings
-from langchain.document_loaders import DataFrameLoader
+from langchain_community.vectorstores import FAISS
+from langchain_community.embeddings import HuggingFaceEmbeddings
+from langchain_community.embeddings import OpenAIEmbeddings
+from langchain_community.document_loaders import DataFrameLoader
 
 openai_api_key = constants_utils.OPENAI_API_KEY
 
@@ -89,7 +89,7 @@ class VECTOR_STORE_UTILS:
             index = None
         else:
             try:
-                index = FAISS.load_local(constants_utils.OUTPUT_PATH, self.embeddings)
+                index = FAISS.load_local(constants_utils.OUTPUT_PATH, self.embeddings, allow_dangerous_deserialization=True)
                 logger.info(f"Index loaded from: {constants_utils.OUTPUT_PATH} successfully!")
             except Exception as e:
                 logger.error(f"Cannot load index from {constants_utils.OUTPUT_PATH}: {e}")
