@@ -11,12 +11,16 @@ audio_response_output_filepath = os.path.join(root_dir, "audio_responses")
 if not os.path.exists(audio_response_output_filepath):
     os.makedirs(audio_response_output_filepath)
 logo_filepath = os.path.join(root_dir, "images", "PM_Kisan_Logo.png")
-DATA_PATH = "./data/json_data/"
+VALID_RESPONSES_DATA_PATH = "./data/json_data/"
+CONVERSATIONAL_RESPONSES_DATA_PATH = "./data/json_data_convo/"
 LOGGING_DATA_PATH = "./data/api_logs/"
 PAGE_CONTENT_COLUMN = "question"
 OUTPUT_PATH = "./vector_store/"
+CONVO_STORE_OUTPUT_PATH = "./vector_store_convo/"
 if not os.path.exists(OUTPUT_PATH):
     os.makedirs(OUTPUT_PATH)
+if not os.path.exists(CONVO_STORE_OUTPUT_PATH):
+    os.makedirs(CONVO_STORE_OUTPUT_PATH)
 if not os.path.exists(LOGGING_DATA_PATH):
     os.makedirs(LOGGING_DATA_PATH)
 LOAD_FROM_EXISTING_INDEX_STORE = True
@@ -79,9 +83,15 @@ CHATBOT_STREAMING_SLEEP_TIME = 0.01
 ROUTER_VERBOSE = True
 ROUTER_MEMORY_LIMIT = 3
 
-VALID_SCHEME_NAMES = ["PM Kisan", "Kisan Credit Card", "PM Fasal Bima Yojana"]
+VALID_SCHEME_NAMES = [
+    "General",
+    "PM Kisan",
+    "Kisan Credit Card",
+    "PM Fasal Bima Yojana",
+]
 SCHEME_NAME_DETECTION = True
 SCHEME_NAME_OPTIONS = {
+    "General": [],
     "PM Kisan": [
         "PM Kisan",
         "Kisan Samman Nidhi",

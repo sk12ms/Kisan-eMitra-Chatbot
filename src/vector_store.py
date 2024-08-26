@@ -32,6 +32,7 @@ class VECTOR_STORE_UTILS:
         self.load_from_existing_index_store = load_from_existing_index_store
 
         self.index = None
+        self.convo_index = None
         self.embeddings = None
 
         # Load Embeddings for RAG-QA task
@@ -52,16 +53,27 @@ class VECTOR_STORE_UTILS:
 
         # Load index if self.load_from_existing_index_store == True
         if self.load_from_existing_index_store:
-            self.index = self.load_index()
+            self.index = self.load_index(output_path=constants_utils.OUTPUT_PATH)
+            self.convo_index = self.load_index(
+                output_path=constants_utils.CONVO_STORE_OUTPUT_PATH
+            )
 
         # For any reason, if index is not loaded then create the new index/vector store
         if not self.index:
             logger.info("Creating a new Vector/Index store")
-
-            # Build the Vector/Index store
-            self.index = self.create_store_index()
-
+            self.index = self.create_store_index(
+                output_path=constants_utils.OUTPUT_PATH,
+                doc_filepath=constants_utils.VALID_RESPONSES_DATA_PATH,
+            )
             logger.info("New Vector/Index store created successfully!")
+
+        if not self.convo_index:
+            logger.info("Creating a new conversation Vector/Index store")
+            self.convo_index = self.create_store_index(
+                output_path=constants_utils.CONVO_STORE_OUTPUT_PATH,
+                doc_filepath=constants_utils.CONVERSATIONAL_RESPONSES_DATA_PATH,
+            )
+            logger.info("New conversation Vector/Index store created successfully!")
 
     def create_index(self, documents):
         logger.info("Creating index...")
@@ -76,50 +88,46 @@ class VECTOR_STORE_UTILS:
         logger.info("Index created successfully!")
         return index
 
-    def load_index(self):
-        logger.info(f"Loading index from: {constants_utils.OUTPUT_PATH}")
+    def load_index(self, output_path=constants_utils.OUTPUT_PATH):
+        logger.info(f"Loading index from: {output_path}")
 
-        if not os.path.exists(constants_utils.OUTPUT_PATH):
+        if not os.path.exists(output_path):
             logger.warning(
-                f"Cannot load index from {constants_utils.OUTPUT_PATH} as the path doest not exist!"
+                f"Cannot load index from {output_path} as the path doest not exist!"
             )
             index = None
         else:
             try:
                 index = FAISS.load_local(
-                    constants_utils.OUTPUT_PATH,
+                    output_path,
                     self.embeddings,
                     allow_dangerous_deserialization=True,
                 )
-                logger.info(
-                    f"Index loaded from: {constants_utils.OUTPUT_PATH} successfully!"
-                )
+                logger.info(f"Index loaded from: {output_path} successfully!")
             except Exception as e:
-                logger.error(
-                    f"Cannot load index from {constants_utils.OUTPUT_PATH}: {e}"
-                )
+                logger.error(f"Cannot load index from {output_path}: {e}")
                 index = None
                 pass
         return index
 
-    def store_index(self, index):
+    def store_index(self, index, output_path=constants_utils.OUTPUT_PATH):
         if not index:
-            logger.warning(
-                f"Cannot write an empty index to: {constants_utils.OUTPUT_PATH}!"
-            )
+            logger.warning(f"Cannot write an empty index to: {output_path}!")
             return
 
-        logger.info(f"Saving index to: {constants_utils.OUTPUT_PATH}")
+        logger.info(f"Saving index to: {output_path}")
 
-        if not os.path.exists(constants_utils.OUTPUT_PATH) and os.path.isdir(
-            constants_utils.OUTPUT_PATH
-        ):
-            os.makedirs(constants_utils.OUTPUT_PATH)
+        if not os.path.exists(output_path):
+            os.makedirs(output_path)
 
-        index.save_local(constants_utils.OUTPUT_PATH)
-        logger.info(f"Index saved to: {constants_utils.OUTPUT_PATH} successfully!")
+        index.save_local(output_path)
+        logger.info(f"Index saved to: {output_path} successfully!")
 
-    def load_documents(self, documents, filter_on_scheme=True):
+    def load_documents(
+        self,
+        doc_filepath=constants_utils.VALID_RESPONSES_DATA_PATH,
+        filter_on_scheme=True,
+    ):
         """
         Load data in Document format from either doc_filepath.
 
@@ -127,10 +135,8 @@ class VECTOR_STORE_UTILS:
             doc_filepath: can be a directory or a filepath
         """
         logger.info("Loading data into LangChain Documents format")
-
-        doc_filepath = constants_utils.DATA_PATH
+        documents = []
         file_list = glob.glob(os.path.join(doc_filepath, "*.json"))
-
         for file in file_list:
             logger.info(f"Loading data from {file}")
             # Load JSON into pandas df
@@ -154,23 +160,27 @@ class VECTOR_STORE_UTILS:
                 documents.extend(loader.load())
 
         logger.info("Data into Documents format loaded successfully!")
+        return documents
 
-    def create_store_index(self):
+    def create_store_index(
+        self,
+        output_path=constants_utils.OUTPUT_PATH,
+        doc_filepath=constants_utils.VALID_RESPONSES_DATA_PATH,
+    ):
         logger.info("Creating and storing index")
 
         # Delete the old index file
-        shutil.rmtree(constants_utils.OUTPUT_PATH, ignore_errors=True)
-        logger.info(f"{constants_utils.OUTPUT_PATH} deleted.")
+        shutil.rmtree(output_path, ignore_errors=True)
+        logger.info(f"{output_path} deleted.")
 
         # Load data in Documents format that can be consumed for index creation
-        documents = []
-        self.load_documents(documents=documents)
+        documents = self.load_documents(doc_filepath=doc_filepath)
 
         # Create the index from documents for search/retrieval
         index = self.create_index(documents=documents)
 
         # Store index
-        self.store_index(index=index)
+        self.store_index(index=index, output_path=output_path)
 
         logger.info("Index created and stored successfully!")
         return index
@@ -201,7 +211,7 @@ class VECTOR_STORE_UTILS:
             filtered_similar_queries = [
                 similar_query
                 for similar_query in similar_queries
-                if similar_query[0].metadata["scheme_name"] in ["General", scheme_name]
+                if similar_query[0].metadata["scheme_name"] == scheme_name
             ]
             if not filtered_similar_queries:
                 filtered_similar_queries = [[None, 0]]
@@ -218,3 +228,6 @@ class VECTOR_STORE_UTILS:
                 if processed_option in processed_query:
                     found_scheme_name = scheme_name_choice
         return found_scheme_name
+
+    def query_conversation(self, query):
+        return self.convo_index.similarity_search_with_relevance_scores(query, k=1)[0]

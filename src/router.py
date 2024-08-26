@@ -2,6 +2,7 @@ import json
 import os
 import warnings
 from datetime import datetime
+from functools import partial
 
 from llama_index.core.agent import ReActAgent
 from llama_index.core.tools import FunctionTool
@@ -17,21 +18,24 @@ warnings.filterwarnings("ignore")
 pm_kisan_obj = PM_KISAN()
 
 
-def answer(query):
+def answer(query, scheme_name="PM Kisan"):
     """
     Good for answering any query around government schemes, insurance, credit cards, etc. Scheme name should be in the query. Do not use unless you have a question on the scheme and ensure you frame it like a question. Return the output as it is.
     """
-    scheme_name = "PM Kisan"
+    if scheme_name == "General":
+        scheme_name = "All Schemes"
     logger.info(f"Query: {query} for Scheme Name: {scheme_name}")
 
     if not query or len(query.strip()) == 0:
         logger.warning("Empty query!")
-        response = constants_utils.ERROR_CODES["EMPTY_QUERY_ERROR"][1]
+        response, query_intent = (
+            constants_utils.ERROR_CODES["EMPTY_QUERY_ERROR"][1],
+            "Invalid",
+        )
     else:
         query_intent, response = pm_kisan_obj.get_response_from_vector_store(
             query=query, scheme_name=scheme_name
         )
-        response = pm_kisan_obj.post_process_response(response)
     return response + f"\nIntent: {query_intent}"
 
 
@@ -40,19 +44,24 @@ def invalid(query):
     Used to answer questions which are not about government schemes or questions which are invalid. Only use when you have a question that doesn't concern a government scheme in any way. Return the output as it is.
     """
     logger.info(f"Processing invalid query: {query}")
-    return constants_utils.DEFAULT_RESPONSE + "\nIntent: Invalid"
+    query_intent, response = pm_kisan_obj.get_response_from_convo_vector_store(query)
+    return response + f"\nIntent: {query_intent}"
 
 
 class Router:
     def __init__(self):
         self.llm = Ollama(model="llama3.1", request_timeout=60)
-        self.tools = [
-            FunctionTool.from_defaults(fn=answer, return_direct=True),
-            FunctionTool.from_defaults(fn=invalid, return_direct=True),
-        ]
+        self.tools = {}
+        for scheme_name in constants_utils.VALID_SCHEME_NAMES:
+            scheme_name_fn = partial(answer, scheme_name=scheme_name)
+            scheme_name_fn.__name__ = "answer"
+            self.tools[scheme_name] = [
+                FunctionTool.from_defaults(fn=scheme_name_fn, return_direct=True),
+                FunctionTool.from_defaults(fn=invalid, return_direct=True),
+            ]
         self.agent_memory_dict = {}
 
-    def get_agent(self, session_id):
+    def get_agent(self, session_id, scheme_name):
         """
         Fetches a new agent for every new session hash while keeping track of the seen hashes
 
@@ -65,7 +74,9 @@ class Router:
         if session_id in self.agent_memory_dict:
             return self.agent_memory_dict[session_id]
         else:
-            agent = ReActAgent.from_tools(self.tools, llm=self.llm, verbose=True)
+            agent = ReActAgent.from_tools(
+                self.tools[scheme_name], llm=self.llm, verbose=True
+            )
             agent.update_prompts({"agent_worker:system_prompt": react_system_prompt})
             agent.reset()
             self.agent_memory_dict[session_id] = agent
@@ -90,7 +101,7 @@ class Router:
             api_log_filename = os.path.join(
                 constants_utils.LOGGING_DATA_PATH, f"get_bot_response_{today}.json"
             )
-            agent = self.get_agent(session_id)
+            agent = self.get_agent(session_id, scheme_name)
             response = agent.chat(query)
             if "\nIntent: " in response.response:
                 response, query_intent = response.response.split("\nIntent: ")

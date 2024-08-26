@@ -221,6 +221,27 @@ class PM_KISAN:
 
         return query_intent, response
 
+    def get_response_from_convo_vector_store(self, query):
+        # Find similar queries from vector store for the user given query
+        similar_query, similarity_score = self.vector_utils_obj.query_conversation(
+            query
+        )
+        logger.info(
+            f"Similar query retrieved from vector store: {similar_query} with Score: {similarity_score}"
+        )
+
+        # Check similarity score threshold
+        if similarity_score >= constants_utils.SIMILARITY_SCORE_THRESHOLD:
+            # Extract response and query intent
+            response, query_intent = (
+                similar_query.metadata["response"],
+                similar_query.metadata["query_intent"],
+            )
+        else:  # Default response
+            response, query_intent = constants_utils.DEFAULT_RESPONSE, "Invalid"
+
+        return query_intent, response
+
     def get_bot_response(self, query, user_id, session_id, scheme_name, language):
         """
         Get response from the chatbot for the user asked query in the selected language
