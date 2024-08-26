@@ -69,12 +69,15 @@ LLM_QUERY_INTENT_DETECTION_MODEL_NAME = "facebook/bart-large-mnli"
 
 # Vector store creation related constants
 SIMILARITY_TOP_K = 10
-SIMILARITY_SCORE_THRESHOLD = 0.7
+SIMILARITY_SCORE_THRESHOLD = 0.85
 EMBEDDING_MODEL = "thenlper/gte-large"  # can also use "openai", "intfloat/e5-large-v2"     # For the latest model, check: https://huggingface.co/spaces/mteb/leaderboard
 TEXT_SPLITTER_CHUNK_SIZE = 1000
 TEXT_SPLITTER_CHUNK_OVERLAP = 200
 TEXT_SPLITTER_SEPARATOR = "\n\n"
 CHATBOT_STREAMING_SLEEP_TIME = 0.01
+
+ROUTER_VERBOSE = True
+ROUTER_MEMORY_LIMIT = 3
 
 VALID_SCHEME_NAMES = ["PM Kisan", "Kisan Credit Card", "PM Fasal Bima Yojana"]
 SCHEME_NAME_OPTIONS = {

@@ -7,6 +7,7 @@ import gradio as gr
 
 import src.constants as constants_utils
 import src.pm_kisan as pm_kisan
+import src.router as router
 from src.logger_utils import logger
 
 warnings.filterwarnings("ignore")
@@ -34,6 +35,7 @@ class DomState:
             ]
         )
         self.pm_kisan_obj = pm_kisan.PM_KISAN(self.user_id)
+        self.router_obj = router.Router()
 
     def get_greeting_message(self):
         greeting_message = self.pm_kisan_obj.get_greeting_message()
@@ -41,7 +43,8 @@ class DomState:
             (None, greeting_message),
         ]
 
-    def clear_history(self, language):
+    def clear_history(self, language, session_id):
+        self.router_obj.clear_router_history(session_id)
         greeting_message = self.pm_kisan_obj.post_process_response(
             response=constants_utils.GREETING_MESSAGE
         )
@@ -71,26 +74,27 @@ class DomState:
             * 3
         )
 
-    def get_bot_response(self, history, language, scheme_name):
-        query_intent_response_json = self.pm_kisan_obj.get_bot_response(
+    def get_bot_response(self, history, language, scheme_name, session_id):
+        query_intent_response_json = self.router_obj.get_bot_response(
             query=history[-1][0],
             user_id=self.user_id,
-            session_id=constants_utils.SESSION_ID,
+            session_id=session_id,
             language=language,
             scheme_name=scheme_name,
         )
 
-        history[-1][1] = ""
-        # Stream response like ChatGPT
-        for char in query_intent_response_json["response"]:
-            history[-1][1] += char
-            time.sleep(constants_utils.CHATBOT_STREAMING_SLEEP_TIME)
-            yield [history] + [
-                enable_btn,
-            ] * 3
+        history[-1][1] = query_intent_response_json["response"]
+        return [history] + [enable_btn] * 3
+        # # Stream response like ChatGPT
+        # for char in query_intent_response_json["response"]:
+        #     history[-1][1] += char
+        #     time.sleep(constants_utils.CHATBOT_STREAMING_SLEEP_TIME)
+        #     yield [history] + [
+        #         enable_btn,
+        #     ] * 3
 
     def click_handler_for_most_frequently_query_faqs(
-        self, faq_type, id, history, language
+        self, faq_type, id, history, language, session_id
     ):
         _, history = self.pm_kisan_obj.submit_bot_query(
             constants_utils.MOST_FREQUENT_QUERIES[id][0]
@@ -100,10 +104,10 @@ class DomState:
             language,
         )
 
-        query_intent_response_json = self.pm_kisan_obj.get_bot_response(
+        query_intent_response_json = self.router_obj.get_bot_response(
             query=history[-1][0],
             user_id=self.user_id,
-            session_id=constants_utils.SESSION_ID,
+            session_id=session_id,
             language=language,
             scheme_name="PM Kisan",
         )
@@ -244,9 +248,13 @@ def build_demo():
 
             scheme = gr.Dropdown(
                 constants_utils.VALID_SCHEME_NAMES,
-                label="Select language",
+                label="Select scheme name",
                 value=constants_utils.VALID_SCHEME_NAMES[0],
                 interactive=True,
+            )
+
+            session_id = gr.Textbox(
+                value="emitra", label="Select session name", interactive=True
             )
 
             # Select the input format (Text, Audio)
@@ -303,7 +311,9 @@ def build_demo():
                 [transcribed_query, chatbot, language],
                 [transcribed_query, chatbot] + btn_list,
             ).then(
-                dom.get_bot_response, [chatbot, language, scheme], [chatbot] + btn_list
+                dom.get_bot_response,
+                [chatbot, language, scheme, session_id],
+                [chatbot] + btn_list,
             ).then(
                 dom.text_to_speech,
                 [user_audio, chatbot, language],
@@ -312,7 +322,9 @@ def build_demo():
 
             # Clear chatbot history and audio recordings
             clear_history.click(
-                dom.clear_history, [language], [transcribed_query, chatbot] + btn_list
+                dom.clear_history,
+                [language, session_id],
+                [transcribed_query, chatbot] + btn_list,
             ).then(dom.clear_audios, [], [user_audio, response_audio])
 
             # Feedback submission
@@ -372,7 +384,7 @@ def build_demo():
             # Event listner on click
             mfaqs.click(
                 fn=dom.click_handler_for_most_frequently_query_faqs,
-                inputs=[mfaqs_type, mfaqs, chatbot, language],
+                inputs=[mfaqs_type, mfaqs, chatbot, language, session_id],
                 outputs=[query, chatbot] + btn_list,
             )
 
@@ -391,7 +403,7 @@ def build_demo():
             # Event listner on click
             faqs.click(
                 fn=dom.click_handler_for_most_frequently_query_faqs,
-                inputs=[faqs_type, faqs, chatbot, language],
+                inputs=[faqs_type, faqs, chatbot, language, session_id],
                 outputs=[query, chatbot] + btn_list,
             )
 
@@ -401,12 +413,14 @@ def build_demo():
                 [query, chatbot, language],
                 [query, chatbot] + btn_list,
             ).then(
-                dom.get_bot_response, [chatbot, language, scheme], [chatbot] + btn_list
+                dom.get_bot_response,
+                [chatbot, language, scheme, session_id],
+                [chatbot] + btn_list,
             )
 
             # Clear history
             clear_history.click(
-                dom.clear_history, [language], [query, chatbot] + btn_list
+                dom.clear_history, [language, session_id], [query, chatbot] + btn_list
             )
 
             # Feedback submission

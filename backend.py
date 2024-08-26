@@ -8,6 +8,7 @@ from fastapi.security import APIKeyHeader
 
 import src.constants as constants_utils
 import src.pm_kisan as pm_kisan
+import src.router as router
 
 # Load environment variables from .env file
 load_dotenv()
@@ -33,6 +34,7 @@ app.add_middleware(
 
 user_id = constants_utils.USER_ID
 pm_kisan_obj = pm_kisan.PM_KISAN(user_id)
+router_obj = router.Router()
 
 
 def get_api_key(api_key_header: str = Security(api_key_header)) -> str:
@@ -87,7 +89,7 @@ def get_bot_response(
     scheme_name="PM Kisan",
     api_key: str = Security(get_api_key),
 ):
-    return pm_kisan_obj.get_bot_response(
+    return router_obj.get_bot_response(
         query=query,
         user_id=user_id,
         session_id=session_id,
