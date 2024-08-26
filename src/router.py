@@ -15,7 +15,18 @@ from src.prompts import react_system_prompt
 from src.utils import timing
 
 warnings.filterwarnings("ignore")
+
 pm_kisan_obj = PM_KISAN()
+docs = pm_kisan_obj.vector_utils_obj.load_documents(
+    doc_filepath=constants_utils.VALID_RESPONSES_DATA_PATH, filter_on_scheme=False
+)
+docs.extend(
+    pm_kisan_obj.vector_utils_obj.load_documents(
+        doc_filepath=constants_utils.CONVERSATIONAL_RESPONSES_DATA_PATH,
+        filter_on_scheme=False,
+    )
+)
+all_responses = set([doc.metadata["response"] for doc in docs])
 
 
 def answer(query, scheme_name="PM Kisan"):
@@ -44,7 +55,20 @@ def invalid(query):
     Used to answer questions which are not about government schemes or questions which are invalid. Only use when you have a question that doesn't concern a government scheme in any way. Return the output as it is.
     """
     logger.info(f"Processing invalid query: {query}")
-    query_intent, response = pm_kisan_obj.get_response_from_convo_vector_store(query)
+    if query.strip().isnumeric() and len(query.strip()) == 12:
+        response, query_intent = (
+            "Looks like you have entered your aadhar number. Please add more details about your query to help me understand you better.",
+            "Invalid",
+        )
+    elif query.strip().isnumeric() and len(query.strip()) == 10:
+        response, query_intent = (
+            "Looks like you have entered your mobile number. Please add more details about your query to help me understand you better.",
+            "Invalid",
+        )
+    else:
+        query_intent, response = pm_kisan_obj.get_response_from_convo_vector_store(
+            query
+        )
     return response + f"\nIntent: {query_intent}"
 
 
@@ -107,8 +131,10 @@ class Router:
                 response, query_intent = response.response.split("\nIntent: ")
             else:
                 response, query_intent = response.response, "convo_progress"
+            if response not in all_responses:
+                response, query_intent = constants_utils.DEFAULT_RESPONSE, "Invalid"
         except Exception as e:
-            print(f"Found an error {e}\n\n\n")
+            logger.info(f"Encountered error {e}")
             response, query_intent = constants_utils.DEFAULT_RESPONSE, "Invalid"
 
         response_time = (datetime.now() - time_start).total_seconds() * 1000
