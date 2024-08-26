@@ -80,6 +80,7 @@ ROUTER_VERBOSE = True
 ROUTER_MEMORY_LIMIT = 3
 
 VALID_SCHEME_NAMES = ["PM Kisan", "Kisan Credit Card", "PM Fasal Bima Yojana"]
+SCHEME_NAME_DETECTION = True
 SCHEME_NAME_OPTIONS = {
     "PM Kisan": [
         "PM Kisan",

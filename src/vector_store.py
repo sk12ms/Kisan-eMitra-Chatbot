@@ -119,7 +119,7 @@ class VECTOR_STORE_UTILS:
         index.save_local(constants_utils.OUTPUT_PATH)
         logger.info(f"Index saved to: {constants_utils.OUTPUT_PATH} successfully!")
 
-    def load_documents(self, documents):
+    def load_documents(self, documents, filter_on_scheme=True):
         """
         Load data in Document format from either doc_filepath.
 
@@ -143,7 +143,15 @@ class VECTOR_STORE_UTILS:
                 df, page_content_column=constants_utils.PAGE_CONTENT_COLUMN
             )
             # Load data from PDFs stored in local directory
-            documents.extend(loader.load())
+            if filter_on_scheme:
+                filtered_documents = [
+                    doc
+                    for doc in loader.load()
+                    if doc.metadata["scheme_name"] in constants_utils.VALID_SCHEME_NAMES
+                ]
+                documents.extend(filtered_documents)
+            else:
+                documents.extend(loader.load())
 
         logger.info("Data into Documents format loaded successfully!")
 
@@ -174,37 +182,38 @@ class VECTOR_STORE_UTILS:
         similarity_top_k=constants_utils.SIMILARITY_TOP_K,
     ):
         if scheme_name in constants_utils.VALID_SCHEME_NAMES:
-            found_scheme_name = self.detect_scheme_name(query, scheme_name)
-            if (
-                found_scheme_name != scheme_name
-            ):  # Some other scheme name has been mentioned
-                response = constants_utils.WRONG_SCHEME_RESPONSE.format(
-                    found_scheme_name=found_scheme_name, scheme_name=scheme_name
-                )
-                response_document = Document(
-                    page_content="",
-                    metadata={"response": response, "query_intent": "Invalid"},
-                )
-                return [response_document, 100]
-            else:  # Query the vector store
-                similar_queries = self.index.similarity_search_with_relevance_scores(
-                    query, k=similarity_top_k
-                )
-                filtered_similar_queries = [
-                    similar_query
-                    for similar_query in similar_queries
-                    if similar_query[0].metadata["scheme_name"]
-                    in ["General", scheme_name]
-                ]
-                if not filtered_similar_queries:
-                    filtered_similar_queries = [[None, 0]]
-                return filtered_similar_queries[0]
+            if constants_utils.SCHEME_NAME_DETECTION:
+                print("HERE\n\n")
+                found_scheme_name = self.detect_scheme_name(query, scheme_name)
+                print("FOUND", found_scheme_name)
+                if found_scheme_name != scheme_name:
+                    response = constants_utils.WRONG_SCHEME_RESPONSE.format(
+                        found_scheme_name=found_scheme_name, scheme_name=scheme_name
+                    )
+                    response_document = Document(
+                        page_content="",
+                        metadata={"response": response, "query_intent": "Invalid"},
+                    )
+                    return [response_document, 100]
+
+            # If scheme name detection is off or scheme name is correct
+            similar_queries = self.index.similarity_search_with_relevance_scores(
+                query, k=similarity_top_k
+            )
+            filtered_similar_queries = [
+                similar_query
+                for similar_query in similar_queries
+                if similar_query[0].metadata["scheme_name"] in ["General", scheme_name]
+            ]
+            if not filtered_similar_queries:
+                filtered_similar_queries = [[None, 0]]
+            return filtered_similar_queries[0]
         else:
             return self.index.similarity_search_with_relevance_scores(query, k=1)[0]
 
     def detect_scheme_name(self, query, scheme_name):
         found_scheme_name = scheme_name
-        for scheme_name_choice in constants_utils.SCHEME_NAME_OPTIONS:
+        for scheme_name_choice in constants_utils.VALID_SCHEME_NAMES:
             for option in constants_utils.SCHEME_NAME_OPTIONS[scheme_name_choice]:
                 processed_query = "".join([i.lower() for i in query if i.isalpha()])
                 processed_option = "".join([i.lower() for i in option if i.isalpha()])
