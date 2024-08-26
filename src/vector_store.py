@@ -183,9 +183,7 @@ class VECTOR_STORE_UTILS:
     ):
         if scheme_name in constants_utils.VALID_SCHEME_NAMES:
             if constants_utils.SCHEME_NAME_DETECTION:
-                print("HERE\n\n")
                 found_scheme_name = self.detect_scheme_name(query, scheme_name)
-                print("FOUND", found_scheme_name)
                 if found_scheme_name != scheme_name:
                     response = constants_utils.WRONG_SCHEME_RESPONSE.format(
                         found_scheme_name=found_scheme_name, scheme_name=scheme_name
