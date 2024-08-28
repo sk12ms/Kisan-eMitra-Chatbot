@@ -1,85 +1,91 @@
 [
     {
         "question": "What is Pradhan Mantri Fasal Bima Yojana (PMFBY)?",
-        "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) is a Government Scheme that aims at providing crop insurance protection to farmers  when notified crops are damaged due to unexpected natural calamities like hailstorm, drought, floods, cyclones, heavy and unseasonal rains, attack of disease and pests etc.",
+        "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) is a Government Scheme that aims at providing crop insurance protection to farmers when notified crops are damaged due to unexpected natural calamities like hailstorm, drought, floods, cyclones, heavy and unseasonal rains, attack of disease and pests etc.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is Pradhan Mantri Fasal Bima Yojana?",
-        "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) is a Government Scheme that aims at providing crop insurance protection to farmers  when notified crops are damaged due to unexpected natural calamities like hailstorm, drought, floods, cyclones, heavy and unseasonal rains, attack of disease and pests etc.",
+        "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) is a Government Scheme that aims at providing crop insurance protection to farmers when notified crops are damaged due to unexpected natural calamities like hailstorm, drought, floods, cyclones, heavy and unseasonal rains, attack of disease and pests etc.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is PMFBY?",
-        "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) is a Government Scheme that aims at providing crop insurance protection to farmers  when notified crops are damaged due to unexpected natural calamities like hailstorm, drought, floods, cyclones, heavy and unseasonal rains, attack of disease and pests etc.",
+        "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) is a Government Scheme that aims at providing crop insurance protection to farmers when notified crops are damaged due to unexpected natural calamities like hailstorm, drought, floods, cyclones, heavy and unseasonal rains, attack of disease and pests etc.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is this scheme?",
-        "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) is a Government Scheme that aims at providing crop insurance protection to farmers  when notified crops are damaged due to unexpected natural calamities like hailstorm, drought, floods, cyclones, heavy and unseasonal rains, attack of disease and pests etc.",
+        "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) is a Government Scheme that aims at providing crop insurance protection to farmers when notified crops are damaged due to unexpected natural calamities like hailstorm, drought, floods, cyclones, heavy and unseasonal rains, attack of disease and pests etc.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is this scheme about?",
-        "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) is a Government Scheme that aims at providing crop insurance protection to farmers  when notified crops are damaged due to unexpected natural calamities like hailstorm, drought, floods, cyclones, heavy and unseasonal rains, attack of disease and pests etc.",
+        "response": "Pradhan Mantri Fasal Bima Yojana (PMFBY) is a Government Scheme that aims at providing crop insurance protection to farmers when notified crops are damaged due to unexpected natural calamities like hailstorm, drought, floods, cyclones, heavy and unseasonal rains, attack of disease and pests etc.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "When was the scheme launched?",
-        "response": "The PMFBY scheme was launched on 18th February 2016  by the honorable Prime Minister of India.",
+        "response": "The PMFBY scheme was launched on 18th February 2016 by the honorable Prime Minister of India.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "When was the PMFBY scheme launched?",
-        "response": "The PMFBY scheme was launched on 18th February 2016  by the honorable Prime Minister of India.",
+        "response": "The PMFBY scheme was launched on 18th February 2016 by the honorable Prime Minister of India.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "When was the Pradhan Mantri Fasal Bima Yojana scheme launched?",
-        "response": "The PMFBY scheme was launched on 18th February 2016  by the honorable Prime Minister of India.",
+        "response": "The PMFBY scheme was launched on 18th February 2016 by the honorable Prime Minister of India.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
-        "question": "From which date the scheme has come into effect?",
-        "response": "The Scheme  launched in 2016 was revamped in February 2020 and made voluntary for all the farmers for participation.",
+        "question": "When was the scheme made voluntary for farmers?",
+        "response": "The Scheme launched in 2016 was revamped in February 2020 and made voluntary for all the farmers for participation.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
-        "question": "From which date the PMFBY scheme has come into effect?",
-        "response": "The Scheme  launched in 2016 was revamped in February 2020 and made voluntary for all the farmers for participation.",
+        "question": "When was the scheme made voluntary for farmers?",
+        "response": "The Scheme launched in 2016 was revamped in February 2020 and made voluntary for all the farmers for participation.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
-        "question": "From which date the Pradhan Mantri Fasal Bima Yojana scheme has come into effect?",
-        "response": "The Scheme  launched in 2016 was revamped in February 2020 and made voluntary for all the farmers for participation.",
+        "question": "Is it compulsory for all loanee farmers to enroll in the scheme?",
+        "response": "The Scheme launched in 2016 was revamped in February 2020 and made voluntary for all the farmers for participation.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "Do all farmers who have taken KCC loans have to enroll for PMFBY?",
+        "response": "The Scheme launched in 2016 was revamped in February 2020 and made voluntary for all the farmers for participation.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Who are eligible to get benefits under the scheme?",
-        "response": "All farmers  including tenant farmers and sharecroppers cultivating notified crops in notified areas are eligible for crop insurance.",
+        "response": "All farmers including tenant farmers and sharecroppers cultivating notified crops in notified areas are eligible for crop insurance.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Who are eligible to get benefits under the PMFBY scheme?",
-        "response": "All farmers  including tenant farmers and sharecroppers cultivating notified crops in notified areas are eligible for crop insurance.",
+        "response": "All farmers including tenant farmers and sharecroppers cultivating notified crops in notified areas are eligible for crop insurance.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Who are eligible to get benefits under the Pradhan Mantri Fasal Bima Yojana scheme?",
-        "response": "All farmers  including tenant farmers and sharecroppers cultivating notified crops in notified areas are eligible for crop insurance.",
+        "response": "All farmers including tenant farmers and sharecroppers cultivating notified crops in notified areas are eligible for crop insurance.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
@@ -468,25 +474,25 @@
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
-        "question": "How can farmers who have taken crop/ KCC loan  enrol in PMFBY?",
+        "question": "How can farmers who have taken crop/ KCC loan enrol in PMFBY?",
         "response": "Non-loanee farmers can enroll by contacting the nearest Common Service Centre (CSC), banks or insurance intermediaries. Loanee farmers can approach the bank branches from where they have availed the seasonal agriculture loan/KCC.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
-        "question": "How can farmers who have taken crop/ KCC loan  enrol in Pradhan Mantri Fasal Bima Yojana?",
+        "question": "How can farmers who have taken crop/ KCC loan enrol in Pradhan Mantri Fasal Bima Yojana?",
         "response": "Non-loanee farmers can enroll by contacting the nearest Common Service Centre (CSC), banks or insurance intermediaries. Loanee farmers can approach the bank branches from where they have availed the seasonal agriculture loan/KCC.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
-        "question": "How can farmers who have taken crop/ KCC loan  enrol in RWBCIS?",
+        "question": "How can farmers who have taken crop/ KCC loan enrol in RWBCIS?",
         "response": "Non-loanee farmers can enroll by contacting the nearest Common Service Centre (CSC), banks or insurance intermediaries. Loanee farmers can approach the bank branches from where they have availed the seasonal agriculture loan/KCC.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
-        "question": "How can farmers who have taken crop/ KCC loan  enrol in Restructured Weather Based Crop Insurance Scheme?",
+        "question": "How can farmers who have taken crop/ KCC loan enrol in Restructured Weather Based Crop Insurance Scheme?",
         "response": "Non-loanee farmers can enroll by contacting the nearest Common Service Centre (CSC), banks or insurance intermediaries. Loanee farmers can approach the bank branches from where they have availed the seasonal agriculture loan/KCC.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
@@ -769,19 +775,19 @@
     },
     {
         "question": "How sum insured will be calculated after recent changes announced in the scheme?",
-        "response": "The sum insured will be calculated based on various options provided to State Governments such as Scale of Finance determined by District Level Technical Committee, District level value of Notional Average Yield x Minimum Support Price for any district-crop combination, Farmgate price for crops without MSP  and weighted average market price for the previous season. Each district may choose the most suitable method for their specific crop combinations.",
+        "response": "The sum insured will be calculated based on various options provided to State Governments such as Scale of Finance determined by District Level Technical Committee, District level value of Notional Average Yield x Minimum Support Price for any district-crop combination, Farmgate price for crops without MSP and weighted average market price for the previous season. Each district may choose the most suitable method for their specific crop combinations.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "How sum insured will be calculated after recent changes announced in the PMFBY scheme?",
-        "response": "The sum insured will be calculated based on various options provided to State Governments such as Scale of Finance determined by District Level Technical Committee, District level value of Notional Average Yield x Minimum Support Price for any district-crop combination, Farmgate price for crops without MSP  and weighted average market price for the previous season. Each district may choose the most suitable method for their specific crop combinations.",
+        "response": "The sum insured will be calculated based on various options provided to State Governments such as Scale of Finance determined by District Level Technical Committee, District level value of Notional Average Yield x Minimum Support Price for any district-crop combination, Farmgate price for crops without MSP and weighted average market price for the previous season. Each district may choose the most suitable method for their specific crop combinations.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "How sum insured will be calculated after recent changes announced in the Pradhan Mantri Fasal Bima Yojana scheme?",
-        "response": "The sum insured will be calculated based on various options provided to State Governments such as Scale of Finance determined by District Level Technical Committee, District level value of Notional Average Yield x Minimum Support Price for any district-crop combination, Farmgate price for crops without MSP  and weighted average market price for the previous season. Each district may choose the most suitable method for their specific crop combinations.",
+        "response": "The sum insured will be calculated based on various options provided to State Governments such as Scale of Finance determined by District Level Technical Committee, District level value of Notional Average Yield x Minimum Support Price for any district-crop combination, Farmgate price for crops without MSP and weighted average market price for the previous season. Each district may choose the most suitable method for their specific crop combinations.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
@@ -817,7 +823,7 @@
     },
     {
         "question": "What is prevented sowing?",
-        "response": "Prevented sowing refers to the situation where more than 75% of the crop area is affected due to adverse seasonal or weather conditions, leading to the inability to sow, plant  or germinate the crops. In such cases, a claim payment of 25% of the sum assured can be made subject to the State Government issuing a notification regarding this situation.",
+        "response": "Prevented sowing refers to the situation where more than 75% of the crop area is affected due to adverse seasonal or weather conditions, leading to the inability to sow, plant or germinate the crops. In such cases, a claim payment of 25% of the sum assured can be made subject to the State Government issuing a notification regarding this situation.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
@@ -829,7 +835,7 @@
     },
     {
         "question": "What is localized calamity?",
-        "response": "Localized calamity refers to risks such as hailstorm, landslide  inundation, cloud burst and natural fire due to lightning that affect isolated farms in a specific area. When such events occur,  a joint survey is conducted by the State Government and Insurance Company to assess the crop loss on an individual farm basis. If a farmer is insured and experiences crop loss due to a localized calamity, they should inform the relevant authorities within 72 hours of the incident, providing details of the insured crop and affected area.",
+        "response": "Localized calamity refers to risks such as hailstorm, landslide inundation, cloud burst and natural fire due to lightning that affect isolated farms in a specific area. When such events occur,  a joint survey is conducted by the State Government and Insurance Company to assess the crop loss on an individual farm basis. If a farmer is insured and experiences crop loss due to a localized calamity, they should inform the relevant authorities within 72 hours of the incident, providing details of the insured crop and affected area.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
@@ -895,13 +901,13 @@
     },
     {
         "question": "How do I track my application status on PMFBY portal?",
-        "response": "After logging into the PMFBY Portal at www.pmfby.gov.in  you can easily track your application status by clicking on the tab \"Application Status\". Simply enter your application number and captcha  then click to check the status. A new window will display the current status of your application.",
+        "response": "After logging into the PMFBY Portal at www.pmfby.gov.in you can easily track your application status by clicking on the tab \"Application Status\". Simply enter your application number and captcha then click to check the status. A new window will display the current status of your application.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "How do I track my application status on Pradhan Mantri Fasal Bima Yojana portal?",
-        "response": "After logging into the PMFBY Portal at www.pmfby.gov.in  you can easily track your application status by clicking on the tab \"Application Status\". Simply enter your application number and captcha  then click to check the status. A new window will display the current status of your application.",
+        "response": "After logging into the PMFBY Portal at www.pmfby.gov.in you can easily track your application status by clicking on the tab \"Application Status\". Simply enter your application number and captcha then click to check the status. A new window will display the current status of your application.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
@@ -955,43 +961,43 @@
     },
     {
         "question": "Where does I get detailed information of the implementing insurance company and which insurance company is operating in my area for this season?",
-        "response": "You can find detailed information about the implementing Insurance Company by contacting on toll free Krishi Rakshak helpline no 14447, CSCs, Bank Branches  or by contacting District or Block Level Agriculture Officers. To know which insurance company is operating in your area for this season  you can reach out to the District or Block Level Agriculture Officers. Another way is to check the PMFBY portal:  https://pmfby.gov.in/  and use the Insurance Premium Calculator on the home page.",
+        "response": "You can find detailed information about the implementing Insurance Company by contacting on toll free Krishi Rakshak helpline no 14447, CSCs, Bank Branches or by contacting District or Block Level Agriculture Officers. To know which insurance company is operating in your area for this season you can reach out to the District or Block Level Agriculture Officers. Another way is to check the PMFBY portal:  https://pmfby.gov.in/  and use the Insurance Premium Calculator on the home page.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Detailed information of the implementing insurance company and which insurance company is operating in my area",
-        "response": "You can find detailed information about the implementing Insurance Company by contacting on toll free Krishi Rakshak helpline no 14447, CSCs, Bank Branches  or by contacting District or Block Level Agriculture Officers. To know which insurance company is operating in your area for this season  you can reach out to the District or Block Level Agriculture Officers. Another way is to check the PMFBY portal:  https://pmfby.gov.in/  and use the Insurance Premium Calculator on the home page.",
+        "response": "You can find detailed information about the implementing Insurance Company by contacting on toll free Krishi Rakshak helpline no 14447, CSCs, Bank Branches or by contacting District or Block Level Agriculture Officers. To know which insurance company is operating in your area for this season you can reach out to the District or Block Level Agriculture Officers. Another way is to check the PMFBY portal:  https://pmfby.gov.in/  and use the Insurance Premium Calculator on the home page.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Detailed information of the implementing insurance company",
-        "response": "You can find detailed information about the implementing Insurance Company by contacting on toll free Krishi Rakshak helpline no 14447, CSCs, Bank Branches  or by contacting District or Block Level Agriculture Officers. To know which insurance company is operating in your area for this season  you can reach out to the District or Block Level Agriculture Officers. Another way is to check the PMFBY portal:  https://pmfby.gov.in/  and use the Insurance Premium Calculator on the home page.",
+        "response": "You can find detailed information about the implementing Insurance Company by contacting on toll free Krishi Rakshak helpline no 14447, CSCs, Bank Branches or by contacting District or Block Level Agriculture Officers. To know which insurance company is operating in your area for this season you can reach out to the District or Block Level Agriculture Officers. Another way is to check the PMFBY portal:  https://pmfby.gov.in/  and use the Insurance Premium Calculator on the home page.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Which insurance company is operating in my area",
-        "response": "You can find detailed information about the implementing Insurance Company by contacting on toll free Krishi Rakshak helpline no 14447, CSCs, Bank Branches  or by contacting District or Block Level Agriculture Officers. To know which insurance company is operating in your area for this season  you can reach out to the District or Block Level Agriculture Officers. Another way is to check the PMFBY portal:  https://pmfby.gov.in/  and use the Insurance Premium Calculator on the home page.",
+        "response": "You can find detailed information about the implementing Insurance Company by contacting on toll free Krishi Rakshak helpline no 14447, CSCs, Bank Branches or by contacting District or Block Level Agriculture Officers. To know which insurance company is operating in your area for this season you can reach out to the District or Block Level Agriculture Officers. Another way is to check the PMFBY portal:  https://pmfby.gov.in/  and use the Insurance Premium Calculator on the home page.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Information of the implementing insurance company",
-        "response": "You can find detailed information about the implementing Insurance Company by contacting on toll free Krishi Rakshak helpline no 14447, CSCs, Bank Branches  or by contacting District or Block Level Agriculture Officers. To know which insurance company is operating in your area for this season  you can reach out to the District or Block Level Agriculture Officers. Another way is to check the PMFBY portal:  https://pmfby.gov.in/  and use the Insurance Premium Calculator on the home page.",
+        "response": "You can find detailed information about the implementing Insurance Company by contacting on toll free Krishi Rakshak helpline no 14447, CSCs, Bank Branches or by contacting District or Block Level Agriculture Officers. To know which insurance company is operating in your area for this season you can reach out to the District or Block Level Agriculture Officers. Another way is to check the PMFBY portal:  https://pmfby.gov.in/  and use the Insurance Premium Calculator on the home page.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is an Insurance Unit?",
-        "response": "The Insurance Unit is basically a defined area by the State Government for the implementation of the Scheme. It could be a Village, Gram Panchayat, Revenue Circle, Patwar Halka, District, Taluka  or any other equivalent administrative unit.",
+        "response": "The Insurance Unit is basically a defined area by the State Government for the implementation of the Scheme. It could be a Village, Gram Panchayat, Revenue Circle, Patwar Halka, District, Taluka or any other equivalent administrative unit.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Does the crop insurance premium will directly be debited from my loan account or I have to inform the bank for debiting premium amount from my loan account?",
-        "response": "If you have not submitted an Opt out declaration to your serving bank branch at least 7 days before the enrollment cutoff date  then the premium will be directly deducted from your loan account.",
+        "response": "If you have not submitted an Opt out declaration to your serving bank branch at least 7 days before the enrollment cutoff date then the premium will be directly deducted from your loan account.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
@@ -1045,25 +1051,25 @@
     },
     {
         "question": "What is the process for informing incidents of crop losses and obtaining insurance claims?",
-        "response": "The process for informing incidents of crop losses and obtaining Insurance Claims involves reporting the loss within 72 hours through\n1) Insurance Company, Bank, or State Government Officers directly \n2) Crop insurace mobile app \n3) Calling on toll free Krishi Rakshak Helpline no 14447. \nThe information is then forwarded to the insurance company for assessment  and the claim payment is made to eligible farmers within 15 days.",
+        "response": "The process for informing incidents of crop losses and obtaining Insurance Claims involves reporting the loss within 72 hours through\n1) Insurance Company, Bank, or State Government Officers directly \n2) Crop insurace mobile app \n3) Calling on toll free Krishi Rakshak Helpline no 14447. \nThe information is then forwarded to the insurance company for assessment and the claim payment is made to eligible farmers within 15 days.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the process for informing incidents of crop losses and obtaining crop insurance claims?",
-        "response": "The process for informing incidents of crop losses and obtaining Insurance Claims involves reporting the loss within 72 hours through\n1) Insurance Company, Bank, or State Government Officers directly \n2) Crop insurace mobile app \n3) Calling on toll free Krishi Rakshak Helpline no 14447. \nThe information is then forwarded to the insurance company for assessment  and the claim payment is made to eligible farmers within 15 days.",
+        "response": "The process for informing incidents of crop losses and obtaining Insurance Claims involves reporting the loss within 72 hours through\n1) Insurance Company, Bank, or State Government Officers directly \n2) Crop insurace mobile app \n3) Calling on toll free Krishi Rakshak Helpline no 14447. \nThe information is then forwarded to the insurance company for assessment and the claim payment is made to eligible farmers within 15 days.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is general timeline for settlement of claims by the insurance companies?",
-        "response": "Insurance Companies are generally expected to settle the claims within 21 days of receiving final actual yield data from the State Govt  as long as the State share of subsidy is released. State Govts should ideally provide final actual yield data within one month of the crop being harvested.",
+        "response": "Insurance Companies are generally expected to settle the claims within 21 days of receiving final actual yield data from the State Govt as long as the State share of subsidy is released. State Govts should ideally provide final actual yield data within one month of the crop being harvested.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is general timeline for settlement of claims by the crop insurance companies?",
-        "response": "Insurance Companies are generally expected to settle the claims within 21 days of receiving final actual yield data from the State Govt  as long as the State share of subsidy is released. State Govts should ideally provide final actual yield data within one month of the crop being harvested.",
+        "response": "Insurance Companies are generally expected to settle the claims within 21 days of receiving final actual yield data from the State Govt as long as the State share of subsidy is released. State Govts should ideally provide final actual yield data within one month of the crop being harvested.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
@@ -1123,55 +1129,55 @@
     },
     {
         "question": "What is Krishi Rakshak helpline?",
-        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "response": "You can contact the toll-free Krishi Rakshak helpline number 14447 or visit the Krishi Rakshak portal at https://pmfby.gov.in/krph/ to get more information on PMFBY or lodge any issues/complaints.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Is there any helpline for Crop insurance?",
-        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "response": "You can contact the toll-free Krishi Rakshak helpline number 14447 or visit the Krishi Rakshak portal at https://pmfby.gov.in/krph/ to get more information on PMFBY or lodge any issues/complaints.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Can I get help for PMFBY?",
-        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "response": "You can contact the toll-free Krishi Rakshak helpline number 14447 or visit the Krishi Rakshak portal at https://pmfby.gov.in/krph/ to get more information on PMFBY or lodge any issues/complaints.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the helpline for PMFBY?",
-        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "response": "You can contact the toll-free Krishi Rakshak helpline number 14447 or visit the Krishi Rakshak portal at https://pmfby.gov.in/krph/ to get more information on PMFBY or lodge any issues/complaints.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "How can I get help on PMFBY?",
-        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "response": "You can contact the toll-free Krishi Rakshak helpline number 14447 or visit the Krishi Rakshak portal at https://pmfby.gov.in/krph/ to get more information on PMFBY or lodge any issues/complaints.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Where can I lodge grievances on crop insurance?",
-        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "response": "You can contact the toll-free Krishi Rakshak helpline number 14447 or visit the Krishi Rakshak portal at https://pmfby.gov.in/krph/ to get more information on PMFBY or lodge any issues/complaints.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Where can I lodge issues on crop insurance?",
-        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "response": "You can contact the toll-free Krishi Rakshak helpline number 14447 or visit the Krishi Rakshak portal at https://pmfby.gov.in/krph/ to get more information on PMFBY or lodge any issues/complaints.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Where can I lodge grievances on PMFBY?",
-        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "response": "You can contact the toll-free Krishi Rakshak helpline number 14447 or visit the Krishi Rakshak portal at https://pmfby.gov.in/krph/ to get more information on PMFBY or lodge any issues/complaints.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Where can I lodge issues on PMFBY?",
-        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "response": "You can contact the toll-free Krishi Rakshak helpline number 14447 or visit the Krishi Rakshak portal at https://pmfby.gov.in/krph/ to get more information on PMFBY or lodge any issues/complaints.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
@@ -1243,13 +1249,13 @@
     },
     {
         "question": "What are the new changes introduced in estimation of crop losses or claim computation for timely insurance claim payment?",
-        "response": "To ensure that farmers receive timely claim payments, the government has introduced various technological solutions like YES-TECH and WINDS initiatives, DIGI-Claim module  and the mandatory use of Crop Cutting Experiments (CCE) Agri App for real-time capturing of CCEs. These initiatives aim to streamline the estimation of crop losses and claim computation processes.",
+        "response": "To ensure that farmers receive timely claim payments, the government has introduced various technological solutions like YES-TECH and WINDS initiatives, DIGI-Claim module and the mandatory use of Crop Cutting Experiments (CCE) Agri App for real-time capturing of CCEs. These initiatives aim to streamline the estimation of crop losses and claim computation processes.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the new changes introduced in estimation of crop losses or claim computation for timely crop insurance claim payment?",
-        "response": "To ensure that farmers receive timely claim payments, the government has introduced various technological solutions like YES-TECH and WINDS initiatives, DIGI-Claim module  and the mandatory use of Crop Cutting Experiments (CCE) Agri App for real-time capturing of CCEs. These initiatives aim to streamline the estimation of crop losses and claim computation processes.",
+        "response": "To ensure that farmers receive timely claim payments, the government has introduced various technological solutions like YES-TECH and WINDS initiatives, DIGI-Claim module and the mandatory use of Crop Cutting Experiments (CCE) Agri App for real-time capturing of CCEs. These initiatives aim to streamline the estimation of crop losses and claim computation processes.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
@@ -1333,37 +1339,79 @@
     },
     {
         "question": "What is krishi rakshak helpline?",
-        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "response": "You can contact the toll-free Krishi Rakshak helpline number 14447 or visit the Krishi Rakshak portal at https://pmfby.gov.in/krph/ to get more information on PMFBY or lodge any issues/complaints.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Is there any helpline for Crop insurance?",
-        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "response": "You can contact the toll-free Krishi Rakshak helpline number 14447 or visit the Krishi Rakshak portal at https://pmfby.gov.in/krph/ to get more information on PMFBY or lodge any issues/complaints.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Can I get help?",
-        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "response": "You can contact the toll-free Krishi Rakshak helpline number 14447 or visit the Krishi Rakshak portal at https://pmfby.gov.in/krph/ to get more information on PMFBY or lodge any issues/complaints.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the helpline?",
-        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "response": "You can contact the toll-free Krishi Rakshak helpline number 14447 or visit the Krishi Rakshak portal at https://pmfby.gov.in/krph/ to get more information on PMFBY or lodge any issues/complaints.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "How can i get help on PMFBY?",
-        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "response": "You can contact the toll-free Krishi Rakshak helpline number 14447 or visit the Krishi Rakshak portal at https://pmfby.gov.in/krph/ to get more information on PMFBY or lodge any issues/complaints.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Where can i lodge grievances/issues on crop insurance/PMFBY?",
-        "response": "You can contact the toll-free Krishi Rakshak helpline no 14447 to get more information on PMFBY or lodge any issues/complaints.",
+        "response": "You can contact the toll-free Krishi Rakshak helpline number 14447 or visit the Krishi Rakshak portal at https://pmfby.gov.in/krph/ to get more information on PMFBY or lodge any issues/complaints.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "What is the period for claim settlement?",
+        "response": "Insurance companies are expected to settle the claims within 21 days of receiving final actual yield data from the State Government, provided the state share of subsidy is released. State Governments are expected to provide final actual yield data within one month of harvest of the crop.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "How many days will it take to settle my insurance claim?",
+        "response": "Insurance companies are expected to settle the claims within 21 days of receiving final actual yield data from the State Government, provided the state share of subsidy is released. State Governments are expected to provide final actual yield data within one month of harvest of the crop.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "In how much time will i receive my PMFBY claim?",
+        "response": "Insurance companies are expected to settle the claims within 21 days of receiving final actual yield data from the State Government, provided the state share of subsidy is released. State Governments are expected to provide final actual yield data within one month of harvest of the crop.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "How much time will it take to settle my insurance claim?",
+        "response": "Insurance companies are expected to settle the claims within 21 days of receiving final actual yield data from the State Government, provided the state share of subsidy is released. State Governments are expected to provide final actual yield data within one month of harvest of the crop.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "When will i get my claim under PMFBY?",
+        "response": "Insurance companies are expected to settle the claims within 21 days of receiving final actual yield data from the State Government, provided the state share of subsidy is released. State Governments are expected to provide final actual yield data within one month of harvest of the crop.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "How long does one get a claim in Pradhan Mantri Fasal Bima Yojana?",
+        "response": "Insurance companies are expected to settle the claims within 21 days of receiving final actual yield data from the State Government, provided the state share of subsidy is released. State Governments are expected to provide final actual yield data within one month of harvest of the crop.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "In how much time will i get claim settled?",
+        "response": "Insurance companies are expected to settle the claims within 21 days of receiving final actual yield data from the State Government, provided the state share of subsidy is released. State Governments are expected to provide final actual yield data within one month of harvest of the crop.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     }
