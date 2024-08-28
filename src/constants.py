@@ -83,13 +83,13 @@ CHATBOT_STREAMING_SLEEP_TIME = 0.01
 ROUTER_VERBOSE = True
 ROUTER_MEMORY_LIMIT = 3
 
-VALID_SCHEME_NAMES = [
+VALID_SCHEME_INPUTS = [
     "General",
     "PM Kisan",
     "Kisan Credit Card",
     "PM Fasal Bima Yojana",
 ]
-SCHEME_NAME_DETECTION = True
+VALID_SCHEME_NAMES = VALID_SCHEME_INPUTS[1:]
 SCHEME_NAME_OPTIONS = {
     "General": [],
     "PM Kisan": [
@@ -102,8 +102,10 @@ SCHEME_NAME_OPTIONS = {
     "Kisan Credit Card": ["KCC", "Credit Scheme", "Credit Card"],
     "PM Fasal Bima Yojana": ["FBY", "Fasal Bima", "Bima scheme", "Bima Yojana"],
 }
+
 DEFAULT_RESPONSE = "Sorry, I was not able to understand your query. Please provide me with more details about it.\nI have information on the PM Kisan, Kisan Credit Card and PM Fasal Bima Yojana schemes. You can also click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below."
 WRONG_SCHEME_RESPONSE = "Sorry, it seems like you are asking a question on a different scheme ({found_scheme_name}) than what you have selected ({scheme_name}). Please select the correct scheme from the options above."
+MULTIPLE_SCHEME_RESPONSE = "Sorry, it seems like you are asking a question on multiple schemes ({found_scheme_name}). Please ask a question for each scheme separately."
 
 ######## PM Kisan application level flags #########
 # Greeting message on farmer login and launch of the chatbot

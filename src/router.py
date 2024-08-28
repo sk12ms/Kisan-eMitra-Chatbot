@@ -3,6 +3,7 @@ import os
 import warnings
 from datetime import datetime
 from functools import partial
+from itertools import chain, combinations
 
 from llama_index.core.agent import ReActAgent
 from llama_index.core.tools import FunctionTool
@@ -17,21 +18,52 @@ from src.utils import timing
 warnings.filterwarnings("ignore")
 
 pm_kisan_obj = PM_KISAN()
-docs = pm_kisan_obj.vector_utils_obj.load_documents(
-    doc_filepath=constants_utils.VALID_RESPONSES_DATA_PATH, filter_on_scheme=False
-)
-docs.extend(
-    pm_kisan_obj.vector_utils_obj.load_documents(
-        doc_filepath=constants_utils.CONVERSATIONAL_RESPONSES_DATA_PATH,
-        filter_on_scheme=False,
+
+
+def responses_list():
+    docs = pm_kisan_obj.vector_utils_obj.load_documents(
+        doc_filepath=constants_utils.VALID_RESPONSES_DATA_PATH, filter_on_scheme=False
     )
-)
-all_responses = set([doc.metadata["response"] for doc in docs])
+    docs.extend(
+        pm_kisan_obj.vector_utils_obj.load_documents(
+            doc_filepath=constants_utils.CONVERSATIONAL_RESPONSES_DATA_PATH,
+            filter_on_scheme=False,
+        )
+    )
+    all_responses = set([doc.metadata["response"] for doc in docs])
+
+    schemes = constants_utils.VALID_SCHEME_NAMES
+    # Wrong Scheme Selection
+    for scheme_one in schemes:
+        for scheme_two in schemes:
+            if scheme_one != scheme_two:
+                all_responses.add(
+                    constants_utils.WRONG_SCHEME_RESPONSE.format(
+                        found_scheme_name=scheme_one, scheme_name=scheme_two
+                    )
+                )
+
+    # Multiple Scheme Query
+    powerset = list(
+        chain.from_iterable(
+            combinations(schemes, r) for r in range(1, len(schemes) + 1)
+        )
+    )
+    for options in powerset:
+        all_responses.add(
+            constants_utils.MULTIPLE_SCHEME_RESPONSE.format(
+                found_scheme_name=", ".join(options),
+            )
+        )
+    return all_responses
+
+
+all_responses = responses_list()
 
 
 def answer(query, scheme_name="PM Kisan"):
     """
-    Good for answering any query around government schemes, insurance, credit cards, etc. Scheme name should be in the query. Do not use unless you have a question on the scheme and ensure you frame it like a question. Return the output as it is.
+    Good for answering any query around government schemes, insurance, credit cards, etc. Scheme name(s) should be in the query. Do not use unless you have a question on schemes and ensure you frame it like a question. Return the output as it is.
     """
     if scheme_name == "General":
         scheme_name = "All Schemes"
@@ -74,9 +106,9 @@ def invalid(query):
 
 class Router:
     def __init__(self):
-        self.llm = Ollama(model="llama3.1", request_timeout=60)
+        self.llm = Ollama(model="ajindal/llama3.1-storm:8b", request_timeout=60)
         self.tools = {}
-        for scheme_name in constants_utils.VALID_SCHEME_NAMES:
+        for scheme_name in constants_utils.VALID_SCHEME_INPUTS:
             scheme_name_fn = partial(answer, scheme_name=scheme_name)
             scheme_name_fn.__name__ = "answer"
             self.tools[scheme_name] = [
@@ -132,6 +164,7 @@ class Router:
             else:
                 response, query_intent = response.response, "convo_progress"
             if response not in all_responses:
+                logger.info("Valid response not found, default response is being sent.")
                 response, query_intent = constants_utils.DEFAULT_RESPONSE, "Invalid"
         except Exception as e:
             logger.info(f"Encountered error {e}")

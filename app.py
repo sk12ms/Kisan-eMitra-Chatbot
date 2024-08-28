@@ -247,9 +247,9 @@ def build_demo():
             )
 
             scheme = gr.Dropdown(
-                constants_utils.VALID_SCHEME_NAMES,
+                constants_utils.VALID_SCHEME_INPUTS,
                 label="Select scheme name",
-                value=constants_utils.VALID_SCHEME_NAMES[0],
+                value=constants_utils.VALID_SCHEME_INPUTS[0],
                 interactive=True,
             )
 

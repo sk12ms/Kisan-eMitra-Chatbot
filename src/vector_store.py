@@ -153,7 +153,8 @@ class VECTOR_STORE_UTILS:
                 filtered_documents = [
                     doc
                     for doc in loader.load()
-                    if doc.metadata["scheme_name"] in constants_utils.VALID_SCHEME_NAMES
+                    if doc.metadata["scheme_name"]
+                    in constants_utils.VALID_SCHEME_INPUTS
                 ]
                 documents.extend(filtered_documents)
             else:
@@ -191,43 +192,68 @@ class VECTOR_STORE_UTILS:
         scheme_name,
         similarity_top_k=constants_utils.SIMILARITY_TOP_K,
     ):
-        if scheme_name in constants_utils.VALID_SCHEME_NAMES:
-            if constants_utils.SCHEME_NAME_DETECTION:
-                found_scheme_name = self.detect_scheme_name(query, scheme_name)
-                if found_scheme_name != scheme_name:
-                    response = constants_utils.WRONG_SCHEME_RESPONSE.format(
-                        found_scheme_name=found_scheme_name, scheme_name=scheme_name
-                    )
-                    response_document = Document(
-                        page_content="",
-                        metadata={"response": response, "query_intent": "Invalid"},
-                    )
-                    return [response_document, 100]
-
-            # If scheme name detection is off or scheme name is correct
+        found_scheme_name = self.detect_scheme_name(query)
+        logger.info(
+            f"Running similarity search on '{query}' with scheme name {scheme_name} and detected scheme name {found_scheme_name}"
+        )
+        if found_scheme_name == []:
             similar_queries = self.index.similarity_search_with_relevance_scores(
                 query, k=similarity_top_k
             )
-            filtered_similar_queries = [
-                similar_query
-                for similar_query in similar_queries
-                if similar_query[0].metadata["scheme_name"] == scheme_name
-            ]
-            if not filtered_similar_queries:
-                filtered_similar_queries = [[None, 0]]
-            return filtered_similar_queries[0]
+            similar_queries = self.filter_queries(
+                similar_queries, scheme_name
+            )  # Handles wrong scheme name situation
+            return similar_queries[0]
         else:
-            return self.index.similarity_search_with_relevance_scores(query, k=1)[0]
+            if len(found_scheme_name) != 1 or (
+                scheme_name in constants_utils.VALID_SCHEME_NAMES
+                and scheme_name not in found_scheme_name
+            ):
+                if len(found_scheme_name) == 1:
+                    response = constants_utils.WRONG_SCHEME_RESPONSE.format(
+                        found_scheme_name=found_scheme_name[0], scheme_name=scheme_name
+                    )
+                else:
+                    response = constants_utils.MULTIPLE_SCHEME_RESPONSE.format(
+                        found_scheme_name=", ".join(found_scheme_name),
+                    )
+                response_document = Document(
+                    page_content="",
+                    metadata={"response": response, "query_intent": "Invalid"},
+                )
+                return [response_document, 100]
+            else:
+                similar_queries = self.index.similarity_search_with_relevance_scores(
+                    query, k=similarity_top_k
+                )
+                similar_queries = self.filter_queries(
+                    similar_queries, found_scheme_name[0]
+                )
+                return similar_queries[0]
 
-    def detect_scheme_name(self, query, scheme_name):
-        found_scheme_name = scheme_name
+    def detect_scheme_name(self, query):
+        found_scheme_name = []
         for scheme_name_choice in constants_utils.VALID_SCHEME_NAMES:
             for option in constants_utils.SCHEME_NAME_OPTIONS[scheme_name_choice]:
                 processed_query = "".join([i.lower() for i in query if i.isalpha()])
                 processed_option = "".join([i.lower() for i in option if i.isalpha()])
                 if processed_option in processed_query:
-                    found_scheme_name = scheme_name_choice
+                    found_scheme_name.append(scheme_name_choice)
+        found_scheme_name = list(set(found_scheme_name))
+        found_scheme_name.sort()
         return found_scheme_name
 
     def query_conversation(self, query):
         return self.convo_index.similarity_search_with_relevance_scores(query, k=1)[0]
+
+    def filter_queries(self, queries, scheme_name):
+        filtered_queries = queries
+        if scheme_name in constants_utils.VALID_SCHEME_NAMES:
+            filtered_queries = [
+                query
+                for query in queries
+                if query[0].metadata["scheme_name"] == scheme_name
+            ]
+        if filtered_queries == []:
+            filtered_queries = [[None, 0]]
+        return filtered_queries
