@@ -158,7 +158,10 @@ class Router:
                 constants_utils.LOGGING_DATA_PATH, f"get_bot_response_{today}.json"
             )
             agent = self.get_agent(session_id, scheme_name)
-            response = agent.chat(query)
+            agent_query = query
+            if scheme_name in constants_utils.VALID_SCHEME_NAMES:
+                agent_query = f"For {scheme_name}, {query}?"
+            response = agent.chat(agent_query)
             if "\nIntent: " in response.response:
                 response, query_intent = response.response.split("\nIntent: ")
             else:

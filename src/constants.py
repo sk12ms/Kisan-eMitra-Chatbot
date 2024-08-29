@@ -282,9 +282,6 @@ FAQs = [
     ["What is the definition of 'family' under the scheme?"],
     ["Can farmers re-join the PM Kisan scheme after surrendering their benefits?"],
     [
-        "What is the cut-off date for 'minor' children becoming 'major' under the scheme?"
-    ],
-    [
         "If a farmer registered under the scheme does not receive any installment in any 4 monthly period for any reason, whether he / she will be able to receive the same later on?"
     ],
     ["Can farmers connect with PM Kisan through social media?"],
