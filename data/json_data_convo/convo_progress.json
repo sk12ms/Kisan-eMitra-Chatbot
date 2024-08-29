@@ -120,12 +120,6 @@
         "scheme_name": "General"
     },
     {
-        "question": "I contacted the PM Kisan officer, but I did not receive a satisfactory reply",
-        "response": "I apologize on the officer's behalf. You can ask me your query with more details. \nAlternatively, you can click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below.",
-        "query_intent": "convo_progress",
-        "scheme_name": "General"
-    },
-    {
         "question": "How can I help you?",
         "response": "You can help me by providing more details about your query so that I can understand it better and provide you the quick solution.",
         "query_intent": "convo_progress",
