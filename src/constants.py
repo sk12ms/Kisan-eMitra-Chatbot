@@ -94,13 +94,13 @@ SCHEME_NAME_OPTIONS = {
     "General": [],
     "PM Kisan": [
         "PM Kisan",
-        "Kisan Samman Nidhi",
+        "Samman Nidhi",
         "PM Kishaan",
         "PM Kisaan",
         "PM Kishan",
     ],
-    "Kisan Credit Card": ["KCC", "Credit Scheme", "Credit Card"],
-    "PM Fasal Bima Yojana": ["FBY", "Fasal Bima", "Bima scheme", "Bima Yojana"],
+    "Kisan Credit Card": ["KCC", "Credit Scheme", "Credit Card", "Loan"],
+    "PM Fasal Bima Yojana": ["FBY", "Bima", "Insurance"],
 }
 
 DEFAULT_RESPONSE = "Sorry, I was not able to understand your query. Please provide me with more details about it.\nI have information on the PM Kisan, Kisan Credit Card and PM Fasal Bima Yojana schemes. You can also click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below."

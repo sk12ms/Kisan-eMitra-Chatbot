@@ -16,3 +16,5 @@ vector_store_convo/
 data/api_logs
 ingestor/*.csv
 ingestor/logs.txt
+wildcard_amnex_co_in.*
+.env_bkp

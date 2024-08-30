@@ -52,7 +52,7 @@ def responses_list():
     for options in powerset:
         all_responses.add(
             constants_utils.MULTIPLE_SCHEME_RESPONSE.format(
-                found_scheme_name=", ".join(options),
+                found_scheme_name=", ".join(sorted(options)),
             )
         )
     return all_responses
@@ -158,10 +158,7 @@ class Router:
                 constants_utils.LOGGING_DATA_PATH, f"get_bot_response_{today}.json"
             )
             agent = self.get_agent(session_id, scheme_name)
-            agent_query = query
-            if scheme_name in constants_utils.VALID_SCHEME_NAMES:
-                agent_query = f"For {scheme_name}, {query}?"
-            response = agent.chat(agent_query)
+            response = agent.chat(query)
             if "\nIntent: " in response.response:
                 response, query_intent = response.response.split("\nIntent: ")
             else:
