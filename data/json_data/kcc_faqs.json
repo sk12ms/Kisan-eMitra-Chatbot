@@ -138,6 +138,12 @@
         "scheme_name": "Kisan Credit Card"
     },
     {
+        "question": "For farmers involved in poultry farming, what are the eligibility criteria for availing KCC loan?",
+        "response": "To avail a Kisan Credit Card (KCC) loan, farmers involved in crop production, allied activities like animal husbandry, and non-farm activities such as fishing must meet certain criteria. These include:\n\nCrop Farmers: Must own or lease agricultural land for crop cultivation.\nAnimal Husbandry: Poultry and dairy farmers must own, rent, or lease sheds for their livestock.\nFishermen: Fishers and fish farmers must own or lease fisheries-related assets. Those in marine fisheries need to possess registered boats or fishing crafts with the necessary permits.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
         "question": "What are the key features of KCC scheme?",
         "response": "The Kisan Credit Card (KCC) scheme offers several key features to support farmers, including:\n1. No Need for Property as Security: You can take a loan up to Rs. 1.60 lakhs without giving any property as security.\n2. Low-Interest Rate: You can get a short-term loan for farming up to Rs. 3.00 lakhs at a low-interest rate of 7% per year.\n3. Extra Benefit for Timely Repayment: If you repay the loan on time, you get an extra 3% discount on interest, making the final interest rate just 4%.\n4. Government Help: The government gives a subsidy of up to 1.5% to banks to make these loans available under the KCC scheme.\n5. Easy Process: You don’t need to fill out new paperwork every season. The KCC is valid for 5 years, with yearly renewal.\n6. Flexible Loan Limit: A single credit limit is set for all your crops and financial needs for the first year, with a 10% increase each year automatically.\n7. One Loan for Everything: You can use one loan for all your farming activities, including related work and non-farm activities.",
         "query_intent": "KCC FAQ",
@@ -313,6 +319,18 @@
     },
     {
         "question": "What is the repayment period allowed under Kisan Credit Card (KCC)?",
+        "response": "The repayment period for loans under this scheme is usually determined by banks based on factors such as the anticipated harvesting and marketing period for the crops or the type of investment being made. For activities like fisheries and animal husbandry, the loan may be structured as a revolving cash credit limit. The repayment schedule is typically aligned with the cash flow and income generation pattern of the borrower's activity. To avail the Prompt Repayment Incentive (PRI) the Farmers who repay their loans promptly receive an additional 3% interest subvention, making the effective interest rate just 4% with in 12 months of issue of the loan.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "What is the interest subvention under Kisan Credit Card?",
+        "response": "The repayment period for loans under this scheme is usually determined by banks based on factors such as the anticipated harvesting and marketing period for the crops or the type of investment being made. For activities like fisheries and animal husbandry, the loan may be structured as a revolving cash credit limit. The repayment schedule is typically aligned with the cash flow and income generation pattern of the borrower's activity. To avail the Prompt Repayment Incentive (PRI) the Farmers who repay their loans promptly receive an additional 3% interest subvention, making the effective interest rate just 4% with in 12 months of issue of the loan.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "What is the interest subvention under KCC?",
         "response": "The repayment period for loans under this scheme is usually determined by banks based on factors such as the anticipated harvesting and marketing period for the crops or the type of investment being made. For activities like fisheries and animal husbandry, the loan may be structured as a revolving cash credit limit. The repayment schedule is typically aligned with the cash flow and income generation pattern of the borrower's activity. To avail the Prompt Repayment Incentive (PRI) the Farmers who repay their loans promptly receive an additional 3% interest subvention, making the effective interest rate just 4% with in 12 months of issue of the loan.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"

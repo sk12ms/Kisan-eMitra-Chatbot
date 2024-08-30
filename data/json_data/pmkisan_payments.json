@@ -1200,7 +1200,7 @@
         "scheme_name": "PM Kisan"
     },
     {
-        "question": "I haven't received the money this month, which is making it difficult for me to pay for the crop insurance.",
+        "question": "I haven't received the money this month",
         "response": "You can check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. \nIf you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
         "query_intent": "Installment Not Received",
         "scheme_name": "PM Kisan"
