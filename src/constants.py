@@ -112,7 +112,7 @@ MULTIPLE_SCHEME_RESPONSE = "Sorry, it seems like you are asking a question on mu
 ######## PM Kisan application level flags #########
 # Greeting message on farmer login and launch of the chatbot
 GREETING_MESSAGE = """
-Dear <<Beneficiary Name>>, Welcome to the PM Kisan Grievance resolution system!
+Dear Beneficiary Name, Welcome to the PM Kisan Grievance resolution system!
 
 Pradhan Mantri Kisan Samman Nidhi (PM Kisan) is a scheme launched by the Government of India in the year 2019 to provide eligible farmers with Rs. 6000 as benefit by the central Government of India. The payment is done on quarterly basis with Rs. 2000 being deposited as direct benefit deposit mode to farmers bank account.
 

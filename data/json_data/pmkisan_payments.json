@@ -85,7 +85,7 @@
     },
     {
         "question": "Payment failure",
-        "response": "In the PM-KISAN scheme the benefits are transferred in Aadhaar seeded bank accounts. It seems that your transaction failed as you do not have a Aadhaar seeded bank account. Please visit your nearest bank branch to seed your account with your Aadhaar.",
+        "response": "In the PM-KISAN scheme the benefits are transferred in Aadhaar seeded bank accounts. It seems that your transaction has been failed as you do not have a DBT enabled Aadhaar seeded bank account and also enabled DBT. Please visit your nearest bank branch to seed your account with your Aadhaar.",
         "query_intent": "Installment Not Received",
         "scheme_name": "PM Kisan"
     },
@@ -175,19 +175,19 @@
     },
     {
         "question": "My transaction failed while receiving the money. When will it be retried?",
-        "response": "In the PM-KISAN scheme the benefits are transferred in Aadhaar seeded bank accounts. It seems that your transaction failed as you do not have a Aadhaar seeded bank account. Please visit your nearest bank branch to seed your account with your Aadhaar.",
+        "response": "In the PM-KISAN scheme the benefits are transferred in Aadhaar seeded bank accounts. It seems that your transaction has been failed as you do not have a DBT enabled Aadhaar seeded bank account and also enabled DBT. Please visit your nearest bank branch to seed your account with your Aadhaar.",
         "query_intent": "Installment Not Received",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "My transaction failed while trying to receive the installment. When will it be retried?",
-        "response": "In the PM-KISAN scheme the benefits are transferred in Aadhaar seeded bank accounts. It seems that your transaction failed as you do not have a Aadhaar seeded bank account. Please visit your nearest bank branch to seed your account with your Aadhaar.",
+        "response": "In the PM-KISAN scheme the benefits are transferred in Aadhaar seeded bank accounts. It seems that your transaction has been failed as you do not have a DBT enabled Aadhaar seeded bank account and also enabled DBT. Please visit your nearest bank branch to seed your account with your Aadhaar.",
         "query_intent": "Installment Not Received",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "My transaction failed while receiving the installment. When will it be retried?",
-        "response": "In the PM-KISAN scheme the benefits are transferred in Aadhaar seeded bank accounts. It seems that your transaction failed as you do not have a Aadhaar seeded bank account. Please visit your nearest bank branch to seed your account with your Aadhaar.",
+        "response": "In the PM-KISAN scheme the benefits are transferred in Aadhaar seeded bank accounts. It seems that your transaction has been failed as you do not have a DBT enabled Aadhaar seeded bank account and also enabled DBT. Please visit your nearest bank branch to seed your account with your Aadhaar.",
         "query_intent": "Installment Not Received",
         "scheme_name": "PM Kisan"
     },
@@ -217,7 +217,7 @@
     },
     {
         "question": "My transaction failed while trying to receive the installment. When will it be processed again?",
-        "response": "In the PM-KISAN scheme the benefits are transferred in Aadhaar seeded bank accounts. It seems that your transaction failed as you do not have a Aadhaar seeded bank account. Please visit your nearest bank branch to seed your account with your Aadhaar.",
+        "response": "In the PM-KISAN scheme the benefits are transferred in Aadhaar seeded bank accounts. It seems that your transaction has been failed as you do not have a DBT enabled Aadhaar seeded bank account and also enabled DBT. Please visit your nearest bank branch to seed your account with your Aadhaar.",
         "query_intent": "Installment Not Received",
         "scheme_name": "PM Kisan"
     },
