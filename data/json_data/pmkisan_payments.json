@@ -85,7 +85,7 @@
     },
     {
         "question": "Payment failure",
-        "response": "Your transaction has failed due to <<reason>>. \nPlease contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response": "In the PM-KISAN scheme the benefits are transferred in Aadhaar seeded bank accounts. It seems that your transaction failed as you do not have a Aadhaar seeded bank account. Please visit your nearest bank branch to seed your account with your Aadhaar.",
         "query_intent": "Installment Not Received",
         "scheme_name": "PM Kisan"
     },
@@ -175,19 +175,19 @@
     },
     {
         "question": "My transaction failed while receiving the money. When will it be retried?",
-        "response": "Regret to know that your transaction has failed. We will retry your payment in a few days. If you still don't receive the payment, kindly check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. \nIf you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response": "In the PM-KISAN scheme the benefits are transferred in Aadhaar seeded bank accounts. It seems that your transaction failed as you do not have a Aadhaar seeded bank account. Please visit your nearest bank branch to seed your account with your Aadhaar.",
         "query_intent": "Installment Not Received",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "My transaction failed while trying to receive the installment. When will it be retried?",
-        "response": "Regret to know that your transaction has failed. We will retry your payment in a few days. If you still don't receive the payment, kindly check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. \nIf you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response": "In the PM-KISAN scheme the benefits are transferred in Aadhaar seeded bank accounts. It seems that your transaction failed as you do not have a Aadhaar seeded bank account. Please visit your nearest bank branch to seed your account with your Aadhaar.",
         "query_intent": "Installment Not Received",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "My transaction failed while receiving the installment. When will it be retried?",
-        "response": "Regret to know that your transaction has failed. We will retry your payment in a few days. If you still don't receive the payment, kindly check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. \nIf you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response": "In the PM-KISAN scheme the benefits are transferred in Aadhaar seeded bank accounts. It seems that your transaction failed as you do not have a Aadhaar seeded bank account. Please visit your nearest bank branch to seed your account with your Aadhaar.",
         "query_intent": "Installment Not Received",
         "scheme_name": "PM Kisan"
     },
@@ -217,7 +217,7 @@
     },
     {
         "question": "My transaction failed while trying to receive the installment. When will it be processed again?",
-        "response": "Regret to know that your transaction has failed. We will retry your payment in a few days. If you still don't receive the payment, kindly check your status using `Know Your Status (KYS)` module at https://pmkisan.gov.in/BeneficiaryStatus_New.aspx. \nIf you are not satisfied with the status, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "response": "In the PM-KISAN scheme the benefits are transferred in Aadhaar seeded bank accounts. It seems that your transaction failed as you do not have a Aadhaar seeded bank account. Please visit your nearest bank branch to seed your account with your Aadhaar.",
         "query_intent": "Installment Not Received",
         "scheme_name": "PM Kisan"
     },

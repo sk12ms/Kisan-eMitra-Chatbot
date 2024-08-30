@@ -103,7 +103,7 @@ SCHEME_NAME_OPTIONS = {
     "PM Fasal Bima Yojana": ["FBY", "Bima", "Insurance"],
 }
 
-DEFAULT_RESPONSE = "Sorry, I was not able to understand your query. Please provide me with more details about it.\nI have information on the PM Kisan, Kisan Credit Card and PM Fasal Bima Yojana schemes. You can also click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below."
+DEFAULT_RESPONSE = "Sorry, I was not able to understand your query. Please provide me with more details about it and tell me about the scheme you want to ask information for.\nI have knowledge on the PM Kisan, Kisan Credit Card and PM Fasal Bima Yojana schemes. You can also click on the most frequently asked queries or scheme information, guidelines & commonly asked questions shown below."
 WRONG_SCHEME_RESPONSE = "Sorry, it seems like you are asking a question on a different scheme ({found_scheme_name}) than what you have selected ({scheme_name}). Please select the correct scheme from the options above."
 MULTIPLE_SCHEME_RESPONSE = "Sorry, it seems like you are asking a question on multiple schemes ({found_scheme_name}). Please ask a question for each scheme separately."
 
