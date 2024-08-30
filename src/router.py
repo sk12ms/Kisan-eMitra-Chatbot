@@ -73,7 +73,7 @@ def answer(query, scheme_name="PM Kisan"):
     if not query or len(query.strip()) == 0:
         logger.warning("Empty query!")
         response, query_intent = (
-            constants_utils.ERROR_CODES["EMPTY_QUERY_ERROR"][1],
+            "Empty query. Please try again!",
             "Invalid",
         )
     else:
@@ -188,7 +188,9 @@ class Router:
         return agent
 
     @timing
-    def get_bot_response(self, query, user_id, session_id, scheme_name, language):
+    def get_bot_response(
+        self, query, user_id, session_id, scheme_name, language="English"
+    ):
         """
         Processes a user message with the router
 
@@ -237,12 +239,6 @@ class Router:
         with open(api_log_filename, "a") as outfile:
             json.dump(query_intent_response_json, outfile)
             outfile.write("\n")
-
-        # Translate English response to the Indic language
-        if language != "English":
-            query_intent_response_json["response"] = self.get_indic_google_translate(
-                text=response, source_language="English", target_language=language
-            )
 
         logger.info(f"Response: {query_intent_response_json['response']}")
         return query_intent_response_json

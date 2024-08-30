@@ -8,7 +8,7 @@ from pathlib import Path
 import pandas as pd
 from langchain.docstore.document import Document
 from langchain_community.document_loaders import DataFrameLoader
-from langchain_community.embeddings import HuggingFaceEmbeddings, OpenAIEmbeddings
+from langchain_community.embeddings import HuggingFaceEmbeddings
 from langchain_community.vectorstores import FAISS
 
 sys.path.append(str(Path(__file__).resolve().parent.parent))
@@ -17,9 +17,6 @@ import src.constants as constants_utils  # noqa: E402
 from src.logger_utils import logger  # noqa: E402
 
 logger = logger.getLogger(__name__)
-
-
-openai_api_key = constants_utils.OPENAI_API_KEY
 
 warnings.filterwarnings("ignore")
 
@@ -33,20 +30,9 @@ class VECTOR_STORE_UTILS:
 
         self.index = None
         self.convo_index = None
-        self.embeddings = None
-
-        # Load Embeddings for RAG-QA task
-        self.load_embeddings(model_name=constants_utils.EMBEDDING_MODEL)
-
-    def load_embeddings(self, model_name):
-        if model_name == "openai":
-            # Initialize embeddings (we can also use other embeddings)
-            self.embeddings = OpenAIEmbeddings(openai_api_key=openai_api_key)
-        # Open-source model
-        else:
-            # Using the top open-source Embedding model from the HF leaderboard (https://huggingface.co/spaces/mteb/leaderboard)
-            # NOTE: We've also tried a few other embedding models: all-MiniLM-L6-v2, all-mpnet-base-v2. But e5-large-v2 found to be perform better.
-            self.embeddings = HuggingFaceEmbeddings(model_name=model_name)
+        self.embeddings = HuggingFaceEmbeddings(
+            model_name=constants_utils.EMBEDDING_MODEL
+        )
 
     def load_create_index(self):
         logger.info("Loading/Creating index")
@@ -127,6 +113,7 @@ class VECTOR_STORE_UTILS:
         self,
         doc_filepath=constants_utils.VALID_RESPONSES_DATA_PATH,
         filter_on_scheme=True,
+        verbose=False,
     ):
         """
         Load data in Document format from either doc_filepath.
@@ -134,11 +121,13 @@ class VECTOR_STORE_UTILS:
         Args:
             doc_filepath: can be a directory or a filepath
         """
-        logger.info("Loading data into LangChain Documents format")
+        if verbose:
+            logger.info("Loading data into LangChain Documents format")
         documents = []
         file_list = glob.glob(os.path.join(doc_filepath, "*.json"))
         for file in file_list:
-            logger.info(f"Loading data from {file}")
+            if verbose:
+                logger.info(f"Loading data from {file}")
             # Load JSON into pandas df
             df = pd.read_json(
                 file
