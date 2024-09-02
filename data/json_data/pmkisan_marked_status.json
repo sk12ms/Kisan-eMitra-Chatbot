@@ -217,163 +217,163 @@
     },
     {
         "question": "Marked as dead",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "Marked as expired",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "I've been marked as dead",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "I've been marked as expired",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "I've been marked as dead. What to do?",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "I've been marked as expired. What to do?",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "I've been marked as dead. What should I do?",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "I've been marked as expired. What should I do?",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "Why I have been marked as dead?",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "Why I have been marked as expired?",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "PM Kisan website shows marked as dead",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "PM Kisan website shows marked as expired",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "PM Kisan website shows marked as dead. What to do?",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "PM Kisan website shows marked as expired. What to do?",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "PM Kisan portal shows marked as dead",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "PM Kisan portal shows marked as expired",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "PM Kisan portal shows marked as dead. What to do?",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "PM Kisan portal shows marked as expired. What to do?",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "Marked as deceased",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "I've been marked as deceased",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "I've been marked as deceased. What to do?",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "I've been marked as deceased. What should I do?",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "Why I have been marked as deceased?",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "PM Kisan website shows marked as deceased",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "PM Kisan website shows marked as deceased. What to do?",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "PM Kisan portal shows marked as deceased",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "PM Kisan portal shows marked as deceased. What to do?",
-        "response": "You have been marked as Dead by the State Officials. If this information is incorrect, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once states is revoked, you may start receiving the benefits of the scheme provided your all mandatory criteria are completed.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     }

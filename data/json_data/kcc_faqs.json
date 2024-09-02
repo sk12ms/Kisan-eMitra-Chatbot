@@ -84,6 +84,12 @@
         "scheme_name": "Kisan Credit Card"
     },
     {
+        "question": "What is the eligibility criteria for KCC?",
+        "response": "All cultivators and person(s) involved in the Agriculture and Allied Activities such as Animal Husbandry, Dairy Farming, Poultry Farming, Fisheries, Aquaculture, Forestry, Apiculture, Agricultural Machinery and Inputs, Agro-Processing, Horticulture, Beekeeping, Sericulture, etc. are eligible to avail the benefits under the Kisan Credit Card (KCC) scheme.\n\nEligibility criteria for availing the Kisan Credit Card & Term loan under KCC are as follows:\n\nAny individual farmer who is an owner-cultivator.\nPeople who belong to a group and are joint borrowers. The group has to be owner-cultivators.\nSharecroppers, tenant farmers, or an oral lessee are eligible for the KCC.\nSelf-help groups (SHG) or joint liability groups (JLG) of sharecroppers, farmers, tenant farmers, etc.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
         "question": "Who are not eligible to get benefits under the KCC scheme?",
         "response": "There are no specific exclusions for Kisan Credit Card (KCC) beneficiaries. The only requirement is that the primary occupation should be agriculture and allied activites.",
         "query_intent": "KCC FAQ",
