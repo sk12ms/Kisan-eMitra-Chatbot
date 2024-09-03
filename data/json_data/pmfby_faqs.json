@@ -1338,24 +1338,6 @@
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
-        "question": "What is krishi rakshak helpline?",
-        "response": "You can contact the toll-free Krishi Rakshak helpline number 14447 or visit the Krishi Rakshak portal at https://pmfby.gov.in/krph/ to get more information on PMFBY or lodge any issues/complaints.",
-        "query_intent": "PMFBY FAQ",
-        "scheme_name": "PM Fasal Bima Yojana"
-    },
-    {
-        "question": "Is there any helpline for Crop insurance?",
-        "response": "You can contact the toll-free Krishi Rakshak helpline number 14447 or visit the Krishi Rakshak portal at https://pmfby.gov.in/krph/ to get more information on PMFBY or lodge any issues/complaints.",
-        "query_intent": "PMFBY FAQ",
-        "scheme_name": "PM Fasal Bima Yojana"
-    },
-    {
-        "question": "Can I get help for PMFBY?",
-        "response": "You can contact the toll-free Krishi Rakshak helpline number 14447 or visit the Krishi Rakshak portal at https://pmfby.gov.in/krph/ to get more information on PMFBY or lodge any issues/complaints.",
-        "query_intent": "PMFBY FAQ",
-        "scheme_name": "PM Fasal Bima Yojana"
-    },
-    {
         "question": "What is the helpline for Pradhan Mantri Fasal Bima Yojana?",
         "response": "You can contact the toll-free Krishi Rakshak helpline number 14447 or visit the Krishi Rakshak portal at https://pmfby.gov.in/krph/ to get more information on PMFBY or lodge any issues/complaints.",
         "query_intent": "PMFBY FAQ",

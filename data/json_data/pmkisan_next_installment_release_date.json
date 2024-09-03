@@ -246,6 +246,12 @@
         "scheme_name": "PM Kisan"
     },
     {
+        "question":"Kab 17th instalment milegi",
+        "response":"PM Kisan's 17th installment payment was released on 18th June 2024 by the Hon'ble PM from Varanasi, UP.",
+        "query_intent":"PM Kisan Next Installment Release Date",
+        "scheme_name": "PM Kisan"
+    },
+    {
         "question":"Kya January 17th kist aagai",
         "response":"PM Kisan's 17th installment payment was released on 18th June 2024 by the Hon'ble PM from Varanasi, UP.",
         "query_intent":"PM Kisan Next Installment Release Date",
@@ -390,6 +396,12 @@
         "scheme_name": "PM Kisan"
     },
     {
+        "question":"Pm kisan ki 17 instalment kab aayega?",
+        "response":"PM Kisan's 17th installment payment was released on 18th June 2024 by the Hon'ble PM from Varanasi, UP.",
+        "query_intent":"PM Kisan Next Installment Release Date",
+        "scheme_name": "PM Kisan"
+    },
+    {
         "question":"17th pmkissan kisth kab ayega?",
         "response":"PM Kisan's 17th installment payment was released on 18th June 2024 by the Hon'ble PM from Varanasi, UP.",
         "query_intent":"PM Kisan Next Installment Release Date",
@@ -421,6 +433,12 @@
     },
     {
         "question":"Pm kisan 17th installment date eppudu",
+        "response":"PM Kisan's 17th installment payment was released on 18th June 2024 by the Hon'ble PM from Varanasi, UP.",
+        "query_intent":"PM Kisan Next Installment Release Date",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question":"Pm kisan 17th instalment date eppudu",
         "response":"PM Kisan's 17th installment payment was released on 18th June 2024 by the Hon'ble PM from Varanasi, UP.",
         "query_intent":"PM Kisan Next Installment Release Date",
         "scheme_name": "PM Kisan"
@@ -474,13 +492,31 @@
         "scheme_name": "PM Kisan"
     },
     {
+        "question":"Pm kisan Samman Nidhi yojna 17 instalment date",
+        "response":"PM Kisan's 17th installment payment was released on 18th June 2024 by the Hon'ble PM from Varanasi, UP.",
+        "query_intent":"PM Kisan Next Installment Release Date",
+        "scheme_name": "PM Kisan"
+    },
+    {
         "question":"Pm kisan 2024 17th installment date",
         "response":"PM Kisan's 17th installment payment was released on 18th June 2024 by the Hon'ble PM from Varanasi, UP.",
         "query_intent":"PM Kisan Next Installment Release Date",
         "scheme_name": "PM Kisan"
     },
     {
+        "question":"Pm kisan 2024 17th instalment date",
+        "response":"PM Kisan's 17th installment payment was released on 18th June 2024 by the Hon'ble PM from Varanasi, UP.",
+        "query_intent":"PM Kisan Next Installment Release Date",
+        "scheme_name": "PM Kisan"
+    },
+    {
         "question":"Pm kisan yojna 17 th installment KB aaegi",
+        "response":"PM Kisan's 17th installment payment was released on 18th June 2024 by the Hon'ble PM from Varanasi, UP.",
+        "query_intent":"PM Kisan Next Installment Release Date",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question":"Pm kisan yojna 17 th instalment KB aaegi",
         "response":"PM Kisan's 17th installment payment was released on 18th June 2024 by the Hon'ble PM from Varanasi, UP.",
         "query_intent":"PM Kisan Next Installment Release Date",
         "scheme_name": "PM Kisan"
@@ -505,6 +541,12 @@
     },
     {
         "question":"When will PM Kisan get the 17th installment ?",
+        "response":"PM Kisan's 17th installment payment was released on 18th June 2024 by the Hon'ble PM from Varanasi, UP.",
+        "query_intent":"PM Kisan Next Installment Release Date",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question":"When will PM Kisan get the 17th instalment ?",
         "response":"PM Kisan's 17th installment payment was released on 18th June 2024 by the Hon'ble PM from Varanasi, UP.",
         "query_intent":"PM Kisan Next Installment Release Date",
         "scheme_name": "PM Kisan"
@@ -541,6 +583,12 @@
     },
     {
         "question":"17 th installment eligible list check chesi cheppandi",
+        "response":"PM Kisan's 17th installment payment was released on 18th June 2024 by the Hon'ble PM from Varanasi, UP.",
+        "query_intent":"PM Kisan Next Installment Release Date",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question":"17 th instalment eligible list check chesi cheppandi",
         "response":"PM Kisan's 17th installment payment was released on 18th June 2024 by the Hon'ble PM from Varanasi, UP.",
         "query_intent":"PM Kisan Next Installment Release Date",
         "scheme_name": "PM Kisan"
@@ -792,6 +840,12 @@
         "scheme_name": "PM Kisan"
     },
     {
+        "question":"Kab 18th instalment milegi",
+        "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
+        "query_intent":"PM Kisan Next Installment Release Date",
+        "scheme_name": "PM Kisan"
+    },
+    {
         "question":"Kya January 18th kist aagai",
         "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
         "query_intent":"PM Kisan Next Installment Release Date",
@@ -936,6 +990,12 @@
         "scheme_name": "PM Kisan"
     },
     {
+        "question":"Pm kisan ki 18 instalment kab aayega?",
+        "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
+        "query_intent":"PM Kisan Next Installment Release Date",
+        "scheme_name": "PM Kisan"
+    },
+    {
         "question":"18th pmkissan kisth kab ayega?",
         "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
         "query_intent":"PM Kisan Next Installment Release Date",
@@ -967,6 +1027,12 @@
     },
     {
         "question":"Pm kisan 18th installment date eppudu",
+        "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
+        "query_intent":"PM Kisan Next Installment Release Date",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question":"Pm kisan 18th instalment date eppudu",
         "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
         "query_intent":"PM Kisan Next Installment Release Date",
         "scheme_name": "PM Kisan"
@@ -1020,13 +1086,31 @@
         "scheme_name": "PM Kisan"
     },
     {
+        "question":"Pm kisan Samman Nidhi yojna 18 instalment date",
+        "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
+        "query_intent":"PM Kisan Next Installment Release Date",
+        "scheme_name": "PM Kisan"
+    },
+    {
         "question":"Pm kisan 2024 18th installment date",
         "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
         "query_intent":"PM Kisan Next Installment Release Date",
         "scheme_name": "PM Kisan"
     },
     {
+        "question":"Pm kisan 2024 18th instalment date",
+        "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
+        "query_intent":"PM Kisan Next Installment Release Date",
+        "scheme_name": "PM Kisan"
+    },
+    {
         "question":"Pm kisan yojna 18 th installment KB aaegi",
+        "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
+        "query_intent":"PM Kisan Next Installment Release Date",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question":"Pm kisan yojna 18 th instalment KB aaegi",
         "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
         "query_intent":"PM Kisan Next Installment Release Date",
         "scheme_name": "PM Kisan"
@@ -1051,6 +1135,12 @@
     },
     {
         "question":"When will PM Kisan get the 18th installment ?",
+        "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
+        "query_intent":"PM Kisan Next Installment Release Date",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question":"When will PM Kisan get the 18th instalment ?",
         "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
         "query_intent":"PM Kisan Next Installment Release Date",
         "scheme_name": "PM Kisan"
@@ -1087,6 +1177,12 @@
     },
     {
         "question":"18 th installment eligible list check chesi cheppandi",
+        "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
+        "query_intent":"PM Kisan Next Installment Release Date",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question":"18 th instalment eligible list check chesi cheppandi",
         "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
         "query_intent":"PM Kisan Next Installment Release Date",
         "scheme_name": "PM Kisan"
@@ -1326,6 +1422,12 @@
         "scheme_name": "PM Kisan"
     },
     {
+        "question":"Kab next instalment milegi",
+        "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
+        "query_intent":"PM Kisan Next Installment Release Date",
+        "scheme_name": "PM Kisan"
+    },
+    {
         "question":"Next kist kab aayga tb",
         "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
         "query_intent":"PM Kisan Next Installment Release Date",
@@ -1464,6 +1566,12 @@
         "scheme_name": "PM Kisan"
     },
     {
+        "question":"Pm kisan ki next instalment kab aayega?",
+        "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
+        "query_intent":"PM Kisan Next Installment Release Date",
+        "scheme_name": "PM Kisan"
+    },
+    {
         "question":"Next pmkissan kisth kab ayega?",
         "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
         "query_intent":"PM Kisan Next Installment Release Date",
@@ -1495,6 +1603,12 @@
     },
     {
         "question":"Pm kisan next installment date eppudu",
+        "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
+        "query_intent":"PM Kisan Next Installment Release Date",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question":"Pm kisan next instalment date eppudu",
         "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
         "query_intent":"PM Kisan Next Installment Release Date",
         "scheme_name": "PM Kisan"
@@ -1542,13 +1656,31 @@
         "scheme_name": "PM Kisan"
     },
     {
+        "question":"Pm kisan Samman Nidhi yojna next instalment date",
+        "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
+        "query_intent":"PM Kisan Next Installment Release Date",
+        "scheme_name": "PM Kisan"
+    },
+    {
         "question":"Pm kisan 2024 next installment date",
         "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
         "query_intent":"PM Kisan Next Installment Release Date",
         "scheme_name": "PM Kisan"
     },
     {
+        "question":"Pm kisan 2024 next instalment date",
+        "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
+        "query_intent":"PM Kisan Next Installment Release Date",
+        "scheme_name": "PM Kisan"
+    },
+    {
         "question":"Pm kisan yojna next installment KB aaegi",
+        "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
+        "query_intent":"PM Kisan Next Installment Release Date",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question":"Pm kisan yojna next instalment KB aaegi",
         "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
         "query_intent":"PM Kisan Next Installment Release Date",
         "scheme_name": "PM Kisan"
@@ -1573,6 +1705,12 @@
     },
     {
         "question":"When will PM Kisan get the next installment ?",
+        "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
+        "query_intent":"PM Kisan Next Installment Release Date",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question":"When will PM Kisan get the next instalment ?",
         "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
         "query_intent":"PM Kisan Next Installment Release Date",
         "scheme_name": "PM Kisan"
@@ -1603,6 +1741,12 @@
     },
     {
         "question":"Next installment eligible list check chesi cheppandi",
+        "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
+        "query_intent":"PM Kisan Next Installment Release Date",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question":"Next instalment eligible list check chesi cheppandi",
         "response":"The 18th installment of the PM-Kisan scheme is due from 1st August 2024 and will be released within the four-month period from August 2024 to November 2024.",
         "query_intent":"PM Kisan Next Installment Release Date",
         "scheme_name": "PM Kisan"
