@@ -14,7 +14,7 @@ import src.constants as constants_utils
 from src.logger_utils import logger
 from src.pm_kisan import PM_KISAN
 from src.prompts import react_system_prompt
-from src.utils import timing
+from src.utils import remove_pii, timing
 
 warnings.filterwarnings("ignore")
 
@@ -200,6 +200,7 @@ class Router:
         Returns:
         str: The router response
         """
+        query = remove_pii(query)
         logger.info(f"Processing query {query} for scheme name {scheme_name}.")
         try:
             time_start = datetime.now()
@@ -207,6 +208,8 @@ class Router:
             api_log_filename = os.path.join(
                 constants_utils.LOGGING_DATA_PATH, f"get_bot_response_{today}.json"
             )
+            if not query:
+                raise Exception("Empty query received!")
             agent = self.get_agent(session_id, scheme_name)
             response = agent.chat(query)
             if "\nIntent: " in response.response:
