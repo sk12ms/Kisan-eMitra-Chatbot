@@ -107,7 +107,6 @@ def invalid(query):
 
 class Router:
     def __init__(self):
-        self.llm = Ollama(model="ajindal/llama3.1-storm:8b", request_timeout=60)
         self.tools = {}
         for scheme_name in constants_utils.VALID_SCHEME_INPUTS:
             scheme_name_fn = partial(answer, scheme_name=scheme_name)
@@ -178,7 +177,7 @@ class Router:
             else None
         )
         agent = ReActAgent.from_tools(
-            llm=self.llm,
+            llm=Ollama(model="ajindal/llama3.1-storm:8b", request_timeout=60),
             tools=self.tools[scheme_name],
             verbose=constants_utils.ROUTER_VERBOSE,
             chat_history=chat_history,
