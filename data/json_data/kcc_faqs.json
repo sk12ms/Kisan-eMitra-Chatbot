@@ -145,7 +145,7 @@
     },
     {
         "question": "What are the activities that are included in KCC?",
-        "response": "The Kisan Credit Card (KCC) scheme includes various activities to support farmers, such as:\n\n1. Meeting short-term credit requirements for crop cultivation and allied activities.\n2. Covering post-harvest expenses.\n3. Providing produce marketing loans.\n4. Meeting consumption requirements of the farmer's household.\n5. Offering working capital for maintenance of farm assets and activities allied to agriculture.\n6. Providing investment credit for agriculture and allied activities.",
+        "response": "The Kisan Credit Card (KCC) scheme includes various activities to support farmers, such as:\n\n- Meeting short-term credit requirements for crop cultivation and allied activities.\n- Covering post-harvest expenses.\n- Providing produce marketing loans.\n- Meeting consumption requirements of the farmer's household.\n- Offering working capital for maintenance of farm assets and activities allied to agriculture.\n- Providing investment credit for agriculture and allied activities.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
@@ -175,61 +175,61 @@
     },
     {
         "question": "What are the key features of KCC scheme?",
-        "response": "The Kisan Credit Card (KCC) scheme offers several key features to support farmers, including:\n1. No Need for Property as Security: You can take a loan up to Rs. 1.60 lakhs without giving any property as security.\n2. Low-Interest Rate: You can get a short-term loan for farming up to Rs. 3.00 lakhs at a low-interest rate of 7% per year.\n3. Extra Benefit for Timely Repayment: If you repay the loan on time, you get an extra 3% discount on interest, making the final interest rate just 4%.\n4. Government Help: The government gives a subsidy of up to 1.5% to banks to make these loans available under the KCC scheme.\n5. Easy Process: You don’t need to fill out new paperwork every season. The KCC is valid for 5 years, with yearly renewal.\n6. Flexible Loan Limit: A single credit limit is set for all your crops and financial needs for the first year, with a 10% increase each year automatically.\n7. One Loan for Everything: You can use one loan for all your farming activities, including related work and non-farm activities.",
+        "response": "The Kisan Credit Card (KCC) scheme offers several key features to support farmers, including:\n- No Need for Property as Security: You can take a loan up to Rs. 1.60 lakhs without giving any property as security.\n- Low-Interest Rate: You can get a short-term loan for farming up to Rs. 3.00 lakhs at a low-interest rate of 7% per year.\n- Extra Benefit for Timely Repayment: If you repay the loan on time, you get an extra 3% discount on interest, making the final interest rate just 4%.\n- Government Help: The government gives a subsidy of up to 1.5% to banks to make these loans available under the KCC scheme.\n- Easy Process: You don’t need to fill out new paperwork every season. The KCC is valid for 5 years, with yearly renewal.\n- Flexible Loan Limit: A single credit limit is set for all your crops and financial needs for the first year, with a 10% increase each year automatically.\n- One Loan for Everything: You can use one loan for all your farming activities, including related work and non-farm activities.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are the key features of Kisan Credit Card scheme?",
-        "response": "The Kisan Credit Card (KCC) scheme offers several key features to support farmers, including:\n1. No Need for Property as Security: You can take a loan up to Rs. 1.60 lakhs without giving any property as security.\n2. Low-Interest Rate: You can get a short-term loan for farming up to Rs. 3.00 lakhs at a low-interest rate of 7% per year.\n3. Extra Benefit for Timely Repayment: If you repay the loan on time, you get an extra 3% discount on interest, making the final interest rate just 4%.\n4. Government Help: The government gives a subsidy of up to 1.5% to banks to make these loans available under the KCC scheme.\n5. Easy Process: You don’t need to fill out new paperwork every season. The KCC is valid for 5 years, with yearly renewal.\n6. Flexible Loan Limit: A single credit limit is set for all your crops and financial needs for the first year, with a 10% increase each year automatically.\n7. One Loan for Everything: You can use one loan for all your farming activities, including related work and non-farm activities.",
+        "response": "The Kisan Credit Card (KCC) scheme offers several key features to support farmers, including:\n- No Need for Property as Security: You can take a loan up to Rs. 1.60 lakhs without giving any property as security.\n- Low-Interest Rate: You can get a short-term loan for farming up to Rs. 3.00 lakhs at a low-interest rate of 7% per year.\n- Extra Benefit for Timely Repayment: If you repay the loan on time, you get an extra 3% discount on interest, making the final interest rate just 4%.\n- Government Help: The government gives a subsidy of up to 1.5% to banks to make these loans available under the KCC scheme.\n- Easy Process: You don’t need to fill out new paperwork every season. The KCC is valid for 5 years, with yearly renewal.\n- Flexible Loan Limit: A single credit limit is set for all your crops and financial needs for the first year, with a 10% increase each year automatically.\n- One Loan for Everything: You can use one loan for all your farming activities, including related work and non-farm activities.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are benefits farmers get after availing KCC?",
-        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n1. Lower Interest Rate: If you repay your loan early, you can benefit from a lower interest rate of just 4% per year.\n2. Easy Loan Access: You can easily apply for and access loans using your RuPay Kisan Card or Debit Card at ATMs.\n3. Unlimited Transactions: You can make as many transactions as you need, including withdrawing money and repaying the loan.\n4. Quick Card Issuance: The bank will issue your Kisan Credit Card within 15 days after checking your details or will explain the reason if they can't issue it.",
+        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n- Lower Interest Rate: If you repay your loan early, you can benefit from a lower interest rate of just 4% per year.\n- Easy Loan Access: You can easily apply for and access loans using your RuPay Kisan Card or Debit Card at ATMs.\n- Unlimited Transactions: You can make as many transactions as you need, including withdrawing money and repaying the loan.\n- Quick Card Issuance: The bank will issue your Kisan Credit Card within 15 days after checking your details or will explain the reason if they can't issue it.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are benefits I get after availing KCC?",
-        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n1. Lower Interest Rate: If you repay your loan early, you can benefit from a lower interest rate of just 4% per year.\n2. Easy Loan Access: You can easily apply for and access loans using your RuPay Kisan Card or Debit Card at ATMs.\n3. Unlimited Transactions: You can make as many transactions as you need, including withdrawing money and repaying the loan.\n4. Quick Card Issuance: The bank will issue your Kisan Credit Card within 15 days after checking your details or will explain the reason if they can't issue it.",
+        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n- Lower Interest Rate: If you repay your loan early, you can benefit from a lower interest rate of just 4% per year.\n- Easy Loan Access: You can easily apply for and access loans using your RuPay Kisan Card or Debit Card at ATMs.\n- Unlimited Transactions: You can make as many transactions as you need, including withdrawing money and repaying the loan.\n- Quick Card Issuance: The bank will issue your Kisan Credit Card within 15 days after checking your details or will explain the reason if they can't issue it.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are major benefits farmers get after availing KCC?",
-        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n1. Lower Interest Rate: If you repay your loan early, you can benefit from a lower interest rate of just 4% per year.\n2. Easy Loan Access: You can easily apply for and access loans using your RuPay Kisan Card or Debit Card at ATMs.\n3. Unlimited Transactions: You can make as many transactions as you need, including withdrawing money and repaying the loan.\n4. Quick Card Issuance: The bank will issue your Kisan Credit Card within 15 days after checking your details or will explain the reason if they can't issue it.",
+        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n- Lower Interest Rate: If you repay your loan early, you can benefit from a lower interest rate of just 4% per year.\n- Easy Loan Access: You can easily apply for and access loans using your RuPay Kisan Card or Debit Card at ATMs.\n- Unlimited Transactions: You can make as many transactions as you need, including withdrawing money and repaying the loan.\n- Quick Card Issuance: The bank will issue your Kisan Credit Card within 15 days after checking your details or will explain the reason if they can't issue it.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are major benefits farmers get after availing Kisan Credit Card?",
-        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n1. Lower Interest Rate: If you repay your loan early, you can benefit from a lower interest rate of just 4% per year.\n2. Easy Loan Access: You can easily apply for and access loans using your RuPay Kisan Card or Debit Card at ATMs.\n3. Unlimited Transactions: You can make as many transactions as you need, including withdrawing money and repaying the loan.\n4. Quick Card Issuance: The bank will issue your Kisan Credit Card within 15 days after checking your details or will explain the reason if they can't issue it.",
+        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n- Lower Interest Rate: If you repay your loan early, you can benefit from a lower interest rate of just 4% per year.\n- Easy Loan Access: You can easily apply for and access loans using your RuPay Kisan Card or Debit Card at ATMs.\n- Unlimited Transactions: You can make as many transactions as you need, including withdrawing money and repaying the loan.\n- Quick Card Issuance: The bank will issue your Kisan Credit Card within 15 days after checking your details or will explain the reason if they can't issue it.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are benefits farmers get under KCC?",
-        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n1. Lower Interest Rate: If you repay your loan early, you can benefit from a lower interest rate of just 4% per year.\n2. Easy Loan Access: You can easily apply for and access loans using your RuPay Kisan Card or Debit Card at ATMs.\n3. Unlimited Transactions: You can make as many transactions as you need, including withdrawing money and repaying the loan.\n4. Quick Card Issuance: The bank will issue your Kisan Credit Card within 15 days after checking your details or will explain the reason if they can't issue it.",
+        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n- Lower Interest Rate: If you repay your loan early, you can benefit from a lower interest rate of just 4% per year.\n- Easy Loan Access: You can easily apply for and access loans using your RuPay Kisan Card or Debit Card at ATMs.\n- Unlimited Transactions: You can make as many transactions as you need, including withdrawing money and repaying the loan.\n- Quick Card Issuance: The bank will issue your Kisan Credit Card within 15 days after checking your details or will explain the reason if they can't issue it.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are benefits I get under KCC?",
-        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n1. Lower Interest Rate: If you repay your loan early, you can benefit from a lower interest rate of just 4% per year.\n2. Easy Loan Access: You can easily apply for and access loans using your RuPay Kisan Card or Debit Card at ATMs.\n3. Unlimited Transactions: You can make as many transactions as you need, including withdrawing money and repaying the loan.\n4. Quick Card Issuance: The bank will issue your Kisan Credit Card within 15 days after checking your details or will explain the reason if they can't issue it.",
+        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n- Lower Interest Rate: If you repay your loan early, you can benefit from a lower interest rate of just 4% per year.\n- Easy Loan Access: You can easily apply for and access loans using your RuPay Kisan Card or Debit Card at ATMs.\n- Unlimited Transactions: You can make as many transactions as you need, including withdrawing money and repaying the loan.\n- Quick Card Issuance: The bank will issue your Kisan Credit Card within 15 days after checking your details or will explain the reason if they can't issue it.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are major benefits farmers get under KCC?",
-        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n1. Lower Interest Rate: If you repay your loan early, you can benefit from a lower interest rate of just 4% per year.\n2. Easy Loan Access: You can easily apply for and access loans using your RuPay Kisan Card or Debit Card at ATMs.\n3. Unlimited Transactions: You can make as many transactions as you need, including withdrawing money and repaying the loan.\n4. Quick Card Issuance: The bank will issue your Kisan Credit Card within 15 days after checking your details or will explain the reason if they can't issue it.",
+        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n- Lower Interest Rate: If you repay your loan early, you can benefit from a lower interest rate of just 4% per year.\n- Easy Loan Access: You can easily apply for and access loans using your RuPay Kisan Card or Debit Card at ATMs.\n- Unlimited Transactions: You can make as many transactions as you need, including withdrawing money and repaying the loan.\n- Quick Card Issuance: The bank will issue your Kisan Credit Card within 15 days after checking your details or will explain the reason if they can't issue it.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are major benefits farmers get under Kisan Credit Card?",
-        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n1. Lower Interest Rate: If you repay your loan early, you can benefit from a lower interest rate of just 4% per year.\n2. Easy Loan Access: You can easily apply for and access loans using your RuPay Kisan Card or Debit Card at ATMs.\n3. Unlimited Transactions: You can make as many transactions as you need, including withdrawing money and repaying the loan.\n4. Quick Card Issuance: The bank will issue your Kisan Credit Card within 15 days after checking your details or will explain the reason if they can't issue it.",
+        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n- Lower Interest Rate: If you repay your loan early, you can benefit from a lower interest rate of just 4% per year.\n- Easy Loan Access: You can easily apply for and access loans using your RuPay Kisan Card or Debit Card at ATMs.\n- Unlimited Transactions: You can make as many transactions as you need, including withdrawing money and repaying the loan.\n- Quick Card Issuance: The bank will issue your Kisan Credit Card within 15 days after checking your details or will explain the reason if they can't issue it.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
@@ -319,13 +319,13 @@
     },
     {
         "question": "What are the documents required for applying KCC loan?",
-        "response": "You need the following documents to apply for KCC loan through online or offline mode:\n1. Copy of Aadhaar card.\n2. Passport size photographs\n3. Land records documents (Record of Rights) or Lease agreement\n4. Other documents such as security PDC as requested by the issuing bank",
+        "response": "You need the following documents to apply for KCC loan through online or offline mode:\n- Copy of Aadhaar card.\n- Passport size photographs\n- Land records documents (Record of Rights) or Lease agreement\n- Other documents such as security PDC as requested by the issuing bank",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are the documents required for applying Kisan Credit Card (KCC) loan?",
-        "response": "You need the following documents to apply for KCC loan through online or offline mode:\n1. Copy of Aadhaar card.\n2. Passport size photographs\n3. Land records documents (Record of Rights) or Lease agreement\n4. Other documents such as security PDC as requested by the issuing bank",
+        "response": "You need the following documents to apply for KCC loan through online or offline mode:\n- Copy of Aadhaar card.\n- Passport size photographs\n- Land records documents (Record of Rights) or Lease agreement\n- Other documents such as security PDC as requested by the issuing bank",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },

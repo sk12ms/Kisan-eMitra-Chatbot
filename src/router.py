@@ -88,20 +88,7 @@ def invalid(query):
     Used to answer questions which are not about government schemes or questions which are invalid. Only use when you have a question that doesn't concern a government scheme in any way. Return the output as it is.
     """
     logger.info(f"Processing invalid query: {query}")
-    if query.strip().isnumeric() and len(query.strip()) == 12:
-        response, query_intent = (
-            "Looks like you have entered your aadhar number. Please add more details about your query to help me understand you better.",
-            "Invalid",
-        )
-    elif query.strip().isnumeric() and len(query.strip()) == 10:
-        response, query_intent = (
-            "Looks like you have entered your mobile number. Please add more details about your query to help me understand you better.",
-            "Invalid",
-        )
-    else:
-        query_intent, response = pm_kisan_obj.get_response_from_convo_vector_store(
-            query
-        )
+    query_intent, response = pm_kisan_obj.get_response_from_convo_vector_store(query)
     return response + f"\nIntent: {query_intent}"
 
 
@@ -215,7 +202,7 @@ class Router:
             if "\nIntent: " in response.response:
                 response, query_intent = response.response.split("\nIntent: ")
             else:
-                response, query_intent = response.response, "convo_progress"
+                response, query_intent = response.response, "Invalid"
             if response not in all_responses:
                 logger.info("Valid response not found, default response is being sent.")
                 response, query_intent = constants_utils.DEFAULT_RESPONSE, "Invalid"
