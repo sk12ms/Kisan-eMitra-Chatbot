@@ -39,6 +39,7 @@ AUTHENTICATION_TYPES = [
 # Vector store creation related constants
 SIMILARITY_TOP_K = 10
 SIMILARITY_SCORE_THRESHOLD = 0.85
+SIMILARITY_SCORE_THRESHOLD_MULTI_SCHEME = 0.95
 EMBEDDING_MODEL = "thenlper/gte-large"  # can also use "openai", "intfloat/e5-large-v2"     # For the latest model, check: https://huggingface.co/spaces/mteb/leaderboard
 
 ROUTER_VERBOSE = True

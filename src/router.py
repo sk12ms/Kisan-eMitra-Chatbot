@@ -32,6 +32,7 @@ def responses_list():
         )
     )
     all_responses = set([doc.metadata["response"] for doc in docs])
+    all_responses.add(constants_utils.DEFAULT_RESPONSE)
 
     schemes = constants_utils.VALID_SCHEME_NAMES
     # Wrong Scheme Selection

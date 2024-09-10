@@ -203,6 +203,17 @@ class VECTOR_STORE_UTILS:
                         found_scheme_name=found_scheme_name[0], scheme_name=scheme_name
                     )
                 else:
+                    similar_queries = (
+                        self.index.similarity_search_with_relevance_scores(query, k=1)
+                    )
+                    if (
+                        similar_queries[0][1]
+                        > constants_utils.SIMILARITY_SCORE_THRESHOLD_MULTI_SCHEME
+                    ):
+                        logger.info(
+                            f"Found multiple schemes {found_scheme_name}, returning a confident response"
+                        )
+                        return similar_queries[0]
                     response = constants_utils.MULTIPLE_SCHEME_RESPONSE.format(
                         found_scheme_name=", ".join(found_scheme_name),
                     )
