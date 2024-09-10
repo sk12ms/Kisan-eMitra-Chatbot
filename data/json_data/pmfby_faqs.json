@@ -72,6 +72,18 @@
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
+        "question": "I am beneficiary of the KCC scheme, am I eligible for PMFBY scheme?",
+        "response": "You may be eligible for the PMFBY scheme subject to a few exclusion criteria. All farmers including tenant farmers and sharecroppers cultivating notified crops in notified areas are eligible for crop insurance.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
+        "question": "I am beneficiary of the PM KISAN scheme, am I eligible for PMFBY scheme?",
+        "response": "Yes, all farmers including tenant farmers and sharecroppers cultivating notified crops in notified areas are eligible for crop insurance.",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
         "question": "Who are not eligible to get benefits under the PMFBY scheme?",
         "response": "Farmers not cultivating notified crops and farmer groups/collectives are not eligible for the benefits under the scheme. You can find more details on the official website: https://pmfby.gov.in",
         "query_intent": "PMFBY FAQ",

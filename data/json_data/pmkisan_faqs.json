@@ -192,6 +192,19 @@
         "scheme_name": "PM Kisan"
     },
     {
+        "question": "I am a beneficiary of the KCC scheme, am I eligible for PM KISAN scheme?",
+        "response": "You may be eligible for the PM-KISAN scheme subject to a few exclusion criteria. All landholding farmers' families, which have cultivable landholding in their names are eligible to get benefit under the scheme *with few exclusion criteria*. State Government and UT administration will identify the farmer families which are eligible for support as per scheme guidelines. \n\nTo check the scheme exclusion criteria, please click on this link: https://pmkisan.gov.in/ and refer to `SCHEME EXCLUSION` section. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent": "PM Kisan Eligibility FAQ",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question": "I am beneficiary of the PMFBY scheme, am I eligible for PM KISAN scheme?",
+        "response": "You may be eligible for the PM-KISAN scheme subject to a few exclusion criteria. All landholding farmers' families, which have cultivable landholding in their names are eligible to get benefit under the scheme *with few exclusion criteria*. State Government and UT administration will identify the farmer families which are eligible for support as per scheme guidelines. \n\nTo check the scheme exclusion criteria, please click on this link: https://pmkisan.gov.in/ and refer to `SCHEME EXCLUSION` section. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent": "PM Kisan Eligibility FAQ",
+        "query_intent": "PM Kisan Eligibility FAQ",
+        "scheme_name": "PM Kisan"
+    },
+    {
         "question": "How many times the benefit will be given in a year?",
         "response": "Under the PM Kisan scheme all landholding farmers' families shall be provided the financial benefit of \u20b9 6,000 per annum per family payable in three equal installments of \u20b9 2,000 each, every four months. The period of 1st installment under the scheme is from 01-12-2O18 to 31-03-2019, that of 2nd installment from 01-04-2019 to 31-07-2019, 3rd installment from 01-08-2019 to 30-11-2019, and so on. \n\nThe financial assistance is directly transferred to their bank accounts through Direct Benefit Transfer (DBT) mode. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 2)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
         "query_intent": "PM Kisan Scheme FAQ",
