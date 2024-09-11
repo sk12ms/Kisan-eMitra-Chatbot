@@ -43,7 +43,7 @@ SIMILARITY_SCORE_THRESHOLD_MULTI_SCHEME = 0.95
 EMBEDDING_MODEL = "thenlper/gte-large"  # can also use "openai", "intfloat/e5-large-v2"     # For the latest model, check: https://huggingface.co/spaces/mteb/leaderboard
 
 ROUTER_VERBOSE = True
-ROUTER_MEMORY_LIMIT = 3
+ROUTER_MEMORY_LIMIT = 5
 MEMORY_SOURCE = "local"
 CONCURRENT_USER_LIMIT = 100
 
