@@ -35,7 +35,9 @@ api_log_filename = log_file_pattern.format(yesterday=yesterday)
 if os.path.exists(api_log_filename):
     with open(api_log_filename, 'r') as file:
         try:
-            log_data = json.load(file)
+            log_data = []
+            for line in file:
+                log_data.append(json.loads(line))
             request_count = len(log_data)
 
             if request_count < monitor_limit:
