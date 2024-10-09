@@ -26,13 +26,13 @@ def make_slack_request(message, webhook_url, retry_count=3, timeout=60):
         except TimeoutError:
             continue
 
-
-log_file_pattern = "/home/chintan/Kisan-eMitra-Chatbot/data/api_logs/get_bot_response_{yesterday}.json"
-monitor_limit = 100
 webhook_url = os.environ.get("WEBHOOK_URL", None)
+base_path = os.environ.get("BASE_PATH", "./")
+log_file_pattern = "./data/api_logs/get_bot_response_{yesterday}.json"
+monitor_limit = 100
 
 yesterday = (datetime.now() - timedelta(days=1)).strftime("%Y-%m-%d")
-api_log_filename = log_file_pattern.format(yesterday=yesterday)
+api_log_filename = os.path.join(base_path, log_file_pattern.format(yesterday=yesterday))
 
 if os.path.exists(api_log_filename):
     with open(api_log_filename, 'r') as file:
@@ -48,10 +48,10 @@ if os.path.exists(api_log_filename):
             counter = Counter(query_intents)
             top_5_intents = "".join([f"\n{i+1}. {intent[0]}" for i, intent in enumerate(counter.most_common(5))])
             if request_count < monitor_limit:
-                prefix = "Warning: Only"
+                prefix = "Warning!"
             else:
-                prefix = "All good:"
-            message = f"{prefix} {request_count} requests were received on {yesterday} from {user_count} users in {session_count} sessions.\nThe most frequent query intents for the day were: {top_5_intents}"
+                prefix = "All good!"
+            message = f"{prefix}\n{request_count} requests were received on {yesterday} from {user_count} users in {session_count} sessions.\nThe most frequent query intents for the day were: {top_5_intents}"
             make_slack_request(message, webhook_url)
 
         except json.JSONDecodeError:
