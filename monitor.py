@@ -2,6 +2,7 @@ import os
 import json
 import requests
 from datetime import datetime, timedelta
+from collections import Counter
 
 
 def make_slack_request(message, webhook_url, retry_count=3, timeout=60):
@@ -26,7 +27,7 @@ def make_slack_request(message, webhook_url, retry_count=3, timeout=60):
             continue
 
 
-log_file_pattern = "./data/api_logs/get_bot_response_{yesterday}.json"
+log_file_pattern = "/home/chintan/Kisan-eMitra-Chatbot/data/api_logs/get_bot_response_{yesterday}.json"
 monitor_limit = 100
 webhook_url = os.environ.get("WEBHOOK_URL", None)
 
@@ -41,10 +42,18 @@ if os.path.exists(api_log_filename):
                 log_data.append(json.loads(line))
             request_count = len(log_data)
 
+            user_count = len(set([entry["user_id"] for entry in log_data]))
+            session_count = len(set([entry["session_id"] for entry in log_data]))
+            query_intents = [entry["query_intent"] for entry in log_data]
+            counter = Counter(query_intents)
+            top_5_intents = "".join([f"\n{i+1}. {intent[0]}" for i, intent in enumerate(counter.most_common(5))])
             if request_count < monitor_limit:
-                make_slack_request(f"Warning: Only {request_count} requests were received on {yesterday}.", webhook_url)
+                prefix = "Warning: Only"
             else:
-                make_slack_request(f"All good: {request_count} requests were received on {yesterday}.", webhook_url)
+                prefix = "All good:"
+            message = f"{prefix} {request_count} requests were received on {yesterday} from {user_count} users in {session_count} sessions.\nThe most frequent query intents for the day were: {top_5_intents}"
+            make_slack_request(message, webhook_url)
+
         except json.JSONDecodeError:
             make_slack_request(f"Error: {api_log_filename} is not a valid JSON file.", webhook_url)
 else:
