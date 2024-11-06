@@ -174,6 +174,37 @@
         "scheme_name": "PM Kisan"
     },
     {
+        "question": "Can I get PM Kisan scheme?",
+        "response": "All landholding farmers' families, which have cultivable landholding in their names are eligible to get benefit under the scheme *with few exclusion criteria*. State Government and UT administration will identify the farmer families which are eligible for support as per scheme guidelines. \n\nTo check the scheme exclusion criteria, please click on this link: https://pmkisan.gov.in/ and refer to `SCHEME EXCLUSION` section. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent": "PM Kisan Eligibility FAQ",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question": "Can I get Kisan Samman Nidhi scheme?",
+        "response": "All landholding farmers' families, which have cultivable landholding in their names are eligible to get benefit under the scheme *with few exclusion criteria*. State Government and UT administration will identify the farmer families which are eligible for support as per scheme guidelines. \n\nTo check the scheme exclusion criteria, please click on this link: https://pmkisan.gov.in/ and refer to `SCHEME EXCLUSION` section. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent": "PM Kisan Eligibility FAQ",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question": "Am I eligible for PM Kisan?",
+        "response": "All landholding farmers' families, which have cultivable landholding in their names are eligible to get benefit under the scheme *with few exclusion criteria*. State Government and UT administration will identify the farmer families which are eligible for support as per scheme guidelines. \n\nTo check the scheme exclusion criteria, please click on this link: https://pmkisan.gov.in/ and refer to `SCHEME EXCLUSION` section. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent": "PM Kisan Eligibility FAQ",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question": "I am a beneficiary of the KCC scheme, am I eligible for PM KISAN scheme?",
+        "response": "You may be eligible for the PM-KISAN scheme subject to a few exclusion criteria. All landholding farmers' families, which have cultivable landholding in their names are eligible to get benefit under the scheme *with few exclusion criteria*. State Government and UT administration will identify the farmer families which are eligible for support as per scheme guidelines. \n\nTo check the scheme exclusion criteria, please click on this link: https://pmkisan.gov.in/ and refer to `SCHEME EXCLUSION` section. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent": "PM Kisan Eligibility FAQ",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question": "I am beneficiary of the PMFBY scheme, am I eligible for PM KISAN scheme?",
+        "response": "You may be eligible for the PM-KISAN scheme subject to a few exclusion criteria. All landholding farmers' families, which have cultivable landholding in their names are eligible to get benefit under the scheme *with few exclusion criteria*. State Government and UT administration will identify the farmer families which are eligible for support as per scheme guidelines. \n\nTo check the scheme exclusion criteria, please click on this link: https://pmkisan.gov.in/ and refer to `SCHEME EXCLUSION` section. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 1)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent": "PM Kisan Eligibility FAQ",
+        "query_intent": "PM Kisan Eligibility FAQ",
+        "scheme_name": "PM Kisan"
+    },
+    {
         "question": "How many times the benefit will be given in a year?",
         "response": "Under the PM Kisan scheme all landholding farmers' families shall be provided the financial benefit of \u20b9 6,000 per annum per family payable in three equal installments of \u20b9 2,000 each, every four months. The period of 1st installment under the scheme is from 01-12-2O18 to 31-03-2019, that of 2nd installment from 01-04-2019 to 31-07-2019, 3rd installment from 01-08-2019 to 30-11-2019, and so on. \n\nThe financial assistance is directly transferred to their bank accounts through Direct Benefit Transfer (DBT) mode. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 2)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
         "query_intent": "PM Kisan Scheme FAQ",
@@ -330,24 +361,6 @@
         "scheme_name": "PM Kisan"
     },
     {
-        "question": " What is the cut-off date for 'minor' children becoming 'major' under the scheme?",
-        "response": "The cut-off date for 'minor' children becoming 'major' is 01-02-2019. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 7)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent": "PM Kisan Scheme FAQ",
-        "scheme_name": "PM Kisan"
-    },
-    {
-        "question": " What is the cut-off date for 'minor' children becoming 'major' under the PM Kisan scheme?",
-        "response": "The cut-off date for 'minor' children becoming 'major' is 01-02-2019. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 7)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent": "PM Kisan Scheme FAQ",
-        "scheme_name": "PM Kisan"
-    },
-    {
-        "question": " What is the cut-off date for 'minor' children becoming 'major' under the Pradhan Mantri Kisan Samman Nidhi scheme?",
-        "response": "The cut-off date for 'minor' children becoming 'major' is 01-02-2019. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 7)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
-        "query_intent": "PM Kisan Scheme FAQ",
-        "scheme_name": "PM Kisan"
-    },
-    {
         "question": "If a farmer died, will they be eligible for the PM Kisan scheme?",
         "response": "Yes. The scheme benefits will be allowed in all such cases where the transfer of ownership of cultivable land has taken place on account of succession due to death of the landowner. \n\nThe family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 3)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
         "query_intent": "PM Kisan Eligibility FAQ",
@@ -499,6 +512,30 @@
     },
     {
         "question": "Can farmers apply for PM Kisan online?",
+        "response": "Yes. Farmers can apply for PM Kisan online through the official website of the scheme, mobile app, or through the common service centers (CSCs) in their respective states.",
+        "query_intent": "PM Kisan Registration FAQ",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question": "Can women apply for PM Kisan online?",
+        "response": "Yes. Farmers can apply for PM Kisan online through the official website of the scheme, mobile app, or through the common service centers (CSCs) in their respective states.",
+        "query_intent": "PM Kisan Registration FAQ",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question": "Can men apply for PM Kisan online?",
+        "response": "Yes. Farmers can apply for PM Kisan online through the official website of the scheme, mobile app, or through the common service centers (CSCs) in their respective states.",
+        "query_intent": "PM Kisan Registration FAQ",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question": "Can women register for PM Kisan online?",
+        "response": "Yes. Farmers can apply for PM Kisan online through the official website of the scheme, mobile app, or through the common service centers (CSCs) in their respective states.",
+        "query_intent": "PM Kisan Registration FAQ",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question": "Can men register for PM Kisan online?",
         "response": "Yes. Farmers can apply for PM Kisan online through the official website of the scheme, mobile app, or through the common service centers (CSCs) in their respective states.",
         "query_intent": "PM Kisan Registration FAQ",
         "scheme_name": "PM Kisan"
@@ -793,6 +830,18 @@
     },
     {
         "question": "How to do e-KYC?",
+        "response": "Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
+        "query_intent": "PM Kisan e-KYC FAQ",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question": "How can I do EKYC in PM Kisan?",
+        "response": "Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
+        "query_intent": "PM Kisan e-KYC FAQ",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question": "How can I do E KYC in PM Kisan?",
         "response": "Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
         "query_intent": "PM Kisan e-KYC FAQ",
         "scheme_name": "PM Kisan"

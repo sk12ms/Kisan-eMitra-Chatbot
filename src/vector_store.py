@@ -1,24 +1,22 @@
+import glob
 import os
 import shutil
-import pandas as pd
-import glob
-import warnings
-
 import sys
+import warnings
 from pathlib import Path
-from langchain_community.document_loaders import DataFrameLoader
-from langchain_community.vectorstores import FAISS
-from langchain_community.embeddings import OpenAIEmbeddings, HuggingFaceEmbeddings
-from langchain.docstore.document import Document
 
+import pandas as pd
+from langchain.docstore.document import Document
+from langchain_community.document_loaders import DataFrameLoader
+from langchain_community.embeddings import HuggingFaceEmbeddings
+from langchain_community.vectorstores import FAISS
 
 sys.path.append(str(Path(__file__).resolve().parent.parent))
-import src.constants as constants_utils
-from src.logger_utils import logger
+
+import src.constants as constants_utils  # noqa: E402
+from src.logger_utils import logger  # noqa: E402
+
 logger = logger.getLogger(__name__)
-
-
-openai_api_key = constants_utils.OPENAI_API_KEY
 
 warnings.filterwarnings("ignore")
 
@@ -26,50 +24,46 @@ warnings.filterwarnings("ignore")
 class VECTOR_STORE_UTILS:
     def __init__(
         self,
-        load_from_existing_index_store=constants_utils.LOAD_FROM_EXISTING_INDEX_STORE
+        load_from_existing_index_store=constants_utils.LOAD_FROM_EXISTING_INDEX_STORE,
     ):
         self.load_from_existing_index_store = load_from_existing_index_store
 
         self.index = None
-        self.embeddings = None
+        self.convo_index = None
+        self.embeddings = HuggingFaceEmbeddings(
+            model_name=constants_utils.EMBEDDING_MODEL
+        )
 
-        # Load Embeddings for RAG-QA task
-        self.load_embeddings(model_name=constants_utils.EMBEDDING_MODEL)
-    
-
-    def load_embeddings(self, model_name):
-        if model_name == "openai":
-            # Initialize embeddings (we can also use other embeddings)
-            self.embeddings = OpenAIEmbeddings(openai_api_key=openai_api_key)
-        # Open-source model
-        else:
-            # Using the top open-source Embedding model from the HF leaderboard (https://huggingface.co/spaces/mteb/leaderboard)
-            # NOTE: We've also tried a few other embedding models: all-MiniLM-L6-v2, all-mpnet-base-v2. But e5-large-v2 found to be perform better.
-            self.embeddings = HuggingFaceEmbeddings(model_name=model_name)
-
-    
     def load_create_index(self):
         logger.info("Loading/Creating index")
 
         # Load index if self.load_from_existing_index_store == True
         if self.load_from_existing_index_store:
-            self.index = self.load_index()
+            self.index = self.load_index(output_path=constants_utils.OUTPUT_PATH)
+            self.convo_index = self.load_index(
+                output_path=constants_utils.CONVO_STORE_OUTPUT_PATH
+            )
 
         # For any reason, if index is not loaded then create the new index/vector store
         if not self.index:
-            logger.info(f"Creating a new Vector/Index store")
-
-            # Build the Vector/Index store
-            self.index = self.create_store_index()
-
-            logger.info(
-                f"New Vector/Index store created successfully!"
+            logger.info("Creating a new Vector/Index store")
+            self.index = self.create_store_index(
+                output_path=constants_utils.OUTPUT_PATH,
+                doc_filepath=constants_utils.VALID_RESPONSES_DATA_PATH,
             )
+            logger.info("New Vector/Index store created successfully!")
 
+        if not self.convo_index:
+            logger.info("Creating a new conversation Vector/Index store")
+            self.convo_index = self.create_store_index(
+                output_path=constants_utils.CONVO_STORE_OUTPUT_PATH,
+                doc_filepath=constants_utils.CONVERSATIONAL_RESPONSES_DATA_PATH,
+            )
+            logger.info("New conversation Vector/Index store created successfully!")
 
     def create_index(self, documents):
         logger.info("Creating index...")
-        
+
         if not documents:
             logger.warning("Empty documents. Index cannot be created!")
             return None
@@ -79,90 +73,107 @@ class VECTOR_STORE_UTILS:
 
         logger.info("Index created successfully!")
         return index
-    
 
-    def load_index(self):
-        logger.info(f"Loading index from: {constants_utils.OUTPUT_PATH}")
-        
-        if not os.path.exists(constants_utils.OUTPUT_PATH):
+    def load_index(self, output_path=constants_utils.OUTPUT_PATH):
+        logger.info(f"Loading index from: {output_path}")
+
+        if not os.path.exists(output_path):
             logger.warning(
-                f"Cannot load index from {constants_utils.OUTPUT_PATH} as the path doest not exist!"
+                f"Cannot load index from {output_path} as the path doest not exist!"
             )
             index = None
         else:
             try:
-                index = FAISS.load_local(constants_utils.OUTPUT_PATH, self.embeddings, allow_dangerous_deserialization=True)
-                logger.info(f"Index loaded from: {constants_utils.OUTPUT_PATH} successfully!")
+                index = FAISS.load_local(
+                    output_path,
+                    self.embeddings,
+                    allow_dangerous_deserialization=True,
+                )
+                logger.info(f"Index loaded from: {output_path} successfully!")
             except Exception as e:
-                logger.error(f"Cannot load index from {constants_utils.OUTPUT_PATH}: {e}")
+                logger.error(f"Cannot load index from {output_path}: {e}")
                 index = None
                 pass
         return index
-    
 
-    def store_index(self, index):
+    def store_index(self, index, output_path=constants_utils.OUTPUT_PATH):
         if not index:
-            logger.warning(f"Cannot write an empty index to: {constants_utils.OUTPUT_PATH}!")
+            logger.warning(f"Cannot write an empty index to: {output_path}!")
             return
 
-        logger.info(f"Saving index to: {constants_utils.OUTPUT_PATH}")
+        logger.info(f"Saving index to: {output_path}")
 
-        if not os.path.exists(constants_utils.OUTPUT_PATH) and os.path.isdir(constants_utils.OUTPUT_PATH):
-            os.makedirs(constants_utils.OUTPUT_PATH)
-        
-        index.save_local(constants_utils.OUTPUT_PATH)
-        logger.info(f"Index saved to: {constants_utils.OUTPUT_PATH} successfully!")
-    
+        if not os.path.exists(output_path):
+            os.makedirs(output_path)
 
-    def load_documents(self, documents):
+        index.save_local(output_path)
+        logger.info(f"Index saved to: {output_path} successfully!")
+
+    def load_documents(
+        self,
+        doc_filepath=constants_utils.VALID_RESPONSES_DATA_PATH,
+        filter_on_scheme=True,
+        verbose=False,
+    ):
         """
         Load data in Document format from either doc_filepath.
 
         Args:
             doc_filepath: can be a directory or a filepath
         """
-        logger.info(f"Loading data into LangChain Documents format")
-
-        doc_filepath = constants_utils.DATA_PATH
-        file_list = glob.glob(os.path.join(doc_filepath, '*.json'))
-
+        if verbose:
+            logger.info("Loading data into LangChain Documents format")
+        documents = []
+        file_list = glob.glob(os.path.join(doc_filepath, "*.json"))
         for file in file_list:
-            logger.info(f"Loading data from {file}")
+            if verbose:
+                logger.info(f"Loading data from {file}")
             # Load JSON into pandas df
-            df = pd.read_json(file)     # pass lines=True if JSON file contains record per line
+            df = pd.read_json(
+                file
+            )  # pass lines=True if JSON file contains record per line
             # Dump df to JSON file with indentation - not line per record
             # df.to_json('surrender.json', orient='records', indent=4)
-            loader = DataFrameLoader(df, page_content_column=constants_utils.PAGE_CONTENT_COLUMN)
+            loader = DataFrameLoader(
+                df, page_content_column=constants_utils.PAGE_CONTENT_COLUMN
+            )
             # Load data from PDFs stored in local directory
-            documents.extend(loader.load())
+            if filter_on_scheme:
+                filtered_documents = [
+                    doc
+                    for doc in loader.load()
+                    if doc.metadata["scheme_name"]
+                    in constants_utils.VALID_SCHEME_INPUTS
+                ]
+                documents.extend(filtered_documents)
+            else:
+                documents.extend(loader.load())
 
-        logger.info(f"Data into Documents format loaded successfully!")
+        logger.info("Data into Documents format loaded successfully!")
+        return documents
 
-    
     def create_store_index(
-        self
+        self,
+        output_path=constants_utils.OUTPUT_PATH,
+        doc_filepath=constants_utils.VALID_RESPONSES_DATA_PATH,
     ):
-        logger.info(f"Creating and storing index")
+        logger.info("Creating and storing index")
 
         # Delete the old index file
-        shutil.rmtree(constants_utils.OUTPUT_PATH, ignore_errors=True)
-        logger.info(f"{constants_utils.OUTPUT_PATH} deleted.")
+        shutil.rmtree(output_path, ignore_errors=True)
+        logger.info(f"{output_path} deleted.")
 
         # Load data in Documents format that can be consumed for index creation
-        documents = []
-        self.load_documents(documents=documents)
+        documents = self.load_documents(doc_filepath=doc_filepath)
 
         # Create the index from documents for search/retrieval
-        index = self.create_index(
-            documents=documents
-        )
+        index = self.create_index(documents=documents)
 
         # Store index
-        self.store_index(index=index)
+        self.store_index(index=index, output_path=output_path)
 
-        logger.info(f"Index created and stored successfully!")
+        logger.info("Index created and stored successfully!")
         return index
-    
 
     def query(
         self,
@@ -170,28 +181,79 @@ class VECTOR_STORE_UTILS:
         scheme_name,
         similarity_top_k=constants_utils.SIMILARITY_TOP_K,
     ):
-        if scheme_name in constants_utils.VALID_SCHEME_NAMES:
-            found_scheme_name = self.detect_scheme_name(query, scheme_name)
-            if found_scheme_name != scheme_name: # Some other scheme name has been mentioned
-                response = constants_utils.WRONG_SCHEME_RESPONSE.format(found_scheme_name=found_scheme_name, scheme_name=scheme_name)
-                response_document = Document(page_content="", metadata={"response": response, "query_intent": "Invalid"})
-                return [response_document, 100]
-            else: # Query the vector store
-                similar_queries = self.index.similarity_search_with_relevance_scores(query, k=similarity_top_k)
-                filtered_similar_queries = [similar_query for similar_query in similar_queries if similar_query[0].metadata["scheme_name"] in ["General", scheme_name]]
-                if not filtered_similar_queries:
-                    filtered_similar_queries = [[None, 0]]
-                return filtered_similar_queries[0]
+        found_scheme_name = self.detect_scheme_name(query)
+        logger.info(
+            f"Running similarity search on '{query}' with scheme name {scheme_name} and detected scheme name {found_scheme_name}"
+        )
+        if found_scheme_name == []:
+            similar_queries = self.index.similarity_search_with_relevance_scores(
+                query, k=similarity_top_k
+            )
+            similar_queries = self.filter_queries(
+                similar_queries, scheme_name
+            )  # Handles wrong scheme name situation
+            return similar_queries[0]
         else:
-            return self.index.similarity_search_with_relevance_scores(query, k=1)[0]
+            if len(found_scheme_name) != 1 or (
+                scheme_name in constants_utils.VALID_SCHEME_NAMES
+                and scheme_name not in found_scheme_name
+            ):
+                if len(found_scheme_name) == 1:
+                    response = constants_utils.WRONG_SCHEME_RESPONSE.format(
+                        found_scheme_name=found_scheme_name[0], scheme_name=scheme_name
+                    )
+                else:
+                    similar_queries = (
+                        self.index.similarity_search_with_relevance_scores(query, k=1)
+                    )
+                    if (
+                        similar_queries[0][1]
+                        > constants_utils.SIMILARITY_SCORE_THRESHOLD_MULTI_SCHEME
+                    ):
+                        logger.info(
+                            f"Found multiple schemes {found_scheme_name}, returning a confident response"
+                        )
+                        return similar_queries[0]
+                    response = constants_utils.MULTIPLE_SCHEME_RESPONSE.format(
+                        found_scheme_name=", ".join(found_scheme_name),
+                    )
+                response_document = Document(
+                    page_content="",
+                    metadata={"response": response, "query_intent": "Invalid"},
+                )
+                return [response_document, 100]
+            else:
+                similar_queries = self.index.similarity_search_with_relevance_scores(
+                    query, k=similarity_top_k
+                )
+                similar_queries = self.filter_queries(
+                    similar_queries, found_scheme_name[0]
+                )
+                return similar_queries[0]
 
-    def detect_scheme_name(self, query, scheme_name):
-        found_scheme_name = scheme_name
-        for scheme_name_choice in constants_utils.SCHEME_NAME_OPTIONS:
+    def detect_scheme_name(self, query):
+        found_scheme_name = []
+        for scheme_name_choice in constants_utils.VALID_SCHEME_NAMES:
             for option in constants_utils.SCHEME_NAME_OPTIONS[scheme_name_choice]:
                 processed_query = "".join([i.lower() for i in query if i.isalpha()])
                 processed_option = "".join([i.lower() for i in option if i.isalpha()])
                 if processed_option in processed_query:
-                    found_scheme_name = scheme_name_choice
+                    found_scheme_name.append(scheme_name_choice)
+        found_scheme_name = list(set(found_scheme_name))
+        found_scheme_name.sort()
         return found_scheme_name
 
+    def query_conversation(self, query):
+        return self.convo_index.similarity_search_with_relevance_scores(query, k=1)[0]
+
+    def filter_queries(self, queries, scheme_name):
+        filtered_queries = queries
+        if scheme_name in constants_utils.VALID_SCHEME_NAMES:
+            filtered_queries = [
+                query
+                for query in queries
+                if query[0].metadata["scheme_name"] == scheme_name
+            ]
+        if filtered_queries == []:
+            filtered_queries = [[None, 0]]
+        return filtered_queries

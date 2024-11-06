@@ -1,31 +1,13 @@
 [
     {
-        "question": "What is Kisan Credit Card scheme (KCC)?",
-        "response": "The Kisan Credit Card (KCC) scheme provides timely and adequate credit support to farmers for their agricultural and allied needs. It offers financial assistance for various activities such as crop production, Animal Husbandry, Fisheries, investment in agriculture, and other related services. Farmers can avail loans under KCC at reduced interest rates.",
-        "query_intent": "KCC FAQ",
-        "scheme_name": "Kisan Credit Card"
-    },
-    {
-        "question": "What is Kisan Credit Card (KCC) scheme?",
-        "response": "The Kisan Credit Card (KCC) scheme provides timely and adequate credit support to farmers for their agricultural and allied needs. It offers financial assistance for various activities such as crop production, Animal Husbandry, Fisheries, investment in agriculture, and other related services. Farmers can avail loans under KCC at reduced interest rates.",
+        "question": "What is Kisan Credit Card scheme?",
+        "response": "The Kisan Credit Card (KCC) is a scheme that provides timely and adequate credit support to farmers for their agricultural and allied needs such as crop production, Animal Husbandry, Fisheries, investment in agriculture, and other related services. Through KCC, farmers can avail loans at reduced interest rates.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What is KCC scheme?",
-        "response": "The Kisan Credit Card (KCC) scheme provides timely and adequate credit support to farmers for their agricultural and allied needs. It offers financial assistance for various activities such as crop production, Animal Husbandry, Fisheries, investment in agriculture, and other related services. Farmers can avail loans under KCC at reduced interest rates.",
-        "query_intent": "KCC FAQ",
-        "scheme_name": "Kisan Credit Card"
-    },
-    {
-        "question": "What is this scheme?",
-        "response": "The Kisan Credit Card (KCC) scheme provides timely and adequate credit support to farmers for their agricultural and allied needs. It offers financial assistance for various activities such as crop production, Animal Husbandry, Fisheries, investment in agriculture, and other related services. Farmers can avail loans under KCC at reduced interest rates.",
-        "query_intent": "KCC FAQ",
-        "scheme_name": "Kisan Credit Card"
-    },
-    {
-        "question": "When was the scheme launched?",
-        "response": "The KCC scheme was introduced in 1998.",
+        "response": "The Kisan Credit Card (KCC) is a scheme that provides timely and adequate credit support to farmers for their agricultural and allied needs such as crop production, Animal Husbandry, Fisheries, investment in agriculture, and other related services. Through KCC, farmers can avail loans at reduced interest rates.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
@@ -36,13 +18,7 @@
         "scheme_name": "Kisan Credit Card"
     },
     {
-        "question": "When was the Kisan Credit Card (KCC) scheme launched?",
-        "response": "The KCC scheme was introduced in 1998.",
-        "query_intent": "KCC FAQ",
-        "scheme_name": "Kisan Credit Card"
-    },
-    {
-        "question": "From which date the scheme has come into effect?",
+        "question": "When was the Kisan Credit Card scheme launched?",
         "response": "The KCC scheme was introduced in 1998.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
@@ -54,32 +30,86 @@
         "scheme_name": "Kisan Credit Card"
     },
     {
-        "question": "From which date the Kisan Credit Card (KCC) scheme has come into effect?",
+        "question": "From which date the Kisan Credit Card scheme has come into effect?",
         "response": "The KCC scheme was introduced in 1998.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
-        "question": "Who are eligible to get benefits under the scheme?",
-        "response": "All owner cultivators, tenant farmers, oral lessees, sharecroppers, and members of Self-Help Groups (SHGs) and Joint Liability Groups (JLGs) are eligible to avail benefits under the Kisan Credit Card (KCC) scheme",
+        "question": "Who are eligible under KCC?",
+        "response": "All cultivators and person(s) involved in the Agriculture and Allied Activities such as Animal Husbandry, Dairy Farming, Poultry Farming, Fisheries, Aquaculture, Forestry, Apiculture, Agricultural Machinery and Inputs, Agro-Processing, Horticulture, Beekeeping, Sericulture, etc. are eligible to avail the benefits under the Kisan Credit Card (KCC) scheme.\n\nEligibility criteria for availing the Kisan Credit Card & Term loan under KCC are as follows:\n\n- Any individual farmer who is an owner-cultivator.\n- People who belong to a group and are joint borrowers. The group has to be owner-cultivators.\n- Sharecroppers, tenant farmers, or an oral lessee are eligible for the KCC.\n- Self-help groups (SHG) or joint liability groups (JLG) of sharecroppers, farmers, tenant farmers, etc.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "Who are eligible for KCC?",
+        "response": "All cultivators and person(s) involved in the Agriculture and Allied Activities such as Animal Husbandry, Dairy Farming, Poultry Farming, Fisheries, Aquaculture, Forestry, Apiculture, Agricultural Machinery and Inputs, Agro-Processing, Horticulture, Beekeeping, Sericulture, etc. are eligible to avail the benefits under the Kisan Credit Card (KCC) scheme.\n\nEligibility criteria for availing the Kisan Credit Card & Term loan under KCC are as follows:\n\n- Any individual farmer who is an owner-cultivator.\n- People who belong to a group and are joint borrowers. The group has to be owner-cultivators.\n- Sharecroppers, tenant farmers, or an oral lessee are eligible for the KCC.\n- Self-help groups (SHG) or joint liability groups (JLG) of sharecroppers, farmers, tenant farmers, etc.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "Who are eligible under Kisan Credit Card?",
+        "response": "All cultivators and person(s) involved in the Agriculture and Allied Activities such as Animal Husbandry, Dairy Farming, Poultry Farming, Fisheries, Aquaculture, Forestry, Apiculture, Agricultural Machinery and Inputs, Agro-Processing, Horticulture, Beekeeping, Sericulture, etc. are eligible to avail the benefits under the Kisan Credit Card (KCC) scheme.\n\nEligibility criteria for availing the Kisan Credit Card & Term loan under KCC are as follows:\n\n- Any individual farmer who is an owner-cultivator.\n- People who belong to a group and are joint borrowers. The group has to be owner-cultivators.\n- Sharecroppers, tenant farmers, or an oral lessee are eligible for the KCC.\n- Self-help groups (SHG) or joint liability groups (JLG) of sharecroppers, farmers, tenant farmers, etc.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "Who are eligible for Kisan Credit Card?",
+        "response": "All cultivators and person(s) involved in the Agriculture and Allied Activities such as Animal Husbandry, Dairy Farming, Poultry Farming, Fisheries, Aquaculture, Forestry, Apiculture, Agricultural Machinery and Inputs, Agro-Processing, Horticulture, Beekeeping, Sericulture, etc. are eligible to avail the benefits under the Kisan Credit Card (KCC) scheme.\n\nEligibility criteria for availing the Kisan Credit Card & Term loan under KCC are as follows:\n\n- Any individual farmer who is an owner-cultivator.\n- People who belong to a group and are joint borrowers. The group has to be owner-cultivators.\n- Sharecroppers, tenant farmers, or an oral lessee are eligible for the KCC.\n- Self-help groups (SHG) or joint liability groups (JLG) of sharecroppers, farmers, tenant farmers, etc.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "Who are eligible to get benefits under the KCC scheme?",
-        "response": "All owner cultivators, tenant farmers, oral lessees, sharecroppers, and members of Self-Help Groups (SHGs) and Joint Liability Groups (JLGs) are eligible to avail benefits under the Kisan Credit Card (KCC) scheme",
+        "response": "All cultivators and person(s) involved in the Agriculture and Allied Activities such as Animal Husbandry, Dairy Farming, Poultry Farming, Fisheries, Aquaculture, Forestry, Apiculture, Agricultural Machinery and Inputs, Agro-Processing, Horticulture, Beekeeping, Sericulture, etc. are eligible to avail the benefits under the Kisan Credit Card (KCC) scheme.\n\nEligibility criteria for availing the Kisan Credit Card & Term loan under KCC are as follows:\n\n- Any individual farmer who is an owner-cultivator.\n- People who belong to a group and are joint borrowers. The group has to be owner-cultivators.\n- Sharecroppers, tenant farmers, or an oral lessee are eligible for the KCC.\n- Self-help groups (SHG) or joint liability groups (JLG) of sharecroppers, farmers, tenant farmers, etc.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
-        "question": "Who are eligible to get benefits under the Kisan Credit Card (KCC) scheme?",
-        "response": "All owner cultivators, tenant farmers, oral lessees, sharecroppers, and members of Self-Help Groups (SHGs) and Joint Liability Groups (JLGs) are eligible to avail benefits under the Kisan Credit Card (KCC) scheme",
+        "question": "Who are eligible to get benefits under the Kisan Credit Card scheme?",
+        "response": "All cultivators and person(s) involved in the Agriculture and Allied Activities such as Animal Husbandry, Dairy Farming, Poultry Farming, Fisheries, Aquaculture, Forestry, Apiculture, Agricultural Machinery and Inputs, Agro-Processing, Horticulture, Beekeeping, Sericulture, etc. are eligible to avail the benefits under the Kisan Credit Card (KCC) scheme.\n\nEligibility criteria for availing the Kisan Credit Card & Term loan under KCC are as follows:\n\n- Any individual farmer who is an owner-cultivator.\n- People who belong to a group and are joint borrowers. The group has to be owner-cultivators.\n- Sharecroppers, tenant farmers, or an oral lessee are eligible for the KCC.\n- Self-help groups (SHG) or joint liability groups (JLG) of sharecroppers, farmers, tenant farmers, etc.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
-        "question": "Who are not eligible to get benefits under the scheme?",
-        "response": "There are no specific exclusions for Kisan Credit Card (KCC) beneficiaries. The only requirement is that the primary occupation should be agriculture and allied activites.",
+        "question": "What are the eligibility criteria for availing KCC loan?",
+        "response": "All cultivators and person(s) involved in the Agriculture and Allied Activities such as Animal Husbandry, Dairy Farming, Poultry Farming, Fisheries, Aquaculture, Forestry, Apiculture, Agricultural Machinery and Inputs, Agro-Processing, Horticulture, Beekeeping, Sericulture, etc. are eligible to avail the benefits under the Kisan Credit Card (KCC) scheme.\n\nEligibility criteria for availing the Kisan Credit Card & Term loan under KCC are as follows:\n\n- Any individual farmer who is an owner-cultivator.\n- People who belong to a group and are joint borrowers. The group has to be owner-cultivators.\n- Sharecroppers, tenant farmers, or an oral lessee are eligible for the KCC.\n- Self-help groups (SHG) or joint liability groups (JLG) of sharecroppers, farmers, tenant farmers, etc.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "What are the eligibility criteria for availing Kisan Credit Card loan?",
+        "response": "All cultivators and person(s) involved in the Agriculture and Allied Activities such as Animal Husbandry, Dairy Farming, Poultry Farming, Fisheries, Aquaculture, Forestry, Apiculture, Agricultural Machinery and Inputs, Agro-Processing, Horticulture, Beekeeping, Sericulture, etc. are eligible to avail the benefits under the Kisan Credit Card (KCC) scheme.\n\nEligibility criteria for availing the Kisan Credit Card & Term loan under KCC are as follows:\n\n- Any individual farmer who is an owner-cultivator.\n- People who belong to a group and are joint borrowers. The group has to be owner-cultivators.\n- Sharecroppers, tenant farmers, or an oral lessee are eligible for the KCC.\n- Self-help groups (SHG) or joint liability groups (JLG) of sharecroppers, farmers, tenant farmers, etc.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "What is the eligibility criteria for KCC?",
+        "response": "All cultivators and person(s) involved in the Agriculture and Allied Activities such as Animal Husbandry, Dairy Farming, Poultry Farming, Fisheries, Aquaculture, Forestry, Apiculture, Agricultural Machinery and Inputs, Agro-Processing, Horticulture, Beekeeping, Sericulture, etc. are eligible to avail the benefits under the Kisan Credit Card (KCC) scheme.\n\nEligibility criteria for availing the Kisan Credit Card & Term loan under KCC are as follows:\n\n- Any individual farmer who is an owner-cultivator.\n- People who belong to a group and are joint borrowers. The group has to be owner-cultivators.\n- Sharecroppers, tenant farmers, or an oral lessee are eligible for the KCC.\n- Self-help groups (SHG) or joint liability groups (JLG) of sharecroppers, farmers, tenant farmers, etc.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am a beneficiary of the PM KISAN scheme, am I eligible for Kisan Credit Card?",
+        "response": "All cultivators and person(s) involved in the Agriculture and Allied Activities such as Animal Husbandry, Dairy Farming, Poultry Farming, Fisheries, Aquaculture, Forestry, Apiculture, Agricultural Machinery and Inputs, Agro-Processing, Horticulture, Beekeeping, Sericulture, etc. are eligible to avail the benefits under the Kisan Credit Card (KCC) scheme.\n\nEligibility criteria for availing the Kisan Credit Card & Term loan under KCC are as follows:\n\n- Any individual farmer who is an owner-cultivator.\n- People who belong to a group and are joint borrowers. The group has to be owner-cultivators.\n- Sharecroppers, tenant farmers, or an oral lessee are eligible for the KCC.\n- Self-help groups (SHG) or joint liability groups (JLG) of sharecroppers, farmers, tenant farmers, etc.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am a beneficiary of the PM KISAN scheme, am I eligible for KCC?",
+        "response": "All cultivators and person(s) involved in the Agriculture and Allied Activities such as Animal Husbandry, Dairy Farming, Poultry Farming, Fisheries, Aquaculture, Forestry, Apiculture, Agricultural Machinery and Inputs, Agro-Processing, Horticulture, Beekeeping, Sericulture, etc. are eligible to avail the benefits under the Kisan Credit Card (KCC) scheme.\n\nEligibility criteria for availing the Kisan Credit Card & Term loan under KCC are as follows:\n\n- Any individual farmer who is an owner-cultivator.\n- People who belong to a group and are joint borrowers. The group has to be owner-cultivators.\n- Sharecroppers, tenant farmers, or an oral lessee are eligible for the KCC.\n- Self-help groups (SHG) or joint liability groups (JLG) of sharecroppers, farmers, tenant farmers, etc.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am a beneficiary of the PMFBY scheme, am I eligible for Kisan Credit Card?",
+        "response": "All cultivators and person(s) involved in the Agriculture and Allied Activities such as Animal Husbandry, Dairy Farming, Poultry Farming, Fisheries, Aquaculture, Forestry, Apiculture, Agricultural Machinery and Inputs, Agro-Processing, Horticulture, Beekeeping, Sericulture, etc. are eligible to avail the benefits under the Kisan Credit Card (KCC) scheme.\n\nEligibility criteria for availing the Kisan Credit Card & Term loan under KCC are as follows:\n\n- Any individual farmer who is an owner-cultivator.\n- People who belong to a group and are joint borrowers. The group has to be owner-cultivators.\n- Sharecroppers, tenant farmers, or an oral lessee are eligible for the KCC.\n- Self-help groups (SHG) or joint liability groups (JLG) of sharecroppers, farmers, tenant farmers, etc.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am a beneficiary of the PMFBY scheme, am I eligible for KCC?",
+        "response": "All cultivators and person(s) involved in the Agriculture and Allied Activities such as Animal Husbandry, Dairy Farming, Poultry Farming, Fisheries, Aquaculture, Forestry, Apiculture, Agricultural Machinery and Inputs, Agro-Processing, Horticulture, Beekeeping, Sericulture, etc. are eligible to avail the benefits under the Kisan Credit Card (KCC) scheme.\n\nEligibility criteria for availing the Kisan Credit Card & Term loan under KCC are as follows:\n\n- Any individual farmer who is an owner-cultivator.\n- People who belong to a group and are joint borrowers. The group has to be owner-cultivators.\n- Sharecroppers, tenant farmers, or an oral lessee are eligible for the KCC.\n- Self-help groups (SHG) or joint liability groups (JLG) of sharecroppers, farmers, tenant farmers, etc.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
@@ -90,7 +120,7 @@
         "scheme_name": "Kisan Credit Card"
     },
     {
-        "question": "Who are not eligible to get benefits under the Kisan Credit Card (KCC) scheme?",
+        "question": "Who are not eligible to get benefits under the Kisan Credit Card scheme?",
         "response": "There are no specific exclusions for Kisan Credit Card (KCC) beneficiaries. The only requirement is that the primary occupation should be agriculture and allied activites.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
@@ -103,145 +133,127 @@
     },
     {
         "question": "What is the purpose of KCC scheme?",
-        "response": "The purpose of the Kisan Credit Card (KCC) scheme is to cater to various financial needs related to agriculture and allied activities of farmers. This includes providing working capital for cultivation, covering post-harvest expenses, marketing expenses, meeting consumption requirements, and providing investment credit.",
+        "response": "The purpose of the Kisan Credit Card (KCC) scheme is to provide easy cash credit facility to the cultivators and persons engaged in Agriculture and Allied Activities to meet their agricultural input cost, post-harvest expenses, marketing cost, meeting consumption requirements, and providing investment credit.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
-        "question": "What is the purpose of Kisan Credit Card (KCC) scheme?",
-        "response": "The purpose of the Kisan Credit Card (KCC) scheme is to cater to various financial needs related to agriculture and allied activities of farmers. This includes providing working capital for cultivation, covering post-harvest expenses, marketing expenses, meeting consumption requirements, and providing investment credit.",
-        "query_intent": "KCC FAQ",
-        "scheme_name": "Kisan Credit Card"
-    },
-    {
-        "question": "What purpose does this scheme solve?",
-        "response": "The purpose of the Kisan Credit Card (KCC) scheme is to cater to various financial needs related to agriculture and allied activities of farmers. This includes providing working capital for cultivation, covering post-harvest expenses, marketing expenses, meeting consumption requirements, and providing investment credit.",
-        "query_intent": "KCC FAQ",
-        "scheme_name": "Kisan Credit Card"
-    },
-    {
-        "question": "What is purpose of this scheme?",
-        "response": "The purpose of the Kisan Credit Card (KCC) scheme is to cater to various financial needs related to agriculture and allied activities of farmers. This includes providing working capital for cultivation, covering post-harvest expenses, marketing expenses, meeting consumption requirements, and providing investment credit.",
-        "query_intent": "KCC FAQ",
-        "scheme_name": "Kisan Credit Card"
-    },
-    {
-        "question": "What are different modifications made in the scheme provisioning?",
-        "response": "Since the launch of the Kisan Credit Card (KCC) scheme in 1998, it has undergone several modifications. Initially designed to provide credit for agricultural inputs and production needs, the scheme expanded in 2004 to include investment credit requirements of farmers. In 2006-2007, the Interest Subvention Scheme (ISS) was introduced, offering KCC loans at 7% interest. Over the years, the scheme has evolved to cover various allied and non-farm activities. In 2018-19, the KCC scheme was extended to include Animal Husbandry, Dairy and Fisheries.",
-        "query_intent": "KCC FAQ",
-        "scheme_name": "Kisan Credit Card"
-    },
-    {
-        "question": "What are different modifications made in the KCC scheme provisioning?",
-        "response": "Since the launch of the Kisan Credit Card (KCC) scheme in 1998, it has undergone several modifications. Initially designed to provide credit for agricultural inputs and production needs, the scheme expanded in 2004 to include investment credit requirements of farmers. In 2006-2007, the Interest Subvention Scheme (ISS) was introduced, offering KCC loans at 7% interest. Over the years, the scheme has evolved to cover various allied and non-farm activities. In 2018-19, the KCC scheme was extended to include Animal Husbandry, Dairy and Fisheries.",
-        "query_intent": "KCC FAQ",
-        "scheme_name": "Kisan Credit Card"
-    },
-    {
-        "question": "What are different modifications made in the Kisan Credit Card (KCC) scheme provisioning?",
-        "response": "Since the launch of the Kisan Credit Card (KCC) scheme in 1998, it has undergone several modifications. Initially designed to provide credit for agricultural inputs and production needs, the scheme expanded in 2004 to include investment credit requirements of farmers. In 2006-2007, the Interest Subvention Scheme (ISS) was introduced, offering KCC loans at 7% interest. Over the years, the scheme has evolved to cover various allied and non-farm activities. In 2018-19, the KCC scheme was extended to include Animal Husbandry, Dairy and Fisheries.",
+        "question": "What is the purpose of Kisan Credit Card scheme?",
+        "response": "The purpose of the Kisan Credit Card (KCC) scheme is to provide easy cash credit facility to the cultivators and persons engaged in Agriculture and Allied Activities to meet their agricultural input cost, post-harvest expenses, marketing cost, meeting consumption requirements, and providing investment credit.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are some of the advantages of the Kisan Credit Card scheme?",
-        "response": "The Kisan Credit Scheme offers many benefits for farmers. It simplifies the loan process, providing a single loan for all agricultural and allied activities  for up to 5 years with annual renewals, auto enhancement of 10% annum, without the hassle of reapplying every season. The credit is available anytime in the year, reducing interest burden and allowing farmers to buy seeds and fertilizers at their convenience. KCC provides loans at a low-interest rate of 7%, with a 3% incentive for prompt repayment, making the effective interest rate just 4%. Loans up to Rs. 1.6 lakhs under KCC are collateral-free. This makes managing farming expenses easier and more flexible.",
+        "response": "The Kisan Credit Card (KCC) Scheme offers numerous benefits for farmers:\n- Simplifies the loan process by providing a single loan for all agricultural and allied activities.\n- Loans are available for up to 5 years with annual renewals.\n- Includes an auto enhancement of 10% per annum, eliminating the need to reapply every season.\n- Credit is accessible anytime throughout the year, reducing the interest burden.\n- Enables farmers to purchase seeds and fertilizers at their convenience.\n- Offers loans at a low-interest rate of 7%.\n- Provides a 3% incentive for prompt repayment, effectively reducing the interest rate to just 4%.\n- Loans up to Rs. 1.6 lakhs under KCC are collateral-free.\n- Makes managing farming expenses easier and more flexible for farmers.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are some of the advantages of the KCC scheme?",
-        "response": "The Kisan Credit Scheme offers many benefits for farmers. It simplifies the loan process, providing a single loan for all agricultural and allied activities  for up to 5 years with annual renewals, auto enhancement of 10% annum, without the hassle of reapplying every season. The credit is available anytime in the year, reducing interest burden and allowing farmers to buy seeds and fertilizers at their convenience. KCC provides loans at a low-interest rate of 7%, with a 3% incentive for prompt repayment, making the effective interest rate just 4%. Loans up to Rs. 1.6 lakhs under KCC are collateral-free. This makes managing farming expenses easier and more flexible.",
-        "query_intent": "KCC FAQ",
-        "scheme_name": "Kisan Credit Card"
-    },
-    {
-        "question": "What are the type of facilities available for finance under the scheme?",
-        "response": "Kisan Credit Card is a cash credit facility for meet farm production expenses and farmers can avail need based term loans component is also included to finance investments made for various purposes like irrigation systems, solar power, cattel shed, power tiller etc under the scheme.",
+        "response": "The Kisan Credit Card (KCC) Scheme offers numerous benefits for farmers:\n- Simplifies the loan process by providing a single loan for all agricultural and allied activities.\n- Loans are available for up to 5 years with annual renewals.\n- Includes an auto enhancement of 10% per annum, eliminating the need to reapply every season.\n- Credit is accessible anytime throughout the year, reducing the interest burden.\n- Enables farmers to purchase seeds and fertilizers at their convenience.\n- Offers loans at a low-interest rate of 7%.\n- Provides a 3% incentive for prompt repayment, effectively reducing the interest rate to just 4%.\n- Loans up to Rs. 1.6 lakhs under KCC are collateral-free.\n- Makes managing farming expenses easier and more flexible for farmers.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are the type of facilities available for finance under the KCC scheme?",
-        "response": "Kisan Credit Card is a cash credit facility for meet farm production expenses and farmers can avail need based term loans component is also included to finance investments made for various purposes like irrigation systems, solar power, cattel shed, power tiller etc under the scheme.",
+        "response": "Kisan Credit Card is a cash credit facility to meet farm production expenses. Farmers can avail need based term loans under KCC to finance investments made for various purposes like irrigation systems, solar power, cattel shed, power tiller etc under the scheme.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are the type of facilities available for finance under the Kisan Credit Card scheme?",
-        "response": "Kisan Credit Card is a cash credit facility for meet farm production expenses and farmers can avail need based term loans component is also included to finance investments made for various purposes like irrigation systems, solar power, cattel shed, power tiller etc under the scheme.",
+        "response": "Kisan Credit Card is a cash credit facility to meet farm production expenses. Farmers can avail need based term loans under KCC to finance investments made for various purposes like irrigation systems, solar power, cattel shed, power tiller etc under the scheme.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are the activities that are included in KCC?",
-        "response": "The Kisan Credit Card (KCC) scheme includes various activities to support farmers, such as:\n\n1. Meeting short-term credit requirements for crop cultivation and allied activities.\n2. Covering post-harvest expenses.\n3. Providing produce marketing loans.\n4. Meeting consumption requirements of the farmer's household.\n5. Offering working capital for maintenance of farm assets and activities allied to agriculture.\n6. Providing investment credit for agriculture and allied activities.",
+        "response": "The Kisan Credit Card (KCC) scheme includes various activities to support farmers, such as:\n\n- Meeting short-term credit requirements for crop cultivation and allied activities.\n- Covering post-harvest expenses.\n- Providing produce marketing loans.\n- Meeting consumption requirements of the farmer's household.\n- Offering working capital for maintenance of farm assets and activities allied to agriculture.\n- Providing investment credit for agriculture and allied activities.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
-        "question": "Farmers involved in the production of crop or allied activities such as animal husbandry along with non-farm activities such as fishermen. What are the eligibility criteria for availing KCC loan?",
+        "question": "For farmers involved in the production of crop, what are the eligibility criteria for availing KCC loan?",
+        "response": "To avail a Kisan Credit Card (KCC) loan, farmers involved in crop production, allied activities like animal husbandry, and non-farm activities such as fishing must meet certain criteria. These include:\n\nCrop Farmers: Must own or lease agricultural land for crop cultivation.\nAnimal Husbandry: Poultry and dairy farmers must own, rent, or lease sheds for their livestock.\nFishermen: Fishers and fish farmers must own or lease fisheries-related assets. Those in marine fisheries need to possess registered boats or fishing crafts with the necessary permits.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "For farmers involved in animal husbandry, what are the eligibility criteria for availing KCC loan?",
+        "response": "To avail a Kisan Credit Card (KCC) loan, farmers involved in crop production, allied activities like animal husbandry, and non-farm activities such as fishing must meet certain criteria. These include:\n\nCrop Farmers: Must own or lease agricultural land for crop cultivation.\nAnimal Husbandry: Poultry and dairy farmers must own, rent, or lease sheds for their livestock.\nFishermen: Fishers and fish farmers must own or lease fisheries-related assets. Those in marine fisheries need to possess registered boats or fishing crafts with the necessary permits.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "For farmers involved in fishing, what are the eligibility criteria for availing KCC loan?",
+        "response": "To avail a Kisan Credit Card (KCC) loan, farmers involved in crop production, allied activities like animal husbandry, and non-farm activities such as fishing must meet certain criteria. These include:\n\nCrop Farmers: Must own or lease agricultural land for crop cultivation.\nAnimal Husbandry: Poultry and dairy farmers must own, rent, or lease sheds for their livestock.\nFishermen: Fishers and fish farmers must own or lease fisheries-related assets. Those in marine fisheries need to possess registered boats or fishing crafts with the necessary permits.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "For farmers involved in poultry farming, what are the eligibility criteria for availing KCC loan?",
         "response": "To avail a Kisan Credit Card (KCC) loan, farmers involved in crop production, allied activities like animal husbandry, and non-farm activities such as fishing must meet certain criteria. These include:\n\nCrop Farmers: Must own or lease agricultural land for crop cultivation.\nAnimal Husbandry: Poultry and dairy farmers must own, rent, or lease sheds for their livestock.\nFishermen: Fishers and fish farmers must own or lease fisheries-related assets. Those in marine fisheries need to possess registered boats or fishing crafts with the necessary permits.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are the key features of KCC scheme?",
-        "response": "The Kisan Credit Card (KCC) scheme offers several key features to support farmers, including:\n\n1. Collateral-Free Loans: Loans up to Rs. 1.60 lakhs are collateral-free.\n2. Concessional Interest Rate: Short-term agriculture loans up to Rs. 3.00 lakhs are available at a concessional interest rate of 7% per annum.\n3. Prompt Repayment Incentive (PRI): Farmers who repay their loans promptly receive an additional 3% interest subvention, making the effective interest rate just 4%.\n4. Interest Subvention: The Government of India provides an interest subvention of up to 1.5% to eligible banks to facilitate the KCC scheme.\n5. Simplified Documentation: KCC reduces the need for documentation every season, as it is provided for 5 years with annual renewal.\n6. Aggregated Credit Limit: An aggregated credit limit is issued for all crops and financial requirements of farmers for the first year, with an auto-enhancement of 10% every year.\n7. Comprehensive Coverage: A single loan can be availed for all agricultural and allied activities, as well as non-farm activities",
+        "response": "The Kisan Credit Card (KCC) scheme offers several key features to support farmers, including:\n- No Need for Property as Security: You can take a loan up to Rs. 1.60 lakhs without giving any property as security.\n- Low-Interest Rate: You can get a short-term loan for farming up to Rs. 3.00 lakhs at a low-interest rate of 7% per year.\n- Extra Benefit for Timely Repayment: If you repay the loan on time, you get an extra 3% discount on interest, making the final interest rate just 4%.\n- Government Help: The government gives a subsidy of up to 1.5% to banks to make these loans available under the KCC scheme.\n- Easy Process: You don’t need to fill out new paperwork every season. The KCC is valid for 5 years, with yearly renewal.\n- Flexible Loan Limit: A single credit limit is set for all your crops and financial needs for the first year, with a 10% increase each year automatically.\n- One Loan for Everything: You can use one loan for all your farming activities, including related work and non-farm activities.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are the key features of Kisan Credit Card scheme?",
-        "response": "The Kisan Credit Card (KCC) scheme offers several key features to support farmers, including:\n\n1. Collateral-Free Loans: Loans up to Rs. 1.60 lakhs are collateral-free.\n2. Concessional Interest Rate: Short-term agriculture loans up to Rs. 3.00 lakhs are available at a concessional interest rate of 7% per annum.\n3. Prompt Repayment Incentive (PRI): Farmers who repay their loans promptly receive an additional 3% interest subvention, making the effective interest rate just 4%.\n4. Interest Subvention: The Government of India provides an interest subvention of up to 1.5% to eligible banks to facilitate the KCC scheme.\n5. Simplified Documentation: KCC reduces the need for documentation every season, as it is provided for 5 years with annual renewal.\n6. Aggregated Credit Limit: An aggregated credit limit is issued for all crops and financial requirements of farmers for the first year, with an auto-enhancement of 10% every year.\n7. Comprehensive Coverage: A single loan can be availed for all agricultural and allied activities, as well as non-farm activities",
+        "response": "The Kisan Credit Card (KCC) scheme offers several key features to support farmers, including:\n- No Need for Property as Security: You can take a loan up to Rs. 1.60 lakhs without giving any property as security.\n- Low-Interest Rate: You can get a short-term loan for farming up to Rs. 3.00 lakhs at a low-interest rate of 7% per year.\n- Extra Benefit for Timely Repayment: If you repay the loan on time, you get an extra 3% discount on interest, making the final interest rate just 4%.\n- Government Help: The government gives a subsidy of up to 1.5% to banks to make these loans available under the KCC scheme.\n- Easy Process: You don’t need to fill out new paperwork every season. The KCC is valid for 5 years, with yearly renewal.\n- Flexible Loan Limit: A single credit limit is set for all your crops and financial needs for the first year, with a 10% increase each year automatically.\n- One Loan for Everything: You can use one loan for all your farming activities, including related work and non-farm activities.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are benefits farmers get after availing KCC?",
-        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n\nReduced Interest Rate: Early loan repaying farmers can benefit from a reduced interest rate of 4% per annum.\nEasy Access to Credit: Farmers can easily apply for and access credit using RuPay Kisan Cards/Debit Cards through ATMs.\nUnlimited Transactions: Farmers can perform any number of transactions, including withdrawals and repayments.\nQuick Issuance: Banks will issue the Kisan Credit Card within 15 days after verifying the farmer's credentials or will provide reasons for rejection if applicable.",
+        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n- Lower Interest Rate: If you repay your loan early, you can benefit from a lower interest rate of just 4% per year.\n- Easy Loan Access: You can easily apply for and access loans using your RuPay Kisan Card or Debit Card at ATMs.\n- Unlimited Transactions: You can make as many transactions as you need, including withdrawing money and repaying the loan.\n- Quick Card Issuance: The bank will issue your Kisan Credit Card within 15 days after checking your details or will explain the reason if they can't issue it.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are benefits I get after availing KCC?",
-        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n\nReduced Interest Rate: Early loan repaying farmers can benefit from a reduced interest rate of 4% per annum.\nEasy Access to Credit: Farmers can easily apply for and access credit using RuPay Kisan Cards/Debit Cards through ATMs.\nUnlimited Transactions: Farmers can perform any number of transactions, including withdrawals and repayments.\nQuick Issuance: Banks will issue the Kisan Credit Card within 15 days after verifying the farmer's credentials or will provide reasons for rejection if applicable.",
+        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n- Lower Interest Rate: If you repay your loan early, you can benefit from a lower interest rate of just 4% per year.\n- Easy Loan Access: You can easily apply for and access loans using your RuPay Kisan Card or Debit Card at ATMs.\n- Unlimited Transactions: You can make as many transactions as you need, including withdrawing money and repaying the loan.\n- Quick Card Issuance: The bank will issue your Kisan Credit Card within 15 days after checking your details or will explain the reason if they can't issue it.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are major benefits farmers get after availing KCC?",
-        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n\nReduced Interest Rate: Early loan repaying farmers can benefit from a reduced interest rate of 4% per annum.\nEasy Access to Credit: Farmers can easily apply for and access credit using RuPay Kisan Cards/Debit Cards through ATMs.\nUnlimited Transactions: Farmers can perform any number of transactions, including withdrawals and repayments.\nQuick Issuance: Banks will issue the Kisan Credit Card within 15 days after verifying the farmer's credentials or will provide reasons for rejection if applicable.",
+        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n- Lower Interest Rate: If you repay your loan early, you can benefit from a lower interest rate of just 4% per year.\n- Easy Loan Access: You can easily apply for and access loans using your RuPay Kisan Card or Debit Card at ATMs.\n- Unlimited Transactions: You can make as many transactions as you need, including withdrawing money and repaying the loan.\n- Quick Card Issuance: The bank will issue your Kisan Credit Card within 15 days after checking your details or will explain the reason if they can't issue it.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are major benefits farmers get after availing Kisan Credit Card?",
-        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n\nReduced Interest Rate: Early loan repaying farmers can benefit from a reduced interest rate of 4% per annum.\nEasy Access to Credit: Farmers can easily apply for and access credit using RuPay Kisan Cards/Debit Cards through ATMs.\nUnlimited Transactions: Farmers can perform any number of transactions, including withdrawals and repayments.\nQuick Issuance: Banks will issue the Kisan Credit Card within 15 days after verifying the farmer's credentials or will provide reasons for rejection if applicable.",
+        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n- Lower Interest Rate: If you repay your loan early, you can benefit from a lower interest rate of just 4% per year.\n- Easy Loan Access: You can easily apply for and access loans using your RuPay Kisan Card or Debit Card at ATMs.\n- Unlimited Transactions: You can make as many transactions as you need, including withdrawing money and repaying the loan.\n- Quick Card Issuance: The bank will issue your Kisan Credit Card within 15 days after checking your details or will explain the reason if they can't issue it.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are benefits farmers get under KCC?",
-        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n\nReduced Interest Rate: Early loan repaying farmers can benefit from a reduced interest rate of 4% per annum.\nEasy Access to Credit: Farmers can easily apply for and access credit using RuPay Kisan Cards/Debit Cards through ATMs.\nUnlimited Transactions: Farmers can perform any number of transactions, including withdrawals and repayments.\nQuick Issuance: Banks will issue the Kisan Credit Card within 15 days after verifying the farmer's credentials or will provide reasons for rejection if applicable.",
+        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n- Lower Interest Rate: If you repay your loan early, you can benefit from a lower interest rate of just 4% per year.\n- Easy Loan Access: You can easily apply for and access loans using your RuPay Kisan Card or Debit Card at ATMs.\n- Unlimited Transactions: You can make as many transactions as you need, including withdrawing money and repaying the loan.\n- Quick Card Issuance: The bank will issue your Kisan Credit Card within 15 days after checking your details or will explain the reason if they can't issue it.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are benefits I get under KCC?",
-        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n\nReduced Interest Rate: Early loan repaying farmers can benefit from a reduced interest rate of 4% per annum.\nEasy Access to Credit: Farmers can easily apply for and access credit using RuPay Kisan Cards/Debit Cards through ATMs.\nUnlimited Transactions: Farmers can perform any number of transactions, including withdrawals and repayments.\nQuick Issuance: Banks will issue the Kisan Credit Card within 15 days after verifying the farmer's credentials or will provide reasons for rejection if applicable.",
+        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n- Lower Interest Rate: If you repay your loan early, you can benefit from a lower interest rate of just 4% per year.\n- Easy Loan Access: You can easily apply for and access loans using your RuPay Kisan Card or Debit Card at ATMs.\n- Unlimited Transactions: You can make as many transactions as you need, including withdrawing money and repaying the loan.\n- Quick Card Issuance: The bank will issue your Kisan Credit Card within 15 days after checking your details or will explain the reason if they can't issue it.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are major benefits farmers get under KCC?",
-        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n\nReduced Interest Rate: Early loan repaying farmers can benefit from a reduced interest rate of 4% per annum.\nEasy Access to Credit: Farmers can easily apply for and access credit using RuPay Kisan Cards/Debit Cards through ATMs.\nUnlimited Transactions: Farmers can perform any number of transactions, including withdrawals and repayments.\nQuick Issuance: Banks will issue the Kisan Credit Card within 15 days after verifying the farmer's credentials or will provide reasons for rejection if applicable.",
+        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n- Lower Interest Rate: If you repay your loan early, you can benefit from a lower interest rate of just 4% per year.\n- Easy Loan Access: You can easily apply for and access loans using your RuPay Kisan Card or Debit Card at ATMs.\n- Unlimited Transactions: You can make as many transactions as you need, including withdrawing money and repaying the loan.\n- Quick Card Issuance: The bank will issue your Kisan Credit Card within 15 days after checking your details or will explain the reason if they can't issue it.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are major benefits farmers get under Kisan Credit Card?",
-        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n\nReduced Interest Rate: Early loan repaying farmers can benefit from a reduced interest rate of 4% per annum.\nEasy Access to Credit: Farmers can easily apply for and access credit using RuPay Kisan Cards/Debit Cards through ATMs.\nUnlimited Transactions: Farmers can perform any number of transactions, including withdrawals and repayments.\nQuick Issuance: Banks will issue the Kisan Credit Card within 15 days after verifying the farmer's credentials or will provide reasons for rejection if applicable.",
+        "response": "The Kisan Credit Card (KCC) scheme provides several major benefits to farmers, including:\n- Lower Interest Rate: If you repay your loan early, you can benefit from a lower interest rate of just 4% per year.\n- Easy Loan Access: You can easily apply for and access loans using your RuPay Kisan Card or Debit Card at ATMs.\n- Unlimited Transactions: You can make as many transactions as you need, including withdrawing money and repaying the loan.\n- Quick Card Issuance: The bank will issue your Kisan Credit Card within 15 days after checking your details or will explain the reason if they can't issue it.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
@@ -288,7 +300,13 @@
         "scheme_name": "Kisan Credit Card"
     },
     {
-        "question": "How do I enrol in this scheme?",
+        "question": "How do I enrol in KCC scheme?",
+        "response": "The application process for the Kisan credit card can be done online or offline. If you prefer the online method, you can visit the website of the bank you wish to apply to and follow the steps provided to apply for KCC. Alternatively, you can choose to submit an offline application by visiting the branch of the bank or downloading the form from their website. Feel free to reach out to your nearest Bank/ Banking Correspondent if you need further assistance.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "How do I enrol in Kisan Credit Card scheme?",
         "response": "The application process for the Kisan credit card can be done online or offline. If you prefer the online method, you can visit the website of the bank you wish to apply to and follow the steps provided to apply for KCC. Alternatively, you can choose to submit an offline application by visiting the branch of the bank or downloading the form from their website. Feel free to reach out to your nearest Bank/ Banking Correspondent if you need further assistance.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
@@ -325,13 +343,13 @@
     },
     {
         "question": "What are the documents required for applying KCC loan?",
-        "response": "You need the following documents to apply for KCC loan  \n\u2022 Duly filled-in and signed-in application form.\n\u2022  Copy of identity proof such as Aadhaar card, PAN card, Voter ID, driving licence, etc.\n\u2022   Copy of address proof document such as Aadhaar card, PAN card, Voter ID, driving licence. The proof should have the applicant's current address to become valid.\n\u2022   Land documents.\n\u2022   A passport size photograph of the applicant.\n\u2022  Other documents such as security PDC as requested by the issuing bank.\n\nProof of Identity - PAN card, Aadhaar card, Driver\u2019s License, Passport, Voter\u2019s ID, Overseas Citizen of India Card, Person of Indian Origin Card, Job card issued by NREGA, Letters issued by the UIDAI\nProof of Address - Aadhaar card, Driver\u2019s License, Passport, Utility Bill not more than 3 month\u2019s old, Ration Card, Property Registration Document, Person of Indian Origin Card, Job card issued by NREGA, Bank Account Statement",
+        "response": "You need the following documents to apply for KCC loan through online or offline mode:\n- Copy of Aadhaar card.\n- Passport size photographs\n- Land records documents (Record of Rights) or Lease agreement\n- Other documents such as security PDC as requested by the issuing bank",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "What are the documents required for applying Kisan Credit Card (KCC) loan?",
-        "response": "You need the following documents to apply for KCC loan  \n\u2022 Duly filled-in and signed-in application form.\n\u2022  Copy of identity proof such as Aadhaar card, PAN card, Voter ID, driving licence, etc.\n\u2022   Copy of address proof document such as Aadhaar card, PAN card, Voter ID, driving licence. The proof should have the applicant's current address to become valid.\n\u2022   Land documents.\n\u2022   A passport size photograph of the applicant.\n\u2022  Other documents such as security PDC as requested by the issuing bank.\n\nProof of Identity - PAN card, Aadhaar card, Driver\u2019s License, Passport, Voter\u2019s ID, Overseas Citizen of India Card, Person of Indian Origin Card, Job card issued by NREGA, Letters issued by the UIDAI\nProof of Address - Aadhaar card, Driver\u2019s License, Passport, Utility Bill not more than 3 month\u2019s old, Ration Card, Property Registration Document, Person of Indian Origin Card, Job card issued by NREGA, Bank Account Statement",
+        "response": "You need the following documents to apply for KCC loan through online or offline mode:\n- Copy of Aadhaar card.\n- Passport size photographs\n- Land records documents (Record of Rights) or Lease agreement\n- Other documents such as security PDC as requested by the issuing bank",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
@@ -355,6 +373,18 @@
     },
     {
         "question": "What is the repayment period allowed under Kisan Credit Card (KCC)?",
+        "response": "The repayment period for loans under this scheme is usually determined by banks based on factors such as the anticipated harvesting and marketing period for the crops or the type of investment being made. For activities like fisheries and animal husbandry, the loan may be structured as a revolving cash credit limit. The repayment schedule is typically aligned with the cash flow and income generation pattern of the borrower's activity. To avail the Prompt Repayment Incentive (PRI) the Farmers who repay their loans promptly receive an additional 3% interest subvention, making the effective interest rate just 4% with in 12 months of issue of the loan.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "What is the interest subvention under Kisan Credit Card?",
+        "response": "The repayment period for loans under this scheme is usually determined by banks based on factors such as the anticipated harvesting and marketing period for the crops or the type of investment being made. For activities like fisheries and animal husbandry, the loan may be structured as a revolving cash credit limit. The repayment schedule is typically aligned with the cash flow and income generation pattern of the borrower's activity. To avail the Prompt Repayment Incentive (PRI) the Farmers who repay their loans promptly receive an additional 3% interest subvention, making the effective interest rate just 4% with in 12 months of issue of the loan.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "What is the interest subvention under KCC?",
         "response": "The repayment period for loans under this scheme is usually determined by banks based on factors such as the anticipated harvesting and marketing period for the crops or the type of investment being made. For activities like fisheries and animal husbandry, the loan may be structured as a revolving cash credit limit. The repayment schedule is typically aligned with the cash flow and income generation pattern of the borrower's activity. To avail the Prompt Repayment Incentive (PRI) the Farmers who repay their loans promptly receive an additional 3% interest subvention, making the effective interest rate just 4% with in 12 months of issue of the loan.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
@@ -403,19 +433,13 @@
     },
     {
         "question": "Is revolving credit facility available on a Kisan Credit Card (KCC)?",
-        "response": "Yes, revolving cash credit facility is available on Kisan Credit Cards for an unlimited number of withdrawals and repayments made within the credit limit.\n\nKeep in mind that this facility allows you to make multiple withdrawals and repayments within your credit limit.",
+        "response": "A revolving credit facility is a type of loan that allows you to borrow, repay, and borrow again up to a certain credit limit. It’s like a flexible line of credit where you can draw money as needed, repay it, and then access the funds again without needing to apply for a new loan each time.\n\nYes, revolving cash credit facility is available on Kisan Credit Cards for an unlimited number of withdrawals and repayments made within the credit limit.\nKeep in mind that this facility allows you to make multiple withdrawals and repayments within your credit limit.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
     {
         "question": "Is revolving credit facility available on a KCC?",
-        "response": "Yes, revolving cash credit facility is available on Kisan Credit Cards for an unlimited number of withdrawals and repayments made within the credit limit.\n\nKeep in mind that this facility allows you to make multiple withdrawals and repayments within your credit limit.",
-        "query_intent": "KCC FAQ",
-        "scheme_name": "Kisan Credit Card"
-    },
-    {
-        "question": "What is the margin for financing under the scheme?",
-        "response": "The lending is done on a scale of finance as determined by the District Level Technical Committee which is exclusion of margin from cost of cultivation, hence, the farmers margin is around 10 % to 15% depending on activity.",
+        "response": "A revolving credit facility is a type of loan that allows you to borrow, repay, and borrow again up to a certain credit limit. It’s like a flexible line of credit where you can draw money as needed, repay it, and then access the funds again without needing to apply for a new loan each time.\n\nYes, revolving cash credit facility is available on Kisan Credit Cards for an unlimited number of withdrawals and repayments made within the credit limit.\nKeep in mind that this facility allows you to make multiple withdrawals and repayments within your credit limit.",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },
@@ -456,7 +480,7 @@
         "scheme_name": "Kisan Credit Card"
     },
     {
-        "question": "Can i use  KCC card to buy fertilisers?",
+        "question": "Can i use KCC card to buy fertilisers?",
         "response": "Yes, the Kisan Credit Card can be used at merchant POS terminals for purchasing seeds, fertilizers, pesticides, and other agricultural inputs.\nKCC holder can ask banks to issue RuPay card for the loan availed for doing POS transactions",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
@@ -488,18 +512,6 @@
     {
         "question": "Can we use card to withdraw cash from ATM?",
         "response": "Yes, absolutely! Kisan Credit Card can be used to withdraw cash from the ATM up to the credit limit of the card. \nKCC holders can ask banks to issue RuPay card for the loan availed for doing the ATM transactions.",
-        "query_intent": "KCC FAQ",
-        "scheme_name": "Kisan Credit Card"
-    },
-    {
-        "question": "What are the eligibility criteria for availing KCC loan?",
-        "response": "Eligibility criteria for availing the KCC loan are as follows: \n\n    1. Kisan Credit Card & Term loan. \n    2. Any individual farmer who is an owner-cultivator. \n    3. People who belong to a group and are joint borrowers. The group has to be owner-cultivators. \n    4. Sharecroppers, tenant farmers, or an oral lessee are eligible for the KCC. \n    5. Self-help groups (SHG) or joint liability groups (JLG) of sharecroppers, farmers, tenant farmers, etc. \n\nReference: [V2 KCC FAQ (Page 2)](https://fasalrin.gov.in/faq)",
-        "query_intent": "KCC FAQ",
-        "scheme_name": "Kisan Credit Card"
-    },
-    {
-        "question": "What are the eligibility criteria for availing Kisan Credit Card loan?",
-        "response": "Eligibility criteria for availing the KCC loan are as follows: \n\n    1. Kisan Credit Card & Term loan. \n    2. Any individual farmer who is an owner-cultivator. \n    3. People who belong to a group and are joint borrowers. The group has to be owner-cultivators. \n    4. Sharecroppers, tenant farmers, or an oral lessee are eligible for the KCC. \n    5. Self-help groups (SHG) or joint liability groups (JLG) of sharecroppers, farmers, tenant farmers, etc. \n\nReference: [V2 KCC FAQ (Page 2)](https://fasalrin.gov.in/faq)",
         "query_intent": "KCC FAQ",
         "scheme_name": "Kisan Credit Card"
     },

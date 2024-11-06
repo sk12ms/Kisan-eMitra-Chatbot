@@ -2,17 +2,15 @@ KNOWLEDGE_BASE_PATH = "../data/json_data"
 
 LOG_FILE_PATH = "./logs.txt"
 
-LLM_MODEL_NAME = "gpt-3.5-turbo-0125"
-LLM_MODEL_PROMPT_COST = 0.0005
-LLM_MODEL_COMPLETION_COST = 0.0015
+LLM_MODEL_NAME = "gpt-4o-mini"
+LLM_MODEL_PROMPT_COST = 0.00015
+LLM_MODEL_COMPLETION_COST = 0.0006
 LLM_RESPONSE_MAX_TOKENS = 2048
 LLM_TEMPERATURE = 0
 
 PROMPTS = {
     "QUESTION GENERATION": """You are an Indian government policy expert for farmers. Given the user input, generate a list of questions that ask the same question in different ways. Do not generate anything that would have a different answer than the user input. Generate at most {num} questions. Do not output anything but a numbered list of questions.\nUser Input: ```{inspiration}```\nOutput: """,
-
     "SPELLING MISTAKE GENERATION": """You are an Indian government policy expert for farmers. Given the user input, generate a list of questions that ask the same question but with minor spelling mistakes. Do not generate any different question than the user input. Generate at most {num} questions. Do not output anything but a numbered list of questions.\nUser Input: ```{inspiration}```\nOutput: """,
-
     "HINGLISH GENERATION": """You are an Indian government policy expert for farmers. Given the user input, generate a list of questions that ask the same question but in different ways of Hindi + English (Hinglish). Do not generate any different question than the user input. Generate at most {num} questions. Do not output anything but a numbered list of questions.\nUser Input: ```{inspiration}```\nOutput: """,
 }
 
@@ -31,7 +29,7 @@ Step 4: Take a look at the content again and add the questions you have missed i
 
 Step 5: Now go through the list once again and create any follow-up questions that could be asked based on the answers and add the follow-up questions with their answers in your list. Append these questions and answers to the python list we created.
 
-Step 6: After you are done creating all the possible questions and answers, edit . 
+Step 6: After you are done creating all the possible questions and answers, edit .
 Do not show your reasoning or any intermediate steps, just provide the final list of questions in the required format"
 
 User Input: ```{source}```

@@ -217,163 +217,163 @@
     },
     {
         "question": "Marked as dead",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "Marked as expired",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "I've been marked as dead",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "I've been marked as expired",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "I've been marked as dead. What to do?",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "I've been marked as expired. What to do?",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "I've been marked as dead. What should I do?",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "I've been marked as expired. What should I do?",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "Why I have been marked as dead?",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "Why I have been marked as expired?",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "PM Kisan website shows marked as dead",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "PM Kisan website shows marked as expired",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "PM Kisan website shows marked as dead. What to do?",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "PM Kisan website shows marked as expired. What to do?",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "PM Kisan portal shows marked as dead",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "PM Kisan portal shows marked as expired",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "PM Kisan portal shows marked as dead. What to do?",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "PM Kisan portal shows marked as expired. What to do?",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "Marked as deceased",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "I've been marked as deceased",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "I've been marked as deceased. What to do?",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "I've been marked as deceased. What should I do?",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "Why I have been marked as deceased?",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "PM Kisan website shows marked as deceased",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "PM Kisan website shows marked as deceased. What to do?",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "PM Kisan portal shows marked as deceased",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     },
     {
         "question": "PM Kisan portal shows marked as deceased. What to do?",
-        "response": "Your payment has been suspended due to an unfortunate circumstance of a `Death` status being associated with your account. \nIf this status is incorrect and you want to revoke a death case, we kindly request you to update your KYC by visiting https://exlink.pmkisan.gov.in/aadharekyc.aspx to continue receiving the benefits of the PM Kisan scheme. \n\nKindly note that, if the beneficiary has passed away, the family members or legal heirs such as the spouse or children of the deceased beneficiary who are cultivating the land can apply for the transfer of benefits to their accounts. They will need to provide the necessary documents, such as the death certificate of the beneficiary, proof of relationship with the deceased beneficiary, and other relevant documents as required by the government.",
+        "response": "If you have been marked as Dead by the State Officials, you may kindly complete your eKYC through Face Authentication or Biometric to revoke your death status. Once the state is revoked, you may start receiving the benefits of the scheme provided all your mandatory criteria are completed.",
         "query_intent": "Marked as Dead",
         "scheme_name": "PM Kisan"
     }
