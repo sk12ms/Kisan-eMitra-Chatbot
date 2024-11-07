@@ -8,6 +8,7 @@ import src.langchain_utils as langchain_utils
 import src.translator as translator_utils
 import src.vector_store as vector_store_utils
 from src.logger_utils import logger
+from src.utils import remove_pii
 logger = logger.getLogger(__name__)
 
 warnings.filterwarnings("ignore")
@@ -239,6 +240,7 @@ class PM_KISAN:
             constants_utils.LOGGING_DATA_PATH, f"get_bot_response_{today}.json")
         
         query = history[-1][0]
+        query = remove_pii(query)
         logger.info(f"Query: {query}")
         
         if not query or len(query.strip()) == 0:
