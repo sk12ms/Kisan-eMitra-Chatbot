@@ -19,7 +19,6 @@ def make_slack_request(message, webhook_url, retry_count=3, timeout=60):
         "icon_emoji": ":farmer::skin-tone-3:",
         "channel": "#agri-kisan-e-mitra-alerts"
     }
-
     for _ in range(retry_count):
         try:
             requests.post(webhook_url, json=json, timeout=timeout)
