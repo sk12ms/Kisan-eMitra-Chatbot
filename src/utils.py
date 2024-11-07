@@ -129,3 +129,10 @@ def timing(func):
         return result
 
     return wrapper
+
+def remove_pii(input_string):
+    digit_count = sum(c.isdigit() for c in input_string)
+    if digit_count >= 9:  # Beneficiary ID has 9 digits and other IDs have more
+        result = "".join(["X" if c.isdigit() else c for c in input_string])
+        return result.strip()
+    return input_string.strip()
