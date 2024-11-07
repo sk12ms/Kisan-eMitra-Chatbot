@@ -1604,6 +1604,7 @@
     {
         "question":"Next installment eligible list check chesi cheppandi",
         "response":"The 19th installment (next installment) will be due from Dec 2024. For more details please visit pmkisan.gov.in and check your application status through KYS module.",
-        "query_intent":"PM Kisan Next Installment Release Date"
+        "query_intent":"PM Kisan Next Installment Release Date",
+        "scheme_name": "PM Kisan"
     }
 ]
