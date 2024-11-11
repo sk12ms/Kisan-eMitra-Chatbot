@@ -8,15 +8,12 @@ from llama_index.llms.ollama import Ollama
 
 import src.constants as constants_utils
 from src.logger_utils import logger
-from src.pm_kisan import PM_KISAN
 from src.prompts import react_system_prompt
 
 warnings.filterwarnings("ignore")
 
-pm_kisan_obj = PM_KISAN()
 
-
-class Router:
+class ROUTER:
     def __init__(self, answer_func, invalid_func):
         self.tools = {}
         for scheme_name in constants_utils.VALID_SCHEME_INPUTS:

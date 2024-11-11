@@ -57,7 +57,7 @@ class VECTOR_STORE_UTILS:
                 logger.info("Creating a new scheme Vector/Index store")
                 self.scheme_index = self.create_index(
                     output_path=constants_utils.OUTPUT_PATH,
-                    doc_filepath=[constants_utils.VALID_RESPONSES_DATA_PATH],
+                    doc_filepaths=[constants_utils.VALID_RESPONSES_DATA_PATH],
                 )
                 logger.info("New scheme Vector/Index store created successfully!")
 
@@ -65,7 +65,7 @@ class VECTOR_STORE_UTILS:
                 logger.info("Creating a new conversation Vector/Index store")
                 self.convo_index = self.create_index(
                     output_path=constants_utils.CONVO_STORE_OUTPUT_PATH,
-                    doc_filepath=[constants_utils.CONVERSATIONAL_RESPONSES_DATA_PATH],
+                    doc_filepaths=[constants_utils.CONVERSATIONAL_RESPONSES_DATA_PATH],
                 )
                 logger.info("New conversation Vector/Index store created successfully!")
         else:
@@ -73,7 +73,7 @@ class VECTOR_STORE_UTILS:
                 logger.info("Creating a new complete Vector/Index store")
                 self.complete_index = self.create_index(
                     output_path=constants_utils.OUTPUT_PATH,
-                    doc_filepath=[
+                    doc_filepaths=[
                         constants_utils.VALID_RESPONSES_DATA_PATH,
                         constants_utils.CONVERSATIONAL_RESPONSES_DATA_PATH,
                     ],

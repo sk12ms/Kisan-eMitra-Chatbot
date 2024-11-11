@@ -19,7 +19,7 @@ class PM_KISAN:
         self.vector_utils_obj = (
             vector_store_utils.VECTOR_STORE_UTILS()
         )  # Instantiate vector_utils class object
-        self.router_obj = ROUTER()
+        self.router_obj = ROUTER(self.answer, self.invalid)
         self.all_responses = responses_list(self.vector_utils_obj)
 
         self.load_create_index()
@@ -131,7 +131,7 @@ class PM_KISAN:
         return response + f"\nIntent: {query_intent}"
 
     def get_agent_answer(self, query, session_id, scheme_name):
-        agent = self.get_agent(session_id, scheme_name)
+        agent = self.router_obj.get_agent(session_id, scheme_name)
         response = agent.chat(query)
         if "\nIntent: " in response.response:
             response, query_intent = response.response.split("\nIntent: ")
@@ -142,11 +142,11 @@ class PM_KISAN:
         return response, query_intent
 
     def get_deterministic_answer(self, query, scheme_name):
-        response = self.answer(self, query, scheme_name=scheme_name)
-        if "\nIntent: " in response.response:
-            response, query_intent = response.response.split("\nIntent: ")
+        response = self.answer(query, scheme_name)
+        if "\nIntent: " in response:
+            response, query_intent = response.split("\nIntent: ")
         else:
-            response, query_intent = response.response, "Invalid"
+            response, query_intent = response, "Invalid"
         return response, query_intent
 
     @timing
@@ -202,6 +202,9 @@ class PM_KISAN:
 
         logger.info(f"Response: {query_intent_response_json['response']}")
         return query_intent_response_json
+
+    def clear_router_history(self, session_id):
+        self.router_obj.clear_router_history(session_id)
 
     def log_response(
         self,
