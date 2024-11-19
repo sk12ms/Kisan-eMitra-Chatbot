@@ -21,7 +21,7 @@ if not os.path.exists(LOGGING_DATA_PATH):
     os.makedirs(LOGGING_DATA_PATH)
 LOAD_FROM_EXISTING_INDEX_STORE = True
 
-USE_LLM = True
+USE_LLM = False
 RESPONSE_GENERATION_METHOD = (
     "vector_store"  # can be any of: [intent_detection, vector_store]
 )
