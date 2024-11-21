@@ -6,7 +6,6 @@ import gradio as gr
 
 import src.constants as constants_utils
 import src.pm_kisan as pm_kisan
-import src.router as router
 from src.logger_utils import logger
 
 warnings.filterwarnings("ignore")
@@ -21,7 +20,6 @@ class DomState:
     def __init__(self):
         self.user_id = 1
         self.pm_kisan_obj = pm_kisan.PM_KISAN()
-        self.router_obj = router.Router()
 
     def get_greeting_message(self):
         greeting_message = self.pm_kisan_obj.get_greeting_message()
@@ -30,7 +28,7 @@ class DomState:
         ]
 
     def clear_history(self, session_id):
-        self.router_obj.clear_router_history(session_id)
+        self.pm_kisan_obj.clear_router_history(session_id)
         return [
             "",
             [
@@ -50,7 +48,7 @@ class DomState:
         )
 
     def get_bot_response(self, history, scheme_name, session_id):
-        query_intent_response_json = self.router_obj.get_bot_response(
+        query_intent_response_json = self.pm_kisan_obj.get_bot_response(
             query=history[-1][0],
             user_id=self.user_id,
             session_id=session_id,
@@ -70,7 +68,7 @@ class DomState:
             history,
         )
 
-        query_intent_response_json = self.router_obj.get_bot_response(
+        query_intent_response_json = self.pm_kisan_obj.get_bot_response(
             query=history[-1][0],
             user_id=self.user_id,
             session_id=session_id,

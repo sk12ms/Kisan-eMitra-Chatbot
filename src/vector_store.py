@@ -27,9 +27,9 @@ class VECTOR_STORE_UTILS:
         load_from_existing_index_store=constants_utils.LOAD_FROM_EXISTING_INDEX_STORE,
     ):
         self.load_from_existing_index_store = load_from_existing_index_store
-
-        self.index = None
+        self.scheme_index = None
         self.convo_index = None
+        self.complete_index = None
         self.embeddings = HuggingFaceEmbeddings(
             model_name=constants_utils.EMBEDDING_MODEL
         )
@@ -39,40 +39,46 @@ class VECTOR_STORE_UTILS:
 
         # Load index if self.load_from_existing_index_store == True
         if self.load_from_existing_index_store:
-            self.index = self.load_index(output_path=constants_utils.OUTPUT_PATH)
-            self.convo_index = self.load_index(
-                output_path=constants_utils.CONVO_STORE_OUTPUT_PATH
-            )
+            if constants_utils.USE_LLM:
+                self.scheme_index = self.load_index(
+                    output_path=constants_utils.OUTPUT_PATH
+                )
+                self.convo_index = self.load_index(
+                    output_path=constants_utils.CONVO_STORE_OUTPUT_PATH
+                )
+            else:
+                self.complete_index = self.load_index(
+                    output_path=constants_utils.OUTPUT_PATH
+                )
 
         # For any reason, if index is not loaded then create the new index/vector store
-        if not self.index:
-            logger.info("Creating a new Vector/Index store")
-            self.index = self.create_store_index(
-                output_path=constants_utils.OUTPUT_PATH,
-                doc_filepath=constants_utils.VALID_RESPONSES_DATA_PATH,
-            )
-            logger.info("New Vector/Index store created successfully!")
+        if constants_utils.USE_LLM:
+            if not self.scheme_index:
+                logger.info("Creating a new scheme Vector/Index store")
+                self.scheme_index = self.create_index(
+                    output_path=constants_utils.OUTPUT_PATH,
+                    doc_filepaths=[constants_utils.VALID_RESPONSES_DATA_PATH],
+                )
+                logger.info("New scheme Vector/Index store created successfully!")
 
-        if not self.convo_index:
-            logger.info("Creating a new conversation Vector/Index store")
-            self.convo_index = self.create_store_index(
-                output_path=constants_utils.CONVO_STORE_OUTPUT_PATH,
-                doc_filepath=constants_utils.CONVERSATIONAL_RESPONSES_DATA_PATH,
-            )
-            logger.info("New conversation Vector/Index store created successfully!")
-
-    def create_index(self, documents):
-        logger.info("Creating index...")
-
-        if not documents:
-            logger.warning("Empty documents. Index cannot be created!")
-            return None
-
-        # Vector store using Facebook AI Similarity Search
-        index = FAISS.from_documents(documents, self.embeddings)
-
-        logger.info("Index created successfully!")
-        return index
+            if not self.convo_index:
+                logger.info("Creating a new conversation Vector/Index store")
+                self.convo_index = self.create_index(
+                    output_path=constants_utils.CONVO_STORE_OUTPUT_PATH,
+                    doc_filepaths=[constants_utils.CONVERSATIONAL_RESPONSES_DATA_PATH],
+                )
+                logger.info("New conversation Vector/Index store created successfully!")
+        else:
+            if not self.complete_index:
+                logger.info("Creating a new complete Vector/Index store")
+                self.complete_index = self.create_index(
+                    output_path=constants_utils.OUTPUT_PATH,
+                    doc_filepaths=[
+                        constants_utils.VALID_RESPONSES_DATA_PATH,
+                        constants_utils.CONVERSATIONAL_RESPONSES_DATA_PATH,
+                    ],
+                )
+                logger.info("New complete Vector/Index store created successfully!")
 
     def load_index(self, output_path=constants_utils.OUTPUT_PATH):
         logger.info(f"Loading index from: {output_path}")
@@ -95,19 +101,6 @@ class VECTOR_STORE_UTILS:
                 index = None
                 pass
         return index
-
-    def store_index(self, index, output_path=constants_utils.OUTPUT_PATH):
-        if not index:
-            logger.warning(f"Cannot write an empty index to: {output_path}!")
-            return
-
-        logger.info(f"Saving index to: {output_path}")
-
-        if not os.path.exists(output_path):
-            os.makedirs(output_path)
-
-        index.save_local(output_path)
-        logger.info(f"Index saved to: {output_path} successfully!")
 
     def load_documents(
         self,
@@ -152,10 +145,10 @@ class VECTOR_STORE_UTILS:
         logger.info("Data into Documents format loaded successfully!")
         return documents
 
-    def create_store_index(
+    def create_index(
         self,
         output_path=constants_utils.OUTPUT_PATH,
-        doc_filepath=constants_utils.VALID_RESPONSES_DATA_PATH,
+        doc_filepaths=[constants_utils.VALID_RESPONSES_DATA_PATH],
     ):
         logger.info("Creating and storing index")
 
@@ -164,15 +157,19 @@ class VECTOR_STORE_UTILS:
         logger.info(f"{output_path} deleted.")
 
         # Load data in Documents format that can be consumed for index creation
-        documents = self.load_documents(doc_filepath=doc_filepath)
+        documents = []
+        for doc_filepath in doc_filepaths:
+            documents.extend(self.load_documents(doc_filepath=doc_filepath))
 
         # Create the index from documents for search/retrieval
-        index = self.create_index(documents=documents)
-
-        # Store index
-        self.store_index(index=index, output_path=output_path)
-
-        logger.info("Index created and stored successfully!")
+        index = None
+        if documents:
+            index = FAISS.from_documents(documents, self.embeddings)
+            logger.info(f"Index created successfully! Saving index to: {output_path}")
+            index.save_local(output_path)
+            logger.info(f"Index created and stored at: {output_path} successfully!")
+        else:
+            logger.info("Empty documents. Index cannot neither be created nor saved!")
         return index
 
     def query(
@@ -185,57 +182,64 @@ class VECTOR_STORE_UTILS:
         logger.info(
             f"Running similarity search on '{query}' with scheme name {scheme_name} and detected scheme name {found_scheme_name}"
         )
-        if found_scheme_name == []:
-            similar_queries = self.index.similarity_search_with_relevance_scores(
+        if constants_utils.USE_LLM:
+            index = self.scheme_index
+        else:
+            index = self.complete_index
+        if (
+            found_scheme_name == []
+            or scheme_name not in constants_utils.VALID_SCHEME_NAMES
+        ):
+            similar_queries = index.similarity_search_with_relevance_scores(
                 query, k=similarity_top_k
             )
             similar_queries = self.filter_queries(
                 similar_queries, scheme_name
             )  # Handles wrong scheme name situation
             return similar_queries[0]
-        else:
-            if len(found_scheme_name) != 1 or (
-                scheme_name in constants_utils.VALID_SCHEME_NAMES
-                and scheme_name not in found_scheme_name
-            ):
-                if len(found_scheme_name) == 1:
-                    response = constants_utils.WRONG_SCHEME_RESPONSE.format(
-                        found_scheme_name=found_scheme_name[0], scheme_name=scheme_name
-                    )
-                else:
-                    similar_queries = (
-                        self.index.similarity_search_with_relevance_scores(query, k=1)
-                    )
-                    if (
-                        similar_queries[0][1]
-                        > constants_utils.SIMILARITY_SCORE_THRESHOLD_MULTI_SCHEME
-                    ):
-                        logger.info(
-                            f"Found multiple schemes {found_scheme_name}, returning a confident response"
-                        )
-                        return similar_queries[0]
-                    response = constants_utils.MULTIPLE_SCHEME_RESPONSE.format(
-                        found_scheme_name=", ".join(found_scheme_name),
-                    )
+        elif len(found_scheme_name) == 1:
+            if scheme_name not in found_scheme_name:
+                response = constants_utils.WRONG_SCHEME_RESPONSE.format(
+                    found_scheme_name=found_scheme_name[0], scheme_name=scheme_name
+                )
                 response_document = Document(
                     page_content="",
                     metadata={"response": response, "query_intent": "Invalid"},
                 )
                 return [response_document, 100]
             else:
-                similar_queries = self.index.similarity_search_with_relevance_scores(
+                similar_queries = index.similarity_search_with_relevance_scores(
                     query, k=similarity_top_k
                 )
                 similar_queries = self.filter_queries(
                     similar_queries, found_scheme_name[0]
                 )
                 return similar_queries[0]
+        elif len(found_scheme_name) > 1:
+            similar_queries = index.similarity_search_with_relevance_scores(query, k=1)
+            if (
+                similar_queries[0][1]
+                > constants_utils.SIMILARITY_SCORE_THRESHOLD_MULTI_SCHEME
+            ):
+                logger.info(
+                    f"Found multiple schemes {found_scheme_name}, returning a confident response"
+                )
+                return similar_queries[0]
+            else:
+                response = constants_utils.MULTIPLE_SCHEME_RESPONSE.format(
+                    found_scheme_name=", ".join(found_scheme_name),
+                )
+                response_document = Document(
+                    page_content="",
+                    metadata={"response": response, "query_intent": "Invalid"},
+                )
+                return [response_document, 100]
 
     def detect_scheme_name(self, query):
+        processed_query = "".join([i.lower() for i in query if i.isalpha()])
         found_scheme_name = []
         for scheme_name_choice in constants_utils.VALID_SCHEME_NAMES:
             for option in constants_utils.SCHEME_NAME_OPTIONS[scheme_name_choice]:
-                processed_query = "".join([i.lower() for i in query if i.isalpha()])
                 processed_option = "".join([i.lower() for i in option if i.isalpha()])
                 if processed_option in processed_query:
                     found_scheme_name.append(scheme_name_choice)
@@ -253,6 +257,7 @@ class VECTOR_STORE_UTILS:
                 query
                 for query in queries
                 if query[0].metadata["scheme_name"] == scheme_name
+                or query[0].metadata["scheme_name"] == "General"
             ]
         if filtered_queries == []:
             filtered_queries = [[None, 0]]
