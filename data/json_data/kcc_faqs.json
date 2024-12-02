@@ -318,6 +318,12 @@
         "scheme_name": "Kisan Credit Card"
     },
     {
+        "question": "How to apply for Kisan Credit Card?",
+        "response": "The application process for the Kisan credit card can be done online or offline. If you prefer the online method, you can visit the website of the bank you wish to apply to and follow the steps provided to apply for KCC. Alternatively, you can choose to submit an offline application by visiting the branch of the bank or downloading the form from their website. Feel free to reach out to your nearest Bank/ Banking Correspondent if you need further assistance.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
         "question": "How to apply for Kisan Credit Card under PM Kisan Samman Nidhi scheme?",
         "response": "To apply for a Kisan Credit Card under the PM Kisan Samman Nidhi Scheme, you need to fill out a one-page form available on the websites of commercial banks. Make sure to provide all your basic information such as the crops sown and land records. Once you have filled the form, submit it to the Common Service Centers (CSC), and they will forward it to the respective banks.",
         "query_intent": "KCC FAQ",
