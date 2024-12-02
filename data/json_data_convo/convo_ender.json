@@ -1,0 +1,848 @@
+[
+    {
+        "question": "Okay, I'll follow up later",
+        "response": "it was nice interacting with you. I'll follow up later the Kisan-eMitra chatbot.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Good speaking with you",
+        "response": "it was nice speaking with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll catch you on the flip side",
+        "response": "it was nice interacting with you. I'll catch you later on the Kisan-eMitra chatbot.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'm calling it quits for the day",
+        "response": "it was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll drop a line later",
+        "response": "it was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll see you in a bit",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I must leave",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I need to check out",
+        "response": "Goodbye! take your time. It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Okay, I'll be off then",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll be pulling out now",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'm checking out now",
+        "response": "Goodbye! take your time. It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll link up with you later",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "That's my cue to leave",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll be on my way",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Goodbye",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll get back to you later",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I have no more questions",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I have to exit stage left",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'm off now",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'm set, thanks",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I should be on my way",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll talk to you later",
+        "response": "Goodbye! It was nice interacting with you. Talk to you later on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Till we meet again",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot till we meet again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I have to make tracks",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll make my exit now",
+        "response": "it was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Let's wrap this up",
+        "response": "it was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll be on the move",
+        "response": "it was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Thank you for your time",
+        "response": "Goodbye! thank you for your time. It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Until we chat again",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot until we chat again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll be signing off now",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "It's time for me to depart",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I have to run",
+        "response": "it was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'm going to scoot",
+        "response": "it was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'm going to shut down",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I have to shove off",
+        "response": "it was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Okay, that will be all",
+        "response": "it was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Time to say goodbye",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Let's conclude this",
+        "response": "sure! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll skedaddle now",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I have to book",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll be hitting the trail",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Thanks, that's all for now",
+        "response": "Thanks! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Until next time",
+        "response": "It was nice interacting with you. See you soon on the Kisan-eMitra chatbot until next time.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "It's time to put this to bed",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "That's all for today",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "That's all I needed",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'm calling it a day",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I have to split",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Until the next time we chat",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot until the next time.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll bid you adieu",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I need to go now",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "That's all for now",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I have to hit the hay",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'm signing off",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Good speaking to you",
+        "response": "Goodbye! It was nice speaking to you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll communicate later",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'm closing out now",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I need to make my departure",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Until our paths cross again",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot until our paths cross again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Talk to you later",
+        "response": "Goodbye! It was nice interacting with you. Talk to you later on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "It's time for me to bounce",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "It's time for me to bolt",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Farewell",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I need to sign off now",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Have a great day",
+        "response": "Have a great day! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'm going to hit the sack",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll dial you later",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll see you when I see you",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Until next we meet",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot until next we meet.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Thanks, I have no more questions",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I have to peel off",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I must take my leave",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "It's time to call it a day",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Until the next time we speak",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot until the next time we speak.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "It's time for me to sign off",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Let's touch base soon",
+        "response": "Goodbye! It was nice interacting with you. Let's touch base soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Catch you later",
+        "response": "Goodbye! It was nice interacting with you. Catch you later on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I need to hit the bricks",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll be heading off now",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'm hitting the road",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll catch you on the rebound",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Time for me to hit the road",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "We'll continue this later",
+        "response": "Goodbye! It was nice interacting with you. Let's continue later on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "It was nice talking to you",
+        "response": "Goodbye! It was nice talking to you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I should get going",
+        "response": "Goodbye! It was nice talking to you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "This concludes our conversation",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "See you tomorrow",
+        "response": "Goodbye! It was nice interacting with you. See you tomorrow on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Take care",
+        "response": "Take care! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll reach out later",
+        "response": "Goodbye! It was nice interacting with you. See you later on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Until our next conversation",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot until our next conversation.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Looking forward to our next chat",
+        "response": "Goodbye! It was nice interacting with you. Looking forward to our next chat on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll drop you a line later",
+        "response": "Goodbye! It was nice interacting with you. See you later on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "It's time for me to check out",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Alright, I'm all set now",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Good chatting with you",
+        "response": "It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Thanks for your time",
+        "response": "Thanks! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Stay safe",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again. Stay safe!",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll buzz you later",
+        "response": "Goodbye! It was nice interacting with you. Buzz you later on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "That's all the info I needed",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Okay, that's all I wanted to know",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Be seeing you",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I have to go to another meeting",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Signing off",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll get in touch soon",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Keep in touch",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again. Keep in touch!",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Talk to you soon",
+        "response": "Goodbye! It was nice interacting with you. Talk to you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll make a move now",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll text you later",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll be in touch",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "It was good catching up",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I should log off",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I need to vamoose",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "It's time for me to roll out",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Time for me to fly",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'm going to head out",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'm heading out",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "See you soon",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I need to bug out",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'm bowing out",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I have to turn in",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Peace out",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I have to step out",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Time for me to scram",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "See you next time",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Over and out",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'm gonna split",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'm off the clock",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Let's pick this up later",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I must head off",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'm wrapping this up",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Time for me to go",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Until later",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll shoot you a message later",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'm going to log out",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I'll touch base with you later",
+        "response": "Goodbye! It was nice interacting with you. Touch base with you later on the Kisan-eMitra chatbot.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I should be heading off",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "I have to get going",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Good night",
+        "response": "Good night! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "Good Bye",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "See you",
+        "response": "Goodbye! It was nice interacting with you. See you soon on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    },
+    {
+        "question": "See you later on",
+        "response": "Goodbye! It was nice interacting with you. See you later on the Kisan-eMitra chatbot again.",
+        "query_intent": "convo_ender",
+        "scheme_name": "General"
+    }
+]

@@ -1,922 +1,1106 @@
 [
     {
-        "question":"Unable to authenticate aadhar",
-        "response":"Please try again after sometime.",
-        "query_intent":"PM Kisan Aadhar Authentication Issue"
+        "question": "Unable to authenticate aadhar",
+        "response": "Please try again after sometime.",
+        "query_intent": "PM Kisan Aadhar Authentication Issue",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Unable to authenticate my aadhar",
-        "response":"Please try again after sometime.",
-        "query_intent":"PM Kisan Aadhar Authentication Issue"
+        "question": "Unable to authenticate my aadhar",
+        "response": "Please try again after sometime.",
+        "query_intent": "PM Kisan Aadhar Authentication Issue",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Unable to authenticate my aadhar on PM Kisan website",
-        "response":"Please try again after sometime.",
-        "query_intent":"PM Kisan Aadhar Authentication Issue"
+        "question": "Unable to authenticate my aadhar on PM Kisan website",
+        "response": "Please try again after sometime.",
+        "query_intent": "PM Kisan Aadhar Authentication Issue",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I tried registering as a new farmer but could not pass the aadhaar verification process",
-        "response":"Please wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
-        "query_intent":"PM Kisan Aadhar Authentication Issue"
+        "question": "I tried registering as a new farmer but could not pass the aadhaar verification process",
+        "response": "Please wait for a few days to receive any update from the PM Kisan portal. It'd be approved in a few days after the verification of your profile and all documents. If you still don't receive any update, kindly visit https://pmkisan.gov.in/FarmerStatus.aspx to know the status of your application.",
+        "query_intent": "PM Kisan Aadhar Authentication Issue",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"After enter aadhar details next page not open",
-        "response":"Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "After enter aadhar details next page not open",
+        "response": "Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"After fill aadhar details next page not open",
-        "response":"Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "After fill aadhar details next page not open",
+        "response": "Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"After entering the aadhar details next page not open",
-        "response":"Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "After entering the aadhar details next page not open",
+        "response": "Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"After entering the aadhar details next page not opening",
-        "response":"Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "After entering the aadhar details next page not opening",
+        "response": "Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Next page not opening after entering the aadhar details",
-        "response":"Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "Next page not opening after entering the aadhar details",
+        "response": "Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Page not opening after entering the aadhar details",
-        "response":"Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "Page not opening after entering the aadhar details",
+        "response": "Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"After enter aadhar details personal details page not showing",
-        "response":"Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "After enter aadhar details personal details page not showing",
+        "response": "Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"After entering the aadhar details personal details page not showing",
-        "response":"Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "After entering the aadhar details personal details page not showing",
+        "response": "Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Personal details page not showing after entering the aadhar details",
-        "response":"Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "Personal details page not showing after entering the aadhar details",
+        "response": "Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"After fill aadhar details personal details page not showing",
-        "response":"Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "After fill aadhar details personal details page not showing",
+        "response": "Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"After filling the aadhar details personal details page not showing",
-        "response":"Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "After filling the aadhar details personal details page not showing",
+        "response": "Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Personal details page not showing after filling the aadhar details",
-        "response":"Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "Personal details page not showing after filling the aadhar details",
+        "response": "Sorry for the inconvenience you are facing on the website. I request you to kindly check your internet connection. Please refresh the session by clicking the refresh button at the bottom left corner, and then try again.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"After entering aadhar details next page not opening",
-        "response":"Sorry for the inconvenience you are facing in updating your aadhar details. \nPlease try again by updating your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "After entering aadhar details next page not opening",
+        "response": "Sorry for the inconvenience you are facing in updating your aadhar details. \nPlease try again by updating your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"After fill the aadhar card details personal details page not open",
-        "response":"Sorry for the inconvenience you are facing in updating your aadhar details. \nPlease try again by updating your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "After fill the aadhar card details personal details page not open",
+        "response": "Sorry for the inconvenience you are facing in updating your aadhar details. \nPlease try again by updating your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"After entering aadhar details personal details not showing",
-        "response":"Sorry for the inconvenience you are facing in updating your aadhar details. \nPlease try again by updating your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx. \nKindly note that the updation of details takes some time. Please check after some time.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "After entering aadhar details personal details not showing",
+        "response": "Sorry for the inconvenience you are facing in updating your aadhar details. \nPlease try again by updating your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx. \nKindly note that the updation of details takes some time. Please check after some time.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Edit Aadhaar failure records",
-        "response":"Sorry for the inconvenience you are facing in updating your aadhar details. \nPlease try again by updating your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx. \nKindly note that the updation of details takes some time. Please check after some time.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "Edit Aadhaar failure records",
+        "response": "Sorry for the inconvenience you are facing in updating your aadhar details. \nPlease try again by updating your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx. \nKindly note that the updation of details takes some time. Please check after some time.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Aadhar details updation failing",
-        "response":"Sorry for the inconvenience you are facing in updating your aadhar details. \nPlease try again by updating your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx. \nKindly note that the updation of details takes some time. Please check after some time.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "Aadhar details updation failing",
+        "response": "Sorry for the inconvenience you are facing in updating your aadhar details. \nPlease try again by updating your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx. \nKindly note that the updation of details takes some time. Please check after some time.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I have been trying to correct my Aadhar details on the portal but it's not getting updated. This needs to be sorted out soon.",
-        "response":"Sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "I have been trying to correct my Aadhar details on the portal but it's not getting updated. This needs to be sorted out soon.",
+        "response": "Sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Problem with Aadhar correction.",
-        "response":"Sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "Problem with Aadhar correction.",
+        "response": "Sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Having trouble updating Aadhar details.",
-        "response":"Sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "Having trouble updating Aadhar details.",
+        "response": "Sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"There is a problem with my aadhaar correction process. How can I resolve it?",
-        "response":"Sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "There is a problem with my aadhaar correction process. How can I resolve it?",
+        "response": "Sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I'm facing issues while trying to correct my aadhar details. Please guide me through this.",
-        "response":"Sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "I'm facing issues while trying to correct my aadhar details. Please guide me through this.",
+        "response": "Sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I'm not able to correct my aadhar details on the portal.",
-        "response":"Sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "I'm not able to correct my aadhar details on the portal.",
+        "response": "Sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I made a mistake while updating my Aadhaar details. How can I rectify it?",
-        "response":"Sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "I made a mistake while updating my Aadhaar details. How can I rectify it?",
+        "response": "Sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I mistakenly provided incorrect details for aadhaar correction. How can I correct it now?",
-        "response":"Sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "I mistakenly provided incorrect details for aadhaar correction. How can I correct it now?",
+        "response": "Sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I am facing issues with the Aadhaar correction process. Can you guide me through it?",
-        "response":"Sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "I am facing issues with the Aadhaar correction process. Can you guide me through it?",
+        "response": "Sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I am facing difficulty in this Aadhaar issue while doing a new registration. What will I do?",
-        "response":"Sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "I am facing difficulty in this Aadhaar issue while doing a new registration. What will I do?",
+        "response": "Sorry for the inconvenience you are facing in updating your aadhar details. \nYou can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Please let me know how I can correct my Aadhaar number?",
-        "response":"You can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "Please let me know how I can correct my Aadhaar number?",
+        "response": "You can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Please tell me how do I update my Aadhaar?",
-        "response":"You can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "Please tell me how do I update my Aadhaar?",
+        "response": "You can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"How do I update my Aadhaar?",
-        "response":"You can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "How do I update my Aadhaar?",
+        "response": "You can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"How do I update Aadhaar details?",
-        "response":"You can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "How do I update Aadhaar details?",
+        "response": "You can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Where can I update Aadhaar details?",
-        "response":"You can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "Where can I update Aadhaar details?",
+        "response": "You can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I want to update Aadhaar details",
-        "response":"You can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "I want to update Aadhaar details",
+        "response": "You can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I would like to update Aadhaar details",
-        "response":"You can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "I would like to update Aadhaar details",
+        "response": "You can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Can you please help me to update Aadhaar details?",
-        "response":"You can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Aadhar Details Correction Required"
+        "question": "Can you please help me to update Aadhaar details?",
+        "response": "You can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Aadhar Details Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Update name as per aadhar",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "Update name as per aadhar",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Update details as per aadhar",
-        "response":"You can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "Update details as per aadhar",
+        "response": "You can update your aadhaar details through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I want to update name as per aadhar",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "I want to update name as per aadhar",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"How can I update name as per aadhar?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "How can I update name as per aadhar?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Where can I update name as per aadhar?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "Where can I update name as per aadhar?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"What to do if I want to update name as per aadhar?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "What to do if I want to update name as per aadhar?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Name correction as per aadhar",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "Name correction as per aadhar",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Name updation as per aadhar",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "Name updation as per aadhar",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Name change as per aadhar",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "Name change as per aadhar",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"How can I correct my name as per aadhar?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "How can I correct my name as per aadhar?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"How can I correct my name?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "How can I correct my name?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"How can I update my name as per aadhar?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "How can I update my name as per aadhar?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"How can I update my name?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "How can I update my name?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"How can I edit my name?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "How can I edit my name?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"How can I change my name as per aadhar?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "How can I change my name as per aadhar?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"How can I change my name?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "How can I change my name?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"PM Kisan portal show wrong name. How can I change my name?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "PM Kisan portal show wrong name. How can I change my name?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Portal shows wrong name. How can I change my name?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "Portal shows wrong name. How can I change my name?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Portal shows wrong name. How can I update my name?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "Portal shows wrong name. How can I update my name?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Portal shows wrong name. How can I correct my name?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "Portal shows wrong name. How can I correct my name?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Website shows wrong name. How can I correct my name?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "Website shows wrong name. How can I correct my name?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Website shows wrong name. How can I update my name?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "Website shows wrong name. How can I update my name?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Website shows wrong name. How can I change my name?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "Website shows wrong name. How can I change my name?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Website shows incorrect name. How can I correct my name?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "Website shows incorrect name. How can I correct my name?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Website shows incorrect name. How can I update my name?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "Website shows incorrect name. How can I update my name?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Website shows incorrect name. How can I change my name?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "Website shows incorrect name. How can I change my name?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"PM Kisan portal shows incorrect name. How can I correct my name?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "PM Kisan portal shows incorrect name. How can I correct my name?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"PM Kisan portal shows incorrect name. How can I update my name?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "PM Kisan portal shows incorrect name. How can I update my name?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"PM Kisan portal shows incorrect name. How can I change my name?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "PM Kisan portal shows incorrect name. How can I change my name?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Portal shows incorrect name. How can I correct my name?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "Portal shows incorrect name. How can I correct my name?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Portal shows incorrect name. How can I update my name?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "Portal shows incorrect name. How can I update my name?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Portal shows incorrect name. How can I change my name?",
-        "response":"You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
-        "query_intent":"PM Kisan Name Correction Required"
+        "question": "Portal shows incorrect name. How can I change my name?",
+        "response": "You can update your name as per the aadhaar through `Name Correction as per Aadhaar` module at https://pmkisan.gov.in/EditAadharName_Pub.aspx.",
+        "query_intent": "PM Kisan Name Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Date of birth correction",
-        "response":"You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan DOB Correction Required"
+        "question": "Date of birth correction",
+        "response": "You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan DOB Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"DOB correction",
-        "response":"You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan DOB Correction Required"
+        "question": "DOB correction",
+        "response": "You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan DOB Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I want to change my date of birth",
-        "response":"You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan DOB Correction Required"
+        "question": "I want to change my date of birth",
+        "response": "You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan DOB Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I want to change my DOB",
-        "response":"You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan DOB Correction Required"
+        "question": "I want to change my DOB",
+        "response": "You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan DOB Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"How can I change my DOB?",
-        "response":"You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan DOB Correction Required"
+        "question": "How can I change my DOB?",
+        "response": "You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan DOB Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"How can I change my date of birth?",
-        "response":"You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan DOB Correction Required"
+        "question": "How can I change my date of birth?",
+        "response": "You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan DOB Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Where can I change my DOB?",
-        "response":"You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan DOB Correction Required"
+        "question": "Where can I change my DOB?",
+        "response": "You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan DOB Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Where can I change my date of birth?",
-        "response":"You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan DOB Correction Required"
+        "question": "Where can I change my date of birth?",
+        "response": "You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan DOB Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"PM Kisan portal shows wrong/incorrect date of birth. Where can I change my DOB?",
-        "response":"You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan DOB Correction Required"
+        "question": "PM Kisan portal shows wrong/incorrect date of birth. Where can I change my DOB?",
+        "response": "You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan DOB Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"PM Kisan portal shows wrong/incorrect DOB. Where can I change it?",
-        "response":"You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan DOB Correction Required"
+        "question": "PM Kisan portal shows wrong/incorrect DOB. Where can I change it?",
+        "response": "You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan DOB Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"PM Kisan portal shows wrong/incorrect date of birth. Where can I change my date of birth?",
-        "response":"You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan DOB Correction Required"
+        "question": "PM Kisan portal shows wrong/incorrect date of birth. Where can I change my date of birth?",
+        "response": "You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan DOB Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Can I change my DOB?",
-        "response":"You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan DOB Correction Required"
+        "question": "Can I change my DOB?",
+        "response": "You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan DOB Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Can I change my date of birth?",
-        "response":"You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan DOB Correction Required"
+        "question": "Can I change my date of birth?",
+        "response": "You can update your date of birth in PM Kisan through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan DOB Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Gender correction",
-        "response":"You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Gender Correction Required"
+        "question": "Gender correction",
+        "response": "You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Gender Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Gender not correct",
-        "response":"You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Gender Correction Required"
+        "question": "Gender not correct",
+        "response": "You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Gender Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Gender incorrect",
-        "response":"You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Gender Correction Required"
+        "question": "Gender incorrect",
+        "response": "You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Gender Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Incorrect gender",
-        "response":"You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Gender Correction Required"
+        "question": "Incorrect gender",
+        "response": "You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Gender Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Gender wrong",
-        "response":"You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Gender Correction Required"
+        "question": "Gender wrong",
+        "response": "You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Gender Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Wrong gender",
-        "response":"You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Gender Correction Required"
+        "question": "Wrong gender",
+        "response": "You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Gender Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I want to change my gender",
-        "response":"You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Gender Correction Required"
+        "question": "I want to change my gender",
+        "response": "You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Gender Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I want to update my gender",
-        "response":"You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Gender Correction Required"
+        "question": "I want to update my gender",
+        "response": "You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Gender Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"How can I change my gender?",
-        "response":"You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Gender Correction Required"
+        "question": "How can I change my gender?",
+        "response": "You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Gender Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Where can I update my gender?",
-        "response":"You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Gender Correction Required"
+        "question": "Where can I update my gender?",
+        "response": "You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Gender Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"PM Kisan portal shows wrong/incorrect gender. Where can I change my gender?",
-        "response":"You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Gender Correction Required"
+        "question": "PM Kisan portal shows wrong/incorrect gender. Where can I change my gender?",
+        "response": "You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Gender Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"PM Kisan portal shows wrong/incorrect gender. Where can I update my gender?",
-        "response":"You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Gender Correction Required"
+        "question": "PM Kisan portal shows wrong/incorrect gender. Where can I update my gender?",
+        "response": "You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Gender Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"PM Kisan portal shows wrong/incorrect gender. Where can I change it?",
-        "response":"You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Gender Correction Required"
+        "question": "PM Kisan portal shows wrong/incorrect gender. Where can I change it?",
+        "response": "You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Gender Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"PM Kisan portal shows wrong/incorrect gender. Where can I update it?",
-        "response":"You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Gender Correction Required"
+        "question": "PM Kisan portal shows wrong/incorrect gender. Where can I update it?",
+        "response": "You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Gender Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Can I change my gender?",
-        "response":"You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Gender Correction Required"
+        "question": "Can I change my gender?",
+        "response": "You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Gender Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Can I update my gender?",
-        "response":"You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Gender Correction Required"
+        "question": "Can I update my gender?",
+        "response": "You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Gender Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I need to rectify the gender mentioned in my profile. How can I proceed with that?",
-        "response":"You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Gender Correction Required"
+        "question": "I need to rectify the gender mentioned in my profile. How can I proceed with that?",
+        "response": "You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Gender Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I need to correct the gender mentioned on the portal. How can I do that?",
-        "response":"You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Gender Correction Required"
+        "question": "I need to correct the gender mentioned on the portal. How can I do that?",
+        "response": "You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Gender Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"There seems to be an error in my gender mentioned on the portal. How can I correct it?",
-        "response":"There may be an issue on the portal. Please try again after some time through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Gender Correction Required"
+        "question": "There seems to be an error in my gender mentioned on the portal. How can I correct it?",
+        "response": "There may be an issue on the portal. Please try again after some time through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Gender Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I've been trying to update my gender on the portal but the changes aren't saving.",
-        "response":"There may be an issue on the portal. Please try again after some time through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Gender Correction Required"
+        "question": "I've been trying to update my gender on the portal but the changes aren't saving.",
+        "response": "There may be an issue on the portal. Please try again after some time through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Gender Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Issue with gender update on the portal.",
-        "response":"There may be an issue on the portal. Please try again after some time through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Gender Correction Required"
+        "question": "Issue with gender update on the portal.",
+        "response": "There may be an issue on the portal. Please try again after some time through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Gender Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"The gender mentioned in my application is incorrect. Please rectify it.",
-        "response":"You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Gender Correction Required"
+        "question": "The gender mentioned in my application is incorrect. Please rectify it.",
+        "response": "You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Gender Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"My gender is listed as male on the portal but I am female. This is not correct and needs to be updated.",
-        "response":"You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Gender Correction Required"
+        "question": "My gender is listed as male on the portal but I am female. This is not correct and needs to be updated.",
+        "response": "You can update your gender through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Gender Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Mobile correction",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "Mobile correction",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Phone number correction",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "Phone number correction",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Mobile not correct",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "Mobile not correct",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Mobile incorrect",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "Mobile incorrect",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Phone number incorrect",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "Phone number incorrect",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Incorrect mobile number",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "Incorrect mobile number",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Mobile number wrong",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "Mobile number wrong",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Wrong mobile number",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "Wrong mobile number",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I want to change my mobile number",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "I want to change my mobile number",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I want to update my mobile number",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "I want to update my mobile number",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I want to update my phone number",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "I want to update my phone number",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"How can I change my mobile number?",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "How can I change my mobile number?",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Where can I update my mobile number?",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "Where can I update my mobile number?",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"PM Kisan portal shows wrong/incorrect mobile number. Where can I change my mobile number?",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "PM Kisan portal shows wrong/incorrect mobile number. Where can I change my mobile number?",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"PM Kisan portal shows wrong/incorrect mobile number. Where can I update my mobile number?",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "PM Kisan portal shows wrong/incorrect mobile number. Where can I update my mobile number?",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"PM Kisan portal shows wrong/incorrect mobile number. Where can I change it?",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "PM Kisan portal shows wrong/incorrect mobile number. Where can I change it?",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"PM Kisan portal shows wrong/incorrect mobile number. Where can I update it?",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "PM Kisan portal shows wrong/incorrect mobile number. Where can I update it?",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Can I change my mobile number?",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "Can I change my mobile number?",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Can I change my phone number?",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "Can I change my phone number?",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Can I update my mobile number?",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "Can I update my mobile number?",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Contact number correction",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "Contact number correction",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Contact number not correct",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "Contact number not correct",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Contact number incorrect",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "Contact number incorrect",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Phone no change",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "Phone no change",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Phone number change",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "Phone number change",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Incorrect Contact number",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "Incorrect Contact number",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Contact number wrong",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "Contact number wrong",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Wrong contact number",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "Wrong contact number",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I want to change my contact number",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "I want to change my contact number",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I want to change my phone number",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "I want to change my phone number",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I want to update my contact number",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "I want to update my contact number",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"How can I change my contact number?",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "How can I change my contact number?",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"How can I change my phone number?",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "How can I change my phone number?",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Where can I update my contact number?",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "Where can I update my contact number?",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Where can I update my phone number?",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "Where can I update my phone number?",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"PM Kisan portal shows wrong/incorrect contact number. Where can I change my contact number?",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "PM Kisan portal shows wrong/incorrect contact number. Where can I change my contact number?",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"PM Kisan portal shows wrong/incorrect contact number. Where can I update my contact number?",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "PM Kisan portal shows wrong/incorrect contact number. Where can I update my contact number?",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"PM Kisan portal shows wrong/incorrect contact number. Where can I change it?",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "PM Kisan portal shows wrong/incorrect contact number. Where can I change it?",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"PM Kisan portal shows wrong/incorrect contact number. Where can I update it?",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "PM Kisan portal shows wrong/incorrect contact number. Where can I update it?",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Can I change my contact number?",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "Can I change my contact number?",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Can I update my contact number?",
-        "response":"You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
-        "query_intent":"PM Kisan Mobile Correction Required"
+        "question": "Can I update my contact number?",
+        "response": "You can update your mobile number through `Updation of Self Registered Farmers` module at https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnew.aspx.",
+        "query_intent": "PM Kisan Mobile Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"e-KYC correction",
-        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "e-KYC correction",
+        "response": "Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"e-KYC details not correct",
-        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "e-KYC details not correct",
+        "response": "Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"e-KYC details incorrect",
-        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "e-KYC details incorrect",
+        "response": "Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Incorrect e-KYC details",
-        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "Incorrect e-KYC details",
+        "response": "Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"e-KYC details wrong",
-        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "e-KYC details wrong",
+        "response": "Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Wrong e-KYC details",
-        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "Wrong e-KYC details",
+        "response": "Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I want to change my e-KYC details",
-        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "I want to change my e-KYC details",
+        "response": "Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I want to update my e-KYC details",
-        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "I want to update my e-KYC details",
+        "response": "Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"How can I change my e-KYC details?",
-        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "How can I change my e-KYC details?",
+        "response": "Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Where can I update my e-KYC details?",
-        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "Where can I update my e-KYC details?",
+        "response": "Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Where to update e-KYC details?",
-        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "Where to update e-KYC details?",
+        "response": "Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Where and how to update e-KYC details?",
-        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "Where and how to update e-KYC details?",
+        "response": "Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"PM Kisan portal shows wrong/incorrect e-KYC details. Where can I change my e-KYC details?",
-        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "PM Kisan portal shows wrong/incorrect e-KYC details. Where can I change my e-KYC details?",
+        "response": "Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"PM Kisan portal shows wrong/incorrect e-KYC details. Where can I update my e-KYC details?",
-        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "PM Kisan portal shows wrong/incorrect e-KYC details. Where can I update my e-KYC details?",
+        "response": "Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"PM Kisan portal shows wrong/incorrect e-KYC details. Where can I change it?",
-        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "PM Kisan portal shows wrong/incorrect e-KYC details. Where can I change it?",
+        "response": "Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"PM Kisan portal shows wrong/incorrect e-KYC details. Where can I update it?",
-        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "PM Kisan portal shows wrong/incorrect e-KYC details. Where can I update it?",
+        "response": "Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Can I change my e-KYC details?",
-        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "Can I change my e-KYC details?",
+        "response": "Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Can I update my e-KYC details?",
-        "response":"Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "Can I update my e-KYC details?",
+        "response": "Farmer can do the e-KYC online through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx from the `FARMERS CORNER`. \n\nAlternatively, the farmer can also do the e-KYC by visiting a nearby Common Service Center (CSC) or by using PM Kisan website or mobile app or designated PM Kisan center. Please note that they will need to provide their Aadhaar, and other relevant information to complete the e-KYC process.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I am encountering difficulties with the biometric based e-KYC process. What should I do?",
-        "response":"Please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "I am encountering difficulties with the biometric based e-KYC process. What should I do?",
+        "response": "Please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Failed to do e-KYC with biometric.",
-        "response":"Please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "Failed to do e-KYC with biometric.",
+        "response": "Please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I am unable to complete the biometric based e-KYC. Can you provide assistance?",
-        "response":"Please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "I am unable to complete the biometric based e-KYC. Can you provide assistance?",
+        "response": "Please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"e-KYC OTP not received.",
-        "response":"Please wait for sometime. If you still don't receive the OTP, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "e-KYC OTP not received.",
+        "response": "Please wait for sometime. If you still don't receive the OTP, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Can't get OTP for e-KYC.",
-        "response":"Please wait for sometime. If you still don't receive the OTP, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "Can't get OTP for e-KYC.",
+        "response": "Please wait for sometime. If you still don't receive the OTP, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I am not able to complete the e-KYC process using my biometric details. Please assist.",
-        "response":"Please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "I am not able to complete the e-KYC process using my biometric details. Please assist.",
+        "response": "Please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I'm not able to complete my e-KYC due to a problem with my biometric details.",
-        "response":"Please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "I'm not able to complete my e-KYC due to a problem with my biometric details.",
+        "response": "Please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Biometric e-KYC not working.",
-        "response":"Please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "Biometric e-KYC not working.",
+        "response": "Please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I am unable to proceed with the bio-metric based e-KYC. Please provide assistance.",
-        "response":"Please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "I am unable to proceed with the bio-metric based e-KYC. Please provide assistance.",
+        "response": "Please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I can't complete my e-KYC because I'm not receiving the OTP. Can you help?",
-        "response":"Kindly retry after sometime and update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "I can't complete my e-KYC because I'm not receiving the OTP. Can you help?",
+        "response": "Kindly retry after sometime and update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"OTP for e-KYC isn't arriving.",
-        "response":"Please wait for sometime. If you still don't receive the OTP, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "OTP for e-KYC isn't arriving.",
+        "response": "Please wait for sometime. If you still don't receive the OTP, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I haven't received the OTP for the e-KYC process. What should be my next step?",
-        "response":"Please wait for sometime. If you still don't receive the OTP, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "I haven't received the OTP for the e-KYC process. What should be my next step?",
+        "response": "Please wait for sometime. If you still don't receive the OTP, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"The OTP for the e-KYC process is not being received on my mobile. What should I do?",
-        "response":"Please wait for sometime. If you still don't receive the OTP, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "The OTP for the e-KYC process is not being received on my mobile. What should I do?",
+        "response": "Please wait for sometime. If you still don't receive the OTP, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"Can't complete OTP-based e-KYC.",
-        "response":"Please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "Can't complete OTP-based e-KYC.",
+        "response": "Please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"The OTP for e-KYC is not coming. Please resolve this issue.",
-        "response":"Please wait for sometime. If you still don't receive the OTP, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "The OTP for e-KYC is not coming. Please resolve this issue.",
+        "response": "Please wait for sometime. If you still don't receive the OTP, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I am not receiving the OTP for the e-KYC process. What should I do next?",
-        "response":"Please wait for sometime. If you still don't receive the OTP, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "I am not receiving the OTP for the e-KYC process. What should I do next?",
+        "response": "Please wait for sometime. If you still don't receive the OTP, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I am unable to complete the OTP-based e-KYC process. Can you guide me through it?",
-        "response":"Please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "I am unable to complete the OTP-based e-KYC process. Can you guide me through it?",
+        "response": "Please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     },
     {
-        "question":"I am unable to proceed with the bio-metric based e-KYC. Please guide me through the process.",
-        "response":"Please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
-        "query_intent":"PM Kisan e-KYC Correction Required"
+        "question": "I am unable to proceed with the bio-metric based e-KYC. Please guide me through the process.",
+        "response": "Please wait for sometime. If you are still unable to proceed, kindly update your KYC through `e-KYC` module at https://exlink.pmkisan.gov.in/aadharekyc.aspx. \nAlternatively, you can also do e-KYC by using OTP mode from PM Kisan portal or by using biometric authentication mode from CSCs / India Post Payment Bank (IPPB) or state authorized service delivery centers and face authentication mode also has been provided in the PM Kisan mobile app.",
+        "query_intent": "PM Kisan e-KYC Correction Required",
+        "scheme_name": "PM Kisan"
     }
 ]
