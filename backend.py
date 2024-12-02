@@ -65,7 +65,7 @@ def get_bot_response(
     user_id=user_id,
     session_id=session_id,
     language="English",
-    scheme_name="PM Kisan",
+    scheme_name="All Schemes",
     api_key: str = Security(get_api_key),
 ):
     return pm_kisan_obj.get_bot_response(

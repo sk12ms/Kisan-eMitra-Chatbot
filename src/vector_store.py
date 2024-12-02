@@ -236,11 +236,11 @@ class VECTOR_STORE_UTILS:
                 return [response_document, 100]
 
     def detect_scheme_name(self, query):
-        processed_query = "".join([i.lower() for i in query if i.isalpha()])
+        processed_query = "".join([i.lower() for i in query if i.isalnum()])
         found_scheme_name = []
         for scheme_name_choice in constants_utils.VALID_SCHEME_NAMES:
             for option in constants_utils.SCHEME_NAME_OPTIONS[scheme_name_choice]:
-                processed_option = "".join([i.lower() for i in option if i.isalpha()])
+                processed_option = "".join([i.lower() for i in option if i.isalnum()])
                 if processed_option in processed_query:
                     found_scheme_name.append(scheme_name_choice)
         found_scheme_name = list(set(found_scheme_name))
