@@ -6,7 +6,7 @@ from collections import Counter
 
 
 def make_slack_request(message, webhook_url, retry_count=3, timeout=60):
-    message = {
+    json = {
         "blocks": [
             {
                 "type": "section",
@@ -21,12 +21,24 @@ def make_slack_request(message, webhook_url, retry_count=3, timeout=60):
     }
     for _ in range(retry_count):
         try:
-            requests.post(webhook_url, json=message, timeout=timeout)
+            requests.post(webhook_url, json=json, timeout=timeout)
             break
         except TimeoutError:
             continue
 
-webhook_url = os.environ.get("WEBHOOK_URL", None)
+def make_discord_request(message, webhook_url, retry_count=3, timeout=60):
+    json = {
+        "content": message,
+    }
+    for _ in range(retry_count):
+        try:
+            requests.post(webhook_url, json=json, timeout=timeout)
+            break
+        except TimeoutError:
+            continue
+
+slack_webhook_url = os.environ.get("SLACK_WEBHOOK_URL", None)
+discord_webhook_url = os.environ.get("DISCORD_WEBHOOK_URL", None)
 base_path = os.environ.get("BASE_PATH", "./")
 log_file_pattern = "./data/api_logs/get_bot_response_{yesterday}.json"
 monitor_limit = 100
@@ -52,9 +64,11 @@ if os.path.exists(api_log_filename):
             else:
                 prefix = "All good!"
             message = f"{prefix}\n{request_count} requests were received on {yesterday} from {user_count} users in {session_count} sessions.\nThe most frequent query intents for the day were: {top_5_intents}"
-            make_slack_request(message, webhook_url)
-
+            make_slack_request(message, slack_webhook_url)
+            make_discord_request(message, discord_webhook_url)
         except json.JSONDecodeError:
-            make_slack_request(f"Error: {api_log_filename} is not a valid JSON file.", webhook_url)
+            make_slack_request(f"Error: {api_log_filename} is not a valid JSON file.", slack_webhook_url)
+            make_discord_request(f"Error: {api_log_filename} is not a valid JSON file.", discord_webhook_url)
 else:
-    make_slack_request(f"No log file found for {yesterday}.", webhook_url)
+    make_slack_request(f"No log file found for {yesterday}.", slack_webhook_url)
+    make_discord_request(f"No log file found for {yesterday}.", discord_webhook_url)
