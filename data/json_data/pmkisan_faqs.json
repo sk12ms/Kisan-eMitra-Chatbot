@@ -312,6 +312,12 @@
         "scheme_name": "PM Kisan"
     },
     {
+        "question": "I am an adviser in Government, am i eligible for PM Kisan?",
+        "response": "No. Serving or retired officer and employee of Central / State Government Ministries / Offices / Departments and its field units Central or State PSEs and Attached offices / Autonomous Institutions under Government as well as regular employees of the Local Bodies are not eligible to get benefit under the Scheme. \n\nHowever, serving or retired Multi-Tasking Staff / Class IV / Group D employee is eligible to get benefit under the scheme provided their families are otherwise eligible and not covered under other exclusion criteria. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 2-3)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent": "PM Kisan Eligibility FAQ",
+        "scheme_name": "PM Kisan"
+    },
+    {
         "question": "Will any individual or farmer family owning more than 2 hectare of cultivable land get any benefit under the scheme?",
         "response": "Yes. The ambit of the scheme has been extended to cover all farmer families, irrespective of the size of their land holdings. Definition of family for the scheme is husband, wife and minor children. \n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 3)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
         "query_intent": "PM Kisan Eligibility FAQ",
@@ -1624,5 +1630,191 @@
         "response": "No, as per the guidelines of PMKISAN Scheme, only one member of a farmer family having cultivable land under his/her name as per Record of Right (RoR) is eligible for the scheme.",
         "query_intent": "PM Kisan Scheme FAQ",
         "scheme_name": "PM Kisan"
+    },
+    {
+        "question": "I am a multi tasking staff, will i get benefit on the scheme?",
+        "response": "Yes, serving or retired Multi-Tasking Staff / Class IV / Group D employee are eligible to get benefit under the scheme provided their families are otherwise eligible and not covered under other exclusion criteria. For more information, refer to the PM Kisan Scheme guidelines.\n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 2-3)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent": "PM Kisan Scheme FAQ",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question": "I am a serving or retired Multi-Tasking Staff, will i get benefit of the Scheme?",
+        "response": "Yes, serving or retired Multi-Tasking Staff / Class IV / Group D employee are eligible to get benefit under the scheme provided their families are otherwise eligible and not covered under other exclusion criteria. For more information, refer to the PM Kisan Scheme guidelines.\n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 2-3)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent": "PM Kisan Scheme FAQ",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question": "I am a MTS staff, will i get benefit of the Scheme?",
+        "response": "Yes, serving or retired Multi-Tasking Staff / Class IV / Group D employee are eligible to get benefit under the scheme provided their families are otherwise eligible and not covered under other exclusion criteria. For more information, refer to the PM Kisan Scheme guidelines.\n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 2-3)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent": "PM Kisan Scheme FAQ",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question": "I am a Class IV employee, will i get benefit of the Scheme?",
+        "response": "Yes, serving or retired Multi-Tasking Staff / Class IV / Group D employee are eligible to get benefit under the scheme provided their families are otherwise eligible and not covered under other exclusion criteria. For more information, refer to the PM Kisan Scheme guidelines.\n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 2-3)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent": "PM Kisan Scheme FAQ",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question": "I am a Group D employee, will i get benefit of the shcme?",
+        "response": "Yes, serving or retired Multi-Tasking Staff / Class IV / Group D employee are eligible to get benefit under the scheme provided their families are otherwise eligible and not covered under other exclusion criteria. For more information, refer to the PM Kisan Scheme guidelines.\n\nReference: [PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) - Frequently Asked Questions (FAQs) (Page 2-3)](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)",
+        "query_intent": "PM Kisan Scheme FAQ",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question": "I am the Comptroller and Auditor General of India; can I get PM-KISAN scheme benefits?",
+        "response": "No, former and present holders of constitutional posts such as the Comptroller and Auditor General of India are not eligible to receive benefits under the PM-KISAN scheme.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am the Attorney General of India; can I get PM-KISAN scheme benefits?",
+        "response": "No, the former and present Attorney General of India, who holds a constitutional post, is not eligible for benefits under the PM-KISAN scheme.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am a member of the National Commission for Scheduled Castes; can I get PM-KISAN scheme benefits?",
+        "response": "No, former and present holders of constitutional posts, such as members of the National Commission for Scheduled Castes, are not eligible to receive benefits under the PM-KISAN scheme.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am a member of the Finance Commission; can I get PM-KISAN scheme benefits?",
+        "response": "No, former and present holders of constitutional posts, including members of the Finance Commission, are not eligible for benefits under the PM-KISAN scheme.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am a member of the Union Public Service Commission; can I get PM-KISAN scheme benefits?",
+        "response": "No, members of the Union Public Service Commission, as holders of constitutional posts, are not eligible to receive benefits under the PM-KISAN scheme.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am the Special Officer for Linguistic Minorities; can I get PM-KISAN scheme benefits?",
+        "response": "No, former and present holders of constitutional posts, such as the Special Officer for Linguistic Minorities, are not eligible to receive benefits under the PM-KISAN scheme.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am the Advocate General of a State; can I get PM-KISAN scheme benefits?",
+        "response": "No, former and present holders of constitutional posts, including the Advocate General of a State, are not eligible for benefits under the PM-KISAN scheme.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am a member of the National Commission for Backward Classes; can I get PM-KISAN scheme benefits?",
+        "response": "No, former and present holders of constitutional posts, such as members of the National Commission for Backward Classes, are not eligible for benefits under the PM-KISAN scheme.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am a member of the National Commission for Scheduled Tribes; can I get PM-KISAN scheme benefits?",
+        "response": "No, former and present holders of constitutional posts, including members of the National Commission for Scheduled Tribes, are not eligible to receive benefits under the PM-KISAN scheme.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am the Prime Minister of India; can I get PM-KISAN scheme benefits?",
+        "response": "No, former and present holders of constitutional posts, including the Prime Minister of India, are not eligible for benefits under the PM-KISAN scheme.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am a member of the GST Council; can I get PM-KISAN scheme benefits?",
+        "response": "No, former and present holders of constitutional posts, such as members of the GST Council, are not eligible to receive benefits under the PM-KISAN scheme.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am a member of the Union Council of Ministers; can I get PM-KISAN scheme benefits?",
+        "response": "No, former and present members of the Union Council of Ministers are not eligible for benefits under the PM-KISAN scheme.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am the Chief Minister of a State in India; can I get PM-KISAN scheme benefits?",
+        "response": "No, former and present Chief Ministers are not eligible to receive benefits under the PM-KISAN scheme.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am a Chief of one of the Armed Forces of India; can I get PM-KISAN scheme benefits?",
+        "response": "No, former and present Chiefs of the Armed Forces, as holders of constitutional posts, are not eligible for benefits under the PM-KISAN scheme.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am a member of the Election Commission of India; can I get PM-KISAN scheme benefits?",
+        "response": "No, former and present members of the Election Commission of India, as holders of constitutional posts, are not eligible for benefits under the PM-KISAN scheme.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am a member of the ECI; can I get PM-Kisan scheme benefits?",
+        "response": "No, former and present members of the Election Commission of India, as holders of constitutional posts, are not eligible for benefits under the PM-KISAN scheme.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am the Governor of a State in India; can I get PM-KISAN scheme benefits?",
+        "response": "No, former and present Governors of States are not eligible to receive benefits under the PM-KISAN scheme.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am the Governor of a Union Territory; can I get PM-KISAN scheme benefits?",
+        "response": "No, former and present Governors of Union Territories are not eligible for benefits under the PM-KISAN scheme.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am the Governor of a UT; can I get PM-Kisan scheme benefits?",
+        "response": "No, former and present Governors of Union Territories are not eligible for benefits under the PM-KISAN scheme.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am a Judge of the Supreme Court of India; can I get PM-KISAN scheme benefits?",
+        "response": "No, former and present Judges of the Supreme Court are not eligible to receive benefits under the PM-KISAN scheme.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am the President of India; can I get PM-KISAN scheme benefits?",
+        "response": "No, former and present holders of constitutional posts, including the President of India, are not eligible for benefits under the PM-KISAN scheme.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am the Chief Election Commissioner of India; can I get PM-KISAN scheme benefits?",
+        "response": "No, former and present holders of constitutional posts, including the Chief Election Commissioner, are not eligible for benefits under the PM-KISAN scheme.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am the Chief Justice of a High Court in India; can I get PM-KISAN scheme benefits?",
+        "response": "No, former and present Chief Justices of High Courts are not eligible to receive benefits under the PM-KISAN scheme.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am a Member of Parliament in India; can I get PM-KISAN scheme benefits?",
+        "response": "No, former and present Members of Parliament (Lok Sabha/Rajya Sabha) are not eligible for benefits under the PM-KISAN scheme.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "I am a Member of the Legislative Assembly in a State; can I get PM-KISAN scheme benefits?",
+        "response": "No, former and present Members of State Legislative Assemblies are not eligible to receive benefits under the PM-KISAN scheme.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
+    },
+    {
+        "question": "Will any individual or farmer family owning more than 2 hectare of cultivable land get any benefit under the scheme?",
+        "response": "Farmer can do the e-KYC online through `e-KYC` module at the EKYC website link shown on the screen from the `FARMERS CORNER`.",
+        "query_intent": "KCC FAQ",
+        "scheme_name": "Kisan Credit Card"
     }
 ]

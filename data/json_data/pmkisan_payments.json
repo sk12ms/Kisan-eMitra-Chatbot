@@ -72,6 +72,18 @@
         "scheme_name": "PM Kisan"
     },
     {
+        "question": "Installment Stopped",
+        "response": "Your payment has been stopped due to <<Stop Payment Reason>>. \nIf you are not satisfied with the stop payment reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "query_intent": "Installment Not Received",
+        "scheme_name": "PM Kisan"
+    },
+    {
+        "question": "Instalment Stopped",
+        "response": "Your payment has been stopped due to <<Stop Payment Reason>>. \nIf you are not satisfied with the stop payment reason, please contact the PM Kisan officer <<Name of Officer>> on <<Phone Number>> or you can also visit the Officer at <<Office Address>>. \nFor further assistant, please contact on the PM Kisan Samman Nidhi helpline number: 155261 / 011-24300606. The helpline is available on all working days from 9:30 AM to 6:00 PM.",
+        "query_intent": "Installment Not Received",
+        "scheme_name": "PM Kisan"
+    },
+    {
         "question": "Marked as stop payment",
         "response": "Your bank account linked with aadhaar is closed. You are required to seed your aadhaar with an active bank account and make sure your account is enabled for DBT to get regular benefit of PM Kisan scheme.",
         "query_intent": "Installment Not Received",
