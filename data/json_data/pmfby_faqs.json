@@ -601,55 +601,55 @@
     },
     {
         "question": "What is the cut-off date for enrolment under PMFBY?",
-        "response": "The cut-off dates for enrolment under PMFBY/RWBCIS can vary depending on the crop calendar of each state. It is advisable to verify the specific dates from the notification issued by the State Government before the enrolment period begins.",
+        "response": "The cut-off dates for enrolment under PMFBY/RWBCIS can vary from State to State depending on the crop cultivation cycels. General enrolment cut-offs for the Kharif season are 15th - 31st July and for the Rabi season, it is 15th - 30th December. It is advisable to verify the specific dates from the notification issued by the State Government before the enrolment period begins.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the cut-off date for enrolment under PMFBY/RWBCIS?",
-        "response": "The cut-off dates for enrolment under PMFBY/RWBCIS can vary depending on the crop calendar of each state. It is advisable to verify the specific dates from the notification issued by the State Government before the enrolment period begins.",
+        "response": "The cut-off dates for enrolment under PMFBY/RWBCIS can vary from State to State depending on the crop cultivation cycels. General enrolment cut-offs for the Kharif season are 15th - 31st July and for the Rabi season, it is 15th - 30th December. It is advisable to verify the specific dates from the notification issued by the State Government before the enrolment period begins.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the cut-off date for enrolment under Pradhan Mantri Fasal Bima Yojana / RWBCIS?",
-        "response": "The cut-off dates for enrolment under PMFBY/RWBCIS can vary depending on the crop calendar of each state. It is advisable to verify the specific dates from the notification issued by the State Government before the enrolment period begins.",
+        "response": "The cut-off dates for enrolment under PMFBY/RWBCIS can vary from State to State depending on the crop cultivation cycels. General enrolment cut-offs for the Kharif season are 15th - 31st July and for the Rabi season, it is 15th - 30th December. It is advisable to verify the specific dates from the notification issued by the State Government before the enrolment period begins.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What is the cut-off date for enrolment under Restructured Weather Based Crop Insurance Scheme?",
-        "response": "The cut-off dates for enrolment under PMFBY/RWBCIS can vary depending on the crop calendar of each state. It is advisable to verify the specific dates from the notification issued by the State Government before the enrolment period begins.",
+        "response": "The cut-off dates for enrolment under PMFBY/RWBCIS can vary from State to State depending on the crop cultivation cycels. General enrolment cut-offs for the Kharif season are 15th - 31st July and for the Rabi season, it is 15th - 30th December. It is advisable to verify the specific dates from the notification issued by the State Government before the enrolment period begins.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Which are the documents required for enrolment in crop insurance scheme?",
-        "response": "To enrol in the crop insurance scheme, you will need to provide certain mandatory documents. These include your Land Rights Documents such as Record of Right (RoR) and Land Possession Certificate (LPC), an updated Aadhar Card and your Bank Passbook (First Page with details of bank accounts).",
+        "response": "To enrol in the crop insurance scheme, you will need to provide certain mandatory documents. These include your Land Rights Documents such as Record of Right (RoR) and Land Possession Certificate (LPC), an updated Aadhar Card and your Bank Passbook (First Page with details of bank accounts).\nAdditionally, the State Government may also require some supporting alternative documents like Sowing Certificate and Self-declaration of intent to sow the proposed crop or crop already sown.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the documents required for enrolment in crop insurance scheme?",
-        "response": "To enrol in the crop insurance scheme, you will need to provide certain mandatory documents. These include your Land Rights Documents such as Record of Right (RoR) and Land Possession Certificate (LPC), an updated Aadhar Card and your Bank Passbook (First Page with details of bank accounts).",
+        "response": "To enrol in the crop insurance scheme, you will need to provide certain mandatory documents. These include your Land Rights Documents such as Record of Right (RoR) and Land Possession Certificate (LPC), an updated Aadhar Card and your Bank Passbook (First Page with details of bank accounts).\nAdditionally, the State Government may also require some supporting alternative documents like Sowing Certificate and Self-declaration of intent to sow the proposed crop or crop already sown.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "What are the documents required for enrolment in PMFBY scheme?",
-        "response": "To enrol in the crop insurance scheme, you will need to provide certain mandatory documents. These include your Land Rights Documents such as Record of Right (RoR) and Land Possession Certificate (LPC), an updated Aadhar Card and your Bank Passbook (First Page with details of bank accounts).",
+        "response": "To enrol in the crop insurance scheme, you will need to provide certain mandatory documents. These include your Land Rights Documents such as Record of Right (RoR) and Land Possession Certificate (LPC), an updated Aadhar Card and your Bank Passbook (First Page with details of bank accounts).\nAdditionally, the State Government may also require some supporting alternative documents like Sowing Certificate and Self-declaration of intent to sow the proposed crop or crop already sown.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Which documents are needed for the crop insurance scheme?",
-        "response": "To enrol in the crop insurance scheme, you will need to provide certain mandatory documents. These include your Land Rights Documents such as Record of Right (RoR) and Land Possession Certificate (LPC), an updated Aadhar Card and your Bank Passbook (First Page with details of bank accounts).",
+        "response": "To enrol in the crop insurance scheme, you will need to provide certain mandatory documents. These include your Land Rights Documents such as Record of Right (RoR) and Land Possession Certificate (LPC), an updated Aadhar Card and your Bank Passbook (First Page with details of bank accounts).\nAdditionally, the State Government may also require some supporting alternative documents like Sowing Certificate and Self-declaration of intent to sow the proposed crop or crop already sown.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
         "question": "Which documents are needed for the PMFBY scheme?",
-        "response": "To enrol in the crop insurance scheme, you will need to provide certain mandatory documents. These include your Land Rights Documents such as Record of Right (RoR) and Land Possession Certificate (LPC), an updated Aadhar Card and your Bank Passbook (First Page with details of bank accounts).",
+        "response": "To enrol in the crop insurance scheme, you will need to provide certain mandatory documents. These include your Land Rights Documents such as Record of Right (RoR) and Land Possession Certificate (LPC), an updated Aadhar Card and your Bank Passbook (First Page with details of bank accounts).\nAdditionally, the State Government may also require some supporting alternative documents like Sowing Certificate and Self-declaration of intent to sow the proposed crop or crop already sown.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
@@ -678,8 +678,14 @@
         "scheme_name": "PM Fasal Bima Yojana"
     },
     {
+        "question": "What are the mandatory documents required for enrolment in this Scheme by tenant farmers?",
+        "response": "Mandatory document for tenant farmer: \n\u2022         Record of Land Rights\n\u2022         Land Possession Certificate\n\u2022         Contract Agreement in case of lease deed and shared crop / No objection certificate issue by land owner.  \n\u2022         Identity card\n\u2022         Aadhar Card (Latest)\n\u2022         Bank Passbook (First Page \u2013 having details of bank accounts)",
+        "query_intent": "PMFBY FAQ",
+        "scheme_name": "PM Fasal Bima Yojana"
+    },
+    {
         "question": "What are the supportive alternate documents required?",
-        "response": "Supporting Alternative Documents required include a Sowing Certificate issued by Patwari/Gram Panchayat or any other documents specified by the State Government. Additionally, a Self-Declaration stating the intent to sow the proposed crop or the crop that has already been sown is also necessary.",
+        "response": "Along with the mandatory documents, Supporting Alternative Documents required include a Sowing Certificate issued by Patwari/Gram Panchayat or any other documents specified by the State Government. Additionally, a Self-Declaration stating the intent to sow the proposed crop or the crop that has already been sown is also necessary.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
     },
