@@ -186,19 +186,17 @@ class VECTOR_STORE_UTILS:
             index = self.scheme_index
         else:
             index = self.complete_index
-        if (
-            found_scheme_name == []
-            and scheme_name not in constants_utils.VALID_SCHEME_NAMES
-        ):
+        if found_scheme_name == []:
             similar_queries = index.similarity_search_with_relevance_scores(
                 query, k=similarity_top_k
             )
-            similar_queries = self.filter_queries(
-                similar_queries, scheme_name
-            )  # Handles wrong scheme name situation
+            similar_queries = self.filter_queries(similar_queries, scheme_name)
             return similar_queries[0]
         elif len(found_scheme_name) == 1:
-            if scheme_name not in found_scheme_name and scheme_name in constants_utils.VALID_SCHEME_NAMES:
+            if (
+                scheme_name not in found_scheme_name
+                and scheme_name in constants_utils.VALID_SCHEME_NAMES
+            ):
                 response = constants_utils.WRONG_SCHEME_RESPONSE.format(
                     found_scheme_name=found_scheme_name[0], scheme_name=scheme_name
                 )
@@ -215,7 +213,7 @@ class VECTOR_STORE_UTILS:
                     similar_queries, found_scheme_name[0]
                 )
                 return similar_queries[0]
-        elif len(found_scheme_name) > 1:
+        else:  # if len(found_scheme_name) > 1
             similar_queries = index.similarity_search_with_relevance_scores(query, k=1)
             if (
                 similar_queries[0][1]
