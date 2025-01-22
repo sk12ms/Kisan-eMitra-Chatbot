@@ -78,7 +78,8 @@ SCHEME_NAME_OPTIONS = {
         "Aadhaar seeded bank account",
         "Money",
         "Paisa",
-        "Rupaya" "2000",
+        "Rupaya",
+        "2000",
         "Every month",
     ],
     "Kisan Credit Card": [
