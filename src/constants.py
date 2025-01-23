@@ -62,6 +62,7 @@ SCHEME_NAME_OPTIONS = {
         "Samman Nidhi",
         "PM Kishaan",
         "PM Kisaan",
+        "PM Kissan",
         "Income support",
         "Farmer families",
         "6000",
@@ -77,9 +78,9 @@ SCHEME_NAME_OPTIONS = {
         "Aadhaar seeded bank account",
         "Money",
         "Paisa",
-        "Rupaya"
+        "Rupaya",
         "2000",
-        "Every month"
+        "Every month",
     ],
     "Kisan Credit Card": [
         "KCC",
@@ -103,7 +104,7 @@ SCHEME_NAME_OPTIONS = {
         "Non-farm activities",
         "Poultry credit",
         "Collateral-free loan",
-        "Prompt repayment incentive"
+        "Prompt repayment incentive",
     ],
     "PM Fasal Bima Yojana": [
         "FBY",
@@ -132,7 +133,7 @@ SCHEME_NAME_OPTIONS = {
         "Adverse effects on crop",
         "Rakshak Helpline",
         "Self-declaration",
-        "Loanee farmer"
+        "Loanee farmer",
     ],
 }
 
