@@ -61,41 +61,29 @@ class PM_KISAN:
         history = history + [[query, ""]]
         return ["", history]
 
-    def get_response_from_vector_store(self, query, scheme_name):
+    def get_response_from_vector_store(
+        self, query, scheme_name="All Schemes", convo_index=False
+    ):
         """
         Get response from the vector store based on the similarity search
         """
         # Find similar queries from vector store for the user given query
-        similar_query, similarity_score = self.vector_utils_obj.query(
-            query, scheme_name
-        )
-        logger.info(
-            f"Similar query retrieved from vector store: {similar_query} with Score: {similarity_score}"
-        )
-
-        # Check similarity score threshold
-        if similarity_score >= constants_utils.SIMILARITY_SCORE_THRESHOLD:
-            # Extract response and query intent
-            response, query_intent = (
-                similar_query.metadata["response"],
-                similar_query.metadata["query_intent"],
+        if convo_index:
+            similar_query, similarity_score = self.vector_utils_obj.query_conversation(
+                query
             )
-            # Append greeting prefix
-            # if query_intent not in ["convo_starter"]:
-            #     response = f"Dear Beneficiary, {response}"
-        else:  # Default response
-            response, query_intent = constants_utils.DEFAULT_RESPONSE, "Invalid"
-
-        return query_intent, response
-
-    def get_response_from_convo_vector_store(self, query):
-        # Find similar queries from vector store for the user given query
-        similar_query, similarity_score = self.vector_utils_obj.query_conversation(
-            query
-        )
+        else:
+            similar_query, similarity_score = self.vector_utils_obj.query(
+                query, scheme_name
+            )
         logger.info(
             f"Similar query retrieved from vector store: {similar_query} with Score: {similarity_score}"
         )
+        metadata = {
+            "index_match": similar_query.page_content,
+            "index_metadata": similar_query.metadata,
+            "index_score": similarity_score,
+        }
 
         # Check similarity score threshold
         if similarity_score >= constants_utils.SIMILARITY_SCORE_THRESHOLD:
@@ -107,7 +95,7 @@ class PM_KISAN:
         else:  # Default response
             response, query_intent = constants_utils.DEFAULT_RESPONSE, "Invalid"
 
-        return query_intent, response
+        return query_intent, response, metadata
 
     def answer(self, query, scheme_name="PM Kisan"):
         """
@@ -117,37 +105,33 @@ class PM_KISAN:
             scheme_name = "All Schemes"
         logger.info(f"Query: {query} for Scheme Name: {scheme_name}")
 
-        query_intent, response = self.get_response_from_vector_store(
-            query=query, scheme_name=scheme_name
+        query_intent, response, metadata = self.get_response_from_vector_store(
+            query=query, scheme_name=scheme_name, convo_index=False
         )
-        return response + f"\nIntent: {query_intent}"
+        encoded_data = json.dumps(
+            {"query_intent": query_intent, "response": response, "metadata": metadata}
+        )
+        return encoded_data
 
     def invalid(self, query):
         """
         Used to answer questions which are not about government schemes or questions which are invalid. Only use when you have a question that doesn't concern a government scheme in any way. Return the output as it is.
         """
         logger.info(f"Processing invalid query: {query}")
-        query_intent, response = self.get_response_from_convo_vector_store(query)
-        return response + f"\nIntent: {query_intent}"
+        query_intent, response, metadata = self.get_response_from_vector_store(
+            query, convo_index=True
+        )
+        encoded_data = json.dumps(
+            {"query_intent": query_intent, "response": response, "metadata": metadata}
+        )
+        return encoded_data
 
     def get_agent_answer(self, query, session_id, scheme_name):
         agent = self.router_obj.get_agent(session_id, scheme_name)
         response = agent.chat(query)
-        if "\nIntent: " in response.response:
-            response, query_intent = response.response.split("\nIntent: ")
-        else:
-            response, query_intent = response.response, "Invalid"
         memory = self.router_obj.limit_router_history(agent)
         self.router_obj.update_memory(session_id, memory)
-        return response, query_intent
-
-    def get_deterministic_answer(self, query, scheme_name):
-        response = self.answer(query, scheme_name)
-        if "\nIntent: " in response:
-            response, query_intent = response.split("\nIntent: ")
-        else:
-            response, query_intent = response, "Invalid"
-        return response, query_intent
+        return response
 
     @timing
     def get_bot_response(
@@ -171,21 +155,38 @@ class PM_KISAN:
                 raise Exception("Empty query received!")
 
             if constants_utils.USE_LLM:
-                response, query_intent = self.get_agent_answer(
-                    query, session_id, scheme_name
-                )
+                response = self.get_agent_answer(query, session_id, scheme_name)
             else:
-                response, query_intent = self.get_deterministic_answer(
-                    query, scheme_name
-                )
+                response = self.answer(query, scheme_name)
 
-            if response not in self.all_responses:
-                logger.info("Valid response not found, default response is being sent.")
-                response, query_intent = constants_utils.DEFAULT_RESPONSE, "Invalid"
-
+            decoded_data = json.loads(response)
+            query_intent, response, metadata = (
+                decoded_data["query_intent"],
+                decoded_data["response"],
+                decoded_data["metadata"],
+            )
+        except json.JSONDecodeError:
+            print("Error decoding response as JSON")
+            response, query_intent, metadata = (
+                constants_utils.DEFAULT_RESPONSE,
+                "Invalid",
+                {},
+            )
         except Exception as e:
             logger.info(f"Encountered error {e}")
-            response, query_intent = constants_utils.DEFAULT_RESPONSE, "Invalid"
+            response, query_intent, metadata = (
+                constants_utils.DEFAULT_RESPONSE,
+                "Invalid",
+                {},
+            )
+        finally:
+            if response not in self.all_responses:
+                logger.info("Valid response not found, default response is being sent.")
+                response, query_intent, metadata = (
+                    constants_utils.DEFAULT_RESPONSE,
+                    "Invalid",
+                    {},
+                )
 
         response_time = (datetime.now() - time_start).total_seconds() * 1000
 
@@ -198,6 +199,7 @@ class PM_KISAN:
             response,
             response_time,
             scheme_name,
+            metadata,
         )
 
         logger.info(f"Response: {query_intent_response_json['response']}")
@@ -216,6 +218,7 @@ class PM_KISAN:
         response,
         response_time,
         scheme_name,
+        metadata,
     ):
         today = datetime.now().strftime("%Y-%m-%d")
         api_log_filename = os.path.join(
@@ -230,9 +233,10 @@ class PM_KISAN:
             "query_intent": query_intent,
             "language": language,
             "response": response,
-            "response_time": round(response_time),
+            "response_time (ms)": round(response_time),
             "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S.%s"),
             "scheme_name": scheme_name,
+            "metadata": metadata,
         }
         with open(api_log_filename, "a") as outfile:
             json.dump(query_intent_response_json, outfile)
