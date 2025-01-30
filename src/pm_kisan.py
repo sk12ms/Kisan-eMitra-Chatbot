@@ -131,7 +131,7 @@ class PM_KISAN:
         response = agent.chat(query)
         memory = self.router_obj.limit_router_history(agent)
         self.router_obj.update_memory(session_id, memory)
-        return response
+        return response.response
 
     @timing
     def get_bot_response(
