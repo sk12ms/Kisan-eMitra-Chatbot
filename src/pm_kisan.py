@@ -166,7 +166,7 @@ class PM_KISAN:
                 decoded_data["metadata"],
             )
         except json.JSONDecodeError:
-            print("Error decoding response as JSON")
+            logger.info("Error decoding response as JSON")
             response, query_intent, metadata = (
                 constants_utils.DEFAULT_RESPONSE,
                 "Invalid",
