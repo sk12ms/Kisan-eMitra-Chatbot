@@ -1414,43 +1414,6 @@
         "response": "Insurance companies are expected to settle the claims within 21 days of receiving final actual yield data from the State Government, provided the state share of subsidy is released. State Governments are expected to provide final actual yield data within one month of harvest of the crop.",
         "query_intent": "PMFBY FAQ",
         "scheme_name": "PM Fasal Bima Yojana"
-    },
-    {
-        "question": "Where is my claim?",
-        "response": "To check the status of your PMFBY claim, please provide your Application ID or Aadhaar number used during registration. You can also visit the official PMFBY portal (https://pmfby.gov.in/) and navigate to the 'Application Status' section to track your claim.",
-        "query_intent": "PMFBY Claim Status",
-        "scheme_name": "PM Fasal Bima Yojana"
-    },
-    {
-        "question": "I want to know my claim status",
-        "response": "To check the status of your PMFBY claim, please provide your Application ID or Aadhaar number used during registration. You can also visit the official PMFBY portal (https://pmfby.gov.in/) and navigate to the 'Application Status' section to track your claim.",
-        "query_intent": "PMFBY Claim Status",
-        "scheme_name": "PM Fasal Bima Yojana"
-    },
-    {
-        "question": "Where is my PMFBY claim?",
-        "response": "To check the status of your PMFBY claim, please provide your Application ID or Aadhaar number used during registration. You can also visit the official PMFBY portal (https://pmfby.gov.in/) and navigate to the 'Application Status' section to track your claim.",
-        "query_intent": "PMFBY Claim Status",
-        "scheme_name": "PM Fasal Bima Yojana"
-    },
-    {
-        "question": "What is the status of my policy?",
-        "response": "To check the status of your PMFBY policy, please provide your Application ID, Aadhaar number, or mobile number registered with the scheme. You can also visit the official PMFBY portal at https://pmfby.gov.in and use the 'Application Status' option to track your policy details.",
-        "query_intent": "PMFBY Policy Status",
-        "scheme_name": "PM Fasal Bima Yojana"
-
-    },
-    {
-        "question": "I want to know my policy status",
-        "response": "To check the status of your PMFBY policy, please provide your Application ID, Aadhaar number, or mobile number registered with the scheme. You can also visit the official PMFBY portal at https://pmfby.gov.in and use the 'Application Status' option to track your policy details.",
-        "query_intent": "PMFBY Policy Status",
-        "scheme_name": "PM Fasal Bima Yojana"
-    },
-    {
-        "question": "Where is PMFBY Policy?",
-        "response": "To check the status of your PMFBY policy, please provide your Application ID, Aadhaar number, or mobile number registered with the scheme. You can also visit the official PMFBY portal at https://pmfby.gov.in and use the 'Application Status' option to track your policy details.",
-        "query_intent": "PMFBY Policy Status",
-        "scheme_name": "PM Fasal Bima Yojana"
     }
 
 ]
