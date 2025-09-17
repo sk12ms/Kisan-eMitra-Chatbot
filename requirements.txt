@@ -14,7 +14,7 @@ googletrans@git+https://github.com/c-goosen/py-googletrans.git@d57157cc5cc37f5a2
 openpyxl==3.1.5
 lxml==5.3.0
 einops==0.8.0
-xformers==0.0.27.post2
+#xformers==0.0.27.post2
 ffmpeg==1.4
 ffprobe==0.5.0
 boto3==1.35.1

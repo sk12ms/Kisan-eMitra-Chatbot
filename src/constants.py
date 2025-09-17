@@ -25,7 +25,7 @@ USE_LLM = False
 RESPONSE_GENERATION_METHOD = (
     "vector_store"  # can be any of: [intent_detection, vector_store]
 )
-
+CHATBOT_STREAMING_SLEEP_TIME=0.01
 # Farmer Profile API params
 FARMER_PROFILE_API_BASE_URL = (
     "https://exlink.pmkisan.gov.in/Services/chatbotservice.asmx/ChatbotUserDetails"
